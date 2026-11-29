@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-11-29: Modo IA ganha biblioteca lateral no Android 17.78.14 | noticias | [md](noticias/2026-11/2026-11-29-modo-ia-ganha-biblioteca-lateral-no-android-17-78-14/apostila.md) · [pdf](noticias/2026-11/2026-11-29-modo-ia-ganha-biblioteca-lateral-no-android-17-78-14/apostila.pdf) |
 | 2026-11-29: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-11/2026-11-29-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-11-29: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-11/2026-11-29-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-11/2026-11-29-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-11-28: Uso do Codex atinge limite até 40% mais rápido no GPT-6.2 Astra | noticias | [md](noticias/2026-11/2026-11-28-uso-do-codex-atinge-limite-ate-40-mais-rapido-no-gpt-6-2-ast/apostila.md) · [pdf](noticias/2026-11/2026-11-28-uso-do-codex-atinge-limite-ate-40-mais-rapido-no-gpt-6-2-ast/apostila.pdf) |
