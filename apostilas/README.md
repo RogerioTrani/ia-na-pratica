@@ -5,7 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-11-30: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-11/2026-11-30-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
-| 2026-11-30: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-11/2026-11-30-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
+| 2026-11-30: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-11/2026-11-30-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-11/2026-11-30-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-11-29: SWE-2.1 chega ao Devin Cloud, Desktop e CLI — grátis 2 semanas | noticias | [md](noticias/2026-11/2026-11-29-swe-2-1-chega-ao-devin-cloud-desktop-e-cli-gratis-2-semanas/apostila.md) · [pdf](noticias/2026-11/2026-11-29-swe-2-1-chega-ao-devin-cloud-desktop-e-cli-gratis-2-semanas/apostila.pdf) |
 | 2026-11-29: SPEC não mata o prompt pronto, só muda a estrutura | reportagens | [md](reportagens/2026-11/2026-11-29-spec-nao-mata-o-prompt-pronto-so-muda-a-estrutura/apostila.md) · [pdf](reportagens/2026-11/2026-11-29-spec-nao-mata-o-prompt-pronto-so-muda-a-estrutura/apostila.pdf) |
 | 2026-11-29: SpaceX mira IA em órbita para cortar conta de luz | filmes | [md](filmes/2026-11/2026-11-29-spacex-mira-ia-em-orbita-para-cortar-conta-de-luz/apostila.md) · [pdf](filmes/2026-11/2026-11-29-spacex-mira-ia-em-orbita-para-cortar-conta-de-luz/apostila.pdf) |
