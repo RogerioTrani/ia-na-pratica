@@ -2,8 +2,8 @@
 
 _2026-11-30 · noticia_
 
+r
 
+## A
 
-## Passo
-
-Texto.
+x
