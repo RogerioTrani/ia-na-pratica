@@ -1,4 +1,4 @@
-# Diálogo, efeitos e música em uma única passada com o Dreamina 1.5
+# Diálogo, efeitos e música em uma única passada com o Dreamina Seed Audio 1.5
 
 _2026-11-30 · noticia_
 
