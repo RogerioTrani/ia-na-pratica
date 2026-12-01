@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-01: Um viés de convenção explica 26% das falhas no BabyVision | noticias | [md](noticias/2026-12/2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision/apostila.md) · [pdf](noticias/2026-12/2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision/apostila.pdf) |
 | 2026-12-01: Pré-treinamento do próximo modelo foi de novembro para janeiro | noticias | [md](noticias/2026-12/2026-12-01-pre-treinamento-do-proximo-modelo-foi-de-novembro-para-janei/apostila.md) · [pdf](noticias/2026-12/2026-12-01-pre-treinamento-do-proximo-modelo-foi-de-novembro-para-janei/apostila.pdf) |
 | 2026-12-01: Plano B de 2012 virou sistema e chips próprios sob bloqueio | reportagens | [md](reportagens/2026-12/2026-12-01-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.md) · [pdf](reportagens/2026-12/2026-12-01-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.pdf) |
 | 2026-12-01: Pague zero por mês e gere imagem e vídeo com Open Generative AI | noticias | [md](noticias/2026-12/2026-12-01-pague-zero-por-mes-e-gere-imagem-e-video-com-open-generative/apostila.md) · [pdf](noticias/2026-12/2026-12-01-pague-zero-por-mes-e-gere-imagem-e-video-com-open-generative/apostila.pdf) |
