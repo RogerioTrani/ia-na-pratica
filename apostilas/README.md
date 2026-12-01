@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-01: IA escreveu em Lean 4 a checagem de 132 teoremas de reticulados | noticias | [md](noticias/2026-12/2026-12-01-ia-escreveu-em-lean-4-a-checagem-de-132-teoremas-de-reticula/apostila.md) · [pdf](noticias/2026-12/2026-12-01-ia-escreveu-em-lean-4-a-checagem-de-132-teoremas-de-reticula/apostila.pdf) |
 | 2026-11-30: Sua IA mente que o código está pronto? Criei uma skill grátis que resolve isso | tutoriais | [md](tutoriais/2026-11/2026-11-30-sua-ia-mente-que-o-codigo-esta-pronto-criei-uma-skill-gratis/apostila.md) · [pdf](tutoriais/2026-11/2026-11-30-sua-ia-mente-que-o-codigo-esta-pronto-criei-uma-skill-gratis/apostila.pdf) |
 | 2026-11-30: Sete skills do Claude Code que mais cresceram no GitHub em 30 dias | reportagens | [md](reportagens/2026-11/2026-11-30-sete-skills-do-claude-code-que-mais-cresceram-no-github-em-3/apostila.md) · [pdf](reportagens/2026-11/2026-11-30-sete-skills-do-claude-code-que-mais-cresceram-no-github-em-3/apostila.pdf) |
 | 2026-11-30: Refazer o pedido com o que faltou vence 5 mensagens de correção | tutoriais | [md](tutoriais/2026-11/2026-11-30-refazer-o-pedido-com-o-que-faltou-vence-5-mensagens-de-corre/apostila.md) · [pdf](tutoriais/2026-11/2026-11-30-refazer-o-pedido-com-o-que-faltou-vence-5-mensagens-de-corre/apostila.pdf) |
