@@ -2,124 +2,139 @@
 
 _2026-12-01 · reportagem_
 
-Esta apostila conta como a Huawei saiu de uma revenda de telefones importados, em um apartamento de Shenzhen, e chegou a fabricante de equipamentos de telecomunicação e de chips, mesmo sob sanções dos Estados Unidos. Você vai entender por que a empresa investiu em tecnologia própria antes de precisar, o que foi o corte de 2019 e como um projeto de contingência, iniciado em 2012, ajudou a empresa a seguir. Ao final, você saberá separar os fatos dos números que pedem cautela e explicar por que controlar a própria tecnologia pesa tanto nesta história.
+Huawei sobreviveu ao maior bloqueio tecnológico da história e hoje fatura 120 bilhões de dólares por ano, conectando 3 bilhões de pessoas em mais de 170 países. Este material explica como uma empresa que quase quebrou em 1990 construiu tecnologia própria, dominou o 5G e respondeu às sanções dos Estados Unidos com chips fabricados 100% na China. Você vai entender a trajetória, os números, as decisões e os riscos, e sair com um plano de ação para aplicar a lição de autonomia tecnológica no seu contexto.
 
 ## O contexto
 
-A Huawei é uma empresa chinesa de tecnologia que atua em redes de telecomunicação e em telefones. Segundo a descrição do caso, ela fatura 120 bilhões de dólares por ano e conecta 3 bilhões de pessoas em mais de 170 países. Sua estrutura de propriedade também é parte da história: 99% das ações pertencem a um sindicato controlado pelo governo chinês.
+Em 1987, Ren Zhengfei, um ex-militar chinês de 42 anos acabado de ser demitido, tinha 5 mil dólares e montou a Huawei num apartamento minúsculo em Shenzhen. A empresa começou revendendo telefone importado, sem tecnologia própria.
 
-Por que isso importa? Porque a empresa não é só uma marca de celular. Ela fornece a infraestrutura por onde passa a comunicação de muitos países, e isso a coloca no centro de disputas entre governos. Quando uma empresa desse porte é alvo de sanções, o efeito chega à compra de telefones, à venda de equipamentos e à capacidade de produzir.
+O episódio que definiu a empresa ocorreu em 1990, quando o fornecedor cortou a parceria e a Huawei ficou quebrada. Ren apostou tudo: ou a empresa criava tecnologia própria, ou morria tentando. Essa decisão de autonomia virou a espinha dorsal de tudo o que veio depois.
 
-Sanção, nesse contexto, é uma medida de governo que restringe negócios com uma empresa, como vender produtos, fornecer peças ou usar tecnologias de outro país. Entender essa palavra é o primeiro passo para acompanhar o restante da trajetória.
+Hoje a Huawei fatura 120 bilhões de dólares por ano, conecta 3 bilhões de pessoas em mais de 170 países e domina a tecnologia 5G mundial. 99% das ações pertencem a um sindicato controlado pelo governo chinês. É justamente essa combinação de escala e vínculo estatal que levou os Estados Unidos a tentar destruir a empresa.
 
-## Da revenda quebrada à aposta na tecnologia própria
+O caso é um estudo de como sanções podem produzir o efeito oposto do desejado: ao cortar acesso a Google e a chips, os Estados Unidos forçaram a China a se tornar completamente independente em tecnologia.
 
-Em 1987, Ren Zhengfei era um ex-militar chinês de 42 anos. Tinha acabado de ser demitido, com cerca de 5 mil dólares. Com esse dinheiro, montou a Huawei em um apartamento minúsculo em Shenzhen. A empresa começou revendendo telefones importados. Não havia tecnologia própria por trás do que vendia.
+## De revenda a tecnologia própria (1987-1993)
 
-Esse modelo dependia de um fornecedor. Em 1990, o fornecedor cortou a parceria e a Huawei ficou quebrada. Ren então fez uma aposta: ou a empresa criava tecnologia própria, ou morria tentando. A partir daí, a empresa deixou de ser revendedora e passou a desenvolver o que vendia.
+Sem tecnologia própria e sem parceiro, Ren recrutou recém-formados dispostos a trabalhar 16 horas por dia. O objetivo era construir uma central telefônica digital 100% chinesa.
 
-Exemplo: imagine uma loja que vende um produto único, comprado de outra empresa. Se o fornecedor para de vender, a loja para também. Quem desenvolve o próprio produto perde menos quando uma porta se fecha. Foi essa a lógica que Ren escolheu.
+Ela custava um terço dos concorrentes. Como a China precisava conectar áreas rurais, a demanda explodiu e a empresa cresceu rápido.
 
-## A primeira central digital 100% chinesa
+O ponto-chave não foi o preço baixo em si, mas o fato de que a tecnologia era própria: sem depender de fornecedor externo, a empresa não podia ser cortada de novo.
 
-Para sustentar a aposta, a equipe foi formada por recém-formados que trabalhavam 16 horas por dia. Uma central telefônica é o equipamento que conecta as ligações de uma rede. Ela custava um terço do preço dos concorrentes.
+## A jogada de mestre: pesquisa e mercados negligenciados (1993-2018)
 
-O preço menor importava porque a China precisava conectar áreas rurais. Um equipamento mais barato permite que operadoras levem telefonia a mais lugares com o mesmo investimento. Foi nesse mercado que a Huawei cresceu rapidamente.
+Ren era paranoico com dependência tecnológica e investia boa parte da receita em pesquisa. Construiu laboratórios em 23 países e registrou mais de 100 mil patentes.
 
-## Pesquisa e patentes como estratégia
+A empresa conquistou o mundo atacando mercados que ninguém mais queria: África, América Latina, Oriente Médio e Brasil. Essa estratégia deu escala e experiência antes de enfrentar mercados maduros.
 
-Ren era obcecado pela dependência tecnológica. Por isso, a empresa investia boa parte da receita em pesquisa. Ela construiu laboratórios em 23 países e registrou mais de 100 mil patentes. Patente é o registro que dá a uma empresa o direito de explorar uma invenção por um tempo determinado, impedindo que outros a copiem sem permissão.
+Em 2012 a Huawei virou a maior fornecedora de equipamento de telecomunicação do planeta. Em 2018 passou a Apple em smartphones. Dominava o 5G com mais patentes essenciais que qualquer empresa do mundo.
 
-O ponto para o leitor é este: uma empresa com muitas patentes depende menos de licenças de terceiros e pode negociar em posição mais forte. Quem não controla a própria tecnologia fica sempre à mercê dos outros, e a Huawei tratou essa frase como regra de negócio.
+A lição: quem não controla a própria tecnologia fica sempre à mercê dos outros. A Huawei provou isso duas vezes, em 1990 e em 2019.
 
-## A expansão por mercados que ninguém queria
+## O bloqueio de 2019
 
-A Huawei cresceu atacando mercados que as grandes empresas deixavam de lado. A lista citada inclui África, América Latina, Oriente Médio e Brasil. Esses mercados costumam ter menos fornecedores disponíveis e orçamentos mais apertados, o que deu espaço para uma empresa que vendia mais barato.
+Em 2019 os Estados Unidos cortaram o Google dos telefones Huawei instantaneamente e proibiram Taiwan de fabricar chips para a empresa. O lucro despencou 70%.
 
-Em 2012, a Huawei virou a maior fornecedora de equipamento de telecomunicação do planeta. Em 2018, passou a Apple em vendas de smartphones. Segundo o caso, ela também dominava o 5G, com mais patentes essenciais do que qualquer outra empresa. Patente essencial é aquela que não se consegue fabricar o padrão sem usar; por isso, quem a detém pode cobrar por ela.
+Todo mundo deu a Huawei como morta. Uma empresa chinesa controlava a infraestrutura da comunicação global; era exatamente isso que os Estados Unidos queriam evitar.
 
-## 2019: o corte de fornecedores
+O bloqueio atingiu dois pontos simultaneamente: o software (Google) e o hardware (chips). Isso tornou a resposta mais difícil, mas também mais completa.
 
-Em 2019, os Estados Unidos cortaram o Google dos telefones Huawei. Na mesma época, proibiram Taiwan de fabricar chips para a empresa. Fabricar chip exige uma fábrica especializada, e quem depende de uma única fábrica de fora fica exposto a qualquer proibição.
+## Plano B: projeto Delete America e Harmony OS
 
-O efeito foi imediato no caixa. O lucro despencou 70% em um ano. Para quem observava de fora, a empresa parecia condenada. Afinal, uma empresa chinesa controlava parte da infraestrutura da comunicação global, e isso era exatamente o que os Estados Unidos queriam evitar.
+Desde 2012, sete anos antes do bloqueio, a Huawei já desenvolvia secretamente seu próprio sistema de chips. A paranoia de Ren tinha virado genialidade.
 
-## O plano B que já existia
+Ativaram o projeto Delete America: deletar cada código americano dos produtos. Lançaram o Harmony OS, que em dois anos ultrapassou o iPhone na China.
 
-A parte menos conhecida da história é anterior ao bloqueio. Desde 2012, sete anos antes do corte, a Huawei desenvolvia em segredo o próprio sistema de chips. Quando veio a sanção, esse trabalho já estava em andamento.
+O chip, porém, parecia impossível: precisava de uma máquina de 100 milhões de dólares da holandesa ASML, cuja venda para a China foi proibida pelos Estados Unidos.
 
-A empresa ativou então o projeto Delete America, que consistia em retirar do produto cada código de origem americana. Código de origem é o conjunto de instruções que o software executa. Ao remover os componentes americanos, a empresa reduzia a dependência de um único fornecedor de software.
+## O chip impossível: 7 nm fabricado 100% na China
 
-Na mesma linha, a Huawei lançou o Harmony OS, um sistema operacional próprio. Segundo o caso, ele ultrapassou o iPhone na China em dois anos. O sistema operacional é o programa que faz o telefone funcionar e que roda os aplicativos.
+![Chip de 7 nm fabricado 100% na China no Mate 60 Pro](figuras/06-o-chip-impossivel-7-nm-fabricado-100-na-.png)
 
-## O chip de 7 nanômetros
+_Chip de 7 nm fabricado 100% na China no Mate 60 Pro_
 
-O chip era considerado quase impossível sem uma máquina de 100 milhões de dólares, fabricada pela holandesa ASML. Os Estados Unidos proibiram a venda dessas máquinas para a China. Sem o equipamento de fabricação de ponta, a produção de chips muito pequenos fica bloqueada.
+Em agosto de 2023 a Huawei lançou o Mate 60 Pro. O chip tem 7 nanômetros e foi fabricado 100% na China.
 
-Em agosto de 2023, a Huawei lançou o Mate 60 Pro, com um chip de 7 nanômetros fabricado 100% na China. O nanômetro mede o tamanho dos componentes do chip: quanto menor o número, mais componentes cabem na mesma área. O aparelho vendeu 14 milhões de unidades. Para o caso, o chip que não deveria existir mostrou que a China conseguia produzir sem depender de fora.
+Esse chip, que não deveria existir, vendeu 14 milhões de unidades.
+
+Ren ressuscitou do apartamento de Shenzhen para sobreviver ao maior ataque corporativo da história do capitalismo.
+
+## Huawei hoje: números e estrutura de propriedade
+
+Hoje a Huawei fatura 120 bilhões de dólares por ano. Conecta 3 bilhões de pessoas em mais de 170 países.
+
+99% das ações pertencem a um sindicato controlado pelo governo chinês. A empresa é descrita como uma empresa socialista onde os donos são os próprios funcionários.
+
+O bloqueio tentou matar a empresa, mas criou a gigante autossuficiente que os Estados Unidos queriam evitar. As sanções forçaram a China a se tornar completamente independente.
 
 ## Como funciona na prática
 
-![Quando um fornecedor é proibido, a empresa para e desenvolve a parte que antes comprava.](figuras/09-como-funciona-na-pratica.png)
+Imagine uma empresa de software que depende de um único provedor de nuvem. Se esse provedor cortar o acesso, o negócio para. A Huawei viveu isso duas vezes: em 1990, quando perdeu o fornecedor de telefones, e em 2019, quando perdeu o Google e os chips.
 
-_Quando um fornecedor é proibido, a empresa para e desenvolve a parte que antes comprava._
+A resposta foi investir em tecnologia própria antes da crise. O plano B de 2012 só funcionou porque já estava pronto quando o bloqueio chegou em 2019.
 
-Exemplo: imagine uma empresa que depende de três fornecedores para montar seu produto. Um deles é o único que fornece uma peça específica. Quando esse fornecedor é proibido de vender, a empresa para, mesmo que o restante da cadeia esteja funcionando.
-
-A Huawei passou por isso em 1990, com o fornecedor de telefones, e em 2019, com o Google e os chips. Em cada caso, a resposta foi a mesma: desenvolver a parte que antes era comprada. O custo foi alto, mas o resultado foi uma cadeia que a empresa controla mais.
+Exemplo: uma equipe que mantém um segundo fornecedor de infraestrutura, mesmo que mais caro, tem uma opção real quando o principal falha. O custo da redundância é o preço do seguro.
 
 ## Linha do tempo
 
-![Marcos da Huawei de 1987 a 2023, da fundação ao chip de 7 nanômetros.](figuras/10-linha-do-tempo.png)
+![Marcos da trajetória da Huawei de 1987 a 2023](figuras/09-linha-do-tempo.png)
 
-_Marcos da Huawei de 1987 a 2023, da fundação ao chip de 7 nanômetros._
+_Marcos da trajetória da Huawei de 1987 a 2023_
 
-- 1987: Ren Zhengfei, com cerca de 5 mil dólares, funda a Huawei em um apartamento em Shenzhen, revendendo telefones importados.
-- 1990: o fornecedor corta a parceria, e a Huawei fica quebrada. Ren decide criar tecnologia própria.
-- 2012: a Huawei vira a maior fornecedora de equipamento de telecomunicação do planeta. No mesmo ano, começa o projeto secreto de chips.
-- 2018: a Huawei passa a Apple em vendas de smartphones.
-- 2019: os Estados Unidos cortam o Google dos telefones Huawei e proíbem Taiwan de fabricar chips para a empresa. O lucro despenca 70% em um ano.
-- Agosto de 2023: a Huawei lança o Mate 60 Pro, com chip de 7 nanômetros fabricado 100% na China.
-- Hoje: a empresa fatura 120 bilhões de dólares por ano e conecta 3 bilhões de pessoas.
+- 1987: Ren Zhengfei, ex-militar de 42 anos, funda a Huawei num apartamento em Shenzhen com 5 mil dólares.
+- 1990: o fornecedor corta a parceria; a empresa fica quebrada e decide criar tecnologia própria.
+- 2012: Huawei vira a maior fornecedora de equipamento de telecomunicação do mundo; inicia em segredo o desenvolvimento do próprio sistema de chips.
+- 2018: ultrapassa a Apple em smartphones.
+- 2019: Estados Unidos cortam o Google dos telefones Huawei e proíbem Taiwan de fabricar chips; lucro cai 70%.
+- Agosto de 2023: lançamento do Mate 60 Pro com chip de 7 nm fabricado 100% na China; 14 milhões de unidades vendidas.
 
 ## Quem ganha e quem perde
 
-A Huawei ganhou quando transformou a dependência em projeto próprio. Ren, que apostou tudo em 1990, viu a empresa sobreviver a dois cortes e chegar a uma escala global. A China ganhou uma cadeia de produção menos dependente de fornecedores estrangeiros, o que era justamente o objetivo das sanções que tentaram frear a empresa.
+Ganham: a Huawei, que se tornou autossuficiente e fatura 120 bilhões de dólares por ano; a China, que ganhou independência tecnológica; e os mercados que a Huawei atende, com infraestrutura de telecom mais barata.
 
-Quem perdeu foram empresas que dependiam de posições de mercado que a Huawei passou a disputar. O Google perdeu o acesso aos telefones Huawei. A Apple foi superada em smartphones em 2018 e, segundo o caso, perdeu espaço na China para o Harmony OS. Taiwan ficou proibida de fabricar chips para a empresa, e a ASML perdeu a venda de máquinas para a China.
+Perdem: os Estados Unidos, cujas sanções criaram a gigante autossuficiente que queriam evitar; e os concorrentes que perderam mercado para a Huawei em África, América Latina, Oriente Médio e Brasil.
+
+O caso mostra que quem controla a própria tecnologia controla o próprio destino. Quem depende de outro fica à mercê.
 
 ## O que ainda não se sabe
 
-Os números desta história são citados de forma resumida. Faturamento, número de usuários, unidades vendidas e percentual de ações são valores divulgados no caso, e não balanços auditados. Use-os como ordem de grandeza e confira a que período cada um se refere antes de repetir.
+- O valor de 120 bilhões de dólares de faturamento anual é o informado pela empresa; não há auditoria independente citada.
+- A máquina da ASML é descrita como custando 100 milhões de dólares; trate como estimativa, não como cotação oficial.
+- O lucro caiu 70% em 2019; não há informação sobre se e quando se recuperou totalmente.
+- A afirmação de que o chip de 7 nm foi fabricado 100% na China é do anúncio da empresa; não há detalhe técnico independente sobre o processo.
+- 99% das ações pertencem a um sindicato controlado pelo governo chinês; isso significa que a empresa não é de capital aberto no sentido tradicional e a governança não é transparente como a de uma empresa listada.
+- A frase 'maior ataque corporativo da história do capitalismo' é avaliação retórica, não medida técnica.
 
-A frase de que a empresa é socialista e pertence aos próprios funcionários não se sustenta junto com a estrutura de propriedade descrita, em que a maior parte das ações está com um sindicato controlado pelo governo. Separe o que é descrição de propriedade do que é rótulo político.
+## O que você pode fazer
 
-Também separe o que é fato do que é interpretação. Dizer que a história foi uma genialidade ou que as sanções criaram um monstro são leituras sobre os acontecimentos, não medidas. Os acontecimentos com data e número são os que podem ser repetidos com segurança.
+![Passos para reduzir dependência tecnológica crítica](figuras/12-o-que-voce-pode-fazer.png)
 
-- Confira o período de cada número antes de citá-lo.
-- Separe fatos (datas, vendas, cortes) de interpretações (genialidade, monstro).
-- Não trate o rótulo de empresa socialista como descrição da estrutura de propriedade.
+_Passos para reduzir dependência tecnológica crítica_
+
+1. mapeie suas dependências tecnológicas críticas, como fornecedor de nuvem, biblioteca, API ou chip.
+2. para cada dependência crítica, defina um plano B com tecnologia própria ou fornecedor alternativo.
+3. comece o plano B antes da crise, como a Huawei fez em 2012, sete anos antes do bloqueio.
+4. teste o plano B periodicamente para garantir que funciona quando precisar.
 
 ## Glossário
 
-- Sanção: medida de governo que restringe negócios com uma empresa, como venda de produtos, fornecimento de peças ou uso de tecnologia de outro país.
-- Central telefônica: equipamento que conecta e encaminha as ligações de uma rede de telefonia.
-- Patente: registro que dá a quem inventou o direito de explorar a invenção por um tempo, impedindo cópias sem permissão.
-- Patente essencial: patente que não se consegue evitar ao fabricar um padrão técnico, por isso o dono pode cobrar por ela.
-- Sistema operacional: programa que faz o aparelho funcionar e roda os aplicativos.
-- Nanômetro: unidade de medida muito pequena, usada para indicar o tamanho dos componentes de um chip. Quanto menor o número, mais componentes cabem na mesma área.
-- ASML: empresa holandesa que fabrica máquinas usadas na produção de chips avançados.
-- Código de origem: conjunto de instruções escritas que um software executa.
+- 5G: quinta geração de redes móveis, padrão de telecomunicação de alta velocidade.
+- Nanômetro (nm): unidade de medida usada para descrever o tamanho dos transistores em um chip; quanto menor, mais avançado.
+- Harmony OS: sistema operacional próprio da Huawei, criado para substituir o Android nos seus telefones.
+- ASML: empresa holandesa que fabrica máquinas de litografia usadas para produzir chips avançados.
+- Patente essencial: patente indispensável para implementar um padrão técnico, como o 5G.
+- Delete America: nome do projeto interno da Huawei para remover código americano de seus produtos.
+- Sindicato controlado pelo governo: entidade que detém 99% das ações da Huawei, ligada ao governo chinês.
 
 ## Para onde ir depois
 
-- Releia a linha do tempo e marque, em cada data, se a decisão foi uma reação a um bloqueio ou uma escolha anterior da própria empresa.
-- Escolha um fato desta apostila e pergunte quais números precisam do período exato para fazer sentido.
-- Pratique a diferença entre fato, número e interpretação ao ler outras notícias sobre sanções e disputas tecnológicas.
+- Estude casos de outras empresas que perderam acesso a fornecedores e como responderam.
+- Mapeie as dependências do seu próprio produto ou empresa e escreva um plano B para as críticas.
+- Acompanhe a evolução da indústria de chips na China e as restrições de exportação dos Estados Unidos.
 
 ## Além do vídeo
 
-- Juntar recém-formados trabalhando 16 horas por dia: incluído na seção sobre a primeira central digital.
-- Lista de mercados de expansão (África, América Latina, Oriente Médio e Brasil): incluída na seção de expansão.
-- Custo de 100 milhões de dólares da máquina da ASML: incluído na seção do chip de 7 nanômetros.
-- Afirmação de dominância em patentes essenciais do 5G: incluída com o recorte de que se trata de descrição do caso.
+- A máquina de litografia da ASML necessária para o chip custava cerca de 100 milhões de dólares, valor não destacado na narração.
+- Os mercados específicos atacados pela Huawei antes dos maduros foram África, América Latina, Oriente Médio e Brasil.
+- Recém-formados trabalhavam 16 horas por dia na fase inicial da empresa, detalhe que não aparece na narração.
