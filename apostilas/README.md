@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-02: Stanford ensina a construir agentes de IA do zero em 2026 | reportagens | [md](reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026/apostila.pdf) |
 | 2026-12-02: Projetar para trocar algoritmo rápido é o plano do CIRG | noticias | [md](noticias/2026-12/2026-12-02-projetar-para-trocar-algoritmo-rapido-e-o-plano-do-cirg/apostila.md) · [pdf](noticias/2026-12/2026-12-02-projetar-para-trocar-algoritmo-rapido-e-o-plano-do-cirg/apostila.pdf) |
 | 2026-12-02: Playlist de 16 vídeos começa separando agente de workflow | reportagens | [md](reportagens/2026-12/2026-12-02-playlist-de-16-videos-comeca-separando-agente-de-workflow/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-playlist-de-16-videos-comeca-separando-agente-de-workflow/apostila.pdf) |
 | 2026-12-02: Plano B de 2012 virou sistema e chips próprios sob bloqueio | reportagens | [md](reportagens/2026-12/2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.pdf) |
