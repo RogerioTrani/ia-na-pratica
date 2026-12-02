@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-02: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-12-01: Um viés de convenção explica 26% das falhas no BabyVision | noticias | [md](noticias/2026-12/2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision/apostila.md) · [pdf](noticias/2026-12/2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision/apostila.pdf) |
 | 2026-12-01: Score diz que o modelo falhou; AutoFA diz por quê | noticias | [md](noticias/2026-12/2026-12-01-score-diz-que-o-modelo-falhou-autofa-diz-por-que/apostila.md) · [pdf](noticias/2026-12/2026-12-01-score-diz-que-o-modelo-falhou-autofa-diz-por-que/apostila.pdf) |
 | 2026-12-01: Robô perto de gente precisa de prova; IGX Thor já traz parte | reportagens | [md](reportagens/2026-12/2026-12-01-robo-perto-de-gente-precisa-de-prova-igx-thor-ja-traz-parte/apostila.md) · [pdf](reportagens/2026-12/2026-12-01-robo-perto-de-gente-precisa-de-prova-igx-thor-ja-traz-parte/apostila.pdf) |
