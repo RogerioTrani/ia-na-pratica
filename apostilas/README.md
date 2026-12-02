@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-02: Pare de usar prompt único na IA (O método que faz ela corrigir os próprios erros) | reportagens | [md](reportagens/2026-12/2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi/apostila.pdf) |
 | 2026-12-02: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-12-02: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-12-02: Até 5x mais rápido em código e matemática, e ainda sem lançamento | noticias | [md](noticias/2026-12/2026-12-02-ate-5x-mais-rapido-em-codigo-e-matematica-e-ainda-sem-lancam/apostila.md) · [pdf](noticias/2026-12/2026-12-02-ate-5x-mais-rapido-em-codigo-e-matematica-e-ainda-sem-lancam/apostila.pdf) |
