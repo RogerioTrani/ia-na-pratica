@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-02: Plano B de 2012 virou sistema e chips próprios sob bloqueio | reportagens | [md](reportagens/2026-12/2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio/apostila.pdf) |
+| 2026-12-02: Pergunte ao ChatGPT qual o seu Reels que mais bombou nos últimos 30 dias | noticias | [md](noticias/2026-12/2026-12-02-pergunte-ao-chatgpt-qual-o-seu-reels-que-mais-bombou-nos-ult/apostila.md) · [pdf](noticias/2026-12/2026-12-02-pergunte-ao-chatgpt-qual-o-seu-reels-que-mais-bombou-nos-ult/apostila.pdf) |
 | 2026-12-02: Pare de usar prompt único na IA (O método que faz ela corrigir os próprios erros) | reportagens | [md](reportagens/2026-12/2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi/apostila.pdf) |
 | 2026-12-02: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-12-02: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-02-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
