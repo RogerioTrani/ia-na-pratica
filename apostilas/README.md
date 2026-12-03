@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-03: Acabou caçar tarefa no chat depois da reunião com Notetaker | noticias | [md](noticias/2026-12/2026-12-03-acabou-cacar-tarefa-no-chat-depois-da-reuniao-com-notetaker/apostila.md) · [pdf](noticias/2026-12/2026-12-03-acabou-cacar-tarefa-no-chat-depois-da-reuniao-com-notetaker/apostila.pdf) |
 | 2026-12-02: Stanford, liberou de graça um curso de Agentes de IA e quase ninguém sabe | reportagens | [md](reportagens/2026-12/2026-12-02-stanford-liberou-de-graca-um-curso-de-agentes-de-ia-e-quase-/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-stanford-liberou-de-graca-um-curso-de-agentes-de-ia-e-quase-/apostila.pdf) |
 | 2026-12-02: Stanford ensina a construir agentes de IA do zero em 2026 | reportagens | [md](reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026/apostila.pdf) |
 | 2026-12-02: Quick Docs: revisão de IA com histórico no mesmo arquivo | reportagens | [md](reportagens/2026-12/2026-12-02-quick-docs-revisao-de-ia-com-historico-no-mesmo-arquivo/apostila.md) · [pdf](reportagens/2026-12/2026-12-02-quick-docs-revisao-de-ia-com-historico-no-mesmo-arquivo/apostila.pdf) |
