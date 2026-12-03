@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-03: ViT: a imagem vira sequência de vetores, como as palavras | reportagens | [md](reportagens/2026-12/2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras/apostila.md) · [pdf](reportagens/2026-12/2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras/apostila.pdf) |
 | 2026-12-03: Sem protótipo físico, Cosmos treina inspeção antes da produção | noticias | [md](noticias/2026-12/2026-12-03-sem-prototipo-fisico-cosmos-treina-inspecao-antes-da-produca/apostila.md) · [pdf](noticias/2026-12/2026-12-03-sem-prototipo-fisico-cosmos-treina-inspecao-antes-da-produca/apostila.pdf) |
 | 2026-12-03: Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA | reportagens | [md](reportagens/2026-12/2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de/apostila.md) · [pdf](reportagens/2026-12/2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de/apostila.pdf) |
 | 2026-12-03: Muse chega ao Brasil em português e de graça para maiores de 18 | noticias | [md](noticias/2026-12/2026-12-03-muse-chega-ao-brasil-em-portugues-e-de-graca-para-maiores-de/apostila.md) · [pdf](noticias/2026-12/2026-12-03-muse-chega-ao-brasil-em-portugues-e-de-graca-para-maiores-de/apostila.pdf) |
