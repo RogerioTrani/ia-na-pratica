@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-03: Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA | reportagens | [md](reportagens/2026-12/2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de/apostila.md) · [pdf](reportagens/2026-12/2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de/apostila.pdf) |
 | 2026-12-03: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-03-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-12-03: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-03-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-03-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-12-03: Ergo: 74,2% no DeepSWE, contra 71,3% do Claude Opus 5.5 | reportagens | [md](reportagens/2026-12/2026-12-03-ergo-74-2-no-deepswe-contra-71-3-do-claude-opus-5-5/apostila.md) · [pdf](reportagens/2026-12/2026-12-03-ergo-74-2-no-deepswe-contra-71-3-do-claude-opus-5-5/apostila.pdf) |
