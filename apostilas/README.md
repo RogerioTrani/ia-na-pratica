@@ -5,7 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-05: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-05-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
-| 2026-12-05: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-05-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
+| 2026-12-05: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-05-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-05-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-12-04: Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU | reportagens | [md](reportagens/2026-12/2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu/apostila.md) · [pdf](reportagens/2026-12/2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu/apostila.pdf) |
 | 2026-12-04: Princípio MDL: com poucos dados, vence quem mais comprime | reportagens | [md](reportagens/2026-12/2026-12-04-principio-mdl-com-poucos-dados-vence-quem-mais-comprime/apostila.md) · [pdf](reportagens/2026-12/2026-12-04-principio-mdl-com-poucos-dados-vence-quem-mais-comprime/apostila.pdf) |
 | 2026-12-04: Pliny, sem time, quebra quase toda IA nos lançamentos | reportagens | [md](reportagens/2026-12/2026-12-04-pliny-sem-time-quebra-quase-toda-ia-nos-lancamentos/apostila.md) · [pdf](reportagens/2026-12/2026-12-04-pliny-sem-time-quebra-quase-toda-ia-nos-lancamentos/apostila.pdf) |
