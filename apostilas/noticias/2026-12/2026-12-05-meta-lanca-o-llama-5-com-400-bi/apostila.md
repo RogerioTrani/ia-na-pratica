@@ -2,8 +2,8 @@
 
 _2026-12-05 · noticia_
 
-RESUMO DA APOSTILA
+r
 
-## SEÇÃO DA APOSTILA
+## A
 
-conteúdo aprovado
+x
