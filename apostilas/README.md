@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-06: Sakana AI: treinar modelo de base do zero começa a ser viável | reportagens | [md](reportagens/2026-12/2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel/apostila.pdf) |
+| 2026-12-06: OpenCode: dez modelos gratuitos para programar sem cartão | tutoriais | [md](tutoriais/2026-12/2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao/apostila.md) · [pdf](tutoriais/2026-12/2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao/apostila.pdf) |
 | 2026-12-06: Modelo local com 3,8 bilhões ativos compete com um bem maior | tutoriais | [md](tutoriais/2026-12/2026-12-06-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior/apostila.md) · [pdf](tutoriais/2026-12/2026-12-06-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior/apostila.pdf) |
 | 2026-12-06: Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B | reportagens | [md](reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2/apostila.pdf) |
 | 2026-12-06: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
