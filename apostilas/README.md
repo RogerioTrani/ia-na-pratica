@@ -5,7 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-06: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
-| 2026-12-06: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
+| 2026-12-06: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-12-05: Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA' | reportagens | [md](reportagens/2026-12/2026-12-05-video-com-som-ou-imagem-de-ia-agora-mostra-o-rotulo-criado-c/apostila.md) · [pdf](reportagens/2026-12/2026-12-05-video-com-som-ou-imagem-de-ia-agora-mostra-o-rotulo-criado-c/apostila.pdf) |
 | 2026-12-05: Valve cancela Steam Next Fest de fevereiro de 2027 | noticias | [md](noticias/2026-12/2026-12-05-valve-cancela-steam-next-fest-de-fevereiro-de-2027/apostila.md) · [pdf](noticias/2026-12/2026-12-05-valve-cancela-steam-next-fest-de-fevereiro-de-2027/apostila.pdf) |
 | 2026-12-05: Valve cancela o Next Fest de fevereiro de 2027 | noticias | [md](noticias/2026-12/2026-12-05-valve-cancela-o-next-fest-de-fevereiro-de-2027/apostila.md) · [pdf](noticias/2026-12/2026-12-05-valve-cancela-o-next-fest-de-fevereiro-de-2027/apostila.pdf) |
