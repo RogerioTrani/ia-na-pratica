@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-06: Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B | reportagens | [md](reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2/apostila.pdf) |
 | 2026-12-06: Meta lança o Llama 5 com 400 bi | tutoriais | [md](tutoriais/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) |
 | 2026-12-06: Meta lança o Llama 5 com 400 bi | noticias | [md](noticias/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.md) · [pdf](noticias/2026-12/2026-12-06-meta-lanca-o-llama-5-com-400-bi/apostila.pdf) |
 | 2026-12-06: Google, Microsoft e OpenAI pedem adoção rápida do padrão NIST | noticias | [md](noticias/2026-12/2026-12-06-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist/apostila.md) · [pdf](noticias/2026-12/2026-12-06-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist/apostila.pdf) |
