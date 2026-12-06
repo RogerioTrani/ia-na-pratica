@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-06: Tarefas do Gemini: paga compras até o limite que você define | tutoriais | [md](tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define/apostila.md) · [pdf](tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define/apostila.pdf) |
 | 2026-12-06: Sakana AI: treinar modelo de base do zero começa a ser viável | reportagens | [md](reportagens/2026-12/2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel/apostila.pdf) |
 | 2026-12-06: Qwen 3 0,6B aprende a raciocinar sem cadeias anotadas | reportagens | [md](reportagens/2026-12/2026-12-06-qwen-3-0-6b-aprende-a-raciocinar-sem-cadeias-anotadas/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-qwen-3-0-6b-aprende-a-raciocinar-sem-cadeias-anotadas/apostila.pdf) |
 | 2026-12-06: OpenCode: dez modelos gratuitos para programar sem cartão | tutoriais | [md](tutoriais/2026-12/2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao/apostila.md) · [pdf](tutoriais/2026-12/2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao/apostila.pdf) |
