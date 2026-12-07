@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-07: Nota e recibo lidos no celular, com 95,55% no DocVQA | noticias | [md](noticias/2026-12/2026-12-07-nota-e-recibo-lidos-no-celular-com-95-55-no-docvqa/apostila.md) · [pdf](noticias/2026-12/2026-12-07-nota-e-recibo-lidos-no-celular-com-95-55-no-docvqa/apostila.pdf) |
 | 2026-12-07: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/2026-12-07-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co/apostila.md) · [pdf](tutoriais/2026-12/2026-12-07-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co/apostila.pdf) |
 | 2026-12-06: Tarefas do Gemini: paga compras até o limite que você define | tutoriais | [md](tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define/apostila.md) · [pdf](tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define/apostila.pdf) |
 | 2026-12-06: Sua rua no Minecraft com um bloco por metro, sem mods | reportagens | [md](reportagens/2026-12/2026-12-06-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods/apostila.md) · [pdf](reportagens/2026-12/2026-12-06-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods/apostila.pdf) |
