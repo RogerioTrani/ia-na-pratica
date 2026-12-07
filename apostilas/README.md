@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-07: YouTube tira do repasse faixas totalmente feitas por IA | noticias | [md](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.md) · [pdf](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.pdf) |
 | 2026-12-07: Uma IA conseguiu resolver o que ninguém resolveu em 167 anos, | noticias | [md](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.md) · [pdf](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.pdf) |
 | 2026-12-07: Uma chamada de API para imagem, voz e lip sync na ElevenLabs | noticias | [md](noticias/2026-12/2026-12-07-uma-chamada-de-api-para-imagem-voz-e-lip-sync-na-elevenlabs/apostila.md) · [pdf](noticias/2026-12/2026-12-07-uma-chamada-de-api-para-imagem-voz-e-lip-sync-na-elevenlabs/apostila.pdf) |
 | 2026-12-07: Ultra de graça por 6 meses para quem mantém projeto no GitHub | noticias | [md](noticias/2026-12/2026-12-07-ultra-de-graca-por-6-meses-para-quem-mantem-projeto-no-githu/apostila.md) · [pdf](noticias/2026-12/2026-12-07-ultra-de-graca-por-6-meses-para-quem-mantem-projeto-no-githu/apostila.pdf) |
