@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-07: Uma IA conseguiu resolver o que ninguém resolveu em 167 anos, | noticias | [md](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.md) · [pdf](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.pdf) |
 | 2026-12-07: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/2026-12-07-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga/apostila.md) · [pdf](tutoriais/2026-12/2026-12-07-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga/apostila.pdf) |
 | 2026-12-07: Qwen4 abre os pesos, mas 8 GB de memória não bastam | noticias | [md](noticias/2026-12/2026-12-07-qwen4-abre-os-pesos-mas-8-gb-de-memoria-nao-bastam/apostila.md) · [pdf](noticias/2026-12/2026-12-07-qwen4-abre-os-pesos-mas-8-gb-de-memoria-nao-bastam/apostila.pdf) |
 | 2026-12-07: Plano Lite do GLM-5.4 sai por US$ 18 por mês, sem impostos | noticias | [md](noticias/2026-12/2026-12-07-plano-lite-do-glm-5-4-sai-por-us-18-por-mes-sem-impostos/apostila.md) · [pdf](noticias/2026-12/2026-12-07-plano-lite-do-glm-5-4-sai-por-us-18-por-mes-sem-impostos/apostila.pdf) |
