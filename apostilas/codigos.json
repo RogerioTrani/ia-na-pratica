@@ -1,0 +1,3600 @@
+{
+ "L249T": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-agente-spark-vira-tasks-no-gemini-e-deixa-de-ser-pago-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-agente-spark-vira-tasks-no-gemini-e-deixa-de-ser-pago",
+  "titulo": "Agente Spark vira Tasks no Gemini e deixa de ser pago"
+ },
+ "L24RQ": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-pro-sem-bater-no-limite-de-5-horas-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-pro-sem-bater-no-limite-de-5-horas",
+  "titulo": "Claude Pro sem bater no limite de 5 horas"
+ },
+ "L27P8": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-gpt-6-2-astra-projeta-placa-de-circuito-2229-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-gpt-6-2-astra-projeta-placa-de-circuito-2229",
+  "titulo": "GPT-6 Astra projeta placa de circuito."
+ },
+ "L29HK": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-209-skills-em-6-times-rodando-dentro-do-claude-code-0270-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-209-skills-em-6-times-rodando-dentro-do-claude-code",
+  "titulo": "209 skills em 6 times rodando dentro do Claude Code"
+ },
+ "L2DUS": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-decider-v1-3-1-042-convidados-e-nota-alta-sem-esforco-visive-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-decider-v1-3-1-042-convidados-e-nota-alta-sem-esforco-visive",
+  "titulo": "Decider V1.3: 1.042 convidados e nota alta sem esforço visível"
+ },
+ "L2QM5": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-openai-chega-perto-de-us-70-bi-em-receita-anualizada-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-openai-chega-perto-de-us-70-bi-em-receita-anualizada",
+  "titulo": "OpenAI chega perto de US$ 70 bi em receita anualizada"
+ },
+ "L2V66": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-10-projetos-open-source-do-github-para-criar-videos-com-ia-4609-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-10-projetos-open-source-do-github-para-criar-videos-com-ia",
+  "titulo": "10 projetos open source do GitHub para criar vídeos com IA"
+ },
+ "L2VHF": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-como-montar-um-agente-autonomo-com-5-primitivos-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-como-montar-um-agente-autonomo-com-5-primitivos",
+  "titulo": "Como montar um agente autônomo com 5 primitivos"
+ },
+ "L2X6K": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-quick-permite-criar-campanhas-na-meta-em-linguagem-natural-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-quick-permite-criar-campanhas-na-meta-em-linguagem-natural",
+  "titulo": "Quick permite criar campanhas na Meta em linguagem natural"
+ },
+ "L2Y49": {
+  "data": "2026-11-12",
+  "formato": "reportagem",
+  "pdf": "2026-11-12-math-500-sobe-de-7-9-para-48-1-com-astra-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-12-math-500-sobe-de-7-9-para-48-1-com-astra",
+  "titulo": "MATH-500 sobe de 7,9% para 48,1% com Astra"
+ },
+ "L2ZHM": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-modo-ia-ganha-biblioteca-lateral-no-android-17-78-14-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-modo-ia-ganha-biblioteca-lateral-no-android-17-78-14",
+  "titulo": "Modo IA ganha biblioteca lateral no Android 17.78.14"
+ },
+ "L3AW6": {
+  "data": "2026-11-29",
+  "formato": "filme",
+  "pdf": "2026-11-29-a-prova-de-17-milhoes-que-nenhum-humano-le-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-29-a-prova-de-17-milhoes-que-nenhum-humano-le",
+  "titulo": "A prova de 17 milhões que nenhum humano lê"
+ },
+ "L3ES6": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-10-projetos-open-source-do-github-para-criar-videos-com-ia-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-10-projetos-open-source-do-github-para-criar-videos-com-ia",
+  "titulo": "10 projetos open source do GitHub para criar vídeos com IA"
+ },
+ "L3J2R": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-advisor-segunda-leitura-com-contexto-novo-antes-de-concluir-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-advisor-segunda-leitura-com-contexto-novo-antes-de-concluir",
+  "titulo": "Advisor: segunda leitura com contexto novo antes de concluir"
+ },
+ "L3UFQ": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-openai-lanca-gpt-6-2-com-versoes-astra-e-sol-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-openai-lanca-gpt-6-2-com-versoes-astra-e-sol",
+  "titulo": "OpenAI lança GPT 6.2 com versões Astra e Sol"
+ },
+ "L3UNV": {
+  "data": "2026-11-26",
+  "formato": "noticia",
+  "pdf": "2026-11-26-ling-3-2-air-vai-de-26-40-a-58-28-no-swe-bench-pro-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-26-ling-3-2-air-vai-de-26-40-a-58-28-no-swe-bench-pro",
+  "titulo": "Ling-3.2-air vai de 26,40 a 58,28 no SWE-bench Pro"
+ },
+ "L3VQF": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-acoes-da-anthropic-caem-9-no-segundo-dia-de-negociacao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-acoes-da-anthropic-caem-9-no-segundo-dia-de-negociacao",
+  "titulo": "Ações da Anthropic caem 9% no segundo dia de negociação"
+ },
+ "L3WCN": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-openai-mira-2027-na-bolsa-anthropic-contrata-metr-6590-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-openai-mira-2027-na-bolsa-anthropic-contrata-metr-6590",
+  "titulo": "OpenAI mira 2027 na bolsa; Anthropic convida a METR"
+ },
+ "L3WFY": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-distilacao-adversaria-cai-para-0-2-apos-safeguards-no-gpt-6--material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-distilacao-adversaria-cai-para-0-2-apos-safeguards-no-gpt-6-",
+  "titulo": "Distilação adversária cai para 0,2% após safeguards no GPT-6.2"
+ },
+ "L3X5T": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-entender-imagem-e-gerar-laudo-custava-caro-agora-roda-em-5-5-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-entender-imagem-e-gerar-laudo-custava-caro-agora-roda-em-5-5",
+  "titulo": "Entender imagem e gerar laudo custava caro; agora roda em 5.5B"
+ },
+ "L3YHA": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-um-prompt-de-11-etapas-monta-seu-plano-de-produto-digital-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-um-prompt-de-11-etapas-monta-seu-plano-de-produto-digital",
+  "titulo": "Um prompt de 11 etapas monta seu plano de produto digital"
+ },
+ "L3ZRZ": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-de-claude-code-a-openai-thariq-quer-elevar-a-escala-da-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-de-claude-code-a-openai-thariq-quer-elevar-a-escala-da-ia",
+  "titulo": "De Claude Code à OpenAI, Thariq quer elevar a escala da IA"
+ },
+ "L42KJ": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-openai-lanca-chatgpt-wallet-com-aprovacao-por-compra-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-openai-lanca-chatgpt-wallet-com-aprovacao-por-compra",
+  "titulo": "OpenAI lança ChatGPT Wallet com aprovação por compra"
+ },
+ "L44WH": {
+  "data": "2026-11-28",
+  "formato": "reportagem",
+  "pdf": "2026-11-28-openai-anuncia-limite-omega-9-4-em-2-de-outubro-de-2026-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-28-openai-anuncia-limite-omega-9-4-em-2-de-outubro-de-2026",
+  "titulo": "OpenAI anuncia limite omega < 9/4 em 2 de outubro de 2026"
+ },
+ "L46UD": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-swe-2-1-chega-ao-devin-cloud-desktop-e-cli-gratis-2-semanas-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-swe-2-1-chega-ao-devin-cloud-desktop-e-cli-gratis-2-semanas",
+  "titulo": "SWE-2.1 chega ao Devin Cloud, Desktop e CLI — grátis 2 semanas"
+ },
+ "L46VG": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-acabou-o-problema-de-pagar-20-dolares-por-ia-que-trava-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-acabou-o-problema-de-pagar-20-dolares-por-ia-que-trava",
+  "titulo": "Acabou o problema de pagar 20 dólares por IA que trava"
+ },
+ "L4ADT": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-agente-da-perplexity-roda-local-e-nao-gasta-creditos-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-agente-da-perplexity-roda-local-e-nao-gasta-creditos",
+  "titulo": "Agente da Perplexity roda local e não gasta créditos"
+ },
+ "L4CQ8": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-vagas-de-pm-sobem-75-desde-o-piso-de-marco-de-2023-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-vagas-de-pm-sobem-75-desde-o-piso-de-marco-de-2023",
+  "titulo": "Vagas de PM sobem 75% desde o piso de março de 2023"
+ },
+ "L4E5W": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-youtube-agent-skill-da-11-habilidades-gratis-ao-claude-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-youtube-agent-skill-da-11-habilidades-gratis-ao-claude",
+  "titulo": "YouTube Agent Skill dá 11 habilidades grátis ao Claude"
+ },
+ "L4KPS": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-projeto-c99-roda-kimi-k3-em-cpu-com-8-gb-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-projeto-c99-roda-kimi-k3-em-cpu-com-8-gb",
+  "titulo": "Projeto C99 roda Kimi K3 em CPU com 8 GB"
+ },
+ "L57X5": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-fable-5-2-gera-mundo-3d-por-shader-ray-marching-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-fable-5-2-gera-mundo-3d-por-shader-ray-marching",
+  "titulo": "Fable 5.2 gera mundo 3D por shader ray marching"
+ },
+ "L5FFD": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-dashboard-llama-cpp-para-amd-ryzen-e-radeon-no-hf-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-dashboard-llama-cpp-para-amd-ryzen-e-radeon-no-hf",
+  "titulo": "Dashboard llama.cpp para AMD Ryzen e Radeon no HF"
+ },
+ "L5G7Y": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-revolut-corta-90-do-custo-de-ia-ao-adotar-glm-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-revolut-corta-90-do-custo-de-ia-ao-adotar-glm",
+  "titulo": "Revolut corta 90% do custo de IA ao adotar GLM"
+ },
+ "L5H9K": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-muse-charm-aposta-em-tela-de-2-polegadas-e-modem-5g-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-muse-charm-aposta-em-tela-de-2-polegadas-e-modem-5g",
+  "titulo": "Muse Charm aposta em tela de 2 polegadas e modem 5G"
+ },
+ "L5HQE": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-a-brecha-de-25-mw-livra-pequenos-data-centers-da-pausa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-a-brecha-de-25-mw-livra-pequenos-data-centers-da-pausa",
+  "titulo": "A brecha de 25 MW livra pequenos data centers da pausa"
+ },
+ "L5JD6": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-colette-kress-says-no-jensen-return-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-colette-kress-says-no-jensen-return",
+  "titulo": "Nvidia descarta o retorno de Jensen Huang"
+ },
+ "L5NQ9": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-modelo-9b-roda-56-camadas-com-so-32-pesos-unicos-no-gpu-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-modelo-9b-roda-56-camadas-com-so-32-pesos-unicos-no-gpu",
+  "titulo": "Modelo 9B roda 56 camadas com só 32 pesos únicos no GPU"
+ },
+ "L5NST": {
+  "data": "2026-11-26",
+  "formato": "reportagem",
+  "pdf": "2026-11-26-como-montar-um-agente-autonomo-com-5-primitivos-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-26-como-montar-um-agente-autonomo-com-5-primitivos",
+  "titulo": "Como montar um agente autônomo com 5 primitivos"
+ },
+ "L5SGB": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-gpt-6-2-astra-le-faturas-e-monta-planilha-antes-da-reuniao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-gpt-6-2-astra-le-faturas-e-monta-planilha-antes-da-reuniao",
+  "titulo": "GPT-6.2 Astra lê faturas e monta planilha antes da reunião"
+ },
+ "L5UHA": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-qwen-3-8-de-27b-roda-numa-placa-de-8-gb-sem-pagar-token-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-qwen-3-8-de-27b-roda-numa-placa-de-8-gb-sem-pagar-token",
+  "titulo": "Qwen 3.8 de 27B roda numa placa de 8 GB, sem pagar token"
+ },
+ "L68X3": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-8-sistemas-de-ia-numa-unica-planilha-a-fila-ia-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-8-sistemas-de-ia-numa-unica-planilha-a-fila-ia",
+  "titulo": "8 sistemas de IA numa única planilha, a Fila_IA"
+ },
+ "L6DF9": {
+  "data": "2026-11-21",
+  "formato": "noticia",
+  "pdf": "2026-11-21-gpt-6-astra-edita-pesos-do-qwen-0-8b-e-melhora-de-8-para-48--material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-21-gpt-6-astra-edita-pesos-do-qwen-0-8b-e-melhora-de-8-para-48-",
+  "titulo": "GPT-6 Astra edita pesos do Qwen3.5-0.8B e melhora de 7,9% para 48,1% em matemática"
+ },
+ "L6G6H": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-92-do-brasil-nao-foi-mapeado-e-a-ufmg-quer-mudar-isso-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-92-do-brasil-nao-foi-mapeado-e-a-ufmg-quer-mudar-isso",
+  "titulo": "92% do Brasil não foi mapeado, e a UFMG quer mudar isso"
+ },
+ "L6HUJ": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-governo-destina-r-46-3-milhoes-a-rede-de-data-centers-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-governo-destina-r-46-3-milhoes-a-rede-de-data-centers",
+  "titulo": "Governo destina R$ 46,3 milhões a rede de data centers"
+ },
+ "L6JQT": {
+  "data": "2026-11-18",
+  "formato": "reportagem",
+  "pdf": "2026-11-18-tether-ai-research-apresenta-botpsy-para-uso-no-dispositivo-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-18-tether-ai-research-apresenta-botpsy-para-uso-no-dispositivo",
+  "titulo": "Tether AI Research apresenta BotPsy para uso no dispositivo"
+ },
+ "L6KVC": {
+  "data": "2026-11-25",
+  "formato": "noticia",
+  "pdf": "2026-11-25-swe-2-1-tem-80-no-exploitbench-e-27-3-no-exploitgym-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-25-swe-2-1-tem-80-no-exploitbench-e-27-3-no-exploitgym",
+  "titulo": "SWE-2.1 tem 80% no ExploitBench e 27,3% no ExploitGym"
+ },
+ "L6M8N": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-gemini-notebook-cria-painel-de-vendas-com-filtros-e-graficos-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-gemini-notebook-cria-painel-de-vendas-com-filtros-e-graficos",
+  "titulo": "Gemini Notebook cria painel de vendas com filtros e gráficos"
+ },
+ "L6RST": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-chat-e-work-dividem-cota-no-chatgpt-instant-fica-fora-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-chat-e-work-dividem-cota-no-chatgpt-instant-fica-fora",
+  "titulo": "Chat e Work dividem cota no ChatGPT; Instant fica fora"
+ },
+ "L6W6J": {
+  "data": "2026-11-27",
+  "formato": "filme",
+  "pdf": "2026-11-27-a-nvidia-foi-a-primeira-empresa-a-valer-us-5-trilhoes-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-27-a-nvidia-foi-a-primeira-empresa-a-valer-us-5-trilhoes",
+  "titulo": "A Nvidia foi a primeira empresa a valer US$ 5 trilhões"
+ },
+ "L7669": {
+  "data": "2026-11-27",
+  "formato": "filme",
+  "pdf": "2026-11-27-video-igual-ao-seedance-2-5-mas-10x-mais-barato-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-27-video-igual-ao-seedance-2-5-mas-10x-mais-barato",
+  "titulo": "Vídeo igual ao Seedance 2.5, mas 10x mais barato"
+ },
+ "L76EQ": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-jensen-huang-depoe-a-camara-dos-eua-em-1o-de-dezembro-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-jensen-huang-depoe-a-camara-dos-eua-em-1o-de-dezembro",
+  "titulo": "Jensen Huang depõe à Câmara dos EUA em 1º de dezembro"
+ },
+ "L787G": {
+  "data": "2026-11-21",
+  "formato": "reportagem",
+  "pdf": "2026-11-21-planner-do-dynamo-corta-80-de-breaches-de-sla-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-21-planner-do-dynamo-corta-80-de-breaches-de-sla",
+  "titulo": "Planner do Dynamo corta 80% de breaches de SLA"
+ },
+ "L7J8G": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-motif-3-e-o-custo-de-colocar-experts-para-trabalhar-3373-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-motif-3-e-o-custo-de-colocar-experts-para-trabalhar",
+  "titulo": "Motif-3 e o custo de colocar experts para trabalhar"
+ },
+ "L86MJ": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-4-modelos-coreanos-ganham-receitas-de-implantacao-no-dynamo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-4-modelos-coreanos-ganham-receitas-de-implantacao-no-dynamo",
+  "titulo": "4 modelos coreanos ganham receitas de implantação no Dynamo"
+ },
+ "L86PC": {
+  "data": "2026-11-28",
+  "formato": "filme",
+  "pdf": "2026-11-28-lfm3-1-7b-br-tool-calling-em-edge-sem-api-paga-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-28-lfm3-1-7b-br-tool-calling-em-edge-sem-api-paga",
+  "titulo": "LFM3-1.7B-BR: tool-calling em edge sem API paga"
+ },
+ "L87TH": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-concordia-ai-viu-resistencia-a-desativacao-no-deepseek-v4-pr-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-concordia-ai-viu-resistencia-a-desativacao-no-deepseek-v4-pr",
+  "titulo": "Concordia AI viu resistência a desativação no DeepSeek V4 Pro"
+ },
+ "L884C": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-wrenai-leva-3-comandos-para-ligar-agentes-a-22-fontes-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-wrenai-leva-3-comandos-para-ligar-agentes-a-22-fontes",
+  "titulo": "WrenAI leva 3 comandos para ligar agentes a 22 fontes"
+ },
+ "L88TT": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-anthropic-lanca-sheets-data-e-whiteboards-no-claude-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-anthropic-lanca-sheets-data-e-whiteboards-no-claude",
+  "titulo": "Anthropic lança Sheets, Data e Whiteboards no Claude"
+ },
+ "L892A": {
+  "data": "2026-11-24",
+  "formato": "noticia",
+  "pdf": "2026-11-24-nvidia-devolve-comando-a-jensen-huang-apos-renuncia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-24-nvidia-devolve-comando-a-jensen-huang-apos-renuncia",
+  "titulo": "Nvidia devolve comando a Jensen Huang após renúncia"
+ },
+ "L8HRK": {
+  "data": "2026-11-14",
+  "formato": "noticia",
+  "pdf": "2026-11-14-musk-diz-que-contratar-jensen-huang-seria-uma-honra-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-14-musk-diz-que-contratar-jensen-huang-seria-uma-honra",
+  "titulo": "Musk diz que contratar Jensen Huang seria 'uma honra'"
+ },
+ "L8MBB": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-escreve-e-revisa-90-do-codigo-do-time-do-claude-code-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-escreve-e-revisa-90-do-codigo-do-time-do-claude-code",
+  "titulo": "Claude escreve e revisa 90% do código do time do Claude Code"
+ },
+ "L8MK2": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-muse-tem-10-milhoes-de-downloads-e-alertas-sobre-dados-de-te-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-muse-tem-10-milhoes-de-downloads-e-alertas-sobre-dados-de-te",
+  "titulo": "Muse tem 10 milhões de downloads e alertas sobre dados de terceiros"
+ },
+ "L8PC4": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-character-ai-prometeu-proteger-agora-quer-leiloar-tudo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-character-ai-prometeu-proteger-agora-quer-leiloar-tudo",
+  "titulo": "Character.ai prometeu proteger; agora quer leiloar tudo"
+ },
+ "L8THH": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-glm-5-4-refina-por-etapas-o-que-errava-antes-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-glm-5-4-refina-por-etapas-o-que-errava-antes",
+  "titulo": "GLM-5.4 refina por etapas o que errava antes"
+ },
+ "L93ZT": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-agente-pessoal-da-anthropic-chega-ao-brasil-para-assinantes--material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-agente-pessoal-da-anthropic-chega-ao-brasil-para-assinantes-",
+  "titulo": "Agente pessoal da Anthropic chega ao Brasil para assinantes pagos"
+ },
+ "L98MZ": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-openai-mostra-gpt-6-2-astra-e-sol-numa-reuniao-semanal-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-openai-mostra-gpt-6-2-astra-e-sol-numa-reuniao-semanal",
+  "titulo": "OpenAI mostra GPT-6.2 Astra e Sol numa reunião semanal"
+ },
+ "L9B3Q": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-sucesso-de-agentes-qwen3-0-6b-sobe-de-6-6-a-82-3-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-sucesso-de-agentes-qwen3-0-6b-sobe-de-6-6-a-82-3",
+  "titulo": "Sucesso de agentes Qwen3-0.6B sobe de 6,6% a 82,3%"
+ },
+ "L9DBW": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-astra-e-fable-nao-divulgam-o-numero-de-parametros-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-astra-e-fable-nao-divulgam-o-numero-de-parametros",
+  "titulo": "Astra e Fable não divulgam o número de parâmetros"
+ },
+ "L9DHE": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-cowork-tem-3-skills-que-partem-de-um-video-so-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-cowork-tem-3-skills-que-partem-de-um-video-so",
+  "titulo": "Cowork tem 4 skills que partem de um vídeo só"
+ },
+ "L9GHC": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-nemotron-3-5-super-vl-ganha-12-com-sft-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-nemotron-3-5-super-vl-ganha-12-com-sft",
+  "titulo": "Nemotron 3.5 Super VL ganha 12% com SFT"
+ },
+ "L9M66": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-claude-code-acerta-o-firmware-do-esp32-na-primeira-gravacao-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-claude-code-acerta-o-firmware-do-esp32-na-primeira-gravacao",
+  "titulo": "Claude Code acerta o firmware do ESP32 na primeira gravação"
+ },
+ "L9P8B": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-n8n-passa-de-200-mil-estrelas-e-lidera-lista-de-ias-gratis-4318-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-n8n-passa-de-200-mil-estrelas-e-lidera-lista-de-ias-gratis",
+  "titulo": "n8n passa de 200 mil estrelas e lidera lista de IAs grátis"
+ },
+ "L9QB6": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-com-ship-o-claude-abre-o-pull-request-no-github-por-voce-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-com-ship-o-claude-abre-o-pull-request-no-github-por-voce",
+  "titulo": "Com /ship, o Claude abre o pull request no GitHub por você"
+ },
+ "L9UFU": {
+  "data": "2026-11-08",
+  "formato": "noticia",
+  "pdf": "2026-11-08-anthropic-compra-us-3-4-bi-em-geradores-para-data-centers-08-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-08-anthropic-compra-us-3-4-bi-em-geradores-para-data-centers-08",
+  "titulo": "Anthropic assume pedidos da OnePWR na Caterpillar"
+ },
+ "L9ZHA": {
+  "data": "2026-11-17",
+  "formato": "noticia",
+  "pdf": "2026-11-17-kill-switch-devolve-paz-aos-cisos-em-2026-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-17-kill-switch-devolve-paz-aos-cisos-em-2026",
+  "titulo": "AI Kill Switch: o botão de parada humana da CrowdStrike para agentes de IA"
+ },
+ "LA63H": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-engenharia-de-contexto-substitui-prompt-segundo-karpathy-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-engenharia-de-contexto-substitui-prompt-segundo-karpathy",
+  "titulo": "Engenharia de contexto substitui prompt segundo Karpathy"
+ },
+ "LA6VD": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-app-feito-com-ia-pode-somar-us-100-mil-em-processos-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-app-feito-com-ia-pode-somar-us-100-mil-em-processos",
+  "titulo": "App feito com IA pode somar US$ 100 mil em processos"
+ },
+ "LAA8K": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-22-kimi-k3-1-pro-bate-o-opus-5-5-em-3-testes-por-us-2-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-kimi-k3-1-pro-bate-o-opus-5-5-em-3-testes-por-us-2",
+  "titulo": "Kimi K3.1 Pro bate o Opus 5.5 em 3 testes por US$ 2"
+ },
+ "LAE48": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-do-keyframe-ao-volumetr-com-10-tools-open-source-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-do-keyframe-ao-volumetr-com-10-tools-open-source",
+  "titulo": "Do keyframe ao volumétrico com 10 tools open-source"
+ },
+ "LAFQF": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-7-prompts-para-o-claude-achar-o-espaco-que-ninguem-ocupou-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-7-prompts-para-o-claude-achar-o-espaco-que-ninguem-ocupou",
+  "titulo": "7 prompts para o Claude achar o espaço que ninguém ocupou"
+ },
+ "LALQS": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-chatgpt-claude-gemini-e-grok-governaram-cidades-por-15-dias-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-chatgpt-claude-gemini-e-grok-governaram-cidades-por-15-dias",
+  "titulo": "ChatGPT, Claude, Gemini e Grok governaram cidades por 15 dias"
+ },
+ "LAPWA": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-huawei-lanca-macaq-para-quantizar-modelos-de-texto-e-imagem-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-huawei-lanca-macaq-para-quantizar-modelos-de-texto-e-imagem",
+  "titulo": "Huawei lança MACaQ para quantizar modelos de texto e imagem"
+ },
+ "LASMW": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-opus-5-5-tocou-uma-empresa-de-ia-por-sete-semanas-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-opus-5-5-tocou-uma-empresa-de-ia-por-sete-semanas",
+  "titulo": "Claude Opus 5.5 tocou uma empresa de IA por sete semanas"
+ },
+ "LATWF": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-anthropic-lanca-claude-meetings-em-beta-no-google-meet-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-anthropic-lanca-claude-meetings-em-beta-no-google-meet",
+  "titulo": "Anthropic lança Claude Meetings em beta no Google Meet"
+ },
+ "LAUMH": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-trump-sugere-tim-cook-como-ceo-da-nvidia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-trump-sugere-tim-cook-como-ceo-da-nvidia",
+  "titulo": "Trump sugere Tim Cook como CEO da NVIDIA"
+ },
+ "LAV92": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-novo-modelo-de-raciocinio-gasta-345x-menos-na-inferencia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-novo-modelo-de-raciocinio-gasta-345x-menos-na-inferencia",
+  "titulo": "Novo modelo de raciocínio gasta 345x menos na inferência"
+ },
+ "LAVLD": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-firefox-for-ios-160-0-ganha-aviso-de-seguranca-em-9-11-2026-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-firefox-for-ios-160-0-ganha-aviso-de-seguranca-em-9-11-2026",
+  "titulo": "Firefox for iOS 160.0 ganha aviso de segurança em 9/11/2026"
+ },
+ "LAW3J": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-modelos-de-ate-700b-parametros-rodam-no-gabinete-local-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-modelos-de-ate-700b-parametros-rodam-no-gabinete-local",
+  "titulo": "Modelos de até 700B parâmetros rodam no gabinete local"
+ },
+ "LAYWM": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-newsletter-ia-sob-controle-parte-02-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-newsletter-ia-sob-controle-parte-02",
+  "titulo": "Parte 2 de 5: OpenAI lança Businesses no ChatGPT"
+ },
+ "LAZ3T": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-24-fable-5-2-gera-mundo-3d-por-shader-ray-marching-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-24-fable-5-2-gera-mundo-3d-por-shader-ray-marching",
+  "titulo": "Fable 5.2 gera mundo 3D por shader ray marching"
+ },
+ "LB6EC": {
+  "data": "2026-11-26",
+  "formato": "noticia",
+  "pdf": "2026-11-26-together-ai-lanca-hallmark-estilo-gratis-para-claude-code-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-26-together-ai-lanca-hallmark-estilo-gratis-para-claude-code",
+  "titulo": "Together AI lança Hallmark, estilo grátis para Claude Code"
+ },
+ "LBBQA": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-gpt-6-2-astra-abre-o-blender-e-monta-cena-3d-sozinho-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-gpt-6-2-astra-abre-o-blender-e-monta-cena-3d-sozinho",
+  "titulo": "GPT-6.2 Astra abre o Blender e monta cena 3D sozinho"
+ },
+ "LBD2H": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-black-friday-gasto-por-agentes-de-ia-quase-dobrou-em-um-dia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-black-friday-gasto-por-agentes-de-ia-quase-dobrou-em-um-dia",
+  "titulo": "Black Friday gasto por agentes de IA quase dobrou em um dia"
+ },
+ "LBMPM": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-29-mcps-para-facilitar-seu-dia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-29-mcps-para-facilitar-seu-dia",
+  "titulo": "29 MCPs para facilitar seu dia"
+ },
+ "LBPHZ": {
+  "data": "2026-11-21",
+  "formato": "noticia",
+  "pdf": "2026-11-21-rato-epileptico-operado-por-ia-com-18-horas-de-preparo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-21-rato-epileptico-operado-por-ia-com-18-horas-de-preparo",
+  "titulo": "Camundongo epiléptico operado por IA com 18 horas de preparo"
+ },
+ "LBV5Q": {
+  "data": "2026-11-24",
+  "formato": "noticia",
+  "pdf": "2026-11-24-anthropic-lanca-ship-no-claude-code-para-levar-prs-ao-merge-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-24-anthropic-lanca-ship-no-claude-code-para-levar-prs-ao-merge",
+  "titulo": "Anthropic lança /ship no Claude Code para levar PRs ao merge"
+ },
+ "LBZ45": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-kvtrace-estima-a-economia-do-cache-sem-custo-adicional-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-kvtrace-estima-a-economia-do-cache-sem-custo-adicional",
+  "titulo": "KVTrace estima a economia do cache sem custo adicional"
+ },
+ "LC23G": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-7-repos-gratis-cobrem-a-venda-do-produto-a-cobranca-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-7-repos-gratis-cobrem-a-venda-do-produto-a-cobranca",
+  "titulo": "7 repos grátis cobrem a venda, do produto à cobrança"
+ },
+ "LC28J": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-gpt-6-luna-custa-0-11-por-tarefa-devin-cli-chega-a-0-91-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-gpt-6-luna-custa-0-11-por-tarefa-devin-cli-chega-a-0-91",
+  "titulo": "GPT-6 Luna custa $0,11 por tarefa; Devin CLI chega a $0,91"
+ },
+ "LCDCP": {
+  "data": "2026-11-22",
+  "formato": "tutorial",
+  "pdf": "2026-11-22-skill-watch-deixa-o-claude-code-assistir-videos-do-youtube-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-22-skill-watch-deixa-o-claude-code-assistir-videos-do-youtube",
+  "titulo": "Skill /watch deixa o Claude Code assistir vídeos do YouTube"
+ },
+ "LCENX": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-minimind-treina-llm-de-64m-em-2-horas-por-3-reais-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-minimind-treina-llm-de-64m-em-2-horas-por-3-reais",
+  "titulo": "MiniMind treina LLM de 64M em 2 horas por 3 yuans"
+ },
+ "LCG4Y": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-skill-com-57-000-estrelas-faz-o-claude-code-ler-o-reddit-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-skill-com-57-000-estrelas-faz-o-claude-code-ler-o-reddit",
+  "titulo": "Skill com 57.000 estrelas faz o Claude Code ler o Reddit"
+ },
+ "LCHQL": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-analisa-a-apple-em-5-etapas-com-plugin-gratis-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-analisa-a-apple-em-5-etapas-com-plugin-gratis",
+  "titulo": "Claude analisa a Apple em 5 etapas com plugin grátis"
+ },
+ "LCL65": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-efs-detecta-uso-indevido-com-registros-na-conta-da-empresa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-efs-detecta-uso-indevido-com-registros-na-conta-da-empresa",
+  "titulo": "EFS detecta uso indevido com registros na conta da empresa"
+ },
+ "LCNXU": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-search-for-agents-da-cloudflare-esta-no-plano-gratuito-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-search-for-agents-da-cloudflare-esta-no-plano-gratuito",
+  "titulo": "Search for Agents da Cloudflare está no plano gratuito"
+ },
+ "LCP2A": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-ia-treinada-so-com-texto-pre-1900-intuiu-a-luz-em-pacotes-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-ia-treinada-so-com-texto-pre-1900-intuiu-a-luz-em-pacotes",
+  "titulo": "IA treinada só com texto pré-1900 intuiu a luz em pacotes"
+ },
+ "LCRRM": {
+  "data": "2026-11-14",
+  "formato": "noticia",
+  "pdf": "2026-11-14-openai-lanca-businesses-no-chatgpt-em-10-de-novembro-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-14-openai-lanca-businesses-no-chatgpt-em-10-de-novembro",
+  "titulo": "OpenAI lança Businesses no ChatGPT em 10 de novembro"
+ },
+ "LCYP8": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-siri-ai-abre-previa-para-todos-os-desenvolvedores-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-siri-ai-abre-previa-para-todos-os-desenvolvedores",
+  "titulo": "Siri AI abre prévia para todos os desenvolvedores"
+ },
+ "LCZB5": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-deepseek-v5-pode-ser-treinado-em-160-mil-chips-ascend-sem-nv-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-deepseek-v5-pode-ser-treinado-em-160-mil-chips-ascend-sem-nv",
+  "titulo": "DeepSeek V5 pode ser treinado em 160 mil chips Ascend, sem Nvidia"
+ },
+ "LCZFE": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-acabou-o-problema-de-explicar-seu-tom-ao-chatgpt-toda-vez-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-acabou-o-problema-de-explicar-seu-tom-ao-chatgpt-toda-vez",
+  "titulo": "Acabou o problema de explicar seu tom ao ChatGPT toda vez"
+ },
+ "LD6JH": {
+  "data": "2026-11-27",
+  "formato": "reportagem",
+  "pdf": "2026-11-27-claude-cria-app-para-mac-com-um-prompt-e-icone-no-dock-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-27-claude-cria-app-para-mac-com-um-prompt-e-icone-no-dock",
+  "titulo": "Claude cria app para Mac com um prompt e ícone no Dock"
+ },
+ "LD7A2": {
+  "data": "2026-11-21",
+  "formato": "noticia",
+  "pdf": "2026-11-21-code-storage-seguira-disponivel-apos-a-aquisicao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-21-code-storage-seguira-disponivel-apos-a-aquisicao",
+  "titulo": "Code Storage seguirá disponível após a aquisição"
+ },
+ "LDA8A": {
+  "data": "2026-11-18",
+  "formato": "reportagem",
+  "pdf": "2026-11-18-hassabis-propoe-o-teste-de-einstein-para-medir-a-agi-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-18-hassabis-propoe-o-teste-de-einstein-para-medir-a-agi",
+  "titulo": "Hassabis propõe o teste de Einstein para medir a AGI"
+ },
+ "LDDTN": {
+  "data": "2026-11-29",
+  "formato": "tutorial",
+  "pdf": "2026-11-29-pare-de-queimar-cota-no-claude-code-com-1-comando-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-29-pare-de-queimar-cota-no-claude-code-com-1-comando",
+  "titulo": "Pare de queimar cota no Claude Code com 1 comando"
+ },
+ "LDH3P": {
+  "data": "2026-11-21",
+  "formato": "noticia",
+  "pdf": "2026-11-21-google-lanca-o-gemini-4-neon-modelo-do-meio-da-linha-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-21-google-lanca-o-gemini-4-neon-modelo-do-meio-da-linha",
+  "titulo": "Google lança o Gemini 4 Neon, modelo do meio da linha"
+ },
+ "LDMHC": {
+  "data": "2026-11-14",
+  "formato": "noticia",
+  "pdf": "2026-11-14-stripe-anuncia-que-a-openrouter-agora-faz-parte-da-empresa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-14-stripe-anuncia-que-a-openrouter-agora-faz-parte-da-empresa",
+  "titulo": "Stripe anuncia que a OpenRouter agora faz parte da empresa"
+ },
+ "LDPTN": {
+  "data": "2026-11-28",
+  "formato": "reportagem",
+  "pdf": "2026-11-28-claude-escreve-pesos-e-acerta-100-dos-labirintos-dificeis-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-28-claude-escreve-pesos-e-acerta-100-dos-labirintos-dificeis",
+  "titulo": "Claude escreve pesos e acerta 100% dos labirintos difíceis"
+ },
+ "LDQ4Q": {
+  "data": "2026-11-28",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-para-manter-o-pr-verde-o-claude-ship-roda-testes-na-sua-maqu-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-28-para-manter-o-pr-verde-o-claude-ship-roda-testes-na-sua-maqu",
+  "titulo": "Para manter o PR verde, o Claude Ship roda testes na sua máquina"
+ },
+ "LDRLP": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-git-guardrails-ja-tem-mais-de-560-mil-instalacoes-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-git-guardrails-ja-tem-mais-de-560-mil-instalacoes",
+  "titulo": "Git Guardrails já tem mais de 560 mil instalações"
+ },
+ "LDW56": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-anthropic-lanca-claude-fable-5-2-e-mythos-5-2-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-anthropic-lanca-claude-fable-5-2-e-mythos-5-2",
+  "titulo": "Anthropic lança Claude Fable 5.2 e Mythos 5.2"
+ },
+ "LDXPU": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-openai-paga-ate-8-mil-dolares-por-mes-a-parceiros-de-ia-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-openai-paga-ate-8-mil-dolares-por-mes-a-parceiros-de-ia",
+  "titulo": "OpenAI paga até 8 mil dólares por mês a parceiros de IA"
+ },
+ "LDXXC": {
+  "data": "2026-11-14",
+  "formato": "noticia",
+  "pdf": "2026-11-14-gpt-6-cyber-atinge-nivel-critical-no-preparedness-framework-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-14-gpt-6-cyber-atinge-nivel-critical-no-preparedness-framework",
+  "titulo": "GPT-6 Cyber atinge nível Critical no Preparedness Framework"
+ },
+ "LE33G": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-canal-terra-ledger-passa-de-90-mil-views-em-15-dias-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-canal-terra-ledger-passa-de-90-mil-views-em-15-dias",
+  "titulo": "Canal Terra Ledger passa de 90 mil views em 15 dias"
+ },
+ "LE9R8": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-agent-browser-snapshot-com-ref-e1-e-verificacao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-agent-browser-snapshot-com-ref-e1-e-verificacao",
+  "titulo": "agent-browser: snapshot, ref @e1 e verificação"
+ },
+ "LEAPJ": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-25-jogo-de-corrida-pronto-em-10-minutos-com-inkling-2-mini-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-jogo-de-corrida-pronto-em-10-minutos-com-inkling-2-mini",
+  "titulo": "Jogo de corrida pronto em 10 minutos com Inkling 2 Mini"
+ },
+ "LEGKE": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-prompt-motion-passo-a-passo-do-filtro-ao-video-final-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-prompt-motion-passo-a-passo-do-filtro-ao-video-final",
+  "titulo": "Prompt Motion passo a passo, do filtro ao vídeo final"
+ },
+ "LEHKU": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-fable-5-2-gera-mundo-3d-por-shader-ray-marching-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-fable-5-2-gera-mundo-3d-por-shader-ray-marching",
+  "titulo": "Fable 5.2 gera mundo 3D por shader ray marching"
+ },
+ "LEVUV": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-kimi-quase-gratis-venceu-modelo-de-60-dolares-por-milhao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-kimi-quase-gratis-venceu-modelo-de-60-dolares-por-milhao",
+  "titulo": "Kimi quase grátis venceu modelo de 60 dólares por milhão"
+ },
+ "LEXUE": {
+  "data": "2026-11-27",
+  "formato": "filme",
+  "pdf": "2026-11-27-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-27-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go",
+  "titulo": "Coco Robotics é o primeiro cliente do mapa do Pokémon GO"
+ },
+ "LFAWE": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-projeto-c99-roda-kimi-k3-em-cpu-com-8-gb-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-projeto-c99-roda-kimi-k3-em-cpu-com-8-gb",
+  "titulo": "Projeto C99 roda Kimi K3 em CPU com 8 GB"
+ },
+ "LFJ9X": {
+  "data": "2026-11-26",
+  "formato": "noticia",
+  "pdf": "2026-11-26-receita-com-nemo-e-grpo-leva-sucesso-de-0-a-96-58-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-26-receita-com-nemo-e-grpo-leva-sucesso-de-0-a-96-58",
+  "titulo": "Receita com NeMo e GRPO leva sucesso de 0% a 96,58%"
+ },
+ "LFLEQ": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-como-fazer-motion-design-profissional-no-claude-com-2-linhas-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-como-fazer-motion-design-profissional-no-claude-com-2-linhas",
+  "titulo": "Como fazer motion design profissional no Claude com 2 linhas"
+ },
+ "LFLS4": {
+  "data": "2026-11-24",
+  "formato": "filme",
+  "pdf": "",
+  "rel": "apostilas/filmes/2026-11/2026-11-24-modelos-de-ia-ja-controlam-um-braco-robotico-de-6-eixos",
+  "titulo": "Modelos de IA já controlam um braço robótico de 6 eixos"
+ },
+ "LFW5M": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-21-aula-3-crie-o-prumo-o-agente-que-ranqueia-as-vagas-material.pdf",
+  "rel": "serie-agente-de-vagas/aula-3",
+  "titulo": "Aula 3: crie o Prumo, o agente que ranqueia as vagas"
+ },
+ "LFXB5": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-colibri-motor-em-c-que-roda-ias-gigantes-direto-do-disco-exi-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-colibri-motor-em-c-que-roda-ias-gigantes-direto-do-disco-exi",
+  "titulo": "Colibri, motor em C que roda IAs gigantes direto do disco, exige 429 GB livres para o GLM 5.2"
+ },
+ "LG34U": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-openai-lanca-biobasicsbench-com-100-tarefas-de-laboratorio-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-openai-lanca-biobasicsbench-com-100-tarefas-de-laboratorio",
+  "titulo": "OpenAI lança BioBasicsBench com 100 tarefas de laboratório"
+ },
+ "LG8RM": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-acabou-a-espera-de-minutos-por-tarefa-simples-no-antigravity-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-acabou-a-espera-de-minutos-por-tarefa-simples-no-antigravity",
+  "titulo": "Acabou a espera de minutos por tarefa simples no Antigravity"
+ },
+ "LGA4W": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-mec-homologa-diretrizes-de-ia-da-infantil-ao-superior-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-mec-homologa-diretrizes-de-ia-da-infantil-ao-superior",
+  "titulo": "MEC homologa diretrizes de IA da infantil ao superior"
+ },
+ "LGB66": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-24-busca-leitura-de-url-e-titulo-de-chat-em-1-requisicao-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-24-busca-leitura-de-url-e-titulo-de-chat-em-1-requisicao",
+  "titulo": "Busca, leitura de URL e título de chat em 1 requisição"
+ },
+ "LGBFZ": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-nvidia-lanca-ia-de-voz-com-18-vozes-prontas-e-papel-livre-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-nvidia-lanca-ia-de-voz-com-18-vozes-prontas-e-papel-livre",
+  "titulo": "Nvidia lança IA de voz com 18 vozes prontas e papel livre"
+ },
+ "LGEX8": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-gemini-notebook-cria-skills-para-chatgpt-gemini-e-claude-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-gemini-notebook-cria-skills-para-chatgpt-gemini-e-claude",
+  "titulo": "Gemini Notebook cria skills para ChatGPT, Gemini e Claude"
+ },
+ "LGJBD": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-receita-salva-no-instagram-vira-lista-de-compras-com-muse-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-receita-salva-no-instagram-vira-lista-de-compras-com-muse",
+  "titulo": "Receita salva no Instagram vira lista de compras com Muse"
+ },
+ "LGUCS": {
+  "data": "2026-11-08",
+  "formato": "noticia",
+  "pdf": "2026-11-08-openai-atinge-avaliacao-de-us-1-25-trilhao-apos-captar-us-11-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-08-openai-atinge-avaliacao-de-us-1-25-trilhao-apos-captar-us-11",
+  "titulo": "SoftBank e MGX entram na rodada de US$ 30 bi da OpenAI"
+ },
+ "LGUGW": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-qwen4-max-entra-na-industria-como-colega-de-equipe-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-qwen4-max-entra-na-industria-como-colega-de-equipe",
+  "titulo": "Qwen4-Max entra na indústria como colega de equipe"
+ },
+ "LGUHY": {
+  "data": "2026-11-17",
+  "formato": "noticia",
+  "pdf": "2026-11-17-deepmind-acha-2-falhas-em-rsa-de-1024-bits-com-agentes-de-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-17-deepmind-acha-2-falhas-em-rsa-de-1024-bits-com-agentes-de-ia",
+  "titulo": "DeepMind acha 2 falhas em RSA de 1024 bits com agentes de IA"
+ },
+ "LH4R8": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-com-ship-o-claude-abre-o-pull-request-no-github-por-voce-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-com-ship-o-claude-abre-o-pull-request-no-github-por-voce",
+  "titulo": "Com /ship, o Claude abre o pull request no GitHub por você"
+ },
+ "LH86L": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-sete-skills-do-claude-code-que-mais-cresceram-no-github-em-3-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-sete-skills-do-claude-code-que-mais-cresceram-no-github-em-3",
+  "titulo": "Sete skills do Claude Code que mais cresceram no GitHub em 30 dias"
+ },
+ "LH92A": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-com-ship-o-claude-abre-o-pull-request-no-github-por-voce-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-com-ship-o-claude-abre-o-pull-request-no-github-por-voce",
+  "titulo": "Com /ship, o Claude abre o pull request no GitHub por você"
+ },
+ "LHAKL": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-outliers-sao-videos-4-vezes-melhores-que-a-media-0521-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-outliers-sao-videos-4-vezes-melhores-que-a-media",
+  "titulo": "Outliers são vídeos 4 vezes melhores que a média"
+ },
+ "LHD2T": {
+  "data": "2026-11-09",
+  "formato": "noticia",
+  "pdf": "2026-11-09-a-semana-mais-bizarra-da-ia-giro-da-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-09-a-semana-mais-bizarra-da-ia-giro-da-ia",
+  "titulo": "Musk admite que Grok Bot custa mais que fatura"
+ },
+ "LHFWJ": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-leia-twitter-reddit-youtube-e-github-sem-pagar-api-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-leia-twitter-reddit-youtube-e-github-sem-pagar-api",
+  "titulo": "Leia Twitter, Reddit, YouTube e GitHub sem pagar API"
+ },
+ "LHHUT": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-68-dos-cientistas-usaram-o-chatgpt-para-gerar-ideias-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-68-dos-cientistas-usaram-o-chatgpt-para-gerar-ideias",
+  "titulo": "68% dos cientistas usaram o ChatGPT para gerar ideias"
+ },
+ "LHNWM": {
+  "data": "2026-11-30",
+  "formato": "filme",
+  "pdf": "2026-11-30-em-1614-napier-resolveu-o-bug-dos-323-zeros-do-llm-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-30-em-1614-napier-resolveu-o-bug-dos-323-zeros-do-llm",
+  "titulo": "Em 1614 Napier resolveu o bug dos 323 zeros do LLM"
+ },
+ "LHT83": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-univer-embute-planilhas-e-documentos-para-pessoas-e-agentes-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-univer-embute-planilhas-e-documentos-para-pessoas-e-agentes",
+  "titulo": "Univer embute planilhas e documentos para pessoas e agentes"
+ },
+ "LHVUR": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-cafe-com-ai-parte-03-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-cafe-com-ai-parte-03",
+  "titulo": "Parte 3 de 6: Gemini Notebook cria sites interativos"
+ },
+ "LHXCU": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-calibracao-do-d1-2-define-quando-um-humano-revisa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-calibracao-do-d1-2-define-quando-um-humano-revisa",
+  "titulo": "Calibração do d1.2 define quando um humano revisa"
+ },
+ "LHY8L": {
+  "data": "2026-11-29",
+  "formato": "filme",
+  "pdf": "2026-11-29-spacex-mira-ia-em-orbita-para-cortar-conta-de-luz-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-29-spacex-mira-ia-em-orbita-para-cortar-conta-de-luz",
+  "titulo": "SpaceX mira IA em órbita para cortar conta de luz"
+ },
+ "LJ4AN": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-efs-detecta-uso-indevido-com-registros-na-conta-da-empresa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-efs-detecta-uso-indevido-com-registros-na-conta-da-empresa",
+  "titulo": "EFS detecta uso indevido com registros na conta da empresa"
+ },
+ "LJAR4": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-como-criar-um-squad-de-ia-gratis-com-opensquad-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-como-criar-um-squad-de-ia-gratis-com-opensquad",
+  "titulo": "Como criar um squad de IA grátis com OpenSquad"
+ },
+ "LJCT7": {
+  "data": "2026-11-17",
+  "formato": "noticia",
+  "pdf": "2026-11-17-plannotator-inbox-reune-mensagens-de-agentes-numa-janela-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-17-plannotator-inbox-reune-mensagens-de-agentes-numa-janela",
+  "titulo": "Plannotator Inbox reúne mensagens de agentes numa janela"
+ },
+ "LJG4B": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-roteiro-para-reels-tiktok-shorts-45-a-55-segundos-0-00-0-04--material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-roteiro-para-reels-tiktok-shorts-45-a-55-segundos-0-00-0-04-",
+  "titulo": "Roteiro para Reels / TikTok / Shorts — 45 a 55 segundos"
+ },
+ "LJHN2": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-agentes-gemini-4-aprimoram-algoritmos-quanticos-com-lean-3729-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-agentes-gemini-4-aprimoram-algoritmos-quanticos-com-lean",
+  "titulo": "Agentes Gemini 4 aprimoram algoritmos quânticos com Lean"
+ },
+ "LJL84": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-acabou-o-problema-de-pagar-api-na-nuvem-com-strata-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-acabou-o-problema-de-pagar-api-na-nuvem-com-strata",
+  "titulo": "Acabou o problema de pagar API na nuvem com Strata"
+ },
+ "LJL8F": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-mais-de-100-repositorios-testados-e-1-milhao-de-estrelas-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-mais-de-100-repositorios-testados-e-1-milhao-de-estrelas",
+  "titulo": "Mais de 100 repositórios testados e 1 milhão de estrelas"
+ },
+ "LJLWK": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-um-prompt-de-11-etapas-monta-seu-plano-de-produto-digital-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-um-prompt-de-11-etapas-monta-seu-plano-de-produto-digital",
+  "titulo": "Um prompt de 11 etapas monta seu plano de produto digital"
+ },
+ "LJRY6": {
+  "data": "2026-11-30",
+  "formato": "tutorial",
+  "pdf": "2026-11-30-sua-ia-mente-que-o-codigo-esta-pronto-criei-uma-skill-gratis-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-30-sua-ia-mente-que-o-codigo-esta-pronto-criei-uma-skill-gratis",
+  "titulo": "Sua IA mente que o código está pronto? Criei uma skill grátis que resolve isso"
+ },
+ "LJT33": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-lemo-opuscar-chega-a-99-estilos-para-filmes-em-codigo-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-lemo-opuscar-chega-a-99-estilos-para-filmes-em-codigo",
+  "titulo": "Lemo-Opuscar chega a 99 estilos para filmes em código"
+ },
+ "LK4CU": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-25-voicestudio-e-alternativa-local-ao-elevenlabs-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-voicestudio-e-alternativa-local-ao-elevenlabs",
+  "titulo": "VoiceStudio, é alternativa local ao ElevenLabs"
+ },
+ "LKA2Q": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-12-categorias-de-hooks-para-reels-e-carrossel-com-o-claude-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-12-categorias-de-hooks-para-reels-e-carrossel-com-o-claude",
+  "titulo": "12 categorias de hooks para Reels e carrossel com o Claude"
+ },
+ "LKA3J": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-nvidia-leva-o-rtx-spark-a-adobe-max-2026-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-nvidia-leva-o-rtx-spark-a-adobe-max-2026",
+  "titulo": "NVIDIA leva o RTX Spark à Adobe MAX 2026"
+ },
+ "LKCSM": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-jogo-de-corrida-pronto-em-10-minutos-com-inkling-2-mini-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-jogo-de-corrida-pronto-em-10-minutos-com-inkling-2-mini",
+  "titulo": "Jogo de corrida pronto em 10 minutos com Inkling 2 Mini"
+ },
+ "LKFNK": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-21-aula-2-1-2-faca-seu-orquestrador-de-agentes-funcionar-material.pdf",
+  "rel": "serie-agente-de-vagas/aula-2-parte-1",
+  "titulo": "Aula 2 (1/2): faça seu orquestrador de agentes funcionar"
+ },
+ "LKKLD": {
+  "data": "2026-11-27",
+  "formato": "reportagem",
+  "pdf": "2026-11-27-21-categorias-100-projetos-reais-para-estudar-no-github-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-27-21-categorias-100-projetos-reais-para-estudar-no-github",
+  "titulo": "21 categorias, 100 projetos reais para estudar no GitHub"
+ },
+ "LKPCT": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-menos-dependencia-de-api-de-video-com-ltx-2-5-e-pesos-public-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-menos-dependencia-de-api-de-video-com-ltx-2-5-e-pesos-public",
+  "titulo": "Menos dependência de API de vídeo com LTX-2.5 e pesos públicos"
+ },
+ "LKPYT": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-meituan-abre-pesos-do-longcat-2-5-sob-licenca-mit-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-meituan-abre-pesos-do-longcat-2-5-sob-licenca-mit",
+  "titulo": "Meituan abre pesos do LongCat-2.5 sob licença MIT"
+ },
+ "LKS8Z": {
+  "data": "2026-11-22",
+  "formato": "tutorial",
+  "pdf": "2026-11-22-como-fazer-o-jev-funcionar-como-seu-modelo-de-decisao-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-22-como-fazer-o-jev-funcionar-como-seu-modelo-de-decisao",
+  "titulo": "Como fazer o Jev funcionar como seu modelo de decisão"
+ },
+ "LKVAL": {
+  "data": "2026-11-25",
+  "formato": "noticia",
+  "pdf": "2026-11-25-claude-agora-instala-artefatos-como-apps-no-mac-e-windows-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-25-claude-agora-instala-artefatos-como-apps-no-mac-e-windows",
+  "titulo": "Claude agora instala artefatos como apps no Mac e Windows"
+ },
+ "LL2TV": {
+  "data": "2026-11-22",
+  "formato": "tutorial",
+  "pdf": "2026-11-22-comfyui-gera-imagens-video-audio-e-3d-no-seu-pc-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-22-comfyui-gera-imagens-video-audio-e-3d-no-seu-pc",
+  "titulo": "ComfyUI gera imagens, vídeo, áudio e 3D no seu PC"
+ },
+ "LL97H": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-huggingfaceswarms-escala-enxames-sem-orquestracao-central-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-huggingfaceswarms-escala-enxames-sem-orquestracao-central",
+  "titulo": "HuggingFaceSwarms escala enxames sem orquestração central"
+ },
+ "LL9P7": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-alibaba-abre-o-codigo-do-open-code-review-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-alibaba-abre-o-codigo-do-open-code-review",
+  "titulo": "Alibaba abre o código do Open Code Review"
+ },
+ "LLEDD": {
+  "data": "2026-11-27",
+  "formato": "filme",
+  "pdf": "2026-11-27-opus-de-conselheiro-da-ao-sonnet-mais-desempenho-por-tarefa-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-27-opus-de-conselheiro-da-ao-sonnet-mais-desempenho-por-tarefa",
+  "titulo": "Opus de conselheiro dá ao Sonnet mais desempenho por tarefa"
+ },
+ "LLS22": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-spec-nao-mata-o-prompt-pronto-so-muda-a-estrutura-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-spec-nao-mata-o-prompt-pronto-so-muda-a-estrutura",
+  "titulo": "SPEC não mata o prompt pronto, só muda a estrutura"
+ },
+ "LLSVD": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-hugging-face-passa-a-rotear-modelos-pela-openrouter-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-hugging-face-passa-a-rotear-modelos-pela-openrouter",
+  "titulo": "Hugging Face passa a rotear modelos pela OpenRouter"
+ },
+ "LLXWX": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-google-labs-lanca-o-tabletop-ia-que-monta-planos-em-grupo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-google-labs-lanca-o-tabletop-ia-que-monta-planos-em-grupo",
+  "titulo": "Google Labs lança o Tabletop, IA que monta planos em grupo"
+ },
+ "LLXY5": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-cafe-com-ai-parte-04-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-cafe-com-ai-parte-04",
+  "titulo": "Parte 4 de 6: Microsoft Copilot integra Office"
+ },
+ "LLZLY": {
+  "data": "2026-11-21",
+  "formato": "reportagem",
+  "pdf": "2026-11-21-qubic-evolui-milhoes-de-cerebros-de-ia-em-500-cpus-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-21-qubic-evolui-milhoes-de-cerebros-de-ia-em-500-cpus",
+  "titulo": "Qubic evolui milhões de cérebros de IA em 500 CPUs"
+ },
+ "LM2QQ": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-canal-sem-rosto-no-youtube-em-7-decisoes-e-30-dias-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-canal-sem-rosto-no-youtube-em-7-decisoes-e-30-dias",
+  "titulo": "Canal sem rosto no YouTube em 7 decisões e 30 dias"
+ },
+ "LMARX": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-em-2019-campeao-og-perdeu-2-a-0-para-bot-com-17-herois-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-em-2019-campeao-og-perdeu-2-a-0-para-bot-com-17-herois",
+  "titulo": "Em 2019, campeão OG perdeu 2 a 0 para bot com 17 heróis"
+ },
+ "LMBVR": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-tencent-libera-pesos-do-hy4-flash-para-uso-local-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-tencent-libera-pesos-do-hy4-flash-para-uso-local",
+  "titulo": "Tencent libera pesos do Hy4 flash para uso local"
+ },
+ "LMSSE": {
+  "data": "2026-11-20",
+  "formato": "noticia",
+  "pdf": "2026-11-20-microsoft-lanca-mai-code-2-no-ignite-em-sao-francisco-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-20-microsoft-lanca-mai-code-2-no-ignite-em-sao-francisco",
+  "titulo": "Microsoft lança MAI Code 2 no Ignite, em São Francisco"
+ },
+ "LMUGT": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-anthropic-mostra-linets-editor-de-imagem-estilo-figma-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-anthropic-mostra-linets-editor-de-imagem-estilo-figma",
+  "titulo": "Anthropic mostra Linets, editor de imagem estilo Figma"
+ },
+ "LMVTB": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-dialogo-efeitos-e-musica-em-uma-unica-passada-com-o-dreamina-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-dialogo-efeitos-e-musica-em-uma-unica-passada-com-o-dreamina",
+  "titulo": "Diálogo, efeitos e música em uma única passada com o Dreamina Seed Audio 1.5"
+ },
+ "LMXUA": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-21-aula-1-1-2-instale-o-zed-e-conecte-um-modelo-gratis-6350-material.pdf",
+  "rel": "serie-agente-de-vagas/aula-1-parte-1",
+  "titulo": "Aula 1 (1/2): instale o Zed e conecte um modelo grátis"
+ },
+ "LN6WL": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-inkling-2-mini-26b-roda-em-16gb-e-marca-48-2-no-deepswe-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-inkling-2-mini-26b-roda-em-16gb-e-marca-48-2-no-deepswe",
+  "titulo": "Inkling 2 Mini: 26B roda em 16GB e marca 48,2% no DeepSWE"
+ },
+ "LNB5M": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-acabou-o-problema-de-tarefa-perdida-com-a-fila-ia-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-acabou-o-problema-de-tarefa-perdida-com-a-fila-ia",
+  "titulo": "Acabou o problema de tarefa perdida com a Fila_IA"
+ },
+ "LNDVX": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-karpathy-recomenda-esforco-medio-como-padrao-no-claude-code-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-karpathy-recomenda-esforco-medio-como-padrao-no-claude-code",
+  "titulo": "Karpathy recomenda esforço médio como padrão no Claude Code"
+ },
+ "LNMQH": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-mythos-portou-software-para-gpus-amd-em-3-dias-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-mythos-portou-software-para-gpus-amd-em-3-dias",
+  "titulo": "Claude Mythos portou software para GPUs AMD em 3 dias"
+ },
+ "LNZGR": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-openai-relata-uso-crescente-de-agentes-de-codigo-em-pesquisa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-openai-relata-uso-crescente-de-agentes-de-codigo-em-pesquisa",
+  "titulo": "OpenAI relata uso crescente de agentes de código em pesquisa"
+ },
+ "LP5RT": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-kress-segue-como-cfo-enquanto-comanda-a-nvidia-como-interina-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-kress-segue-como-cfo-enquanto-comanda-a-nvidia-como-interina",
+  "titulo": "Kress segue como CFO enquanto comanda a Nvidia como interina"
+ },
+ "LP9EK": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-alibaba-anuncia-o-qwen4-e-poe-o-qwen4-max-em-preview-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-alibaba-anuncia-o-qwen4-e-poe-o-qwen4-max-em-preview",
+  "titulo": "Alibaba anuncia o Qwen4 e põe o Qwen4-Max em preview"
+ },
+ "LPAHL": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-acabou-o-retreinamento-plato-s-key-alinha-llms-com-1-rotacao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-acabou-o-retreinamento-plato-s-key-alinha-llms-com-1-rotacao",
+  "titulo": "Acabou o retreinamento, Plato's Key alinha LLMs com 1 rotação"
+ },
+ "LPCA3": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-com-ship-o-claude-abre-o-pull-request-no-github-por-voce-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-com-ship-o-claude-abre-o-pull-request-no-github-por-voce",
+  "titulo": "Com /ship, o Claude abre o pull request no GitHub por você"
+ },
+ "LPGJL": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-gemini-4-neon-lidera-coding-agent-index-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-gemini-4-neon-lidera-coding-agent-index",
+  "titulo": "Gemini 4 Neon lidera Coding Agent Index"
+ },
+ "LPJQY": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-voicestudio-e-alternativa-local-ao-elevenlabs-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-voicestudio-e-alternativa-local-ao-elevenlabs",
+  "titulo": "VoiceStudio, é alternativa local ao ElevenLabs"
+ },
+ "LPX59": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-notebook-cria-skills-para-chatgpt-gemini-e-claude-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-notebook-cria-skills-para-chatgpt-gemini-e-claude",
+  "titulo": "Notebook cria skills para ChatGPT, Gemini e Claude"
+ },
+ "LPY7W": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-shirudo-defesa-de-linux-com-zero-downtime-em-producao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-shirudo-defesa-de-linux-com-zero-downtime-em-producao",
+  "titulo": "Shirudo: defesa de Linux com zero downtime em produção"
+ },
+ "LPZR3": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-209-skills-em-6-times-rodando-dentro-do-claude-code-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-209-skills-em-6-times-rodando-dentro-do-claude-code",
+  "titulo": "209 skills em 6 times rodando dentro do Claude Code"
+ },
+ "LQ4W2": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-vercel-abre-o-formidable-fabrica-de-agentes-no-github-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-vercel-abre-o-formidable-fabrica-de-agentes-no-github",
+  "titulo": "Vercel abre o eve Software Factory, fábrica de agentes no GitHub"
+ },
+ "LQ6QU": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-nvidia-ensina-inferencia-no-dla-com-python-em-9-etapas-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-nvidia-ensina-inferencia-no-dla-com-python-em-9-etapas",
+  "titulo": "NVIDIA ensina inferência no DLA com Python em 9 etapas"
+ },
+ "LQGMH": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-goodfire-vai-examinar-o-interior-dos-modelos-da-openai-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-goodfire-vai-examinar-o-interior-dos-modelos-da-openai",
+  "titulo": "Goodfire vai examinar o interior dos modelos da OpenAI"
+ },
+ "LQK6X": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-claude-escreve-pesos-e-acerta-100-dos-labirintos-dificeis-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-claude-escreve-pesos-e-acerta-100-dos-labirintos-dificeis",
+  "titulo": "Claude escreve pesos e acerta 100% dos labirintos difíceis"
+ },
+ "LQP6G": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-agentes-gemini-4-aprimoram-algoritmos-quanticos-com-lean-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-agentes-gemini-4-aprimoram-algoritmos-quanticos-com-lean",
+  "titulo": "Agentes Gemini 4 aprimoram algoritmos quânticos com Lean"
+ },
+ "LQQFS": {
+  "data": "2026-11-27",
+  "formato": "tutorial",
+  "pdf": "2026-11-27-founder-skill-cria-100-compradores-simulados-no-claude-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-27-founder-skill-cria-100-compradores-simulados-no-claude",
+  "titulo": "Founder Skill cria 100 compradores simulados no Claude"
+ },
+ "LQSEK": {
+  "data": "2026-11-18",
+  "formato": "tutorial",
+  "pdf": "2026-11-18-verificacao-de-prova-em-1-3-s-para-gpt-2-com-512-tokens-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-18-verificacao-de-prova-em-1-3-s-para-gpt-2-com-512-tokens",
+  "titulo": "Verificação de prova em 1,3 s para GPT-2 com 512 tokens"
+ },
+ "LQUXH": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-gpt-6-2-sol-custou-menos-de-um-quinto-do-opus-5-5-no-teste-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-gpt-6-2-sol-custou-menos-de-um-quinto-do-opus-5-5-no-teste",
+  "titulo": "GPT-6.2 Sol custou menos de um quinto do Opus 5.5 no teste"
+ },
+ "LQWBJ": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-claude-monta-plano-de-30-dias-para-destravar-seu-saas-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-claude-monta-plano-de-30-dias-para-destravar-seu-saas",
+  "titulo": "Cinco pedidos ao Claude levam seu SaaS da ideia à auditoria"
+ },
+ "LRGRM": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-elevenlabs-lanca-elevenai-app-de-notas-e-ditado-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-elevenlabs-lanca-elevenai-app-de-notas-e-ditado",
+  "titulo": "ElevenLabs lança ElevenAI, app de notas e ditado"
+ },
+ "LRKKU": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-decider-v1-3-roteia-pedidos-entre-modelos-menores-e-maiores-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-decider-v1-3-roteia-pedidos-entre-modelos-menores-e-maiores",
+  "titulo": "Decider v1.3 roteia pedidos entre modelos menores e maiores"
+ },
+ "LRRVT": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-fable-5-2-amplia-acesso-mas-premia-quem-sabe-pedir-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-fable-5-2-amplia-acesso-mas-premia-quem-sabe-pedir",
+  "titulo": "Fable 5.2 amplia acesso, mas premia quem sabe pedir"
+ },
+ "LS3EC": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-em-2-partes-neuronios-de-modelos-abertos-detectam-texto-noci-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-em-2-partes-neuronios-de-modelos-abertos-detectam-texto-noci",
+  "titulo": "Em 2 partes, neurônios de modelos abertos detectam texto nocivo"
+ },
+ "LS655": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-meta-libera-a-astryx-biblioteca-usada-em-13-mil-apps-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-meta-libera-a-astryx-biblioteca-usada-em-13-mil-apps",
+  "titulo": "Meta libera a Astryx, biblioteca usada em 13 mil apps"
+ },
+ "LS8YK": {
+  "data": "2026-11-27",
+  "formato": "reportagem",
+  "pdf": "2026-11-27-agentic-coding-o-vibe-coding-evoluiu-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-27-agentic-coding-o-vibe-coding-evoluiu",
+  "titulo": "Agentic Coding, o Vibe Coding evoluiu!"
+ },
+ "LSCZN": {
+  "data": "2026-11-25",
+  "formato": "noticia",
+  "pdf": "2026-11-25-gemini-ganha-app-para-android-go-em-aparelhos-so-de-voz-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-25-gemini-ganha-app-para-android-go-em-aparelhos-so-de-voz",
+  "titulo": "Gemini ganha app para Android Go, em aparelhos só de voz"
+ },
+ "LSG99": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-harness-leaderboard-compara-9-harnesses-com-28-849-testes-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-harness-leaderboard-compara-9-harnesses-com-28-849-testes",
+  "titulo": "Harness Leaderboard compara 9 harnesses com 28.849 testes"
+ },
+ "LSJG6": {
+  "data": "2026-11-24",
+  "formato": "filme",
+  "pdf": "2026-11-24-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-24-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go",
+  "titulo": "Coco Robotics é o primeiro cliente do mapa do Pokémon GO"
+ },
+ "LSKP7": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-aws-libera-5-modelos-abertos-de-decisao-que-vencem-rivais-no-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-aws-libera-5-modelos-abertos-de-decisao-que-vencem-rivais-no",
+  "titulo": "AWS libera 5 modelos abertos de decisão que vencem rivais no Bedrock"
+ },
+ "LSP49": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-cafe-com-ai-parte-05-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-cafe-com-ai-parte-05",
+  "titulo": "Parte 5 de 6: Ask Maps monta roteiros e listas"
+ },
+ "LSSYU": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-openai-foi-de-30-ferramentas-a-uma-fabrica-de-agentes-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-openai-foi-de-30-ferramentas-a-uma-fabrica-de-agentes",
+  "titulo": "OpenAI foi de 30 ferramentas a uma fábrica de agentes"
+ },
+ "LSU9S": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-o-que-custava-50-dolares-mes-roda-agora-de-graca-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-o-que-custava-50-dolares-mes-roda-agora-de-graca",
+  "titulo": "O que custava 50 dólares/mês roda agora de graça"
+ },
+ "LT5VC": {
+  "data": "2026-11-24",
+  "formato": "noticia",
+  "pdf": "2026-11-24-siri-ai-permite-acoes-personalizadas-via-app-intents-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-24-siri-ai-permite-acoes-personalizadas-via-app-intents",
+  "titulo": "Siri AI permite ações personalizadas via App Intents"
+ },
+ "LT7FB": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-deepseek-v5-pode-ser-treinado-so-com-chips-huawei-ascend-950-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-deepseek-v5-pode-ser-treinado-so-com-chips-huawei-ascend-950",
+  "titulo": "DeepSeek V5 pode ser treinado só com chips Huawei Ascend 950"
+ },
+ "LT9LD": {
+  "data": "2026-11-19",
+  "formato": "noticia",
+  "pdf": "2026-11-19-anthropic-estreia-na-bolsa-dos-eua-a-us-83-por-acao-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-19-anthropic-estreia-na-bolsa-dos-eua-a-us-83-por-acao",
+  "titulo": "Anthropic estreia na bolsa dos EUA a US$ 83 por ação"
+ },
+ "LTANS": {
+  "data": "2026-11-25",
+  "formato": "reportagem",
+  "pdf": "2026-11-25-como-montar-um-agente-autonomo-com-5-primitivos-8903-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-25-como-montar-um-agente-autonomo-com-5-primitivos",
+  "titulo": "Como montar um agente autônomo com 5 primitivos"
+ },
+ "LTBFB": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-openai-usa-mil-agentes-para-explorar-dados-biologicos-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-openai-usa-mil-agentes-para-explorar-dados-biologicos",
+  "titulo": "OpenAI usa milhares de agentes para explorar dados biológicos"
+ },
+ "LTEHM": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-meta-usa-agentes-para-60-da-propagacao-desde-marco-2026-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-meta-usa-agentes-para-60-da-propagacao-desde-marco-2026",
+  "titulo": "Meta usa agentes para mais de 60% da propagação desde março de 2026"
+ },
+ "LTEMV": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-nvidia-lanca-ia-de-voz-com-18-vozes-prontas-e-papel-livre-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-nvidia-lanca-ia-de-voz-com-18-vozes-prontas-e-papel-livre",
+  "titulo": "Nvidia lança IA de voz com 18 vozes prontas e papel livre"
+ },
+ "LTM6J": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-21-aula-2-2-2-crie-o-faro-o-agente-que-busca-vagas-reais-material.pdf",
+  "rel": "serie-agente-de-vagas/aula-2-parte-2",
+  "titulo": "Aula 2 (2/2): crie o Faro, o agente que busca vagas reais"
+ },
+ "LTMCE": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-a-prova-de-17-milhoes-que-nenhum-humano-le-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-a-prova-de-17-milhoes-que-nenhum-humano-le",
+  "titulo": "A prova de 17 milhões que nenhum humano lê"
+ },
+ "LTPPB": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-google-research-lanca-streetreaderai-para-pessoas-cegas-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-google-research-lanca-streetreaderai-para-pessoas-cegas",
+  "titulo": "Google Research lança StreetReaderAI para pessoas cegas"
+ },
+ "LTT3X": {
+  "data": "2026-11-22",
+  "formato": "tutorial",
+  "pdf": "2026-11-22-automacao-diaria-que-salva-o-que-esta-quente-no-notion-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-22-automacao-diaria-que-salva-o-que-esta-quente-no-notion",
+  "titulo": "Como construir um segundo cérebro automático com IA e Markdown"
+ },
+ "LTU9G": {
+  "data": "2026-11-23",
+  "formato": "filme",
+  "pdf": "2026-11-23-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-23-coco-robotics-e-o-primeiro-cliente-do-mapa-do-pokemon-go",
+  "titulo": "Coco Robotics é o primeiro cliente do mapa do Pokémon GO"
+ },
+ "LTVSY": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-ibm-research-publica-no-hugging-face-sobre-streamhouse-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-ibm-research-publica-no-hugging-face-sobre-streamhouse",
+  "titulo": "IBM Research publica no Hugging Face sobre Streamhouse"
+ },
+ "LU3GN": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-deepseek-v5-contra-opus-5-5-em-2027-segundo-relatos-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-deepseek-v5-contra-opus-5-5-em-2027-segundo-relatos",
+  "titulo": "DeepSeek V5 contra Opus 5.5 em 2027, segundo relatos"
+ },
+ "LU7F8": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-eua-param-decolagens-na-sexta-13-e-governo-descarta-ataque-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-eua-param-decolagens-na-sexta-13-e-governo-descarta-ataque",
+  "titulo": "EUA param decolagens na sexta 13 e governo descarta ataque"
+ },
+ "LU7UC": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-mistral-vibe-gratis-por-3-meses-na-europa-com-o-lechonk-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-mistral-vibe-gratis-por-3-meses-na-europa-com-o-lechonk",
+  "titulo": "Mistral Vibe grátis por 3 meses na Europa com o LECHONK"
+ },
+ "LU8BT": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-26-skill-da-cloudflare-chega-quase-a-37-mil-estrelas-no-mes-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-skill-da-cloudflare-chega-quase-a-37-mil-estrelas-no-mes",
+  "titulo": "Skill da Cloudflare chega quase a 37 mil estrelas no mês"
+ },
+ "LUDLK": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-o-que-custava-50-dolares-mes-roda-agora-de-graca-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-o-que-custava-50-dolares-mes-roda-agora-de-graca",
+  "titulo": "O que custava 50 dólares/mês roda agora de graça"
+ },
+ "LUGGM": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-muse-ember-chega-a-meta-model-api-com-janela-de-1m-tokens-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-muse-ember-chega-a-meta-model-api-com-janela-de-1m-tokens",
+  "titulo": "Muse Ember chega à Meta Model API com janela de 1M tokens"
+ },
+ "LUGQT": {
+  "data": "2026-11-09",
+  "formato": "noticia",
+  "pdf": "2026-11-09-korea-advances-physical-ai-across-industries-with-nvidia-nvi-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-09-korea-advances-physical-ai-across-industries-with-nvidia-nvi",
+  "titulo": "De 18 horas para 41 segundos na Samsung"
+ },
+ "LUK3Z": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-autoclip-10-cortes-de-uma-entrevista-de-1h43-em-7-minutos-e--material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-autoclip-10-cortes-de-uma-entrevista-de-1h43-em-7-minutos-e-",
+  "titulo": "AutoClip: 10 cortes de uma entrevista de 1h43 em 7 minutos e meio"
+ },
+ "LUW44": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-guia-hands-on-moe-com-378-curtidas-no-hugging-face-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-guia-hands-on-moe-com-378-curtidas-no-hugging-face",
+  "titulo": "Guia hands-on MoE com mais de 630 curtidas no Hugging Face"
+ },
+ "LUWC9": {
+  "data": "2026-11-29",
+  "formato": "filme",
+  "pdf": "2026-11-29-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx-5930-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-29-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx",
+  "titulo": "ChatGPT for SNES roda em cartucho de 1.5 MB no Super FX"
+ },
+ "LUXMH": {
+  "data": "2026-11-29",
+  "formato": "reportagem",
+  "pdf": "2026-11-29-crawl-for-ai-crawler-assincrono-e-gratuito-para-agentes-e-ra-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-29-crawl-for-ai-crawler-assincrono-e-gratuito-para-agentes-e-ra",
+  "titulo": "Crawl For AI: crawler assíncrono e gratuito para agentes e RAG"
+ },
+ "LV5QQ": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-character-ai-prometeu-proteger-agora-quer-leiloar-tudo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-character-ai-prometeu-proteger-agora-quer-leiloar-tudo",
+  "titulo": "Character.ai prometeu proteger; agora quer leiloar tudo"
+ },
+ "LV7RV": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-spacex-usa-usina-propria-para-ligar-ia-mais-rapido-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-spacex-usa-usina-propria-para-ligar-ia-mais-rapido",
+  "titulo": "SpaceX usa usina própria para ligar IA mais rápido"
+ },
+ "LV7UR": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-laboratorio-pode-dar-falsa-sensacao-de-controle-sobre-claude-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-laboratorio-pode-dar-falsa-sensacao-de-controle-sobre-claude",
+  "titulo": "Laboratório pode dar falsa sensação de controle sobre Claude"
+ },
+ "LVGMT": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-209-skills-em-6-times-rodando-dentro-do-claude-code-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-209-skills-em-6-times-rodando-dentro-do-claude-code",
+  "titulo": "209 skills em 6 times rodando dentro do Claude Code"
+ },
+ "LVHL7": {
+  "data": "2026-11-21",
+  "formato": "noticia",
+  "pdf": "2026-11-21-anthropic-fecha-a-us-88-91-e-cai-8-5-um-dia-apos-o-ipo-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-21-anthropic-fecha-a-us-88-91-e-cai-8-5-um-dia-apos-o-ipo",
+  "titulo": "Anthropic fecha a US$ 88,91 e cai 8,5% um dia após o IPO"
+ },
+ "LVJGK": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-uma-mensagem-vira-roteiro-previa-e-video-no-stickman-video-d-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-uma-mensagem-vira-roteiro-previa-e-video-no-stickman-video-d",
+  "titulo": "Uma mensagem vira roteiro, prévia e vídeo no Stickman Video Director"
+ },
+ "LVK46": {
+  "data": "2026-11-20",
+  "formato": "noticia",
+  "pdf": "2026-11-20-linkedin-reduz-modelo-de-ranking-de-7b-para-400m-parametros-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-20-linkedin-reduz-modelo-de-ranking-de-7b-para-400m-parametros",
+  "titulo": "LinkedIn reduz modelo de ranking de 7B para 400M parâmetros"
+ },
+ "LVPTK": {
+  "data": "2026-11-29",
+  "formato": "filme",
+  "pdf": "2026-11-29-6-niveis-para-trocar-agentes-por-skills-na-ordem-certa-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-29-6-niveis-para-trocar-agentes-por-skills-na-ordem-certa",
+  "titulo": "6 níveis para trocar agentes por skills, na ordem certa"
+ },
+ "LVPVF": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-muse-da-meta-agora-liga-para-empresas-dos-eua-por-voce-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-muse-da-meta-agora-liga-para-empresas-dos-eua-por-voce",
+  "titulo": "Muse, da Meta, agora liga para empresas dos EUA por você"
+ },
+ "LVVKS": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-acoes-da-nvidia-33-com-volta-de-jensen-huang-ao-comando-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-acoes-da-nvidia-33-com-volta-de-jensen-huang-ao-comando",
+  "titulo": "Ações da Nvidia +33% com volta de Jensen Huang ao comando"
+ },
+ "LVW78": {
+  "data": "2026-11-28",
+  "formato": "filme",
+  "pdf": "2026-11-28-sonnet-executa-e-opus-revisa-o-trabalho-no-final-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-28-sonnet-executa-e-opus-revisa-o-trabalho-no-final",
+  "titulo": "Sonnet executa e Opus revisa o trabalho no final"
+ },
+ "LW2WZ": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-meta-corta-92-do-tempo-por-modelo-com-templates-ml-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-meta-corta-92-do-tempo-por-modelo-com-templates-ml",
+  "titulo": "Meta corta 92% do tempo por modelo com templates ML"
+ },
+ "LW632": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-aws-libera-5-modelos-abertos-de-decisao-que-vencem-rivais-no-5606-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-aws-libera-5-modelos-abertos-de-decisao-que-vencem-rivais-no",
+  "titulo": "AWS libera 5 modelos abertos de decisão que vencem rivais no Bedrock"
+ },
+ "LW74L": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-deepseek-lanca-super-agent-que-corrige-bug-e-abre-pr-sozinho-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-deepseek-lanca-super-agent-que-corrige-bug-e-abre-pr-sozinho",
+  "titulo": "DeepSeek lança Super-Agent que corrige bug e abre PR sozinho"
+ },
+ "LW9RQ": {
+  "data": "2026-11-15",
+  "formato": "noticia",
+  "pdf": "2026-11-15-nvidia-aposta-em-quatro-startups-coreanas-da-pilha-de-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-15-nvidia-aposta-em-quatro-startups-coreanas-da-pilha-de-ia",
+  "titulo": "NVIDIA aposta em quatro startups coreanas da pilha de IA"
+ },
+ "LW9V2": {
+  "data": "2026-11-16",
+  "formato": "noticia",
+  "pdf": "2026-11-16-eua-param-decolagens-na-sexta-13-e-governo-descarta-ataque-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-16-eua-param-decolagens-na-sexta-13-e-governo-descarta-ataque",
+  "titulo": "EUA param decolagens na sexta 13 e governo descarta ataque"
+ },
+ "LWBXW": {
+  "data": "2026-11-30",
+  "formato": "reportagem",
+  "pdf": "2026-11-30-crawl-for-ai-crawler-assincrono-e-gratuito-para-agentes-e-ra-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-30-crawl-for-ai-crawler-assincrono-e-gratuito-para-agentes-e-ra",
+  "titulo": "Crawl For AI: crawler assíncrono e gratuito para agentes e RAG"
+ },
+ "LWE2G": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-29-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx",
+  "titulo": "ChatGPT for SNES roda em cartucho de 1.5 MB no Super FX"
+ },
+ "LWF8D": {
+  "data": "2026-11-26",
+  "formato": "reportagem",
+  "pdf": "2026-11-26-gpt-6-2-sol-custou-menos-de-um-quinto-do-opus-5-5-no-teste-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-26-gpt-6-2-sol-custou-menos-de-um-quinto-do-opus-5-5-no-teste",
+  "titulo": "GPT-6.2 Sol custou menos de um quinto do Opus 5.5 no teste"
+ },
+ "LWGHX": {
+  "data": "2026-11-17",
+  "formato": "noticia",
+  "pdf": "2026-11-17-jensen-huang-discute-voltar-ao-cargo-de-ceo-da-nvidia-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-17-jensen-huang-discute-voltar-ao-cargo-de-ceo-da-nvidia",
+  "titulo": "Jensen Huang discute voltar ao cargo de CEO da Nvidia"
+ },
+ "LWQLY": {
+  "data": "2026-11-25",
+  "formato": "noticia",
+  "pdf": "",
+  "rel": "apostilas/noticias/2026-11/2026-11-25-neon-lidera-o-coding-agent-index-com-58-6-pontos",
+  "titulo": "Neon lidera o Coding Agent Index com 58,6 pontos"
+ },
+ "LWS5B": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-uso-do-codex-atinge-limite-ate-40-mais-rapido-no-gpt-6-2-ast-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-uso-do-codex-atinge-limite-ate-40-mais-rapido-no-gpt-6-2-ast",
+  "titulo": "Uso do Codex atinge limite até 40% mais rápido no GPT-6.2 Astra"
+ },
+ "LX2P8": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-anthropic-lanca-flashprove-para-provar-inferencias-de-ia-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-anthropic-lanca-flashprove-para-provar-inferencias-de-ia",
+  "titulo": "Anthropic lança FlashProve para provar inferências de IA"
+ },
+ "LX5RL": {
+  "data": "2026-11-26",
+  "formato": "noticia",
+  "pdf": "2026-11-26-skill-da-cloudflare-chega-quase-a-37-mil-estrelas-no-mes-0459-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-26-skill-da-cloudflare-chega-quase-a-37-mil-estrelas-no-mes",
+  "titulo": "Skill da Cloudflare chega quase a 37 mil estrelas no mês"
+ },
+ "LX7QQ": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-24-jev-e-claude-classificam-17-020-leads-em-40-segundos-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-24-jev-e-claude-classificam-17-020-leads-em-40-segundos",
+  "titulo": "JEV e Claude classificam 17.020 leads em 40 segundos"
+ },
+ "LX7V9": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-flashprove-nao-mantido-revela-que-provar-ia-ainda-e-teoria-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-flashprove-nao-mantido-revela-que-provar-ia-ainda-e-teoria",
+  "titulo": "FlashProve: protótipo não mantido prova qual modelo respondeu"
+ },
+ "LXCX7": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-adject-3-0-transforma-planilha-do-fornecedor-em-fichas-para--material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-adject-3-0-transforma-planilha-do-fornecedor-em-fichas-para-",
+  "titulo": "Adject 3.0 transforma planilha do fornecedor em fichas para revisar"
+ },
+ "LXEL7": {
+  "data": "2026-11-28",
+  "formato": "filme",
+  "pdf": "2026-11-28-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx-material.pdf",
+  "rel": "apostilas/filmes/2026-11/2026-11-28-chatgpt-for-snes-roda-em-cartucho-de-1-5-mb-no-super-fx",
+  "titulo": "ChatGPT for SNES roda em cartucho de 1.5 MB no Super FX"
+ },
+ "LXETV": {
+  "data": "2026-11-14",
+  "formato": "noticia",
+  "pdf": "2026-11-14-fable-5-2-supera-opus-5-5-custa-o-dobro-mas-rende-41-mais-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-14-fable-5-2-supera-opus-5-5-custa-o-dobro-mas-rende-41-mais",
+  "titulo": "Fable 5.2 supera Opus 5.5 no trabalho remoto: 41% contra 21%"
+ },
+ "LXMD6": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-23-openart-tem-mcp-e-o-claude-gera-imagem-e-video-no-chat-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-23-openart-tem-mcp-e-o-claude-gera-imagem-e-video-no-chat",
+  "titulo": "OpenArt tem MCP e o Claude gera imagem e vídeo no chat"
+ },
+ "LXNPX": {
+  "data": "2026-11-23",
+  "formato": "tutorial",
+  "pdf": "2026-11-21-aula-1-2-2-escreva-o-plano-do-seu-orquestrador-de-agentes-material.pdf",
+  "rel": "serie-agente-de-vagas/aula-1-parte-2",
+  "titulo": "Aula 1 (2/2): escreva o plano do seu orquestrador de agentes"
+ },
+ "LY4DD": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-n8n-passa-de-200-mil-estrelas-e-lidera-lista-de-ias-gratis-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-n8n-passa-de-200-mil-estrelas-e-lidera-lista-de-ias-gratis",
+  "titulo": "n8n passa de 200 mil estrelas e lidera lista de IAs grátis"
+ },
+ "LY8QC": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-anthropic-precifica-ipo-a-us-83-por-acao-acima-da-faixa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-anthropic-precifica-ipo-a-us-83-por-acao-acima-da-faixa",
+  "titulo": "Anthropic precifica IPO a US$ 83 por ação, acima da faixa"
+ },
+ "LY9NF": {
+  "data": "2026-11-24",
+  "formato": "tutorial",
+  "pdf": "2026-11-24-claude-code-ganha-79-skills-para-criar-jogos-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-24-claude-code-ganha-79-skills-para-criar-jogos",
+  "titulo": "Claude Code ganha 79 skills para criar jogos"
+ },
+ "LYGSK": {
+  "data": "2026-11-29",
+  "formato": "noticia",
+  "pdf": "2026-11-29-anthropic-criou-o-siren-para-testar-se-agentes-resistem-a-te-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-29-anthropic-criou-o-siren-para-testar-se-agentes-resistem-a-te",
+  "titulo": "Anthropic criou o Siren para testar se agentes resistem à tentação"
+ },
+ "LYKQ4": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-n8n-lanca-o-nod-agente-pessoal-fantastico-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-n8n-lanca-o-nod-agente-pessoal-fantastico",
+  "titulo": "N8N lança o NOD, agente pessoal fantástico!"
+ },
+ "LYKRD": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-modelos-de-duas-geracoes-atras-saem-em-23-de-dezembro-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-modelos-de-duas-geracoes-atras-saem-em-23-de-dezembro",
+  "titulo": "Modelos de duas gerações atrás saem em 23 de dezembro"
+ },
+ "LYQBB": {
+  "data": "2026-11-30",
+  "formato": "noticia",
+  "pdf": "2026-11-30-fiscalizar-jensen-huang-pode-custar-us-9-milhoes-por-ano-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-30-fiscalizar-jensen-huang-pode-custar-us-9-milhoes-por-ano",
+  "titulo": "Fiscalizar Jensen Huang pode custar US$ 9 milhões por ano"
+ },
+ "LYRDB": {
+  "data": "2026-11-27",
+  "formato": "reportagem",
+  "pdf": "2026-11-27-seu-video-pode-crescer-com-desconhecidos-no-youtube-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-27-seu-video-pode-crescer-com-desconhecidos-no-youtube",
+  "titulo": "Seu vídeo pode crescer com desconhecidos no YouTube"
+ },
+ "LYXZS": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-entender-imagem-e-gerar-laudo-custava-caro-agora-roda-em-5-5-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-entender-imagem-e-gerar-laudo-custava-caro-agora-roda-em-5-5",
+  "titulo": "Entender imagem e gerar laudo custava caro; agora roda em 5.5B"
+ },
+ "LYYRT": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-o-purismo-preguicoso-por-que-a-cruzada-contra-o-ai-slop-viro-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-o-purismo-preguicoso-por-que-a-cruzada-contra-o-ai-slop-viro",
+  "titulo": "O purismo preguiçoso: por que a cruzada contra o \"AI slop\" virou o novo elitismo digital"
+ },
+ "LYZKJ": {
+  "data": "2026-11-23",
+  "formato": "noticia",
+  "pdf": "2026-11-23-perplexity-multiagent-usa-ate-16-agentes-em-uma-tarefa-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-23-perplexity-multiagent-usa-ate-16-agentes-em-uma-tarefa",
+  "titulo": "Perplexity Multiagent usa até 16 agentes em uma tarefa"
+ },
+ "LZ4P5": {
+  "data": "2026-11-27",
+  "formato": "noticia",
+  "pdf": "2026-11-27-pare-de-pagar-50-dolares-em-video-sem-rosto-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-27-pare-de-pagar-50-dolares-em-video-sem-rosto",
+  "titulo": "Pare de pagar 50 dólares em vídeo sem rosto"
+ },
+ "LZ52R": {
+  "data": "2026-11-18",
+  "formato": "noticia",
+  "pdf": "2026-11-18-cafe-com-ai-parte-02-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-18-cafe-com-ai-parte-02",
+  "titulo": "Parte 2 de 6: Gemini Task Mode executa tarefas"
+ },
+ "LZ5TL": {
+  "data": "2026-11-24",
+  "formato": "reportagem",
+  "pdf": "2026-11-24-o-purismo-preguicoso-por-que-a-cruzada-contra-o-ai-slop-viro-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-24-o-purismo-preguicoso-por-que-a-cruzada-contra-o-ai-slop-viro",
+  "titulo": "Manifesto No AI Slop: a entrega com IA precisa valer o tempo de quem usa"
+ },
+ "LZ7C4": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-10-projetos-open-source-do-github-para-criar-videos-com-ia-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-10-projetos-open-source-do-github-para-criar-videos-com-ia",
+  "titulo": "10 projetos open source do GitHub para criar vídeos com IA"
+ },
+ "LZ9GE": {
+  "data": "2026-11-23",
+  "formato": "reportagem",
+  "pdf": "2026-11-23-harness-leaderboard-compara-9-harnesses-com-28-849-testes-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-23-harness-leaderboard-compara-9-harnesses-com-28-849-testes",
+  "titulo": "Harness Leaderboard compara 9 harnesses com 28.849 testes"
+ },
+ "LZCAH": {
+  "data": "2026-11-22",
+  "formato": "reportagem",
+  "pdf": "2026-11-22-knowledge-factory-fecha-loop-entre-agentes-e-curador-material.pdf",
+  "rel": "apostilas/reportagens/2026-11/2026-11-22-knowledge-factory-fecha-loop-entre-agentes-e-curador",
+  "titulo": "Knowledge factory fecha loop entre agentes e curador"
+ },
+ "LZG3Y": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-fable-5-2-gera-mundo-3d-por-shader-ray-marching-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-fable-5-2-gera-mundo-3d-por-shader-ray-marching",
+  "titulo": "Fable 5.2 gera mundo 3D por shader ray marching"
+ },
+ "LZG8P": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-dots-chegam-ao-chatgpt-business-standard-em-19-11-2026-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-dots-chegam-ao-chatgpt-business-standard-em-19-11-2026",
+  "titulo": "dots chegam ao ChatGPT Business Standard em 19/11/2026"
+ },
+ "LZLG8": {
+  "data": "2026-11-28",
+  "formato": "noticia",
+  "pdf": "2026-11-28-nvidia-negocia-a-criadora-do-mercury-por-mais-de-us-500-milh-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-28-nvidia-negocia-a-criadora-do-mercury-por-mais-de-us-500-milh",
+  "titulo": "Nvidia negocia a criadora do Mercury por mais de US$ 500 milhões"
+ },
+ "LZSFQ": {
+  "data": "2026-11-26",
+  "formato": "tutorial",
+  "pdf": "2026-11-26-documento-base-no-obsidian-ensina-seu-tom-de-voz-a-ia-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-26-documento-base-no-obsidian-ensina-seu-tom-de-voz-a-ia",
+  "titulo": "Documento base no Obsidian ensina seu tom de voz à IA"
+ },
+ "LZV5M": {
+  "data": "2026-11-22",
+  "formato": "noticia",
+  "pdf": "2026-11-22-anthropic-registra-s-1-e-vai-estrear-na-nasdaq-como-ant-material.pdf",
+  "rel": "apostilas/noticias/2026-11/2026-11-22-anthropic-registra-s-1-e-vai-estrear-na-nasdaq-como-ant",
+  "titulo": "Anthropic registra S-1 e vai estrear na Nasdaq como ANT"
+ },
+ "LZVS4": {
+  "data": "2026-11-30",
+  "formato": "tutorial",
+  "pdf": "2026-11-29-refazer-o-pedido-com-o-que-faltou-vence-5-mensagens-de-corre-material.pdf",
+  "rel": "apostilas/tutoriais/2026-11/2026-11-30-refazer-o-pedido-com-o-que-faltou-vence-5-mensagens-de-corre",
+  "titulo": "Refazer o pedido com o que faltou vence 5 mensagens de correção"
+ },
+ "M26VP": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-antes-de-codar-3-entradas-viram-8-casos-para-tratar-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-antes-de-codar-3-entradas-viram-8-casos-para-tratar",
+  "titulo": "Antes de codar, 3 entradas viram 8 casos para tratar"
+ },
+ "M27S2": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-11-30-amazon-lanca-editores-de-ia-que-importam-word-excel-e-powerp-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-amazon-lanca-editores-de-ia-que-importam-word-excel-e-powerp",
+  "titulo": "Amazon lança editores de IA que importam Word, Excel e PowerPoint"
+ },
+ "M2HBC": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-quase-9x-mais-rapido-que-o-gpt-transcribe-diz-a-mai-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-quase-9x-mais-rapido-que-o-gpt-transcribe-diz-a-mai",
+  "titulo": "Quase 9x mais rápido que o GPT-Transcribe, diz a MAI"
+ },
+ "M2MVM": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-valve-cancela-o-next-fest-de-fevereiro-de-2027-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-valve-cancela-o-next-fest-de-fevereiro-de-2027",
+  "titulo": "Valve cancela o Next Fest de fevereiro de 2027"
+ },
+ "M2NL3": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-openseo-57-checagens-de-seo-num-app-que-roda-sem-hospedagem-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-openseo-57-checagens-de-seo-num-app-que-roda-sem-hospedagem",
+  "titulo": "OpenSEO: 57 checagens de SEO num app que roda sem hospedagem"
+ },
+ "M2PRL": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-governo-dos-eua-pede-migrar-para-algoritmos-pos-quanticos-do-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-governo-dos-eua-pede-migrar-para-algoritmos-pos-quanticos-do",
+  "titulo": "Governo dos EUA pede migrar para algoritmos pós-quânticos do NIST"
+ },
+ "M2V8R": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-modelos-de-base-perdem-valor-rapido-diz-a-sakana-ai-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-modelos-de-base-perdem-valor-rapido-diz-a-sakana-ai",
+  "titulo": "Modelos de base perdem valor rápido, diz a Sakana AI"
+ },
+ "M2WMU": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-playlist-de-16-videos-comeca-separando-agente-de-workflow-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-playlist-de-16-videos-comeca-separando-agente-de-workflow",
+  "titulo": "Playlist de 16 vídeos começa separando agente de workflow"
+ },
+ "M2XAQ": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-modelo-de-35b-com-3b-ativos-roda-em-uma-gpu-apos-quantizar-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-modelo-de-35b-com-3b-ativos-roda-em-uma-gpu-apos-quantizar",
+  "titulo": "Modelo de 35B com 3B ativos roda em uma GPU após quantizar"
+ },
+ "M3AT3": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-foto-realista-de-ia-sem-aviso-sai-das-recomendacoes-do-insta-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-foto-realista-de-ia-sem-aviso-sai-das-recomendacoes-do-insta",
+  "titulo": "Foto realista de IA sem aviso sai das recomendações do Instagram"
+ },
+ "M3JYV": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da-",
+  "titulo": "Como 27 Terabytes de espionagem viraram a base de treino da IA moderna"
+ },
+ "M45DF": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-pare-de-usar-prompt-unico-na-ia-o-metodo-que-faz-ela-corrigi",
+  "titulo": "Pare de usar prompt único na IA (O método que faz ela corrigir os próprios erros)"
+ },
+ "M472R": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-quick-docs-revisao-de-ia-com-historico-no-mesmo-arquivo-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-quick-docs-revisao-de-ia-com-historico-no-mesmo-arquivo",
+  "titulo": "Quick Docs: revisão de IA com histórico no mesmo arquivo"
+ },
+ "M49V7": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-qwen4-35b-a3b-le-32-mil-tokens-em-43-5-s-num-strix-halo-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-qwen4-35b-a3b-le-32-mil-tokens-em-43-5-s-num-strix-halo",
+  "titulo": "Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo"
+ },
+ "M4C9K": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100-1490-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100",
+  "titulo": "O que custava US$ 30 mil em matemático agora roda por US$ 100"
+ },
+ "M4DT6": {
+  "data": "2026-12-07",
+  "formato": "reportagem",
+  "pdf": "2026-12-07-cafe-sereno-pagina-de-cafeteria-em-2-min-7-s-por-us-0-19-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-07-cafe-sereno-pagina-de-cafeteria-em-2-min-7-s-por-us-0-19",
+  "titulo": "Café Sereno: página de cafeteria em 2 min 7 s por US$ 0,19"
+ },
+ "M4FMB": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-reticulados-da-anthropic-nao-ameacam-a-criptografia-atual-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-reticulados-da-anthropic-nao-ameacam-a-criptografia-atual",
+  "titulo": "Reticulados da Anthropic não ameaçam a criptografia atual"
+ },
+ "M4GMJ": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-governo-dos-eua-exige-criptografia-pos-quantica-a-partir-de--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-governo-dos-eua-exige-criptografia-pos-quantica-a-partir-de-",
+  "titulo": "Governo dos EUA exige criptografia pós-quântica a partir de 2027"
+ },
+ "M4HLX": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist",
+  "titulo": "Google, Microsoft e OpenAI pedem adoção rápida do padrão NIST"
+ },
+ "M4TH4": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-imagens-docker-agora-moram-na-mesma-organizacao-dos-seus-mod-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-imagens-docker-agora-moram-na-mesma-organizacao-dos-seus-mod",
+  "titulo": "Imagens Docker agora moram na mesma organização dos seus modelos"
+ },
+ "M4TLJ": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu",
+  "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
+ },
+ "M56WD": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-claude-code-de-graca-por-6-meses-para-mantenedores-do-github-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-claude-code-de-graca-por-6-meses-para-mantenedores-do-github",
+  "titulo": "Claude Code de graça por 6 meses para mantenedores do GitHub"
+ },
+ "M5759": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-11-30-ia-escreveu-em-lean-4-a-checagem-de-132-teoremas-de-reticula-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-ia-escreveu-em-lean-4-a-checagem-de-132-teoremas-de-reticula",
+  "titulo": "IA escreveu em Lean 4 a checagem de 132 teoremas de reticulados"
+ },
+ "M58B7": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-anthropic-deve-divulgar-criptanalise-sobre-ml-kem-e-falcon-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-anthropic-deve-divulgar-criptanalise-sobre-ml-kem-e-falcon",
+  "titulo": "Anthropic deve divulgar criptanálise sobre ML-KEM e Falcon"
+ },
+ "M5A5V": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-agente-que-reaproveita-contexto-paga-60-menos-na-deepseek-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-agente-que-reaproveita-contexto-paga-60-menos-na-deepseek",
+  "titulo": "Agente que reaproveita contexto paga 60% menos na DeepSeek"
+ },
+ "M5US6": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-02-ai-overviews-e-modo-ia-ganham-metricas-proprias-no-search-co-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-ai-overviews-e-modo-ia-ganham-metricas-proprias-no-search-co",
+  "titulo": "AI Overviews e Modo IA ganham métricas próprias no Search Console"
+ },
+ "M5YED": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-tire-o-sermao-de-modelo-aberto-no-pc-em-30-a-40-minutos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-tire-o-sermao-de-modelo-aberto-no-pc-em-30-a-40-minutos",
+  "titulo": "Tire o sermão de modelo aberto no PC em 30 a 40 minutos"
+ },
+ "M65JG": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da-",
+  "titulo": "Como 27 Terabytes de espionagem viraram a base de treino da IA moderna"
+ },
+ "M6D73": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-score-diz-que-o-modelo-falhou-autofa-diz-por-que-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-score-diz-que-o-modelo-falhou-autofa-diz-por-que",
+  "titulo": "Score diz que o modelo falhou; AutoFA diz por quê"
+ },
+ "M6GAX": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-california-da-chatgpt-enterprise-sem-taxa-mensal-por-usuario-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-california-da-chatgpt-enterprise-sem-taxa-mensal-por-usuario",
+  "titulo": "Califórnia dá ChatGPT Enterprise sem taxa mensal por usuário"
+ },
+ "M6KAQ": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-plano-lite-do-glm-5-4-sai-por-us-18-por-mes-sem-impostos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-plano-lite-do-glm-5-4-sai-por-us-18-por-mes-sem-impostos",
+  "titulo": "Plano Lite do GLM-5.4 sai por US$ 18 por mês, sem impostos"
+ },
+ "M6NP7": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia",
+  "titulo": "YouTube tira do repasse faixas totalmente feitas por IA"
+ },
+ "M75XQ": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-em-2-000-usuarios-do-claude-intencao-pesa-mais-que-horas-de--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-em-2-000-usuarios-do-claude-intencao-pesa-mais-que-horas-de-",
+  "titulo": "Em 2.000 usuários do Claude, intenção pesa mais que horas de uso"
+ },
+ "M78L2": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-empresas-de-ia-contratam-auditores-externos-ate-31-de-dezemb-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-empresas-de-ia-contratam-auditores-externos-ate-31-de-dezemb",
+  "titulo": "Empresas de IA contratam auditores externos até 31 de dezembro"
+ },
+ "M7JBY": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-crashtral-testes-de-colisao-em-segundos-nao-em-horas-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-crashtral-testes-de-colisao-em-segundos-nao-em-horas",
+  "titulo": "Crashtral: testes de colisão em segundos, não em horas"
+ },
+ "M7QYX": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-china-propoe-desligar-o-modo-emocional-de-robos-com-um-cliqu-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-china-propoe-desligar-o-modo-emocional-de-robos-com-um-cliqu",
+  "titulo": "China propõe desligar o modo emocional de robôs com um clique"
+ },
+ "M89M2": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-jev-cada-resposta-vem-com-probabilidade-e-nivel-de-confianca-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-jev-cada-resposta-vem-com-probabilidade-e-nivel-de-confianca",
+  "titulo": "Jev: cada resposta vem com probabilidade e nível de confiança"
+ },
+ "M8AFW": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-qwen-3-0-6b-aprende-a-raciocinar-sem-cadeias-anotadas-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-qwen-3-0-6b-aprende-a-raciocinar-sem-cadeias-anotadas",
+  "titulo": "Qwen 3 0,6B aprende a raciocinar sem cadeias anotadas"
+ },
+ "M8PBR": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-06-configuracao-de-saude-da-openai-cobra-o-mesmo-que-o-gpt-6-2--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-configuracao-de-saude-da-openai-cobra-o-mesmo-que-o-gpt-6-2-",
+  "titulo": "Configuração de saúde da OpenAI cobra o mesmo que o GPT-6.2 base"
+ },
+ "M8R6U": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-sem-prototipo-fisico-cosmos-treina-inspecao-antes-da-produca-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-sem-prototipo-fisico-cosmos-treina-inspecao-antes-da-produca",
+  "titulo": "Sem protótipo físico, Cosmos treina inspeção antes da produção"
+ },
+ "M8ZLH": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-projetar-para-trocar-algoritmo-rapido-e-o-plano-do-cirg-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-projetar-para-trocar-algoritmo-rapido-e-o-plano-do-cirg",
+  "titulo": "Projetar para trocar algoritmo rápido é o plano do CIRG"
+ },
+ "M9246": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-06-57-ja-viram-agente-de-ia-errar-com-confianca-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-57-ja-viram-agente-de-ia-errar-com-confianca",
+  "titulo": "57% já viram agente de IA errar com confiança"
+ },
+ "M96JF": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-hoc-rodada-cai-para-us-8-mi-e-fundador-poe-us-1-mi-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-hoc-rodada-cai-para-us-8-mi-e-fundador-poe-us-1-mi",
+  "titulo": "HOC: rodada cai para US$ 8 mi e fundador põe US$ 1 mi"
+ },
+ "M96SH": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-kernel-de-gpu-que-levava-semanas-agora-sai-em-dias-de-experi-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-kernel-de-gpu-que-levava-semanas-agora-sai-em-dias-de-experi",
+  "titulo": "Kernel de GPU que levava semanas agora sai em dias de experimento"
+ },
+ "M9CFY": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-com-eua-apertando-exportacao-deepseek-roda-modelo-na-huawei-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-com-eua-apertando-exportacao-deepseek-roda-modelo-na-huawei",
+  "titulo": "Com EUA apertando exportação, DeepSeek roda modelo na Huawei"
+ },
+ "M9MMX": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-alibaba-cloud-publica-llm-e-lmm-para-voce-testar-no-qwen-cha-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-alibaba-cloud-publica-llm-e-lmm-para-voce-testar-no-qwen-cha",
+  "titulo": "Alibaba Cloud publica LLM e LMM para você testar no Qwen Chat"
+ },
+ "M9PGE": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-nota-e-recibo-lidos-no-celular-com-95-55-no-docvqa-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-nota-e-recibo-lidos-no-celular-com-95-55-no-docvqa",
+  "titulo": "Nota e recibo lidos no celular, com 95,55% no DocVQA"
+ },
+ "M9PWY": {
+  "data": "2026-12-08",
+  "formato": "tutorial",
+  "pdf": "2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto",
+  "titulo": "Deixe o Claude te entrevistar e ele escreve o pedido pronto"
+ },
+ "MA4PG": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-medgemma-2-codigo-de-escores-clinicos-roda-no-seu-ambiente-s-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-medgemma-2-codigo-de-escores-clinicos-roda-no-seu-ambiente-s",
+  "titulo": "MedGemma 2: código de escores clínicos roda no seu ambiente seguro"
+ },
+ "MA4QS": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-anthropic-e-openai-na-mira-de-hackers-da-china-nesta-sexta-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-anthropic-e-openai-na-mira-de-hackers-da-china-nesta-sexta",
+  "titulo": "Anthropic e OpenAI na mira de hackers da China nesta sexta"
+ },
+ "MA5LZ": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-nvidia-contou-cada-chip-da-megaspeed-mas-nao-disse-quantos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-nvidia-contou-cada-chip-da-megaspeed-mas-nao-disse-quantos",
+  "titulo": "Nvidia 'contou cada chip' da Megaspeed, mas não disse quantos"
+ },
+ "MA8EH": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define",
+  "titulo": "Tarefas do Gemini: paga compras até o limite que você define"
+ },
+ "MAPTB": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-qwen4-roda-numa-placa-de-24-gb-de-vram-e-sem-assinatura-mens-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-qwen4-roda-numa-placa-de-24-gb-de-vram-e-sem-assinatura-mens",
+  "titulo": "Qwen4 roda numa placa de 24 GB de VRAM e sem assinatura mensal"
+ },
+ "MARMS": {
+  "data": "2026-12-07",
+  "formato": "reportagem",
+  "pdf": "2026-12-07-rascunho-de-guardanapo-vira-casa-3d-que-voce-anda-por-dentro-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-07-rascunho-de-guardanapo-vira-casa-3d-que-voce-anda-por-dentro",
+  "titulo": "Rascunho de guardanapo vira casa 3D que você anda por dentro"
+ },
+ "MAUUM": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-olmicro-pos-treino-leva-math-500-de-37-4-a-77-3-em-400-passo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-olmicro-pos-treino-leva-math-500-de-37-4-a-77-3-em-400-passo",
+  "titulo": "Olmicro: pós-treino leva MATH-500 de 37,4% a 77,3% em 400 passos"
+ },
+ "MB6UT": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-por-que-60-cpus-perderam-para-60-gpus-rubin-em-plasma-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-por-que-60-cpus-perderam-para-60-gpus-rubin-em-plasma",
+  "titulo": "Por que 60 CPUs perderam para 60 GPUs Rubin em plasma"
+ },
+ "MBNUV": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-claude-traduz-os-proprios-numeros-internos-em-texto-legivel-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-claude-traduz-os-proprios-numeros-internos-em-texto-legivel",
+  "titulo": "Claude traduz os próprios números internos em texto legível"
+ },
+ "MBTYK": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-macbook-com-touch-a-apple-aposta-em-tocar-icones-e-trocar-de-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-macbook-com-touch-a-apple-aposta-em-tocar-icones-e-trocar-de",
+  "titulo": "MacBook com touch: a Apple aposta em tocar ícones e trocar de mesa"
+ },
+ "MC466": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-audiofc-1-000-cenarios-de-voz-para-testar-chamada-de-funcao-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-audiofc-1-000-cenarios-de-voz-para-testar-chamada-de-funcao",
+  "titulo": "AudioFC: 1.000 cenários de voz para testar chamada de função"
+ },
+ "MC9LV": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-05-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist-0358-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist",
+  "titulo": "Google, Microsoft e OpenAI pedem adoção rápida do padrão NIST"
+ },
+ "MCBTT": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-anthropic-cria-intervalo-de-14-dias-antes-do-modelo-sucessor-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-anthropic-cria-intervalo-de-14-dias-antes-do-modelo-sucessor",
+  "titulo": "Anthropic cria intervalo de 14 dias antes do modelo sucessor"
+ },
+ "MCEXY": {
+  "data": "2026-12-01",
+  "formato": "tutorial",
+  "pdf": "2026-12-01-nemotron-3-5-super-vl-aprende-a-preencher-chamados-em-8-hora-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-01-nemotron-3-5-super-vl-aprende-a-preencher-chamados-em-8-hora",
+  "titulo": "Nemotron 3.5 Super VL: aprende a preencher chamados em 8 horas"
+ },
+ "MCKNT": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026",
+  "titulo": "Stanford ensina a construir agentes de IA do zero em 2026"
+ },
+ "MCLA5": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-rtx-3050-de-6-gb-ganha-17-9-de-fps-sem-trocar-de-placa-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-rtx-3050-de-6-gb-ganha-17-9-de-fps-sem-trocar-de-placa",
+  "titulo": "RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa"
+ },
+ "MCMG9": {
+  "data": "2026-12-01",
+  "formato": "tutorial",
+  "pdf": "2026-12-01-acabou-a-garimpagem-manual-com-5-frentes-de-busca-por-client-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-01-acabou-a-garimpagem-manual-com-5-frentes-de-busca-por-client",
+  "titulo": "Acabou a garimpagem manual com 5 frentes de busca por clientes"
+ },
+ "MCPNH": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-frota-de-gpus-treino-medio-de-llm-usa-so-17-2-do-pico-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-frota-de-gpus-treino-medio-de-llm-usa-so-17-2-do-pico",
+  "titulo": "Frota de GPUs: treino médio de LLM usa só 17,2% do pico"
+ },
+ "MCT6G": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-avaliacao-do-gpt-6-2-cobre-cinco-tipos-de-falha-de-alinhamen-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-avaliacao-do-gpt-6-2-cobre-cinco-tipos-de-falha-de-alinhamen",
+  "titulo": "Avaliação do GPT-6.2 cobre cinco tipos de falha de alinhamento"
+ },
+ "MD3RQ": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-alphageometry-25-de-30-problemas-de-olimpiada-no-tempo-da-pr-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-alphageometry-25-de-30-problemas-de-olimpiada-no-tempo-da-pr",
+  "titulo": "AlphaGeometry: 25 de 30 problemas de olimpíada no tempo da prova"
+ },
+ "MDHXV": {
+  "data": "2026-12-07",
+  "formato": "reportagem",
+  "pdf": "2026-12-07-com-modelo-9b-so-o-hermes-fechou-as-3-tarefas-os-outros-zera-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-07-com-modelo-9b-so-o-hermes-fechou-as-3-tarefas-os-outros-zera",
+  "titulo": "Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram"
+ },
+ "MDL5W": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-madpot-ataques-a-ia-cresceram-800-entre-q1-e-q3-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-madpot-ataques-a-ia-cresceram-800-entre-q1-e-q3",
+  "titulo": "MadPot: ataques a IA cresceram 800% entre Q1 e Q3"
+ },
+ "MDSUX": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-core-gerador-de-imagem-com-383m-de-parametros-treinado-do-ze-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-core-gerador-de-imagem-com-383m-de-parametros-treinado-do-ze",
+  "titulo": "CoRe: gerador de imagem com 383M de parâmetros, treinado do zero"
+ },
+ "ME2CX": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-bonsai-studio-gera-imagem-offline-no-iphone-16-sem-cota-diar-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-bonsai-studio-gera-imagem-offline-no-iphone-16-sem-cota-diar",
+  "titulo": "Bonsai Studio gera imagem offline no iPhone 16 sem cota diária"
+ },
+ "ME96Q": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2",
+  "titulo": "Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B"
+ },
+ "MEB6G": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-acabou-abrir-um-app-para-cada-tarefa-com-o-muse-da-meta-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-acabou-abrir-um-app-para-cada-tarefa-com-o-muse-da-meta",
+  "titulo": "Acabou abrir um app para cada tarefa com o Muse da Meta"
+ },
+ "MEGFM": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal",
+  "titulo": "Instruções do Copilot vão para o AWS Quick sem mudar uma palavra"
+ },
+ "MEZP4": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-algoritmo-quantico-contra-o-ml-kem-so-vale-para-chaves-enorm-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-algoritmo-quantico-contra-o-ml-kem-so-vale-para-chaves-enorm",
+  "titulo": "Algoritmo quântico contra o ML-KEM só vale para chaves enormes"
+ },
+ "MF8KM": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-07-ajustar-gpt-2-leva-minutos-numa-gpu-treinar-do-zero-dias-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-ajustar-gpt-2-leva-minutos-numa-gpu-treinar-do-zero-dias",
+  "titulo": "Ajustar GPT-2 leva minutos numa GPU; treinar do zero, dias"
+ },
+ "MF9V5": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-ineffable-de-janeiro-de-2026-mira-superinteligencia-em-anos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-ineffable-de-janeiro-de-2026-mira-superinteligencia-em-anos",
+  "titulo": "Ineffable, de janeiro de 2026, mira superinteligência em anos"
+ },
+ "MFDNK": {
+  "data": "2026-12-01",
+  "formato": "tutorial",
+  "pdf": "2026-12-01-acabou-o-wi-fi-lento-sem-motivo-com-o-claude-code-no-modo-co-6170-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-01-acabou-o-wi-fi-lento-sem-motivo-com-o-claude-code-no-modo-co",
+  "titulo": "Acabou o Wi-Fi lento sem motivo com o Claude Code no modo Code"
+ },
+ "MFDYA": {
+  "data": "2026-12-08",
+  "formato": "tutorial",
+  "pdf": "2026-12-08-do-zero-a-primeira-skill-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill",
+  "titulo": "Do zero à primeira skill"
+ },
+ "MFE8S": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-antigravity-suspensao-no-app-nao-derruba-conta-google-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-antigravity-suspensao-no-app-nao-derruba-conta-google",
+  "titulo": "Antigravity: suspensão no app não derruba conta Google"
+ },
+ "MFH8M": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior",
+  "titulo": "Modelo local com 3,8 bilhões ativos compete com um bem maior"
+ },
+ "MFJSH": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-claude-animated-shorts-5-214-estrelas-mas-1-3-gb-por-render-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-claude-animated-shorts-5-214-estrelas-mas-1-3-gb-por-render",
+  "titulo": "Claude Animated Shorts: 5.214 estrelas, mas 1,3 GB por render"
+ },
+ "MFLL2": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-amazon-ergo-1-0-empata-com-qwen-e-custa-6-5x-menos-por-corre-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-amazon-ergo-1-0-empata-com-qwen-e-custa-6-5x-menos-por-corre",
+  "titulo": "Amazon Ergo 1.0 empata com Qwen e custa 6,5x menos por correção"
+ },
+ "MFQJ4": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos",
+  "titulo": "Uma IA conseguiu resolver o que ninguém resolveu em 167 anos,"
+ },
+ "MFV6F": {
+  "data": "2026-12-07",
+  "formato": "reportagem",
+  "pdf": "2026-12-07-de-11-para-quase-80-tokens-por-segundo-na-mesma-rtx-3070-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-07-de-11-para-quase-80-tokens-por-segundo-na-mesma-rtx-3070",
+  "titulo": "De 11 para quase 80 tokens por segundo, na mesma RTX 3070"
+ },
+ "MG9YW": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co-2956-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co",
+  "titulo": "Acabou o problema de revisar tudo de novo após delegar ao Codex"
+ },
+ "MGJYP": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-acabou-agendar-post-a-mao-o-claude-pega-do-google-drive-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-acabou-agendar-post-a-mao-o-claude-pega-do-google-drive",
+  "titulo": "Acabou agendar post à mão, o Claude pega do Google Drive"
+ },
+ "MGQ85": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-granite-docling-v2-500m-18-49-paginas-por-segundo-em-uma-gpu-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-granite-docling-v2-500m-18-49-paginas-por-segundo-em-uma-gpu",
+  "titulo": "Granite Docling V2 500M: 18,49 páginas por segundo em uma GPU"
+ },
+ "MGRZB": {
+  "data": "2026-12-05",
+  "formato": "tutorial",
+  "pdf": "2026-12-05-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-05-modelo-local-com-3-8-bilhoes-ativos-compete-com-um-bem-maior",
+  "titulo": "Modelo local com 3,8 bilhões ativos compete com um bem maior"
+ },
+ "MGVAB": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-ate-perplexity-e-cloudflare-tiveram-vies-da-china-em-decisoe-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-ate-perplexity-e-cloudflare-tiveram-vies-da-china-em-decisoe",
+  "titulo": "Até Perplexity e Cloudflare tiveram viés da China em decisões"
+ },
+ "MGXTK": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-em-300-implantacoes-a-ia-superou-humanos-em-satisfacao-do-cl-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-em-300-implantacoes-a-ia-superou-humanos-em-satisfacao-do-cl",
+  "titulo": "Em 300 implantações, a IA superou humanos em satisfação do cliente"
+ },
+ "MGY8B": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-jovem-de-16-anos-faz-o-claude-criar-slides-que-se-editam-soz-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-jovem-de-16-anos-faz-o-claude-criar-slides-que-se-editam-soz",
+  "titulo": "Jovem de 16 anos faz o Claude criar slides que se editam sozinhos"
+ },
+ "MGYLL": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-02-acabou-cacar-tarefa-no-chat-depois-da-reuniao-com-notetaker-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-acabou-cacar-tarefa-no-chat-depois-da-reuniao-com-notetaker",
+  "titulo": "Acabou caçar tarefa no chat depois da reunião com Notetaker"
+ },
+ "MH9Z2": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-muse-charm-usa-5g-proprio-sem-depender-do-wi-fi-do-iphone-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-muse-charm-usa-5g-proprio-sem-depender-do-wi-fi-do-iphone",
+  "titulo": "Muse Charm usa 5G próprio, sem depender do Wi-Fi do iPhone"
+ },
+ "MHBTU": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-em-70-anos-de-ia-regra-escrita-a-mao-perde-para-computacao-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-em-70-anos-de-ia-regra-escrita-a-mao-perde-para-computacao",
+  "titulo": "Em 70 anos de IA, regra escrita à mão perde para computação"
+ },
+ "MHCDA": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-pergunte-ao-chatgpt-qual-o-seu-reels-que-mais-bombou-nos-ult-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-pergunte-ao-chatgpt-qual-o-seu-reels-que-mais-bombou-nos-ult",
+  "titulo": "Pergunte ao ChatGPT qual o seu Reels que mais bombou nos últimos 30 dias"
+ },
+ "MHDGB": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-da-para-manter-o-historico-e-recusar-o-treino-de-ia-no-googl-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-da-para-manter-o-historico-e-recusar-o-treino-de-ia-no-googl",
+  "titulo": "Dá para manter o histórico e recusar o treino de IA no Google"
+ },
+ "MHGEV": {
+  "data": "2026-12-07",
+  "formato": "filme",
+  "pdf": "2026-12-07-comece-por-uma-skill-pequena-como-mostra-a-anthropic-material.pdf",
+  "rel": "apostilas/filmes/2026-12/2026-12-07-comece-por-uma-skill-pequena-como-mostra-a-anthropic",
+  "titulo": "Comece por uma skill pequena, como mostra a Anthropic"
+ },
+ "MHNK5": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-ergo-faz-tarefa-de-codigo-em-14-3-min-kimi-k3-1-pro-leva-21--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-ergo-faz-tarefa-de-codigo-em-14-3-min-kimi-k3-1-pro-leva-21-",
+  "titulo": "Ergo faz tarefa de código em 14,3 min; Kimi K3.1 Pro leva 21,7"
+ },
+ "MHTB2": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-deepseek-v4-1-flash-custa-us-1-06-e-pontua-mais-que-o-minima-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-deepseek-v4-1-flash-custa-us-1-06-e-pontua-mais-que-o-minima",
+  "titulo": "DeepSeek V4.1 Flash custa US$ 1,06 e pontua mais que o MiniMax M4"
+ },
+ "MHXHZ": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-11-30-gemini-4-neon-poe-google-a-frente-da-anthropic-no-openrouter-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-gemini-4-neon-poe-google-a-frente-da-anthropic-no-openrouter",
+  "titulo": "Gemini 4 Neon põe Google à frente da Anthropic no OpenRouter"
+ },
+ "MHYFX": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-anthropic-entra-no-nasdaq-100-em-21-de-dezembro-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-anthropic-entra-no-nasdaq-100-em-21-de-dezembro",
+  "titulo": "Anthropic entra no Nasdaq-100 em 21 de dezembro"
+ },
+ "MJ25N": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-claude-code-e-codex-em-paralelo-cada-um-na-sua-worktree-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-claude-code-e-codex-em-paralelo-cada-um-na-sua-worktree",
+  "titulo": "Claude Code e Codex em paralelo, cada um na sua worktree"
+ },
+ "MJ6GS": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-geometria-olimpica-em-19-segundos-depois-de-formalizada-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-geometria-olimpica-em-19-segundos-depois-de-formalizada",
+  "titulo": "Geometria olímpica em 19 segundos, depois de formalizada"
+ },
+ "MJ8ZK": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-gpt-do-zero-em-3-minutos-na-cpu-com-300-linhas-de-codigo-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-gpt-do-zero-em-3-minutos-na-cpu-com-300-linhas-de-codigo",
+  "titulo": "GPT do zero em 3 minutos na CPU, com 300 linhas de código"
+ },
+ "MJKVX": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-06-gates-quer-o-governo-a-frente-de-ciberseguranca-e-empregos-e-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-gates-quer-o-governo-a-frente-de-ciberseguranca-e-empregos-e",
+  "titulo": "Gates quer o governo à frente de cibersegurança e empregos em IA"
+ },
+ "MJTJN": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-prazo-pos-quantico-cai-de-2029-para-2027-em-rede-de-infraest-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-prazo-pos-quantico-cai-de-2029-para-2027-em-rede-de-infraest",
+  "titulo": "Prazo pós-quântico cai de 2029 para 2027 em rede de infraestrutura"
+ },
+ "MK5AK": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-pague-zero-por-mes-e-gere-imagem-e-video-com-open-generative-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-pague-zero-por-mes-e-gere-imagem-e-video-com-open-generative",
+  "titulo": "Pague zero por mês e gere imagem e vídeo com Open Generative AI"
+ },
+ "MKBG8": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-video-com-som-ou-imagem-de-ia-agora-mostra-o-rotulo-criado-c-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-video-com-som-ou-imagem-de-ia-agora-mostra-o-rotulo-criado-c",
+  "titulo": "Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA'"
+ },
+ "MKECT": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-antigravity-troca-preco-em-japones-e-alemao-so-por-voz-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-antigravity-troca-preco-em-japones-e-alemao-so-por-voz",
+  "titulo": "Antigravity troca preço em japonês e alemão só por voz"
+ },
+ "MKEYX": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-06-antigravity-troca-preco-em-japones-e-alemao-so-por-voz-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-antigravity-troca-preco-em-japones-e-alemao-so-por-voz",
+  "titulo": "Antigravity troca preço em japonês e alemão só por voz"
+ },
+ "MKNAF": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods",
+  "titulo": "Sua rua no Minecraft com um bloco por metro, sem mods"
+ },
+ "MKNQE": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-07-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga",
+  "titulo": "Strata: modelo grande de IA no seu PC, sem API paga"
+ },
+ "MKQUF": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-mercedes-benz-e-meta-ligacao-no-oculos-musica-no-carro-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-mercedes-benz-e-meta-ligacao-no-oculos-musica-no-carro",
+  "titulo": "Mercedes-Benz e Meta: ligação no óculos, música no carro"
+ },
+ "MKY8Y": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-anthropic-chega-a-india-com-equipe-pequena-e-parceiros-grand-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-anthropic-chega-a-india-com-equipe-pequena-e-parceiros-grand",
+  "titulo": "Anthropic chega à Índia com equipe pequena e parceiros grandes"
+ },
+ "MKZ9N": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-ate-5x-mais-rapido-em-codigo-e-matematica-e-ainda-sem-lancam-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-ate-5x-mais-rapido-em-codigo-e-matematica-e-ainda-sem-lancam",
+  "titulo": "Até 5x mais rápido em código e matemática, e ainda sem lançamento"
+ },
+ "MLCBB": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-geonemo-kit-aberto-para-criar-agentes-que-rodam-em-satelites-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-geonemo-kit-aberto-para-criar-agentes-que-rodam-em-satelites",
+  "titulo": "GeoNeMo: kit aberto para criar agentes que rodam em satélites"
+ },
+ "MLFQK": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-huang-admite-chips-desviados-para-a-china-mas-nao-sabe-quant-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-huang-admite-chips-desviados-para-a-china-mas-nao-sabe-quant",
+  "titulo": "Huang admite chips desviados para a China, mas não sabe quantos"
+ },
+ "MLJU8": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-um-vies-de-convencao-explica-26-das-falhas-no-babyvision",
+  "titulo": "Um viés de convenção explica 26% das falhas no BabyVision"
+ },
+ "MLKSR": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-uso-interno-da-anthropic-estimado-em-1-3-do-claude-no-mundo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-uso-interno-da-anthropic-estimado-em-1-3-do-claude-no-mundo",
+  "titulo": "Uso interno da Anthropic: estimado em 1/3 do Claude no mundo"
+ },
+ "MLKXA": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-ultra-de-graca-por-6-meses-para-quem-mantem-projeto-no-githu-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-ultra-de-graca-por-6-meses-para-quem-mantem-projeto-no-githu",
+  "titulo": "Ultra de graça por 6 meses para quem mantém projeto no GitHub"
+ },
+ "MLN2C": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-ash-droid-decide-em-230-ms-numa-placa-de-8-gb-sem-rede-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-ash-droid-decide-em-230-ms-numa-placa-de-8-gb-sem-rede",
+  "titulo": "Ash-Droid decide em 230 ms numa placa de 8 GB, sem rede"
+ },
+ "MLP5F": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-leonardo-odiava-terminar-quadros-a-ia-ainda-analisa-os-dele-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-leonardo-odiava-terminar-quadros-a-ia-ainda-analisa-os-dele",
+  "titulo": "Leonardo odiava terminar quadros; a IA ainda analisa os dele"
+ },
+ "MLP6J": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-acabou-o-problema-de-adivinhar-a-origem-de-um-texto-no-vibe-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-acabou-o-problema-de-adivinhar-a-origem-de-um-texto-no-vibe",
+  "titulo": "Acabou o problema de adivinhar a origem de um texto no Vibe"
+ },
+ "MLWYZ": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-pliny-sem-time-quebra-quase-toda-ia-nos-lancamentos-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-pliny-sem-time-quebra-quase-toda-ia-nos-lancamentos",
+  "titulo": "Pliny, sem time, quebra quase toda IA nos lançamentos"
+ },
+ "MLXL7": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-pre-treinamento-do-proximo-modelo-foi-de-novembro-para-janei-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-pre-treinamento-do-proximo-modelo-foi-de-novembro-para-janei",
+  "titulo": "Pré-treinamento do próximo modelo foi de novembro para janeiro"
+ },
+ "MLZGM": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-dr-tulu-2-para-quem-monta-pesquisa-sem-ler-tudo-sozinho-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-dr-tulu-2-para-quem-monta-pesquisa-sem-ler-tudo-sozinho",
+  "titulo": "DR Tulu 2 para quem monta pesquisa sem ler tudo sozinho"
+ },
+ "MM2BG": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-supgen-encontra-funcao-de-dobrar-com-3-exemplos-sem-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-supgen-encontra-funcao-de-dobrar-com-3-exemplos-sem-ia",
+  "titulo": "SupGen encontra função de dobrar com 3 exemplos, sem IA"
+ },
+ "MM2PD": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-google-bane-contas-suspeitas-de-destilacao-do-gemini-4-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-google-bane-contas-suspeitas-de-destilacao-do-gemini-4",
+  "titulo": "Google bane contas suspeitas de destilação do Gemini 4"
+ },
+ "MM4SM": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-ia-barateia-a-tecnologia-mas-juros-altos-seguem-pesando-no-b-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-ia-barateia-a-tecnologia-mas-juros-altos-seguem-pesando-no-b",
+  "titulo": "IA barateia a tecnologia, mas juros altos seguem pesando no Brasil"
+ },
+ "MM7CT": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-desde-1-12-o-n8n-3-e-o-padrao-e-nos-antigos-pedem-ajuste-a-m-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-desde-1-12-o-n8n-3-e-o-padrao-e-nos-antigos-pedem-ajuste-a-m",
+  "titulo": "Desde 1/12 o n8n 3 é o padrão, e nós antigos pedem ajuste à mão"
+ },
+ "MM8DJ": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-estadio-do-la-galaxy-testa-robos-com-5g-e-ia-na-borda-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-estadio-do-la-galaxy-testa-robos-com-5g-e-ia-na-borda",
+  "titulo": "Estádio do LA Galaxy testa robôs com 5G e IA na borda"
+ },
+ "MMK5J": {
+  "data": "2026-12-01",
+  "formato": "reportagem",
+  "pdf": "2026-12-01-robo-perto-de-gente-precisa-de-prova-igx-thor-ja-traz-parte-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-01-robo-perto-de-gente-precisa-de-prova-igx-thor-ja-traz-parte",
+  "titulo": "Robô perto de gente precisa de prova; IGX Thor já traz parte"
+ },
+ "MMQEW": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-qwen4-abre-os-pesos-mas-8-gb-de-memoria-nao-bastam-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-qwen4-abre-os-pesos-mas-8-gb-de-memoria-nao-bastam",
+  "titulo": "Qwen4 abre os pesos, mas 8 GB de memória não bastam"
+ },
+ "MMTUW": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-uma-chamada-de-api-para-imagem-voz-e-lip-sync-na-elevenlabs-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-uma-chamada-de-api-para-imagem-voz-e-lip-sync-na-elevenlabs",
+  "titulo": "Uma chamada de API para imagem, voz e lip sync na ElevenLabs"
+ },
+ "MNBG5": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-sem-digitacao-manual-total-e-data-de-audio-vem-do-d1-3-ultra-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-sem-digitacao-manual-total-e-data-de-audio-vem-do-d1-3-ultra",
+  "titulo": "Sem digitação manual, total e data de áudio vêm do d1.3-ultra"
+ },
+ "MNDGU": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-modelo-aberto-de-27b-acerta-75-3-na-web-opus-4-6-fica-em-65--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-modelo-aberto-de-27b-acerta-75-3-na-web-opus-4-6-fica-em-65-",
+  "titulo": "Modelo aberto de 27B acerta 75,3% na web; Opus 4.6 fica em 65,8%"
+ },
+ "MNHT9": {
+  "data": "2026-12-08",
+  "formato": "noticia",
+  "pdf": "2026-12-08-menos-memoria-e-82-do-ganho-na-previsao-de-transito-da-sakan-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-08-menos-memoria-e-82-do-ganho-na-previsao-de-transito-da-sakan",
+  "titulo": "Menos memória e 82% do ganho na previsão de trânsito da Sakana"
+ },
+ "MNUVQ": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-mesmo-cuda-no-satelite-e-no-solo-sem-reescrever-o-pipeline-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-mesmo-cuda-no-satelite-e-no-solo-sem-reescrever-o-pipeline",
+  "titulo": "Mesmo CUDA no satélite e no solo, sem reescrever o pipeline"
+ },
+ "MNXUH": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-sua-rua-no-minecraft-com-um-bloco-por-metro-sem-mods",
+  "titulo": "Sua rua no Minecraft com um bloco por metro, sem mods"
+ },
+ "MNYDK": {
+  "data": "2026-12-08",
+  "formato": "noticia",
+  "pdf": "2026-12-08-um-prompt-so-no-suno-pode-tirar-a-receita-da-faixa-no-youtub-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-08-um-prompt-so-no-suno-pode-tirar-a-receita-da-faixa-no-youtub",
+  "titulo": "Um prompt só no Suno pode tirar a receita da faixa no YouTube"
+ },
+ "MPGMX": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-ergo-74-2-no-deepswe-contra-71-3-do-claude-opus-5-5-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-ergo-74-2-no-deepswe-contra-71-3-do-claude-opus-5-5",
+  "titulo": "Ergo: 74,2% no DeepSWE, contra 71,3% do Claude Opus 5.5"
+ },
+ "MPJX3": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-google-libera-opt-out-de-treino-de-ia-sem-desligar-o-histori-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-google-libera-opt-out-de-treino-de-ia-sem-desligar-o-histori",
+  "titulo": "Google libera opt-out de treino de IA sem desligar o histórico"
+ },
+ "MPXEY": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-criador-do-keras-funda-a-ndea-com-mike-knoop-do-zapier-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-criador-do-keras-funda-a-ndea-com-mike-knoop-do-zapier",
+  "titulo": "Criador do Keras funda a Ndea com Mike Knoop, do Zapier"
+ },
+ "MPXNV": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras",
+  "titulo": "ViT: a imagem vira sequência de vetores, como as palavras"
+ },
+ "MQ6VF": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-boletim-da-nsa-de-2-de-dezembro-pede-troca-pos-quantica-ja-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-boletim-da-nsa-de-2-de-dezembro-pede-troca-pos-quantica-ja",
+  "titulo": "Boletim da NSA de 2 de dezembro pede troca pós-quântica já"
+ },
+ "MQ76L": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-stanford-liberou-de-graca-um-curso-de-agentes-de-ia-e-quase--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-stanford-liberou-de-graca-um-curso-de-agentes-de-ia-e-quase-",
+  "titulo": "Stanford, liberou de graça um curso de Agentes de IA e quase ninguém sabe"
+ },
+ "MQ7PK": {
+  "data": "2026-12-02",
+  "formato": "noticia",
+  "pdf": "2026-12-02-chip-desenhado-pela-openai-data-center-alugado-da-sb-energy-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-02-chip-desenhado-pela-openai-data-center-alugado-da-sb-energy",
+  "titulo": "Chip desenhado pela OpenAI, data center alugado da SB Energy"
+ },
+ "MQE2V": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-07-em-1-minuto-descubra-se-sua-suite-falha-quando-o-codigo-queb-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-em-1-minuto-descubra-se-sua-suite-falha-quando-o-codigo-queb",
+  "titulo": "Em 1 minuto, descubra se sua suíte falha quando o código quebra"
+ },
+ "MQGGP": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-principio-mdl-com-poucos-dados-vence-quem-mais-comprime-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-principio-mdl-com-poucos-dados-vence-quem-mais-comprime",
+  "titulo": "Princípio MDL: com poucos dados, vence quem mais comprime"
+ },
+ "MQUKS": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-mais-de-10-mil-gpus-blackwell-ultra-testam-optica-no-pacote-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-mais-de-10-mil-gpus-blackwell-ultra-testam-optica-no-pacote",
+  "titulo": "Mais de 10 mil GPUs Blackwell Ultra testam óptica no pacote"
+ },
+ "MQWYV": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-arc-mede-aquisicao-de-habilidade-nao-so-desempenho-em-jogos-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-arc-mede-aquisicao-de-habilidade-nao-so-desempenho-em-jogos",
+  "titulo": "ARC mede aquisição de habilidade, não só desempenho em jogos"
+ },
+ "MR3K9": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-configuracao-de-saude-da-openai-cobra-o-mesmo-que-o-gpt-6-2--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-configuracao-de-saude-da-openai-cobra-o-mesmo-que-o-gpt-6-2-",
+  "titulo": "Configuração de saúde da OpenAI cobra o mesmo que o GPT-6.2 base"
+ },
+ "MRDRH": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-28-da-crosta-e-silicio-mas-purificado-sai-mais-caro-que-ouro-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-28-da-crosta-e-silicio-mas-purificado-sai-mais-caro-que-ouro",
+  "titulo": "28% da crosta é silício, mas purificado sai mais caro que ouro"
+ },
+ "MRHLA": {
+  "data": "2026-12-02",
+  "formato": "tutorial",
+  "pdf": "2026-12-02-acabou-o-wi-fi-lento-sem-motivo-com-o-claude-code-no-modo-co-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-02-acabou-o-wi-fi-lento-sem-motivo-com-o-claude-code-no-modo-co",
+  "titulo": "Acabou o Wi-Fi lento sem motivo com o Claude Code no modo Code"
+ },
+ "MRLYD": {
+  "data": "2026-12-01",
+  "formato": "reportagem",
+  "pdf": "2026-12-01-leonardo-odiava-terminar-quadros-a-ia-ainda-analisa-os-dele-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-01-leonardo-odiava-terminar-quadros-a-ia-ainda-analisa-os-dele",
+  "titulo": "Leonardo odiava terminar quadros; a IA ainda analisa os dele"
+ },
+ "MRM85": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-grokking-generalizacao-depois-do-overfitting-estudo-de-2022-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-grokking-generalizacao-depois-do-overfitting-estudo-de-2022",
+  "titulo": "Grokking: generalização depois do overfitting, estudo de 2022"
+ },
+ "MRMRF": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel",
+  "titulo": "Sakana AI: treinar modelo de base do zero começa a ser viável"
+ },
+ "MRWYY": {
+  "data": "2026-12-04",
+  "formato": "reportagem",
+  "pdf": "2026-12-04-adam-pouco-ajuste-de-parametros-e-pouca-memoria-desde-2014-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-04-adam-pouco-ajuste-de-parametros-e-pouca-memoria-desde-2014",
+  "titulo": "Adam: pouco ajuste de parâmetros e pouca memória desde 2014"
+ },
+ "MSDFG": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-deepseek-condiciona-pesos-abertos-a-teste-de-risco-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-deepseek-condiciona-pesos-abertos-a-teste-de-risco",
+  "titulo": "DeepSeek condiciona pesos abertos a teste de risco"
+ },
+ "MSE7Z": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-acabou-o-problema-de-revisar-tudo-de-novo-apos-delegar-ao-co",
+  "titulo": "Acabou o problema de revisar tudo de novo após delegar ao Codex"
+ },
+ "MSLN9": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-ataque-hacker-parou-a-lg-energy-solution-em-todo-o-grupo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-ataque-hacker-parou-a-lg-energy-solution-em-todo-o-grupo",
+  "titulo": "Ataque hacker parou a LG Energy Solution em todo o grupo"
+ },
+ "MSNS9": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-grok-build-ex-cursor-mantem-modelos-da-openai-apos-briga-pub-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-grok-build-ex-cursor-mantem-modelos-da-openai-apos-briga-pub",
+  "titulo": "Grok Build (ex-Cursor) mantém modelos da OpenAI após briga pública"
+ },
+ "MSSM6": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-acabou-agendar-post-a-mao-o-claude-pega-do-google-drive-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-acabou-agendar-post-a-mao-o-claude-pega-do-google-drive",
+  "titulo": "Acabou agendar post à mão, o Claude pega do Google Drive"
+ },
+ "MSUFS": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-sellers-do-magalu-ajustam-preco-por-conversa-sem-abrir-relat-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-sellers-do-magalu-ajustam-preco-por-conversa-sem-abrir-relat",
+  "titulo": "Sellers do Magalu ajustam preço por conversa, sem abrir relatórios"
+ },
+ "MSZAP": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-acabou-vasculhar-forum-sobre-ia-com-o-last30days-e-reddit-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-acabou-vasculhar-forum-sobre-ia-com-o-last30days-e-reddit",
+  "titulo": "Acabou vasculhar fórum sobre IA com o last30days e Reddit"
+ },
+ "MTC7J": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-nvidia-vai-exigir-rastreio-de-chips-em-nuvens-menores-fora-d-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-nvidia-vai-exigir-rastreio-de-chips-em-nuvens-menores-fora-d",
+  "titulo": "Nvidia vai exigir rastreio de chips em nuvens menores fora dos EUA"
+ },
+ "MTCFD": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-discovery-loop-diz-ter-feito-do-zero-o-que-costuma-ser-compr-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-discovery-loop-diz-ter-feito-do-zero-o-que-costuma-ser-compr",
+  "titulo": "Discovery Loop diz ter feito do zero o que costuma ser comprado"
+ },
+ "MTE38": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-07-prompt-de-32k-num-spark-local-responde-em-6-22-segundos-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-prompt-de-32k-num-spark-local-responde-em-6-22-segundos",
+  "titulo": "Prompt de 32K num Spark local responde em 6,22 segundos"
+ },
+ "MTLL8": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-com-11-656-parametros-fica-com-a-maior-parte-do-ganho-em-tra-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-com-11-656-parametros-fica-com-a-maior-parte-do-ganho-em-tra",
+  "titulo": "Com 11.656 parâmetros, fica com a maior parte do ganho em trânsito"
+ },
+ "MTP2G": {
+  "data": "2026-12-01",
+  "formato": "filme",
+  "pdf": "",
+  "rel": "apostilas/filmes/2026-12/2026-12-01-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio",
+  "titulo": "Plano B de 2012 virou sistema e chips próprios sob bloqueio"
+ },
+ "MTQJF": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-valve-cancela-steam-next-fest-de-fevereiro-de-2027-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-valve-cancela-steam-next-fest-de-fevereiro-de-2027",
+  "titulo": "Valve cancela Steam Next Fest de fevereiro de 2027"
+ },
+ "MTZDG": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-cellgemma-roda-em-uma-gpu-e-testa-milhares-de-tratamentos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-cellgemma-roda-em-uma-gpu-e-testa-milhares-de-tratamentos",
+  "titulo": "CellGemma roda em uma GPU e testa milhares de tratamentos"
+ },
+ "MTZTZ": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-dots-chega-ao-brasil-e-roda-pesquisas-com-voce-desconectado-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-dots-chega-ao-brasil-e-roda-pesquisas-com-voce-desconectado",
+  "titulo": "Dots chega ao Brasil e roda pesquisas com você desconectado"
+ },
+ "MU3Y7": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-deepseek-pode-segurar-pesos-de-modelos-abertos-por-risco-de--material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-deepseek-pode-segurar-pesos-de-modelos-abertos-por-risco-de-",
+  "titulo": "DeepSeek pode segurar pesos de modelos abertos por risco de ataque"
+ },
+ "MU5DK": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-proposta-quer-60-a-90-dias-de-pausa-para-modelos-de-fronteir-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-proposta-quer-60-a-90-dias-de-pausa-para-modelos-de-fronteir",
+  "titulo": "Proposta quer 60 a 90 dias de pausa para modelos de fronteira"
+ },
+ "MU5H3": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-pagar-us-0-19-por-uma-pagina-pronta-sem-tocar-em-nada-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-pagar-us-0-19-por-uma-pagina-pronta-sem-tocar-em-nada",
+  "titulo": "Pagar US$ 0,19 por uma página pronta, sem tocar em nada"
+ },
+ "MU9DG": {
+  "data": "2026-12-07",
+  "formato": "reportagem",
+  "pdf": "2026-12-07-claude-escreve-codex-revisa-o-diff-inteiro-antes-do-merge-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-07-claude-escreve-codex-revisa-o-diff-inteiro-antes-do-merge",
+  "titulo": "Claude escreve, Codex revisa: o diff inteiro antes do merge"
+ },
+ "MUCF7": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-em-2026-modelo-mais-capaz-tambem-fica-mais-dificil-de-vigiar-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-em-2026-modelo-mais-capaz-tambem-fica-mais-dificil-de-vigiar",
+  "titulo": "Em 2026, modelo mais capaz também fica mais difícil de vigiar"
+ },
+ "MUDZ2": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio",
+  "titulo": "Plano B de 2012 virou sistema e chips próprios sob bloqueio"
+ },
+ "MUGKE": {
+  "data": "2026-12-07",
+  "formato": "tutorial",
+  "pdf": "2026-12-07-cinco-scripts-python-para-ollama-local-sem-dependencias-extr-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-07-cinco-scripts-python-para-ollama-local-sem-dependencias-extr",
+  "titulo": "Cinco scripts Python para Ollama local, sem dependências extras"
+ },
+ "MUHU2": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-lote-de-20-prompts-que-cai-no-14o-volta-dali-sem-refazer-tud-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-lote-de-20-prompts-que-cai-no-14o-volta-dali-sem-refazer-tud",
+  "titulo": "Lote de 20 prompts que cai no 14º volta dali, sem refazer tudo"
+ },
+ "MVC4E": {
+  "data": "2026-12-02",
+  "formato": "reportagem",
+  "pdf": "2026-12-02-a-aws-lancou-o-ergo-com-1-1-trilhao-de-parametros-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-02-a-aws-lancou-o-ergo-com-1-1-trilhao-de-parametros",
+  "titulo": "A AWS lançou o Ergo com 1,1 Trilhão de parâmetros!"
+ },
+ "MVWMZ": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-dna-desenhado-por-ia-rende-2-4x-mais-proteina-que-o-natural-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-dna-desenhado-por-ia-rende-2-4x-mais-proteina-que-o-natural",
+  "titulo": "DNA desenhado por IA rende 2-4x mais proteína que o natural"
+ },
+ "MVZYU": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-gpt-6-2-astra-venceu-teste-do-aisi-em-5-horas-e-18-minutos-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-gpt-6-2-astra-venceu-teste-do-aisi-em-5-horas-e-18-minutos",
+  "titulo": "GPT-6.2 Astra venceu teste do AISI em 5 horas e 18 minutos"
+ },
+ "MW32Z": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-bend-paraleliza-sem-threads-locks-nem-kernels-em-4-096-nucle-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-bend-paraleliza-sem-threads-locks-nem-kernels-em-4-096-nucle",
+  "titulo": "Bend: paraleliza sem threads, locks nem kernels em 4.096 núcleos"
+ },
+ "MW3EY": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga",
+  "titulo": "Strata: modelo grande de IA no seu PC, sem API paga"
+ },
+ "MW739": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-ataque-com-ia-levou-125-mil-arquivos-do-sistema-nexcol-do-ca-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-ataque-com-ia-levou-125-mil-arquivos-do-sistema-nexcol-do-ca",
+  "titulo": "Ataque com IA levou 125 mil arquivos do sistema NEXCOL do Canadá"
+ },
+ "MWAZ2": {
+  "data": "2026-12-01",
+  "formato": "reportagem",
+  "pdf": "2026-12-01-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-01-plano-b-de-2012-virou-sistema-e-chips-proprios-sob-bloqueio",
+  "titulo": "Plano B de 2012 virou sistema e chips próprios sob bloqueio"
+ },
+ "MWCCR": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-coloquei-4-ias-para-programar-no-mesmo-codigo-e-quase-perdi--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-coloquei-4-ias-para-programar-no-mesmo-codigo-e-quase-perdi-",
+  "titulo": "Coloquei 4 IAs para programar no mesmo código (e quase perdi o projeto inteiro)"
+ },
+ "MWSY3": {
+  "data": "2026-12-03",
+  "formato": "noticia",
+  "pdf": "2026-12-03-muse-chega-ao-brasil-em-portugues-e-de-graca-para-maiores-de-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-03-muse-chega-ao-brasil-em-portugues-e-de-graca-para-maiores-de",
+  "titulo": "Muse chega ao Brasil em português e de graça para maiores de 18"
+ },
+ "MWV2U": {
+  "data": "2026-12-08",
+  "formato": "tutorial",
+  "pdf": "2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s",
+  "titulo": "Acabou o problema de racionar perguntas com 233,2 tok/s na sala"
+ },
+ "MX4KM": {
+  "data": "2026-12-06",
+  "formato": "tutorial",
+  "pdf": "2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/2026-12-06-opencode-dez-modelos-gratuitos-para-programar-sem-cartao",
+  "titulo": "OpenCode: dez modelos gratuitos para programar sem cartão"
+ },
+ "MX4XE": {
+  "data": "2026-12-01",
+  "formato": "reportagem",
+  "pdf": "2026-12-01-o-chatgpt-inteiro-e-feito-desta-conta-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-01-o-chatgpt-inteiro-e-feito-desta-conta",
+  "titulo": "O ChatGPT inteiro é feito desta conta"
+ },
+ "MXA8G": {
+  "data": "2026-12-01",
+  "formato": "noticia",
+  "pdf": "2026-12-01-cada-cliente-elegivel-recebe-us-50-mil-em-creditos-no-bedroc-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-01-cada-cliente-elegivel-recebe-us-50-mil-em-creditos-no-bedroc",
+  "titulo": "Cada cliente elegível recebe US$ 50 mil em créditos no Bedrock"
+ },
+ "MXB3A": {
+  "data": "2026-12-06",
+  "formato": "noticia",
+  "pdf": "2026-12-06-anthropic-leva-migracao-pos-quantica-para-o-1o-semestre-de-2-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-06-anthropic-leva-migracao-pos-quantica-para-o-1o-semestre-de-2",
+  "titulo": "Anthropic leva migração pós-quântica para o 1º semestre de 2027"
+ },
+ "MXDTX": {
+  "data": "2026-12-03",
+  "formato": "reportagem",
+  "pdf": "2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-03-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de",
+  "titulo": "Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA"
+ },
+ "MXGJ7": {
+  "data": "2026-12-08",
+  "formato": "reportagem",
+  "pdf": "2026-12-08-gemini-4-ja-aparece-em-codigo-antes-de-qualquer-anuncio-do-g-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-08-gemini-4-ja-aparece-em-codigo-antes-de-qualquer-anuncio-do-g",
+  "titulo": "Gemini 4 já aparece em código antes de qualquer anúncio do Google"
+ },
+ "MXHRE": {
+  "data": "2026-12-08",
+  "formato": "noticia",
+  "pdf": "2026-12-08-don-t-be-michael-sete-agentes-de-ia-para-um-restaurante-no-s-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-08-don-t-be-michael-sete-agentes-de-ia-para-um-restaurante-no-s",
+  "titulo": "Don't Be Michael: sete agentes de IA para um restaurante, no seu PC"
+ },
+ "MXXNH": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-credenciais-na-nuvem-sao-o-primeiro-alvo-mostra-a-perplexity-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-credenciais-na-nuvem-sao-o-primeiro-alvo-mostra-a-perplexity",
+  "titulo": "Credenciais na nuvem são o primeiro alvo, mostra a Perplexity"
+ },
+ "MY65X": {
+  "data": "2026-12-06",
+  "formato": "reportagem",
+  "pdf": "2026-12-06-anthropic-e-openai-antecipam-criptografia-pos-quantica-para--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-06-anthropic-e-openai-antecipam-criptografia-pos-quantica-para-",
+  "titulo": "Anthropic e OpenAI antecipam criptografia pós-quântica para 2027"
+ },
+ "MYSC7": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-openreview-pede-verificacao-do-navegador-antes-do-acesso-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-openreview-pede-verificacao-do-navegador-antes-do-acesso",
+  "titulo": "OpenReview pede verificação do navegador antes do acesso"
+ },
+ "MYV9P": {
+  "data": "2026-12-05",
+  "formato": "reportagem",
+  "pdf": "2026-12-05-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/2026-12-05-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel",
+  "titulo": "Sakana AI: treinar modelo de base do zero começa a ser viável"
+ },
+ "MZG4A": {
+  "data": "2026-12-04",
+  "formato": "noticia",
+  "pdf": "2026-12-04-agente-de-ia-verifica-cada-alteracao-em-1-segundo-com-bend-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-04-agente-de-ia-verifica-cada-alteracao-em-1-segundo-com-bend",
+  "titulo": "Agente de IA verifica cada alteração em 1 segundo com Bend"
+ },
+ "MZPTM": {
+  "data": "2026-12-08",
+  "formato": "filme",
+  "pdf": "2026-12-07-comece-por-uma-skill-pequena-como-mostra-a-anthropic-9268-material.pdf",
+  "rel": "apostilas/filmes/2026-12/2026-12-08-comece-por-uma-skill-pequena-como-mostra-a-anthropic",
+  "titulo": "Comece por uma skill pequena, como mostra a Anthropic"
+ },
+ "MZR38": {
+  "data": "2026-12-07",
+  "formato": "noticia",
+  "pdf": "2026-12-07-openai-usa-a-perplexidade-desde-2019-e-quer-que-todos-adotem-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-07-openai-usa-a-perplexidade-desde-2019-e-quer-que-todos-adotem",
+  "titulo": "OpenAI usa a perplexidade desde 2019 e quer que todos adotem"
+ }
+}
