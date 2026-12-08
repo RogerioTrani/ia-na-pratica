@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-08: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal/apostila.md) · [pdf](reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal/apostila.pdf) |
 | 2026-12-08: Comece por uma skill pequena, como mostra a Anthropic | filmes | [md](filmes/2026-12/2026-12-08-comece-por-uma-skill-pequena-como-mostra-a-anthropic/apostila.md) · [pdf](filmes/2026-12/2026-12-08-comece-por-uma-skill-pequena-como-mostra-a-anthropic/apostila.pdf) |
 | 2026-12-07: YouTube tira do repasse faixas totalmente feitas por IA | noticias | [md](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.md) · [pdf](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.pdf) |
 | 2026-12-07: Uma IA conseguiu resolver o que ninguém resolveu em 167 anos, | noticias | [md](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.md) · [pdf](noticias/2026-12/2026-12-07-uma-ia-conseguiu-resolver-o-que-ninguem-resolveu-em-167-anos/apostila.pdf) |
