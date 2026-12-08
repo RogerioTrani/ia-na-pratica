@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-08: Menos memória e 82% do ganho na previsão de trânsito da Sakana | noticias | [md](noticias/2026-12/2026-12-08-menos-memoria-e-82-do-ganho-na-previsao-de-transito-da-sakan/apostila.md) · [pdf](noticias/2026-12/2026-12-08-menos-memoria-e-82-do-ganho-na-previsao-de-transito-da-sakan/apostila.pdf) |
 | 2026-12-08: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal/apostila.md) · [pdf](reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal/apostila.pdf) |
 | 2026-12-08: Comece por uma skill pequena, como mostra a Anthropic | filmes | [md](filmes/2026-12/2026-12-08-comece-por-uma-skill-pequena-como-mostra-a-anthropic/apostila.md) · [pdf](filmes/2026-12/2026-12-08-comece-por-uma-skill-pequena-como-mostra-a-anthropic/apostila.pdf) |
 | 2026-12-07: YouTube tira do repasse faixas totalmente feitas por IA | noticias | [md](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.md) · [pdf](noticias/2026-12/2026-12-07-youtube-tira-do-repasse-faixas-totalmente-feitas-por-ia/apostila.pdf) |
