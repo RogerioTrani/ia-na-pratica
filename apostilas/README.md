@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-08: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
 | 2026-12-08: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.pdf) |
 | 2026-12-08: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.pdf) |
 | 2026-12-08: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s/apostila.pdf) |

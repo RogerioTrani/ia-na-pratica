@@ -2596,6 +2596,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-06-rtx-3050-de-6-gb-ganha-17-9-de-fps-sem-trocar-de-placa",
   "titulo": "RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa"
  },
+ "MCLYZ": {
+  "data": "2026-12-08",
+  "formato": "tutorial",
+  "pdf": "2026-12-08-uma-hora-parada-no-claude-code-pode-custar-a-sessao-inteira--material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MCLYZ",
+  "titulo": "Uma hora parada no Claude Code pode custar a sessão inteira de novo"
+ },
  "MCMG9": {
   "data": "2026-12-01",
   "formato": "tutorial",
