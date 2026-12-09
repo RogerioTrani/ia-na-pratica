@@ -15,6 +15,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-09: Atravesse a casa 3D cômodo por cômodo a partir de uma foto | reportagens | [md](reportagens/2026-12/M9WA9/apostila.md) · [pdf](reportagens/2026-12/M9WA9/apostila.pdf) |
 | 2026-12-09: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
+| 2026-12-09: Dots caça reembolsos esquecidos na caixa de entrada por US$ 20/mês | noticias | [md](noticias/2026-12/MVZHH/apostila.md) · [pdf](noticias/2026-12/MVZHH/apostila.pdf) |
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |
 | 2026-12-09: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
