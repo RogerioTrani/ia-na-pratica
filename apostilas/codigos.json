@@ -2561,6 +2561,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-06-tarefas-do-gemini-paga-compras-ate-o-limite-que-voce-define",
   "titulo": "Tarefas do Gemini: paga compras até o limite que você define"
  },
+ "MAF3M": {
+  "data": "2026-12-09",
+  "formato": "noticia",
+  "pdf": "2026-12-09-cohere-nano-450-milhoes-de-parametros-rodam-sem-nuvem-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MAF3M",
+  "titulo": "Cohere Nano: 450 milhões de parâmetros rodam sem nuvem"
+ },
  "MAPTB": {
   "data": "2026-12-07",
   "formato": "noticia",

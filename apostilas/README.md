@@ -19,6 +19,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Mythos 5.2 e Opus 5.5 barram busca de falhas em criptografia | noticias | [md](noticias/2026-12/MTKBR/apostila.md) · [pdf](noticias/2026-12/MTKBR/apostila.pdf) |
 | 2026-12-09: Nano Banana 3: troca o título do pôster sem refazer a arte | noticias | [md](noticias/2026-12/MRSKL/apostila.md) · [pdf](noticias/2026-12/MRSKL/apostila.pdf) |
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
+| 2026-12-09: Cohere Nano: 450 milhões de parâmetros rodam sem nuvem | noticias | [md](noticias/2026-12/MAF3M/apostila.md) · [pdf](noticias/2026-12/MAF3M/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |
 | 2026-12-09: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Entrada a US$ 0,10 por milhão num modelo de raciocínio de 512 mil | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
