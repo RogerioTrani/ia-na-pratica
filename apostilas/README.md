@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Atravesse a casa 3D cômodo por cômodo a partir de uma foto | reportagens | [md](reportagens/2026-12/M9WA9/apostila.md) · [pdf](reportagens/2026-12/M9WA9/apostila.pdf) |
 | 2026-12-09: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
 | 2026-12-09: Dots caça reembolsos esquecidos na caixa de entrada por US$ 20/mês | noticias | [md](noticias/2026-12/MVZHH/apostila.md) · [pdf](noticias/2026-12/MVZHH/apostila.pdf) |
+| 2026-12-09: Mythos 5.2 e Opus 5.5 barram busca de falhas em criptografia | noticias | [md](noticias/2026-12/MTKBR/apostila.md) · [pdf](noticias/2026-12/MTKBR/apostila.pdf) |
 | 2026-12-09: Nano Banana 3: troca o título do pôster sem refazer a arte | noticias | [md](noticias/2026-12/MRSKL/apostila.md) · [pdf](noticias/2026-12/MRSKL/apostila.pdf) |
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |

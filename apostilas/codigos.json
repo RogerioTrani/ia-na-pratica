@@ -3457,6 +3457,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-07-prompt-de-32k-num-spark-local-responde-em-6-22-segundos",
   "titulo": "Prompt de 32K num Spark local responde em 6,22 segundos"
  },
+ "MTKBR": {
+  "data": "2026-12-09",
+  "formato": "noticia",
+  "pdf": "2026-12-09-mythos-5-2-e-opus-5-5-barram-busca-de-falhas-em-criptografia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MTKBR",
+  "titulo": "Mythos 5.2 e Opus 5.5 barram busca de falhas em criptografia"
+ },
  "MTLL8": {
   "data": "2026-12-07",
   "formato": "noticia",
