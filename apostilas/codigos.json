@@ -3226,6 +3226,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-02-chip-desenhado-pela-openai-data-center-alugado-da-sb-energy",
   "titulo": "Chip desenhado pela OpenAI, data center alugado da SB Energy"
  },
+ "MQBGA": {
+  "data": "2026-12-09",
+  "formato": "noticia",
+  "pdf": "2026-12-09-uma-tarde-no-photoshop-agora-cabe-em-um-pedido-no-gemini-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MQBGA",
+  "titulo": "Uma tarde no Photoshop agora cabe em um pedido no Gemini"
+ },
  "MQE2V": {
   "data": "2026-12-07",
   "formato": "tutorial",
