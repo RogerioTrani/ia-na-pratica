@@ -1,6 +1,6 @@
 # Deixe o Claude te entrevistar e ele escreve o pedido pronto
 
-_2026-12-08 · tutorial_
+_2026-12-09 · tutorial_
 
 Esta apostila ensina a pedir ao Claude Code um trabalho que ele consegue entregar de primeira. Você vai entender por que um pedido curto e vago gera um resultado incompleto, reproduzir esse erro de propósito e reescrever o pedido com quatro partes: tarefa inteira, porquê, regras e critério de pronto. Depois aprende a reenviar em conversa nova, conferir o resultado item por item e guardar o feedback no lugar certo. No fim, você consegue corrigir uma saída sem entrar no ciclo de cinco mensagens de correção e tem um plano de sete dias para praticar.
 
