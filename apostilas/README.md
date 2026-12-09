@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Mais de 120 widgets num celular velho, sem pagar nada | reportagens | [md](reportagens/2026-12/MW9LJ/apostila.md) · [pdf](reportagens/2026-12/MW9LJ/apostila.pdf) |
 | 2026-12-09: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-09: 76 anos de Inteligência Artificial em 2 minutos! 🫨 | reportagens | [md](reportagens/2026-12/MR6S2/apostila.md) · [pdf](reportagens/2026-12/MR6S2/apostila.pdf) |
+| 2026-12-09: Gentileza com IA gasta energia de 6 mil casas brasileiras por dia | reportagens | [md](reportagens/2026-12/MPCVN/apostila.md) · [pdf](reportagens/2026-12/MPCVN/apostila.pdf) |
 | 2026-12-09: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-09: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
