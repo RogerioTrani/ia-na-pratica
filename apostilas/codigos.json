@@ -2225,6 +2225,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-04-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da-",
   "titulo": "Como 27 Terabytes de espionagem viraram a base de treino da IA moderna"
  },
+ "M3SV2": {
+  "data": "2026-12-09",
+  "formato": "tutorial",
+  "pdf": "2026-12-09-celular-antigo-sem-root-vira-painel-de-cpu-gpu-e-ram-do-pc-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M3SV2",
+  "titulo": "Celular antigo sem root vira painel de CPU, GPU e RAM do PC"
+ },
  "M45DF": {
   "data": "2026-12-02",
   "formato": "reportagem",
