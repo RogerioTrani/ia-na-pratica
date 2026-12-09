@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-09: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
 | 2026-12-09: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-09: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
