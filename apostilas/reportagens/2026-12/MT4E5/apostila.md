@@ -1,6 +1,6 @@
 # 28% da crosta é silício, mas purificado sai mais caro que ouro
 
-_2026-12-08 · reportagem_
+_2026-12-09 · reportagem_
 
 Esta apostila explica por que a areia comum, depois de purificada, vale mais que ouro e por que esse custo pesa em cada chip que roda inteligência artificial. Você vai entender por que o primeiro transistor era de germânio, como um teste de palco em 1954 ajudou a virar a disputa para o silício e o que é um circuito integrado. Também vai ver como a previsão de Gordon Moore e o limite físico dos transistores de hoje ligam essa história à corrida da IA. No fim, você saberá explicar, com suas palavras, por que o custo do chip está no processo e não na matéria-prima.
 

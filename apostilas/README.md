@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-09: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-09: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |
 | 2026-12-08: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
@@ -11,7 +12,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-08: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.pdf) |
 | 2026-12-08: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.pdf) |
 | 2026-12-08: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s/apostila.pdf) |
-| 2026-12-08: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-08: O cão de 1899 que existe por baixo da capa preta | reportagens | [md](reportagens/2026-12/MDCSZ/apostila.md) · [pdf](reportagens/2026-12/MDCSZ/apostila.pdf) |
 | 2026-12-08: Pagar US$ 0,19 por uma página pronta, sem tocar em nada | reportagens | [md](reportagens/2026-12/2026-12-08-pagar-us-0-19-por-uma-pagina-pronta-sem-tocar-em-nada/apostila.md) · [pdf](reportagens/2026-12/2026-12-08-pagar-us-0-19-por-uma-pagina-pronta-sem-tocar-em-nada/apostila.pdf) |
 | 2026-12-08: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100/apostila.md) · [pdf](reportagens/2026-12/2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100/apostila.pdf) |
