@@ -1,6 +1,6 @@
 # Uma hora parada no Claude Code pode custar a sessão inteira de novo
 
-_2026-12-08 · tutorial_
+_2026-12-09 · tutorial_
 
 Esta apostila ensina a instalar duas extensões do Claude Code que tornam visível o gasto de uma sessão longa: a barra do savvy-progress, que separa o custo do turno do total da sessão e abre o painel de subagentes, e o Cache Tax, que pausa o envio de uma mensagem com cache frio e aquece a sessão enquanto você se afasta. Você vai entender por que o cache esfria e quanto isso custa. No fim, saberá instalar cada mod, ler os dois custos, aquecer a sessão com /keepwarm e comparar uma janela quente com uma fria.
 
