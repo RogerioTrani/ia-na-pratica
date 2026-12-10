@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
+| 2026-12-10: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-09: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
 | 2026-12-09: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
@@ -22,7 +23,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
 | 2026-12-09: Cohere Nano: 450 milhões de parâmetros rodam sem nuvem | noticias | [md](noticias/2026-12/MAF3M/apostila.md) · [pdf](noticias/2026-12/MAF3M/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |
-| 2026-12-09: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Entrada a US$ 0,10 por milhão num modelo de raciocínio de 512 mil | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
 | 2026-12-09: Um dia depois da ByteDance, a Alibaba reorganiza a IA de empresas | noticias | [md](noticias/2026-12/M2MVU/apostila.md) · [pdf](noticias/2026-12/M2MVU/apostila.pdf) |
 | 2026-12-08: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.pdf) |

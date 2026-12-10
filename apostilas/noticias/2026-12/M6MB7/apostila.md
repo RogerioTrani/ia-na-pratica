@@ -1,6 +1,6 @@
 # Astra testou dezenas de formatos do nariz de um Mazda em um dia
 
-_2026-12-09 · noticia_
+_2026-12-10 · noticia_
 
 Esta apostila explica como a OpenAI e a Mazda usaram o agente Astra para testar formas de peças de carro em simulação. Você vai entender o que é simulação de fluidos, como o Astra achou um nariz com menos perda de energia no ar e por que um ganho na frente pode virar perda no carro inteiro. Também vê como times de agentes exploraram um Mazda CX-5 e o papel dos modelos substitutos, que aceleram a busca mas exigem conferência. Ao final, você saberá avaliar o sistema inteiro antes de comemorar um ganho local e checar as aproximações na simulação precisa.
 
