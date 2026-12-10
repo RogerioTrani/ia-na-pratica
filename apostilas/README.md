@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
 | 2026-12-10: Sem espaço nem energia na Terra, SpaceX mira 1 milhão de galpões | noticias | [md](noticias/2026-12/MNJE7/apostila.md) · [pdf](noticias/2026-12/MNJE7/apostila.pdf) |
 | 2026-12-10: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
