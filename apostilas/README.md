@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
 | 2026-12-10: Sem espaço nem energia na Terra, SpaceX mira 1 milhão de galpões | noticias | [md](noticias/2026-12/MNJE7/apostila.md) · [pdf](noticias/2026-12/MNJE7/apostila.pdf) |
+| 2026-12-10: Sem nuvem, agente de IA responde em fluxo no iPhone 18 Pro Max | noticias | [md](noticias/2026-12/MEDTU/apostila.md) · [pdf](noticias/2026-12/MEDTU/apostila.pdf) |
 | 2026-12-10: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-09: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
