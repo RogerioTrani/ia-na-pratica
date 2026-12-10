@@ -3261,6 +3261,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-05-google-libera-opt-out-de-treino-de-ia-sem-desligar-o-histori",
   "titulo": "Google libera opt-out de treino de IA sem desligar o histórico"
  },
+ "MPMPS": {
+  "data": "2026-12-10",
+  "formato": "noticia",
+  "pdf": "2026-12-10-modelo-de-1b-supera-o-diffusiongemma-26b-em-tokens-por-segun-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MPMPS",
+  "titulo": "Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo"
+ },
  "MPXEY": {
   "data": "2026-12-06",
   "formato": "reportagem",
