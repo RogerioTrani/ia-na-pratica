@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
 | 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-09: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
 | 2026-12-09: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
