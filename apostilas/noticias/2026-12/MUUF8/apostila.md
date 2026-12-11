@@ -1,4 +1,4 @@
-# ThinkingCap pensa até 47% menos e acerta quase igual
+# Raciocínio curto sai barato, mas o acerto some?
 
 _2026-12-11 · noticia_
 
