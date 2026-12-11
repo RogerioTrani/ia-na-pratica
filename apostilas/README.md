@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
 | 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |

@@ -3422,6 +3422,13 @@
   "rel": "apostilas/reportagens/2026-12/MR6S2",
   "titulo": "76 anos de Inteligência Artificial em 2 minutos! 🫨"
  },
+ "MRA6P": {
+  "data": "2026-12-11",
+  "formato": "reportagem",
+  "pdf": "2026-12-11-qwen4-de-35b-roda-inteiro-numa-rtx-5090-de-32-gb-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MRA6P",
+  "titulo": "Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB"
+ },
  "MRDRH": {
   "data": "2026-12-08",
   "formato": "reportagem",
