@@ -2631,6 +2631,13 @@
   "rel": "apostilas/noticias/2026-12/MB83D",
   "titulo": "Policy Compass testa política como se fosse código antes do deploy"
  },
+ "MBJ63": {
+  "data": "2026-12-11",
+  "formato": "noticia",
+  "pdf": "2026-12-11-seu-app-privado-sai-de-uma-copia-sem-codigo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MBJ63",
+  "titulo": "Seu app privado sai de uma cópia, sem código"
+ },
  "MBNUV": {
   "data": "2026-12-04",
   "formato": "noticia",
