@@ -1,6 +1,6 @@
 # Um pedido ao Claude achou astro além de Netuno em menos de 5 horas
 
-_2026-12-10 · noticia_
+_2026-12-11 · noticia_
 
 Esta apostila explica como o Claude, modelo de IA da Anthropic, ajudou a localizar um candidato a planeta anão em imagens públicas do telescópio TESS, da Nasa, em pouco menos de cinco horas. Você vai entender o que é um planeta anão, por que a busca em arquivos de dados públicos ainda rende descobertas e como a técnica de empilhar imagens com deslocamento separa um objeto em movimento do ruído. Também verá como a mesma descoberta apareceu em um estudo do MIT, como o candidato foi conferido e quais cuidados tomar antes de confiar em um resultado desse tipo. Ao final, você saberá montar um pedido claro para buscar objetos em dados públicos e conferir o que aparecer.
 
