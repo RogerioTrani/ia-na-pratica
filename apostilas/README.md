@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
 | 2026-12-11: Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
+| 2026-12-11: Jensen Huang vai receber US$ 1 de salário até 2028 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |
 | 2026-12-11: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-11: Seu celular velho pode avisar quando o Claude Code termina | noticias | [md](noticias/2026-12/MWFBA/apostila.md) · [pdf](noticias/2026-12/MWFBA/apostila.pdf) |
@@ -22,7 +23,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Sua tarefa longa de código pode terminar bem mais rápido | noticias | [md](noticias/2026-12/MB75X/apostila.md) · [pdf](noticias/2026-12/MB75X/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
 | 2026-12-11: Anthropic pediu pausa na IA em setembro e agora veta criptografia | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
-| 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-10: Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo | noticias | [md](noticias/2026-12/MPMPS/apostila.md) · [pdf](noticias/2026-12/MPMPS/apostila.pdf) |
 | 2026-12-10: Sem espaço nem energia na Terra, SpaceX mira 1 milhão de galpões | noticias | [md](noticias/2026-12/MNJE7/apostila.md) · [pdf](noticias/2026-12/MNJE7/apostila.pdf) |
 | 2026-12-10: Sem nuvem, agente de IA responde em fluxo no iPhone 18 Pro Max | noticias | [md](noticias/2026-12/MEDTU/apostila.md) · [pdf](noticias/2026-12/MEDTU/apostila.pdf) |

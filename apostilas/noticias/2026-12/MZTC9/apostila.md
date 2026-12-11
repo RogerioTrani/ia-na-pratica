@@ -1,6 +1,6 @@
-# Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1
+# Jensen Huang vai receber US$ 1 de salário até 2028
 
-_2026-12-10 · noticia_
+_2026-12-11 · noticia_
 
 Esta apostila explica a mudança na remuneração de Jensen Huang, CEO da Nvidia, que passou a ter salário-base de US$ 1 até o fim do ano fiscal de 2028, e o que o mesmo aviso traz sobre outros executivos. Você vai entender a diferença entre salário-base, bônus em dinheiro e ações, e por que cada valor precisa ser lido separadamente. Também vai ver cada número com o que ele significa e os cuidados para não somar valores que a notícia apresenta em separado. No fim, saberá onde ler o texto original e o que acompanhar em notícias sobre empresas de IA.
 
