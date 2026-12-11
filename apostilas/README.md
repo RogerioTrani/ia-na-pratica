@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |
 | 2026-12-11: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-11: ThinkingCap pensa até 47% menos e acerta quase igual | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
 | 2026-12-11: Team Minis: agente do Google que trabalha enquanto você dorme | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
