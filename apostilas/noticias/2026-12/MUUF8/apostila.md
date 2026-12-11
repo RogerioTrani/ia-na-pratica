@@ -1,4 +1,4 @@
-# Raciocínio curto sai barato, mas o acerto some?
+# Quase metade do texto do modelo sumiu
 
 _2026-12-11 · noticia_
 
