@@ -1,4 +1,4 @@
-# Anthropic pediu pausa na IA em setembro e agora veta criptografia
+# Anthropic tem menos de 6 anos e já manda no jogo
 
 _2026-12-11 · noticia_
 
