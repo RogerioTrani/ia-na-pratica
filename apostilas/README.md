@@ -17,6 +17,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Quase metade do texto do modelo sumiu | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
 | 2026-12-11: O Team Mini ganha e-mail, Drive e PC na nuvem | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
 | 2026-12-11: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
+| 2026-12-11: Calor é o que trava IA no espaço | noticias | [md](noticias/2026-12/MLK3Q/apostila.md) · [pdf](noticias/2026-12/MLK3Q/apostila.pdf) |
 | 2026-12-11: ChatGPT fora do ar: guarde fora do chat o que não pode parar | noticias | [md](noticias/2026-12/ML8JQ/apostila.md) · [pdf](noticias/2026-12/ML8JQ/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-11: Oito DGX Spark na mesa rodam um modelo de 753B | noticias | [md](noticias/2026-12/MGHE6/apostila.md) · [pdf](noticias/2026-12/MGHE6/apostila.pdf) |
