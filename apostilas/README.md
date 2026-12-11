@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-11: ThinkingCap pensa até 47% menos e acerta quase igual | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
 | 2026-12-11: Team Minis: agente do Google que trabalha enquanto você dorme | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
+| 2026-12-11: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
 | 2026-12-11: Anthropic pediu pausa na IA em setembro e agora veta criptografia | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
@@ -14,7 +15,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
 | 2026-12-10: Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo | noticias | [md](noticias/2026-12/MPMPS/apostila.md) · [pdf](noticias/2026-12/MPMPS/apostila.pdf) |
 | 2026-12-10: Sem espaço nem energia na Terra, SpaceX mira 1 milhão de galpões | noticias | [md](noticias/2026-12/MNJE7/apostila.md) · [pdf](noticias/2026-12/MNJE7/apostila.pdf) |
-| 2026-12-10: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-10: Sem nuvem, agente de IA responde em fluxo no iPhone 18 Pro Max | noticias | [md](noticias/2026-12/MEDTU/apostila.md) · [pdf](noticias/2026-12/MEDTU/apostila.pdf) |
 | 2026-12-10: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
