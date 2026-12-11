@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-10: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-10: Pare de pagar US$ 20 por milhão de caracteres de narração em inglês | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
