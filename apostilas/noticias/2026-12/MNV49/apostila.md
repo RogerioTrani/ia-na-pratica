@@ -1,4 +1,4 @@
-# Team Minis: agente do Google que trabalha enquanto você dorme
+# O Team Mini ganha e-mail, Drive e PC na nuvem
 
 _2026-12-11 · noticia_
 

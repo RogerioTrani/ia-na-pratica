@@ -14,7 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Seu celular velho pode avisar quando o Claude Code termina | noticias | [md](noticias/2026-12/MWFBA/apostila.md) · [pdf](noticias/2026-12/MWFBA/apostila.pdf) |
 | 2026-12-11: Spero-1 toca o primeiro áudio em 152 ms numa GPU | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
 | 2026-12-11: Quase metade do texto do modelo sumiu | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
-| 2026-12-11: Team Minis: agente do Google que trabalha enquanto você dorme | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
+| 2026-12-11: O Team Mini ganha e-mail, Drive e PC na nuvem | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
 | 2026-12-11: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-11: ChatGPT fora do ar: guarde fora do chat o que não pode parar | noticias | [md](noticias/2026-12/ML8JQ/apostila.md) · [pdf](noticias/2026-12/ML8JQ/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
