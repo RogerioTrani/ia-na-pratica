@@ -2295,6 +2295,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-05-google-microsoft-e-openai-pedem-adocao-rapida-do-padrao-nist",
   "titulo": "Google, Microsoft e OpenAI pedem adoção rápida do padrão NIST"
  },
+ "M4Q7U": {
+  "data": "2026-12-11",
+  "formato": "noticia",
+  "pdf": "2026-12-11-anthropic-pediu-pausa-na-ia-em-setembro-e-agora-veta-criptog-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M4Q7U",
+  "titulo": "Anthropic pediu pausa na IA em setembro e agora veta criptografia"
+ },
  "M4TH4": {
   "data": "2026-12-06",
   "formato": "tutorial",
