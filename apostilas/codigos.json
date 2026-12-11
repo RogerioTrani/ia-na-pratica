@@ -2519,6 +2519,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-02-com-eua-apertando-exportacao-deepseek-roda-modelo-na-huawei",
   "titulo": "Com EUA apertando exportação, DeepSeek roda modelo na Huawei"
  },
+ "M9JPX": {
+  "data": "2026-12-11",
+  "formato": "reportagem",
+  "pdf": "2026-12-11-gemini-notebook-sobrescreveu-arquivos-claude-manteve-os-nome-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M9JPX",
+  "titulo": "Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes"
+ },
  "M9MMX": {
   "data": "2026-12-04",
   "formato": "noticia",

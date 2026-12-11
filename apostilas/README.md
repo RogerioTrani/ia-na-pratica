@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
+| 2026-12-11: Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |
 | 2026-12-11: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-11: Spero-1 toca o primeiro áudio em 152 ms numa GPU | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
