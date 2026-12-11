@@ -2610,6 +2610,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-01-por-que-60-cpus-perderam-para-60-gpus-rubin-em-plasma",
   "titulo": "Por que 60 CPUs perderam para 60 GPUs Rubin em plasma"
  },
+ "MB83D": {
+  "data": "2026-12-11",
+  "formato": "noticia",
+  "pdf": "2026-12-11-policy-compass-testa-politica-como-se-fosse-codigo-antes-do--material.pdf",
+  "rel": "apostilas/noticias/2026-12/MB83D",
+  "titulo": "Policy Compass testa política como se fosse código antes do deploy"
+ },
  "MBNUV": {
   "data": "2026-12-04",
   "formato": "noticia",

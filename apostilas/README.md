@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Team Minis: agente do Google que trabalha enquanto você dorme | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
 | 2026-12-11: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
+| 2026-12-11: Policy Compass testa política como se fosse código antes do deploy | noticias | [md](noticias/2026-12/MB83D/apostila.md) · [pdf](noticias/2026-12/MB83D/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
 | 2026-12-11: Anthropic pediu pausa na IA em setembro e agora veta criptografia | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
 | 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
