@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-11: ThinkingCap pensa até 47% menos e acerta quase igual | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
 | 2026-12-11: Team Minis: agente do Google que trabalha enquanto você dorme | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
