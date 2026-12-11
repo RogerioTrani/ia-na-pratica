@@ -1,6 +1,6 @@
-# Pare de pagar US$ 20 por milhão de caracteres de narração em inglês
+# Spero-1 toca o primeiro áudio em 152 ms numa GPU
 
-_2026-12-10 · noticia_
+_2026-12-11 · noticia_
 
 Esta apostila ensina o que é o Spero-1, um modelo de voz (text-to-speech) em inglês com pesos abertos sob Apache-2.0, e por que ele muda a conta de quem paga por caractere de narração. Você vai entender o que são os pesos, como subir um servidor local compatível com o SDK da OpenAI e como instalar o pacote Python. Também vai ver a diferença entre o modo padrão e o modo rápido, o que os números publicados significam e o que conferir antes de confiar neles. Ao final, você terá gerado um primeiro arquivo de áudio na sua máquina e saberá decidir se vale rodar local ou seguir na API.
 
