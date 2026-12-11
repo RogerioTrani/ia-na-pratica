@@ -19,6 +19,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-11: Oito DGX Spark na mesa rodam um modelo de 753B | noticias | [md](noticias/2026-12/MGHE6/apostila.md) · [pdf](noticias/2026-12/MGHE6/apostila.pdf) |
 | 2026-12-11: Policy Compass testa política como se fosse código antes do deploy | noticias | [md](noticias/2026-12/MB83D/apostila.md) · [pdf](noticias/2026-12/MB83D/apostila.pdf) |
+| 2026-12-11: Sua tarefa longa de código pode terminar bem mais rápido | noticias | [md](noticias/2026-12/MB75X/apostila.md) · [pdf](noticias/2026-12/MB75X/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
 | 2026-12-11: Anthropic pediu pausa na IA em setembro e agora veta criptografia | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
 | 2026-12-10: Após a bolsa fechar, a Nvidia cortou o salário do CEO a US$ 1 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
