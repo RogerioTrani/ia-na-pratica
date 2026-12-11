@@ -3240,6 +3240,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-04-mesmo-cuda-no-satelite-e-no-solo-sem-reescrever-o-pipeline",
   "titulo": "Mesmo CUDA no satélite e no solo, sem reescrever o pipeline"
  },
+ "MNV49": {
+  "data": "2026-12-11",
+  "formato": "noticia",
+  "pdf": "2026-12-11-team-minis-agente-do-google-que-trabalha-enquanto-voce-dorme-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MNV49",
+  "titulo": "Team Minis: agente do Google que trabalha enquanto você dorme"
+ },
  "MNXUH": {
   "data": "2026-12-05",
   "formato": "reportagem",
