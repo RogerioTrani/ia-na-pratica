@@ -1,6 +1,6 @@
-# Seu app privado sai de uma cópia, sem código
+# Seu app grátis da vitrine tem um preço escondido
 
-_2026-12-11 · noticia_
+_2026-12-12 · noticia_
 
 Esta apostila explica a vitrine Explore do Claude, lançada em 10 de dezembro de 2026, onde há artefatos públicos que você copia e adapta pedindo mudanças em português, sem programar. Você vai entender o que é um artefato, como funciona o botão Make your own e por que a cópia fica privada. Também vai ver os custos, o que fica público quando você publica um artefato e quais dados não devem entrar nele. No fim, terá um passo a passo para testar com segurança.
 

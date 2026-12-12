@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
@@ -23,7 +24,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: ChatGPT fora do ar: guarde fora do chat o que não pode parar | noticias | [md](noticias/2026-12/ML8JQ/apostila.md) · [pdf](noticias/2026-12/ML8JQ/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
 | 2026-12-11: Oito DGX Spark na mesa rodam um modelo de 753B | noticias | [md](noticias/2026-12/MGHE6/apostila.md) · [pdf](noticias/2026-12/MGHE6/apostila.pdf) |
-| 2026-12-11: Seu app privado sai de uma cópia, sem código | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-11: Policy Compass testa política como se fosse código antes do deploy | noticias | [md](noticias/2026-12/MB83D/apostila.md) · [pdf](noticias/2026-12/MB83D/apostila.pdf) |
 | 2026-12-11: Sua tarefa longa no Codex pode render bem mais | noticias | [md](noticias/2026-12/MB75X/apostila.md) · [pdf](noticias/2026-12/MB75X/apostila.pdf) |
 | 2026-12-11: GPT-6.3 Astra chega ao topo e pede menos permissão | noticias | [md](noticias/2026-12/M88W8/apostila.md) · [pdf](noticias/2026-12/M88W8/apostila.pdf) |
