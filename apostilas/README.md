@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Colar documento enorme na IA não garante que ela lembre | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-12: Quem manda na IA que você usa no código? | noticias | [md](noticias/2026-12/MJFBS/apostila.md) · [pdf](noticias/2026-12/MJFBS/apostila.pdf) |
 | 2026-12-12: Sua conta de luz paga quando a linha enche | noticias | [md](noticias/2026-12/MJ2WD/apostila.md) · [pdf](noticias/2026-12/MJ2WD/apostila.pdf) |
+| 2026-12-12: Seus agentes podem virar alvo de regra | noticias | [md](noticias/2026-12/ME7EW/apostila.md) · [pdf](noticias/2026-12/ME7EW/apostila.pdf) |
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-12: O ChatGPT percebeu o AVC no meio de um suporte técnico | noticias | [md](noticias/2026-12/M94CC/apostila.md) · [pdf](noticias/2026-12/M94CC/apostila.pdf) |
 | 2026-12-12: Sua foto já existe. Por que refazer tudo do zero? | noticias | [md](noticias/2026-12/M5DE4/apostila.md) · [pdf](noticias/2026-12/M5DE4/apostila.pdf) |
