@@ -1,6 +1,6 @@
-# Bilhões escalando Transformers, e o Google sugere um atalho
+# Colar documento enorme na IA não garante que ela lembre
 
-_2026-12-11 · noticia_
+_2026-12-12 · noticia_
 
 Esta apostila explica o paper do Google sobre RNNs com memory caching, uma tentativa de tirar das redes recorrentes a amnésia que as afasta dos Transformers. Você vai entender por que contexto longo encarece a IA, o que é a complexidade quadrática e por que a arquitetura Transformer domina os modelos atuais. Também vai ver como um cache dinâmico muda a forma de lembrar do texto e o que o paper afirma sobre precisão e custo. Ao final, você saberá separar o que é resultado reportado do que ainda é hipótese.
 

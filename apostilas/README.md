@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Insistir nesse assunto no ChatGPT pode te deixar 24h sem conta | noticias | [md](noticias/2026-12/MRX2W/apostila.md) · [pdf](noticias/2026-12/MRX2W/apostila.pdf) |
 | 2026-12-12: Seu próximo app disputa a tela com o ChatGPT | noticias | [md](noticias/2026-12/MQMF6/apostila.md) · [pdf](noticias/2026-12/MQMF6/apostila.pdf) |
 | 2026-12-12: O Duet trabalha de madrugada e gasta seu limite semanal | noticias | [md](noticias/2026-12/MPCU8/apostila.md) · [pdf](noticias/2026-12/MPCU8/apostila.pdf) |
+| 2026-12-12: Colar documento enorme na IA não garante que ela lembre | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-12: Quem manda na IA que você usa no código? | noticias | [md](noticias/2026-12/MJFBS/apostila.md) · [pdf](noticias/2026-12/MJFBS/apostila.pdf) |
 | 2026-12-12: Sua conta de luz paga quando a linha enche | noticias | [md](noticias/2026-12/MJ2WD/apostila.md) · [pdf](noticias/2026-12/MJ2WD/apostila.pdf) |
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
@@ -28,7 +29,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Na tela, Brad Pitt anda na praia que ele nunca pisou | noticias | [md](noticias/2026-12/MVATV/apostila.md) · [pdf](noticias/2026-12/MVATV/apostila.pdf) |
 | 2026-12-11: Quase metade do texto do modelo sumiu | noticias | [md](noticias/2026-12/MUUF8/apostila.md) · [pdf](noticias/2026-12/MUUF8/apostila.pdf) |
 | 2026-12-11: O Team Mini ganha e-mail, Drive e PC na nuvem | noticias | [md](noticias/2026-12/MNV49/apostila.md) · [pdf](noticias/2026-12/MNV49/apostila.pdf) |
-| 2026-12-11: Bilhões escalando Transformers, e o Google sugere um atalho | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-11: Calor é o que trava IA no espaço | noticias | [md](noticias/2026-12/MLK3Q/apostila.md) · [pdf](noticias/2026-12/MLK3Q/apostila.pdf) |
 | 2026-12-11: ChatGPT fora do ar: guarde fora do chat o que não pode parar | noticias | [md](noticias/2026-12/ML8JQ/apostila.md) · [pdf](noticias/2026-12/ML8JQ/apostila.pdf) |
 | 2026-12-11: Muse da Meta agora lê Shopify, HubSpot, Xero e Zendesk | noticias | [md](noticias/2026-12/MJQ8A/apostila.md) · [pdf](noticias/2026-12/MJQ8A/apostila.pdf) |
