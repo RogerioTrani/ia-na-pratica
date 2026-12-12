@@ -3919,6 +3919,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-02-a-aws-lancou-o-ergo-com-1-1-trilhao-de-parametros",
   "titulo": "A AWS lançou o Ergo com 1,1 Trilhão de parâmetros!"
  },
+ "MVDRJ": {
+  "data": "2026-12-12",
+  "formato": "noticia",
+  "pdf": "2026-12-12-o-ritmo-da-ia-pode-dobrar-ate-2028-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MVDRJ",
+  "titulo": "O ritmo da IA pode dobrar até 2028"
+ },
  "MVWMZ": {
   "data": "2026-12-01",
   "formato": "noticia",
