@@ -23,6 +23,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-12: A conta da API sobe com o GPT-6.3 Astra? | noticias | [md](noticias/2026-12/MABZ8/apostila.md) · [pdf](noticias/2026-12/MABZ8/apostila.pdf) |
 | 2026-12-12: Torrent de música pode custar US$ 107,1 milhões | noticias | [md](noticias/2026-12/M9Z4Z/apostila.md) · [pdf](noticias/2026-12/M9Z4Z/apostila.pdf) |
+| 2026-12-12: Se você compra chip Nvidia, a regra pode não bastar | noticias | [md](noticias/2026-12/M9W7Z/apostila.md) · [pdf](noticias/2026-12/M9W7Z/apostila.pdf) |
 | 2026-12-12: O ChatGPT percebeu o AVC no meio de um suporte técnico | noticias | [md](noticias/2026-12/M94CC/apostila.md) · [pdf](noticias/2026-12/M94CC/apostila.pdf) |
 | 2026-12-12: Seus registros de decisão podem virar dados de treino | noticias | [md](noticias/2026-12/M8XDN/apostila.md) · [pdf](noticias/2026-12/M8XDN/apostila.pdf) |
 | 2026-12-12: Chip para a China agora tem preço em % da receita | noticias | [md](noticias/2026-12/M8E2R/apostila.md) · [pdf](noticias/2026-12/M8E2R/apostila.pdf) |
