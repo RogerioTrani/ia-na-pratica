@@ -28,6 +28,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: O Gemini no Chrome agora usa suas skills sozinho | noticias | [md](noticias/2026-12/M73XP/apostila.md) · [pdf](noticias/2026-12/M73XP/apostila.pdf) |
 | 2026-12-12: Quem aluga GPU pode ficar visível para a Nvidia | noticias | [md](noticias/2026-12/M5QRL/apostila.md) · [pdf](noticias/2026-12/M5QRL/apostila.pdf) |
 | 2026-12-12: Sua foto já existe. Por que refazer tudo do zero? | noticias | [md](noticias/2026-12/M5DE4/apostila.md) · [pdf](noticias/2026-12/M5DE4/apostila.pdf) |
+| 2026-12-12: Seu Claude pode barrar pesquisa legítima de criptografia | noticias | [md](noticias/2026-12/M293X/apostila.md) · [pdf](noticias/2026-12/M293X/apostila.pdf) |
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
