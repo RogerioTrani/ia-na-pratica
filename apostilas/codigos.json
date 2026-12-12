@@ -3058,6 +3058,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-06-gpt-do-zero-em-3-minutos-na-cpu-com-300-linhas-de-codigo",
   "titulo": "GPT do zero em 3 minutos na CPU, com 300 linhas de código"
  },
+ "MJFBS": {
+  "data": "2026-12-12",
+  "formato": "noticia",
+  "pdf": "2026-12-12-quem-manda-na-ia-que-voce-usa-no-codigo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MJFBS",
+  "titulo": "Quem manda na IA que você usa no código?"
+ },
  "MJKVX": {
   "data": "2026-12-06",
   "formato": "noticia",
