@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-11: Jensen Huang vai receber US$ 1 de salário até 2028 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |
+| 2026-12-11: MiniMax-M4 empata com o Kimi K3.1 Pro pela metade do custo | noticias | [md](noticias/2026-12/MXH9R/apostila.md) · [pdf](noticias/2026-12/MXH9R/apostila.pdf) |
 | 2026-12-11: Um pedido ao Claude achou astro além de Netuno em menos de 5 horas | noticias | [md](noticias/2026-12/MWM9R/apostila.md) · [pdf](noticias/2026-12/MWM9R/apostila.pdf) |
 | 2026-12-11: Seu celular velho pode avisar quando o Claude Code termina | noticias | [md](noticias/2026-12/MWFBA/apostila.md) · [pdf](noticias/2026-12/MWFBA/apostila.pdf) |
 | 2026-12-11: Spero-1 toca o primeiro áudio em 152 ms numa GPU | noticias | [md](noticias/2026-12/MWAMN/apostila.md) · [pdf](noticias/2026-12/MWAMN/apostila.pdf) |
