@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-12: Seu próximo app disputa a tela com o ChatGPT | noticias | [md](noticias/2026-12/MQMF6/apostila.md) · [pdf](noticias/2026-12/MQMF6/apostila.pdf) |
 | 2026-12-12: O Duet trabalha de madrugada e gasta seu limite semanal | noticias | [md](noticias/2026-12/MPCU8/apostila.md) · [pdf](noticias/2026-12/MPCU8/apostila.pdf) |
 | 2026-12-12: Sua conta de luz paga quando a linha enche | noticias | [md](noticias/2026-12/MJ2WD/apostila.md) · [pdf](noticias/2026-12/MJ2WD/apostila.pdf) |
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
