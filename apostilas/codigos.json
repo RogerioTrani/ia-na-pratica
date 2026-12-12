@@ -3282,6 +3282,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-01-estadio-do-la-galaxy-testa-robos-com-5g-e-ia-na-borda",
   "titulo": "Estádio do LA Galaxy testa robôs com 5G e IA na borda"
  },
+ "MM9GT": {
+  "data": "2026-12-12",
+  "formato": "tutorial",
+  "pdf": "2026-12-12-deepseek-v4-flash-roda-com-16-gb-de-ram-no-seu-pc-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MM9GT",
+  "titulo": "DeepSeek V4 Flash roda com 16 GB de RAM no seu PC"
+ },
  "MMK5J": {
   "data": "2026-12-01",
   "formato": "reportagem",
