@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Seu app privado sai de uma cópia, sem código | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-11: Policy Compass testa política como se fosse código antes do deploy | noticias | [md](noticias/2026-12/MB83D/apostila.md) · [pdf](noticias/2026-12/MB83D/apostila.pdf) |
 | 2026-12-11: Sua tarefa longa no Codex pode render bem mais | noticias | [md](noticias/2026-12/MB75X/apostila.md) · [pdf](noticias/2026-12/MB75X/apostila.pdf) |
+| 2026-12-11: GPT-6.3 Astra chega ao topo e pede menos permissão | noticias | [md](noticias/2026-12/M88W8/apostila.md) · [pdf](noticias/2026-12/M88W8/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
 | 2026-12-11: Sexta pode mexer com seu fundo de ações na Anthropic | noticias | [md](noticias/2026-12/M7L5S/apostila.md) · [pdf](noticias/2026-12/M7L5S/apostila.pdf) |
 | 2026-12-11: Anthropic tem menos de 6 anos e já manda no jogo | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
