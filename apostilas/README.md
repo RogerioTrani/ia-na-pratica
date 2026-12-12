@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-12: DeepSeek V4 Flash roda com 16 GB de RAM no seu PC | tutoriais | [md](tutoriais/2026-12/MM9GT/apostila.md) · [pdf](tutoriais/2026-12/MM9GT/apostila.pdf) |
 | 2026-12-12: Sua pergunta ao ChatGPT gasta 15 segundos de TV | reportagens | [md](reportagens/2026-12/ML6ZW/apostila.md) · [pdf](reportagens/2026-12/ML6ZW/apostila.pdf) |
+| 2026-12-12: Chatbot banido do WhatsApp pode voltar | noticias | [md](noticias/2026-12/MYT7P/apostila.md) · [pdf](noticias/2026-12/MYT7P/apostila.pdf) |
 | 2026-12-12: Seu agente carrega ferramentas que nunca vai usar | noticias | [md](noticias/2026-12/MWKRX/apostila.md) · [pdf](noticias/2026-12/MWKRX/apostila.pdf) |
 | 2026-12-12: Seu agente roda em produção sem o seu loop | noticias | [md](noticias/2026-12/MU2U7/apostila.md) · [pdf](noticias/2026-12/MU2U7/apostila.pdf) |
 | 2026-12-12: Insistir nesse assunto no ChatGPT pode te deixar 24h sem conta | noticias | [md](noticias/2026-12/MRX2W/apostila.md) · [pdf](noticias/2026-12/MRX2W/apostila.pdf) |
