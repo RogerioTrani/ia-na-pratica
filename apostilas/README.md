@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Sua conta de luz paga quando a linha enche | noticias | [md](noticias/2026-12/MJ2WD/apostila.md) · [pdf](noticias/2026-12/MJ2WD/apostila.pdf) |
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-12: O ChatGPT percebeu o AVC no meio de um suporte técnico | noticias | [md](noticias/2026-12/M94CC/apostila.md) · [pdf](noticias/2026-12/M94CC/apostila.pdf) |
+| 2026-12-12: Sua foto já existe. Por que refazer tudo do zero? | noticias | [md](noticias/2026-12/M5DE4/apostila.md) · [pdf](noticias/2026-12/M5DE4/apostila.pdf) |
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
