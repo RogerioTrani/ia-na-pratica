@@ -21,6 +21,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Torrent de música pode custar US$ 107,1 milhões | noticias | [md](noticias/2026-12/M9Z4Z/apostila.md) · [pdf](noticias/2026-12/M9Z4Z/apostila.pdf) |
 | 2026-12-12: O ChatGPT percebeu o AVC no meio de um suporte técnico | noticias | [md](noticias/2026-12/M94CC/apostila.md) · [pdf](noticias/2026-12/M94CC/apostila.pdf) |
 | 2026-12-12: Seus registros de decisão podem virar dados de treino | noticias | [md](noticias/2026-12/M8XDN/apostila.md) · [pdf](noticias/2026-12/M8XDN/apostila.pdf) |
+| 2026-12-12: O Gemini no Chrome agora usa suas skills sozinho | noticias | [md](noticias/2026-12/M73XP/apostila.md) · [pdf](noticias/2026-12/M73XP/apostila.pdf) |
 | 2026-12-12: Sua foto já existe. Por que refazer tudo do zero? | noticias | [md](noticias/2026-12/M5DE4/apostila.md) · [pdf](noticias/2026-12/M5DE4/apostila.pdf) |
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
