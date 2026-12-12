@@ -3156,6 +3156,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-06-gpt-do-zero-em-3-minutos-na-cpu-com-300-linhas-de-codigo",
   "titulo": "GPT do zero em 3 minutos na CPU, com 300 linhas de código"
  },
+ "MJBA3": {
+  "data": "2026-12-12",
+  "formato": "tutorial",
+  "pdf": "2026-12-12-busque-dentro-de-foto-audio-e-video-sem-pagar-api-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MJBA3",
+  "titulo": "Busque dentro de foto, áudio e vídeo sem pagar API"
+ },
  "MJFBS": {
   "data": "2026-12-12",
   "formato": "noticia",
