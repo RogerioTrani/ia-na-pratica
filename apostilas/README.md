@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-12: Insistir nesse assunto no ChatGPT pode te deixar 24h sem conta | noticias | [md](noticias/2026-12/MRX2W/apostila.md) · [pdf](noticias/2026-12/MRX2W/apostila.pdf) |
 | 2026-12-12: Seu próximo app disputa a tela com o ChatGPT | noticias | [md](noticias/2026-12/MQMF6/apostila.md) · [pdf](noticias/2026-12/MQMF6/apostila.pdf) |
 | 2026-12-12: O Duet trabalha de madrugada e gasta seu limite semanal | noticias | [md](noticias/2026-12/MPCU8/apostila.md) · [pdf](noticias/2026-12/MPCU8/apostila.pdf) |
 | 2026-12-12: Quem manda na IA que você usa no código? | noticias | [md](noticias/2026-12/MJFBS/apostila.md) · [pdf](noticias/2026-12/MJFBS/apostila.pdf) |
