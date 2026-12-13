@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Muse da Meta roda 24 horas, mas só rende se você configurar antes | reportagens | [md](reportagens/2026-12/MLAC4/apostila.md) · [pdf](reportagens/2026-12/MLAC4/apostila.pdf) |
 | 2026-12-13: Anthropic e OpenAI antecipam criptografia pós-quântica para 2027 | reportagens | [md](reportagens/2026-12/MJA3H/apostila.md) · [pdf](reportagens/2026-12/MJA3H/apostila.pdf) |
 | 2026-12-13: RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa | reportagens | [md](reportagens/2026-12/MGNBN/apostila.md) · [pdf](reportagens/2026-12/MGNBN/apostila.pdf) |
+| 2026-12-13: Seu agente paga para reler tudo a cada passo | reportagens | [md](reportagens/2026-12/MF8DK/apostila.md) · [pdf](reportagens/2026-12/MF8DK/apostila.pdf) |
 | 2026-12-13: Dev, a IA te ajuda ou te atrasa? | reportagens | [md](reportagens/2026-12/MB7WG/apostila.md) · [pdf](reportagens/2026-12/MB7WG/apostila.pdf) |
 | 2026-12-13: Sua IA ignora o formato que você pediu? | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-13: Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo | reportagens | [md](reportagens/2026-12/M97XY/apostila.md) · [pdf](reportagens/2026-12/M97XY/apostila.pdf) |
