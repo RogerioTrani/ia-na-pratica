@@ -20,6 +20,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: U1 conversa 24 horas, mas a bateria aguenta só 4 horas seguidas | reportagens | [md](reportagens/2026-12/M7QUX/apostila.md) · [pdf](reportagens/2026-12/M7QUX/apostila.pdf) |
 | 2026-12-13: Colossus saiu em 122 dias, mas chip e dado ainda travam o treino | reportagens | [md](reportagens/2026-12/M4C9K/apostila.md) · [pdf](reportagens/2026-12/M4C9K/apostila.pdf) |
 | 2026-12-13: Sua loja bloqueia o cliente que já tem o cartão na mão | reportagens | [md](reportagens/2026-12/M3H3V/apostila.md) · [pdf](reportagens/2026-12/M3H3V/apostila.pdf) |
+| 2026-12-13: Muse Ember 1.1: mais nota, menos custo por tarefa | noticias | [md](noticias/2026-12/MYAQZ/apostila.md) · [pdf](noticias/2026-12/MYAQZ/apostila.pdf) |
 | 2026-12-13: O ritmo da IA pode dobrar até 2028 | noticias | [md](noticias/2026-12/MVDRJ/apostila.md) · [pdf](noticias/2026-12/MVDRJ/apostila.pdf) |
 | 2026-12-13: "Simplesmente precisamos parar", diz cofundador do Skype | noticias | [md](noticias/2026-12/MSXYG/apostila.md) · [pdf](noticias/2026-12/MSXYG/apostila.pdf) |
 | 2026-12-13: O anúncio do ChatGPT agora responde a sua dúvida | noticias | [md](noticias/2026-12/MBM3N/apostila.md) · [pdf](noticias/2026-12/MBM3N/apostila.pdf) |
