@@ -3058,6 +3058,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-02-acabou-agendar-post-a-mao-o-claude-pega-do-google-drive",
   "titulo": "Acabou agendar post à mão, o Claude pega do Google Drive"
  },
+ "MGNBN": {
+  "data": "2026-12-13",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-rtx-3050-de-6-gb-ganha-17-9-de-fps-sem-trocar-de-placa-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MGNBN",
+  "titulo": "RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa"
+ },
  "MGQ85": {
   "data": "2026-12-01",
   "formato": "noticia",
