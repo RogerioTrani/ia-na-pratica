@@ -2289,11 +2289,11 @@
   "titulo": "Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo"
  },
  "M4C9K": {
-  "data": "2026-12-08",
+  "data": "2026-12-13",
   "formato": "reportagem",
-  "pdf": "2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100-1490-material.pdf",
-  "rel": "apostilas/reportagens/2026-12/2026-12-08-o-que-custava-us-30-mil-em-matematico-agora-roda-por-us-100",
-  "titulo": "O que custava US$ 30 mil em matemático agora roda por US$ 100"
+  "pdf": "2026-12-13-colossus-saiu-em-122-dias-mas-chip-e-dado-ainda-travam-o-tre-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M4C9K",
+  "titulo": "Colossus saiu em 122 dias, mas chip e dado ainda travam o treino"
  },
  "M4DT6": {
   "data": "2026-12-07",
