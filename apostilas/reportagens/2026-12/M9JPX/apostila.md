@@ -1,6 +1,6 @@
-# Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes
+# Sua IA ignora o formato que você pediu?
 
-_2026-12-11 · reportagem_
+_2026-12-13 · reportagem_
 
 Esta apostila explica as diferenças entre o Claude Projects e o Gemini Notebook, nome atual do NotebookLM, em tarefas que dependem de fontes, pesquisa na web, raciocínio, código e cumprimento de formato. Você vai entender por que as duas ferramentas respondem de maneiras diferentes, o que um teste com as mesmas fontes e as mesmas instruções mostrou e em quais casos cada uma leva vantagem. Ao final, saberá como escolher a ferramenta conforme o tipo de resposta que precisa e quais cuidados tomar antes de usar o resultado.
 

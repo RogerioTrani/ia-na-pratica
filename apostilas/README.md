@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Anthropic e OpenAI antecipam criptografia pós-quântica para 2027 | reportagens | [md](reportagens/2026-12/MJA3H/apostila.md) · [pdf](reportagens/2026-12/MJA3H/apostila.pdf) |
 | 2026-12-13: RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa | reportagens | [md](reportagens/2026-12/MGNBN/apostila.md) · [pdf](reportagens/2026-12/MGNBN/apostila.pdf) |
 | 2026-12-13: Dev, a IA te ajuda ou te atrasa? | reportagens | [md](reportagens/2026-12/MB7WG/apostila.md) · [pdf](reportagens/2026-12/MB7WG/apostila.pdf) |
+| 2026-12-13: Sua IA ignora o formato que você pediu? | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-13: Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo | reportagens | [md](reportagens/2026-12/M97XY/apostila.md) · [pdf](reportagens/2026-12/M97XY/apostila.pdf) |
 | 2026-12-13: Colossus saiu em 122 dias, mas chip e dado ainda travam o treino | reportagens | [md](reportagens/2026-12/M4C9K/apostila.md) · [pdf](reportagens/2026-12/M4C9K/apostila.pdf) |
 | 2026-12-13: Sua loja bloqueia o cliente que já tem o cartão na mão | reportagens | [md](reportagens/2026-12/M3H3V/apostila.md) · [pdf](reportagens/2026-12/M3H3V/apostila.pdf) |
@@ -58,7 +59,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB | reportagens | [md](reportagens/2026-12/MRA6P/apostila.md) · [pdf](reportagens/2026-12/MRA6P/apostila.pdf) |
 | 2026-12-11: Mapa de mercado que nunca fica pronto, agora com 99% de acerto | reportagens | [md](reportagens/2026-12/MNJ57/apostila.md) · [pdf](reportagens/2026-12/MNJ57/apostila.pdf) |
 | 2026-12-11: Em setor regulado, 3 frentes travam o agente depois do protótipo | reportagens | [md](reportagens/2026-12/MHUCW/apostila.md) · [pdf](reportagens/2026-12/MHUCW/apostila.pdf) |
-| 2026-12-11: Gemini Notebook sobrescreveu arquivos; Claude manteve os nomes | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-11: Jensen Huang vai receber US$ 1 de salário até 2028 | noticias | [md](noticias/2026-12/MZTC9/apostila.md) · [pdf](noticias/2026-12/MZTC9/apostila.pdf) |
 | 2026-12-11: Muse Ember 1.1 programa por 7 centavos e passa o DeepSeek | noticias | [md](noticias/2026-12/MZRA9/apostila.md) · [pdf](noticias/2026-12/MZRA9/apostila.pdf) |
 | 2026-12-11: Google verificou 28 mil artigos científicos linha por linha | noticias | [md](noticias/2026-12/MY956/apostila.md) · [pdf](noticias/2026-12/MY956/apostila.pdf) |
