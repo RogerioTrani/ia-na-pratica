@@ -14,8 +14,10 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Anthropic e OpenAI antecipam criptografia pós-quântica para 2027 | reportagens | [md](reportagens/2026-12/MJA3H/apostila.md) · [pdf](reportagens/2026-12/MJA3H/apostila.pdf) |
 | 2026-12-13: RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa | reportagens | [md](reportagens/2026-12/MGNBN/apostila.md) · [pdf](reportagens/2026-12/MGNBN/apostila.pdf) |
 | 2026-12-13: Dev, a IA te ajuda ou te atrasa? | reportagens | [md](reportagens/2026-12/MB7WG/apostila.md) · [pdf](reportagens/2026-12/MB7WG/apostila.pdf) |
+| 2026-12-13: Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo | reportagens | [md](reportagens/2026-12/M97XY/apostila.md) · [pdf](reportagens/2026-12/M97XY/apostila.pdf) |
 | 2026-12-13: Colossus saiu em 122 dias, mas chip e dado ainda travam o treino | reportagens | [md](reportagens/2026-12/M4C9K/apostila.md) · [pdf](reportagens/2026-12/M4C9K/apostila.pdf) |
 | 2026-12-13: Sua loja bloqueia o cliente que já tem o cartão na mão | reportagens | [md](reportagens/2026-12/M3H3V/apostila.md) · [pdf](reportagens/2026-12/M3H3V/apostila.pdf) |
+| 2026-12-13: O ritmo da IA pode dobrar até 2028 | noticias | [md](noticias/2026-12/MVDRJ/apostila.md) · [pdf](noticias/2026-12/MVDRJ/apostila.pdf) |
 | 2026-12-13: "Simplesmente precisamos parar", diz cofundador do Skype | noticias | [md](noticias/2026-12/MSXYG/apostila.md) · [pdf](noticias/2026-12/MSXYG/apostila.pdf) |
 | 2026-12-13: Treinou o modelo? Ele já pode atender clientes | noticias | [md](noticias/2026-12/M7BKJ/apostila.md) · [pdf](noticias/2026-12/M7BKJ/apostila.pdf) |
 | 2026-12-13: Mostre a rotina uma vez e o Kimi Work repete | noticias | [md](noticias/2026-12/M42EF/apostila.md) · [pdf](noticias/2026-12/M42EF/apostila.pdf) |
@@ -25,7 +27,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Sua pergunta ao ChatGPT gasta 15 segundos de TV | reportagens | [md](reportagens/2026-12/ML6ZW/apostila.md) · [pdf](reportagens/2026-12/ML6ZW/apostila.pdf) |
 | 2026-12-12: Chatbot banido do WhatsApp pode voltar | noticias | [md](noticias/2026-12/MYT7P/apostila.md) · [pdf](noticias/2026-12/MYT7P/apostila.pdf) |
 | 2026-12-12: Seu agente carrega ferramentas que nunca vai usar | noticias | [md](noticias/2026-12/MWKRX/apostila.md) · [pdf](noticias/2026-12/MWKRX/apostila.pdf) |
-| 2026-12-12: O ritmo da IA pode dobrar até 2028 | noticias | [md](noticias/2026-12/MVDRJ/apostila.md) · [pdf](noticias/2026-12/MVDRJ/apostila.pdf) |
 | 2026-12-12: Seu agente roda em produção sem o seu loop | noticias | [md](noticias/2026-12/MU2U7/apostila.md) · [pdf](noticias/2026-12/MU2U7/apostila.pdf) |
 | 2026-12-12: Insistir nesse assunto no ChatGPT pode te deixar 24h sem conta | noticias | [md](noticias/2026-12/MRX2W/apostila.md) · [pdf](noticias/2026-12/MRX2W/apostila.pdf) |
 | 2026-12-12: Seu monitor de RL pega o modelo pensando no treino? | noticias | [md](noticias/2026-12/MQZ3P/apostila.md) · [pdf](noticias/2026-12/MQZ3P/apostila.pdf) |

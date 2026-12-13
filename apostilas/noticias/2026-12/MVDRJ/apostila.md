@@ -1,6 +1,6 @@
 # O ritmo da IA pode dobrar até 2028
 
-_2026-12-12 · noticia_
+_2026-12-13 · noticia_
 
 A Anthropic publicou uma análise que projeta a aceleração do progresso da IA nos próximos dois anos, medida por um índice de capacidade chamado AECI. Este material explica o que é esse índice, as quatro forças que o modelo usa para prever o ritmo e o que significa a projeção de mais de 300 pontos até o fim de 2028. Depois de ler, você vai entender por que a previsão importa, saber ler os números com o recorte certo e reconhecer os limites que a própria Anthropic aponta. Também vai ver os riscos que os autores associam às mesmas capacidades.
 
