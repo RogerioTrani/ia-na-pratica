@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Toda conta nova do Muse já vem com a chave de treino ligada | tutoriais | [md](tutoriais/2026-12/M444S/apostila.md) · [pdf](tutoriais/2026-12/M444S/apostila.pdf) |
 | 2026-12-13: Mudou o horário da oficina? Edite, não refaça | reportagens | [md](reportagens/2026-12/MYQAT/apostila.md) · [pdf](reportagens/2026-12/MYQAT/apostila.pdf) |
 | 2026-12-13: Filtro de CPF deixa passar ata de R$ 195 milhões sem dado pessoal | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
+| 2026-12-13: Como 27 Terabytes de espionagem viraram a base de treino da IA moderna | reportagens | [md](reportagens/2026-12/MQLCK/apostila.md) · [pdf](reportagens/2026-12/MQLCK/apostila.pdf) |
 | 2026-12-13: Muse da Meta roda 24 horas, mas só rende se você configurar antes | reportagens | [md](reportagens/2026-12/MLAC4/apostila.md) · [pdf](reportagens/2026-12/MLAC4/apostila.pdf) |
 | 2026-12-13: Anthropic e OpenAI antecipam criptografia pós-quântica para 2027 | reportagens | [md](reportagens/2026-12/MJA3H/apostila.md) · [pdf](reportagens/2026-12/MJA3H/apostila.pdf) |
 | 2026-12-13: RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa | reportagens | [md](reportagens/2026-12/MGNBN/apostila.md) · [pdf](reportagens/2026-12/MGNBN/apostila.pdf) |

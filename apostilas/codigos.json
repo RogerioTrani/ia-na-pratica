@@ -2617,6 +2617,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-06-kernel-de-gpu-que-levava-semanas-agora-sai-em-dias-de-experi",
   "titulo": "Kernel de GPU que levava semanas agora sai em dias de experimento"
  },
+ "M97XY": {
+  "data": "2026-12-13",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-qwen4-35b-a3b-le-32-mil-tokens-em-43-5-s-num-strix-halo-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M97XY",
+  "titulo": "Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo"
+ },
  "M9ACE": {
   "data": "2026-12-09",
   "formato": "reportagem",
@@ -3680,6 +3687,13 @@
   "pdf": "2026-12-12-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto-material.pdf",
   "rel": "apostilas/tutoriais/2026-12/MQHXZ",
   "titulo": "Deixe o Claude te entrevistar e ele escreve o pedido pronto"
+ },
+ "MQLCK": {
+  "data": "2026-12-13",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-como-27-terabytes-de-espionagem-viraram-a-base-de-treino-da--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MQLCK",
+  "titulo": "Como 27 Terabytes de espionagem viraram a base de treino da IA moderna"
  },
  "MQMF6": {
   "data": "2026-12-12",
