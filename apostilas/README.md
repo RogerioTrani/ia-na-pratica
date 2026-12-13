@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
 | 2026-12-13: Toda conta nova do Muse já vem com a chave de treino ligada | tutoriais | [md](tutoriais/2026-12/M444S/apostila.md) · [pdf](tutoriais/2026-12/M444S/apostila.pdf) |
 | 2026-12-13: Filtro de CPF deixa passar ata de R$ 195 milhões sem dado pessoal | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
 | 2026-12-13: Muse da Meta roda 24 horas, mas só rende se você configurar antes | reportagens | [md](reportagens/2026-12/MLAC4/apostila.md) · [pdf](reportagens/2026-12/MLAC4/apostila.pdf) |

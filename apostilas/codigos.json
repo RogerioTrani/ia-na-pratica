@@ -2918,6 +2918,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal",
   "titulo": "Instruções do Copilot vão para o AWS Quick sem mudar uma palavra"
  },
+ "MELVV": {
+  "data": "2026-12-13",
+  "formato": "tutorial",
+  "pdf": "2026-12-13-planeje-1h30-antes-e-gaste-menos-token-com-a-ia-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MELVV",
+  "titulo": "Planeje 1h30 antes e gaste menos token com a IA"
+ },
  "MEZP4": {
   "data": "2026-12-05",
   "formato": "noticia",
