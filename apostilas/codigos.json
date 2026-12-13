@@ -3205,6 +3205,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-06-gpt-do-zero-em-3-minutos-na-cpu-com-300-linhas-de-codigo",
   "titulo": "GPT do zero em 3 minutos na CPU, com 300 linhas de código"
  },
+ "MJA3H": {
+  "data": "2026-12-13",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-anthropic-e-openai-antecipam-criptografia-pos-quantica-para--material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MJA3H",
+  "titulo": "Anthropic e OpenAI antecipam criptografia pós-quântica para 2027"
+ },
  "MJBA3": {
   "data": "2026-12-12",
   "formato": "tutorial",
