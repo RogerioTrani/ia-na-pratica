@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Sua loja bloqueia o cliente que já tem o cartão na mão | reportagens | [md](reportagens/2026-12/M3H3V/apostila.md) · [pdf](reportagens/2026-12/M3H3V/apostila.pdf) |
 | 2026-12-13: "Simplesmente precisamos parar", diz cofundador do Skype | noticias | [md](noticias/2026-12/MSXYG/apostila.md) · [pdf](noticias/2026-12/MSXYG/apostila.pdf) |
 | 2026-12-13: Treinou o modelo? Ele já pode atender clientes | noticias | [md](noticias/2026-12/M7BKJ/apostila.md) · [pdf](noticias/2026-12/M7BKJ/apostila.pdf) |
+| 2026-12-13: Mostre a rotina uma vez e o Kimi Work repete | noticias | [md](noticias/2026-12/M42EF/apostila.md) · [pdf](noticias/2026-12/M42EF/apostila.pdf) |
 | 2026-12-12: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/MQHXZ/apostila.md) · [pdf](tutoriais/2026-12/MQHXZ/apostila.pdf) |
 | 2026-12-12: DeepSeek V4 Flash roda com 16 GB de RAM no seu PC | tutoriais | [md](tutoriais/2026-12/MM9GT/apostila.md) · [pdf](tutoriais/2026-12/MM9GT/apostila.pdf) |
 | 2026-12-12: Busque dentro de foto, áudio e vídeo sem pagar API | tutoriais | [md](tutoriais/2026-12/MJBA3/apostila.md) · [pdf](tutoriais/2026-12/MJBA3/apostila.pdf) |
