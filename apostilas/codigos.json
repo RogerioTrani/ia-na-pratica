@@ -3058,6 +3058,13 @@
   "rel": "apostilas/noticias/2026-12/MCUK7",
   "titulo": "Agora dá para falar com uma IA no app de mensagens"
  },
+ "MCX7Q": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-python-sql-e-rag-entre-18-habilidades-para-ser-engenheiro-de-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MCX7Q",
+  "titulo": "Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA"
+ },
  "MD3RQ": {
   "data": "2026-12-05",
   "formato": "noticia",
