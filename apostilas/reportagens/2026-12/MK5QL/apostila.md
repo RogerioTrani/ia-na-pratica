@@ -1,6 +1,6 @@
 # Cadeado de 1.000 combinações sem testar uma por uma
 
-_2026-12-09 · reportagem_
+_2026-12-14 · reportagem_
 
 Esta apostila explica como o algoritmo de Grover encontra uma senha de cadeado de 1.000 combinações em cerca de 25 rodadas, em vez de testar as 500 tentativas que, em média, seriam necessárias. Você vai entender por que a busca em lista desordenada é o caso que mais se beneficia dele. Também vai acompanhar as três etapas do método: a onda com todas as opções, a inversão de sinal da resposta certa e a inversão em torno da média. Por fim, verá por que a conta cresce com a raiz do tamanho da busca e por que não se deve medir o estado antes do fim.
 
