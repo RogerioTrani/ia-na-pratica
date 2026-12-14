@@ -34,6 +34,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-14: Proposta quer 60 a 90 dias de pausa para modelos de fronteira | reportagens | [md](reportagens/2026-12/MJMTZ/apostila.md) · [pdf](reportagens/2026-12/MJMTZ/apostila.pdf) |
 | 2026-12-14: Avaliação do GPT-6.2 cobre cinco tipos de falha de alinhamento | reportagens | [md](reportagens/2026-12/MJLFL/apostila.md) · [pdf](reportagens/2026-12/MJLFL/apostila.pdf) |
+| 2026-12-14: Sua rua no Minecraft com um bloco por metro, sem mods | reportagens | [md](reportagens/2026-12/MFTR7/apostila.md) · [pdf](reportagens/2026-12/MFTR7/apostila.pdf) |
 | 2026-12-14: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/MDJT9/apostila.md) · [pdf](reportagens/2026-12/MDJT9/apostila.pdf) |
 | 2026-12-14: ViT: a imagem vira sequência de vetores, como as palavras | reportagens | [md](reportagens/2026-12/MDB38/apostila.md) · [pdf](reportagens/2026-12/MDB38/apostila.pdf) |
 | 2026-12-14: Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA | reportagens | [md](reportagens/2026-12/MCX7Q/apostila.md) · [pdf](reportagens/2026-12/MCX7Q/apostila.pdf) |
