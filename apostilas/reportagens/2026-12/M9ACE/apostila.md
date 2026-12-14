@@ -1,6 +1,6 @@
 # Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA
 
-_2026-12-09 · reportagem_
+_2026-12-14 · reportagem_
 
 Esta apostila explica o que a Meta liberou de graça para deixar sites feitos com o Claude com cara menos genérica: o Astryx, um sistema de design (design system) com mais de 150 componentes. Ela também apresenta outros quatro plugins gratuitos que cobrem temas, biblioteca de componentes, animações e revisão do projeto pronto. Ao final da leitura, você saberá por que sites feitos por IA costumam parecer iguais, o que cada plugin faz e em que etapa do trabalho ele entra. Você também saberá como localizar o Astryx e comparar os plugins antes de testá-los no seu projeto.
 

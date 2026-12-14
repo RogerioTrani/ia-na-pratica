@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-14: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/MDJT9/apostila.md) · [pdf](reportagens/2026-12/MDJT9/apostila.pdf) |
 | 2026-12-14: Pagar US$ 0,19 por uma página pronta, sem tocar em nada | reportagens | [md](reportagens/2026-12/MAAHZ/apostila.md) · [pdf](reportagens/2026-12/MAAHZ/apostila.pdf) |
+| 2026-12-14: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
@@ -114,7 +115,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Mais de 120 widgets num celular velho, sem pagar nada | reportagens | [md](reportagens/2026-12/MW9LJ/apostila.md) · [pdf](reportagens/2026-12/MW9LJ/apostila.pdf) |
 | 2026-12-09: Gentileza com IA gasta energia de 6 mil casas brasileiras por dia | reportagens | [md](reportagens/2026-12/MPCVN/apostila.md) · [pdf](reportagens/2026-12/MPCVN/apostila.pdf) |
 | 2026-12-09: Atravesse a casa 3D cômodo por cômodo a partir de uma foto | reportagens | [md](reportagens/2026-12/M9WA9/apostila.md) · [pdf](reportagens/2026-12/M9WA9/apostila.pdf) |
-| 2026-12-09: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
 | 2026-12-09: Dots caça reembolsos esquecidos na caixa de entrada por US$ 20/mês | noticias | [md](noticias/2026-12/MVZHH/apostila.md) · [pdf](noticias/2026-12/MVZHH/apostila.pdf) |
 | 2026-12-09: Mythos 5.2 e Opus 5.5 barram busca de falhas em criptografia | noticias | [md](noticias/2026-12/MTKBR/apostila.md) · [pdf](noticias/2026-12/MTKBR/apostila.pdf) |
 | 2026-12-09: Nano Banana 3: troca o título do pôster sem refazer a arte | noticias | [md](noticias/2026-12/MRSKL/apostila.md) · [pdf](noticias/2026-12/MRSKL/apostila.pdf) |
