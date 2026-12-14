@@ -2393,6 +2393,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu",
   "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
  },
+ "M522D": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-14-acabou-o-problema-de-racionar-perguntas-com-233-2-tok-s-na-s-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M522D",
+  "titulo": "Acabou o problema de racionar perguntas com 233,2 tok/s na sala"
+ },
  "M56WD": {
   "data": "2026-12-07",
   "formato": "noticia",

@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
+| 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
 | 2026-12-14: De 11 para quase 80 tokens por segundo, na mesma RTX 3070 | reportagens | [md](reportagens/2026-12/MPDWC/apostila.md) · [pdf](reportagens/2026-12/MPDWC/apostila.pdf) |
