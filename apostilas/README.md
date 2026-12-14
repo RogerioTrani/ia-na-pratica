@@ -21,6 +21,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
+| 2026-12-14: Agora dá para falar com uma IA no app de mensagens | noticias | [md](noticias/2026-12/MCUK7/apostila.md) · [pdf](noticias/2026-12/MCUK7/apostila.pdf) |
 | 2026-12-13: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/MRXQ6/apostila.md) · [pdf](tutoriais/2026-12/MRXQ6/apostila.pdf) |
 | 2026-12-13: Cinco scripts Python para Ollama local, sem dependências extras | tutoriais | [md](tutoriais/2026-12/MJA7F/apostila.md) · [pdf](tutoriais/2026-12/MJA7F/apostila.pdf) |
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
