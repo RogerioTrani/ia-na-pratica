@@ -2673,6 +2673,13 @@
   "rel": "apostilas/noticias/2026-12/M8XDN",
   "titulo": "Seus registros de decisão podem virar dados de treino"
  },
+ "M8XJM": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-14-o-que-o-fastfix-driver-acha-quando-o-touchpad-quebrou-do-nad-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M8XJM",
+  "titulo": "O que o `/FastFix Driver` acha quando o touchpad 'quebrou' do nada"
+ },
  "M8ZLH": {
   "data": "2026-12-02",
   "formato": "noticia",
