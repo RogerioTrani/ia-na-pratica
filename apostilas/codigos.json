@@ -2428,6 +2428,13 @@
   "rel": "apostilas/noticias/2026-12/M5QRL",
   "titulo": "Quem aluga GPU pode ficar visível para a Nvidia"
  },
+ "M5TG9": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-com-modelo-9b-so-o-hermes-fechou-as-3-tarefas-os-outros-zera-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M5TG9",
+  "titulo": "Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram"
+ },
  "M5US6": {
   "data": "2026-12-03",
   "formato": "noticia",
