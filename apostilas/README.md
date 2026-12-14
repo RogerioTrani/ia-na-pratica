@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Seu agente de código espera menos com o ZAYA | noticias | [md](noticias/2026-12/MVM3U/apostila.md) · [pdf](noticias/2026-12/MVM3U/apostila.pdf) |
 | 2026-12-14: Seu PC talvez já rode um modelo grande de IA | noticias | [md](noticias/2026-12/MPK5D/apostila.md) · [pdf](noticias/2026-12/MPK5D/apostila.pdf) |
 | 2026-12-14: Agora dá para falar com uma IA no app de mensagens | noticias | [md](noticias/2026-12/MCUK7/apostila.md) · [pdf](noticias/2026-12/MCUK7/apostila.pdf) |
+| 2026-12-14: Tirar 3% do texto de treino já muda o modelo | noticias | [md](noticias/2026-12/MBYLH/apostila.md) · [pdf](noticias/2026-12/MBYLH/apostila.pdf) |
 | 2026-12-13: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/MRXQ6/apostila.md) · [pdf](tutoriais/2026-12/MRXQ6/apostila.pdf) |
 | 2026-12-13: Cinco scripts Python para Ollama local, sem dependências extras | tutoriais | [md](tutoriais/2026-12/MJA7F/apostila.md) · [pdf](tutoriais/2026-12/MJA7F/apostila.pdf) |
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
