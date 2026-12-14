@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
 | 2026-12-14: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
 | 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
+| 2026-12-14: Celular antigo sem root vira painel de CPU, GPU e RAM do PC | tutoriais | [md](tutoriais/2026-12/M3SV2/apostila.md) · [pdf](tutoriais/2026-12/M3SV2/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
 | 2026-12-14: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
@@ -111,7 +112,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-10: Sem nuvem, agente de IA responde em fluxo no iPhone 18 Pro Max | noticias | [md](noticias/2026-12/MEDTU/apostila.md) · [pdf](noticias/2026-12/MEDTU/apostila.pdf) |
 | 2026-12-10: Astra testou dezenas de formatos do nariz de um Mazda em um dia | noticias | [md](noticias/2026-12/M6MB7/apostila.md) · [pdf](noticias/2026-12/M6MB7/apostila.pdf) |
 | 2026-12-09: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
-| 2026-12-09: Celular antigo sem root vira painel de CPU, GPU e RAM do PC | tutoriais | [md](tutoriais/2026-12/M3SV2/apostila.md) · [pdf](tutoriais/2026-12/M3SV2/apostila.pdf) |
 | 2026-12-09: Mais de 120 widgets num celular velho, sem pagar nada | reportagens | [md](reportagens/2026-12/MW9LJ/apostila.md) · [pdf](reportagens/2026-12/MW9LJ/apostila.pdf) |
 | 2026-12-09: Gentileza com IA gasta energia de 6 mil casas brasileiras por dia | reportagens | [md](reportagens/2026-12/MPCVN/apostila.md) · [pdf](reportagens/2026-12/MPCVN/apostila.pdf) |
 | 2026-12-09: Atravesse a casa 3D cômodo por cômodo a partir de uma foto | reportagens | [md](reportagens/2026-12/M9WA9/apostila.md) · [pdf](reportagens/2026-12/M9WA9/apostila.pdf) |

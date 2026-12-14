@@ -1,6 +1,6 @@
 # Celular antigo sem root vira painel de CPU, GPU e RAM do PC
 
-_2026-12-09 · tutorial_
+_2026-12-14 · tutorial_
 
 Esta apostila ensina a transformar um celular Android antigo em painel de mesa para o seu computador, com CPU, GPU, RAM e sessões de IA abertas no PC. Você vai instalar o agente no Windows pelo comando oficial, ativar a depuração USB, instalar o app no celular, montar uma página no editor e parear o aparelho por Wi-Fi, sem cabo. No fim, saberá responder a um pedido de permissão de uma sessão de IA direto pelo celular. Cada passo traz o resultado esperado para você confirmar se deu certo e os erros mais comuns.
 
