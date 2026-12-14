@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Celular antigo sem root vira painel de CPU, GPU e RAM do PC | tutoriais | [md](tutoriais/2026-12/M3SV2/apostila.md) · [pdf](tutoriais/2026-12/M3SV2/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: O que acontece entre a ideia e o jogo pronto? | reportagens | [md](reportagens/2026-12/MZC4C/apostila.md) · [pdf](reportagens/2026-12/MZC4C/apostila.pdf) |
+| 2026-12-14: Kernel de GPU que levava semanas agora sai em dias de experimento | reportagens | [md](reportagens/2026-12/MZAWY/apostila.md) · [pdf](reportagens/2026-12/MZAWY/apostila.pdf) |
 | 2026-12-14: FlashProve não mantido revela que provar IA ainda é teoria | reportagens | [md](reportagens/2026-12/MYKN2/apostila.md) · [pdf](reportagens/2026-12/MYKN2/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
 | 2026-12-14: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
