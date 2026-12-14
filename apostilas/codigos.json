@@ -2981,6 +2981,13 @@
   "rel": "apostilas/noticias/2026-12/MDJNB",
   "titulo": "Sua IA pode trabalhar sozinha por mais de 24 horas"
  },
+ "MDJT9": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MDJT9",
+  "titulo": "Instruções do Copilot vão para o AWS Quick sem mudar uma palavra"
+ },
  "MDL5W": {
   "data": "2026-12-05",
   "formato": "noticia",
