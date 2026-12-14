@@ -2232,6 +2232,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-04-modelo-de-35b-com-3b-ativos-roda-em-uma-gpu-apos-quantizar",
   "titulo": "Modelo de 35B com 3B ativos roda em uma GPU após quantizar"
  },
+ "M3A9U": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-13-strata-modelo-grande-de-ia-no-seu-pc-sem-api-paga-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M3A9U",
+  "titulo": "Strata: modelo grande de IA no seu PC, sem API paga"
+ },
  "M3AT3": {
   "data": "2026-12-05",
   "formato": "noticia",
