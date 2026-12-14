@@ -2736,6 +2736,13 @@
   "rel": "apostilas/reportagens/2026-12/M9ACE",
   "titulo": "Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA"
  },
+ "M9ALS": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M9ALS",
+  "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
+ },
  "M9CFY": {
   "data": "2026-12-02",
   "formato": "noticia",
