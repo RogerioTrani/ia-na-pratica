@@ -3534,6 +3534,13 @@
   "rel": "apostilas/reportagens/2026-12/MK5QL",
   "titulo": "Cadeado de 1.000 combinações sem testar uma por uma"
  },
+ "MKA9M": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-qwen-3-0-6b-aprende-a-raciocinar-sem-cadeias-anotadas-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MKA9M",
+  "titulo": "Qwen 3 0,6B aprende a raciocinar sem cadeias anotadas"
+ },
  "MKBG8": {
   "data": "2026-12-05",
   "formato": "reportagem",
