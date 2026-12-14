@@ -3597,6 +3597,13 @@
   "rel": "apostilas/reportagens/2026-12/ML6ZW",
   "titulo": "Sua pergunta ao ChatGPT gasta 15 segundos de TV"
  },
+ "ML7YD": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-14-frota-de-gpus-treino-medio-de-llm-usa-so-17-2-do-pico-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/ML7YD",
+  "titulo": "Frota de GPUs: treino médio de LLM usa só 17,2% do pico"
+ },
  "ML8JQ": {
   "data": "2026-12-11",
   "formato": "noticia",
