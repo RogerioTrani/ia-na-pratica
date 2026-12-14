@@ -23,6 +23,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Princípio MDL: com poucos dados, vence quem mais comprime | reportagens | [md](reportagens/2026-12/MN763/apostila.md) · [pdf](reportagens/2026-12/MN763/apostila.pdf) |
 | 2026-12-14: Criador do Keras funda a Ndea com Mike Knoop, do Zapier | reportagens | [md](reportagens/2026-12/MMWMF/apostila.md) · [pdf](reportagens/2026-12/MMWMF/apostila.pdf) |
 | 2026-12-14: 26,3 KB que cobrem H200, B200, GB300 e A100 em produção | reportagens | [md](reportagens/2026-12/MMRZ9/apostila.md) · [pdf](reportagens/2026-12/MMRZ9/apostila.pdf) |
+| 2026-12-14: Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B | reportagens | [md](reportagens/2026-12/MLH28/apostila.md) · [pdf](reportagens/2026-12/MLH28/apostila.pdf) |
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-14: Proposta quer 60 a 90 dias de pausa para modelos de fronteira | reportagens | [md](reportagens/2026-12/MJMTZ/apostila.md) · [pdf](reportagens/2026-12/MJMTZ/apostila.pdf) |
 | 2026-12-14: Avaliação do GPT-6.2 cobre cinco tipos de falha de alinhamento | reportagens | [md](reportagens/2026-12/MJLFL/apostila.md) · [pdf](reportagens/2026-12/MJLFL/apostila.pdf) |

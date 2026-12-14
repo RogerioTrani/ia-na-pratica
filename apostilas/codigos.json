@@ -3576,6 +3576,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-05-huang-admite-chips-desviados-para-a-china-mas-nao-sabe-quant",
   "titulo": "Huang admite chips desviados para a China, mas não sabe quantos"
  },
+ "MLH28": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MLH28",
+  "titulo": "Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B"
+ },
  "MLJU8": {
   "data": "2026-12-01",
   "formato": "noticia",
