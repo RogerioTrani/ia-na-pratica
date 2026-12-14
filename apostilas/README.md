@@ -15,6 +15,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: O que acontece entre a ideia e o jogo pronto? | reportagens | [md](reportagens/2026-12/MZC4C/apostila.md) · [pdf](reportagens/2026-12/MZC4C/apostila.pdf) |
 | 2026-12-14: Kernel de GPU que levava semanas agora sai em dias de experimento | reportagens | [md](reportagens/2026-12/MZAWY/apostila.md) · [pdf](reportagens/2026-12/MZAWY/apostila.pdf) |
 | 2026-12-14: FlashProve não mantido revela que provar IA ainda é teoria | reportagens | [md](reportagens/2026-12/MYKN2/apostila.md) · [pdf](reportagens/2026-12/MYKN2/apostila.pdf) |
+| 2026-12-14: Pliny, sem time, quebra quase toda IA nos lançamentos | reportagens | [md](reportagens/2026-12/MW893/apostila.md) · [pdf](reportagens/2026-12/MW893/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
 | 2026-12-14: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-14: Gemini 4 já aparece em código antes de qualquer anúncio do Google | reportagens | [md](reportagens/2026-12/MRSAJ/apostila.md) · [pdf](reportagens/2026-12/MRSAJ/apostila.pdf) |
