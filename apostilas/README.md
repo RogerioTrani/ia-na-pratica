@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/MDJT9/apostila.md) · [pdf](reportagens/2026-12/MDJT9/apostila.pdf) |
 | 2026-12-14: Pagar US$ 0,19 por uma página pronta, sem tocar em nada | reportagens | [md](reportagens/2026-12/MAAHZ/apostila.md) · [pdf](reportagens/2026-12/MAAHZ/apostila.pdf) |
 | 2026-12-14: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
+| 2026-12-14: ARC mede aquisição de habilidade, não só desempenho em jogos | reportagens | [md](reportagens/2026-12/M93DX/apostila.md) · [pdf](reportagens/2026-12/M93DX/apostila.pdf) |
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
