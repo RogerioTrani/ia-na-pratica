@@ -4353,6 +4353,13 @@
   "rel": "apostilas/noticias/2026-12/MVM3U",
   "titulo": "Seu agente de código espera menos com o ZAYA"
  },
+ "MVU2Y": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-14-sua-bibliografia-tem-citacao-que-nao-existe-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MVU2Y",
+  "titulo": "Sua bibliografia tem citação que não existe?"
+ },
  "MVWMZ": {
   "data": "2026-12-01",
   "formato": "noticia",
