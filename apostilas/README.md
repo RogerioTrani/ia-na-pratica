@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
+| 2026-12-14: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-14: Gemini 4 já aparece em código antes de qualquer anúncio do Google | reportagens | [md](reportagens/2026-12/MRSAJ/apostila.md) · [pdf](reportagens/2026-12/MRSAJ/apostila.pdf) |
 | 2026-12-14: De 11 para quase 80 tokens por segundo, na mesma RTX 3070 | reportagens | [md](reportagens/2026-12/MPDWC/apostila.md) · [pdf](reportagens/2026-12/MPDWC/apostila.pdf) |
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
@@ -110,7 +111,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
 | 2026-12-09: Celular antigo sem root vira painel de CPU, GPU e RAM do PC | tutoriais | [md](tutoriais/2026-12/M3SV2/apostila.md) · [pdf](tutoriais/2026-12/M3SV2/apostila.pdf) |
 | 2026-12-09: Mais de 120 widgets num celular velho, sem pagar nada | reportagens | [md](reportagens/2026-12/MW9LJ/apostila.md) · [pdf](reportagens/2026-12/MW9LJ/apostila.pdf) |
-| 2026-12-09: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-09: 76 anos de Inteligência Artificial em 2 minutos! 🫨 | reportagens | [md](reportagens/2026-12/MR6S2/apostila.md) · [pdf](reportagens/2026-12/MR6S2/apostila.pdf) |
 | 2026-12-09: Gentileza com IA gasta energia de 6 mil casas brasileiras por dia | reportagens | [md](reportagens/2026-12/MPCVN/apostila.md) · [pdf](reportagens/2026-12/MPCVN/apostila.pdf) |
 | 2026-12-09: Atravesse a casa 3D cômodo por cômodo a partir de uma foto | reportagens | [md](reportagens/2026-12/M9WA9/apostila.md) · [pdf](reportagens/2026-12/M9WA9/apostila.pdf) |
