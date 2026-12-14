@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Gemini 4 já aparece em código antes de qualquer anúncio do Google | reportagens | [md](reportagens/2026-12/MRSAJ/apostila.md) · [pdf](reportagens/2026-12/MRSAJ/apostila.pdf) |
 | 2026-12-14: 76 anos de Inteligência Artificial em 2 minutos! 🫨 | reportagens | [md](reportagens/2026-12/MR6S2/apostila.md) · [pdf](reportagens/2026-12/MR6S2/apostila.pdf) |
 | 2026-12-14: De 11 para quase 80 tokens por segundo, na mesma RTX 3070 | reportagens | [md](reportagens/2026-12/MPDWC/apostila.md) · [pdf](reportagens/2026-12/MPDWC/apostila.pdf) |
+| 2026-12-14: 26,3 KB que cobrem H200, B200, GB300 e A100 em produção | reportagens | [md](reportagens/2026-12/MMRZ9/apostila.md) · [pdf](reportagens/2026-12/MMRZ9/apostila.pdf) |
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-14: Instruções do Copilot vão para o AWS Quick sem mudar uma palavra | reportagens | [md](reportagens/2026-12/MDJT9/apostila.md) · [pdf](reportagens/2026-12/MDJT9/apostila.pdf) |
 | 2026-12-14: Pagar US$ 0,19 por uma página pronta, sem tocar em nada | reportagens | [md](reportagens/2026-12/MAAHZ/apostila.md) · [pdf](reportagens/2026-12/MAAHZ/apostila.pdf) |

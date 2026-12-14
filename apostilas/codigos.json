@@ -3653,6 +3653,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-07-qwen4-abre-os-pesos-mas-8-gb-de-memoria-nao-bastam",
   "titulo": "Qwen4 abre os pesos, mas 8 GB de memória não bastam"
  },
+ "MMRZ9": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-26-3-kb-que-cobrem-h200-b200-gb300-e-a100-em-producao-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MMRZ9",
+  "titulo": "26,3 KB que cobrem H200, B200, GB300 e A100 em produção"
+ },
  "MMTUW": {
   "data": "2026-12-07",
   "formato": "noticia",
