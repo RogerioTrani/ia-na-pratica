@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-13: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/MRXQ6/apostila.md) · [pdf](tutoriais/2026-12/MRXQ6/apostila.pdf) |
+| 2026-12-13: Cinco scripts Python para Ollama local, sem dependências extras | tutoriais | [md](tutoriais/2026-12/MJA7F/apostila.md) · [pdf](tutoriais/2026-12/MJA7F/apostila.pdf) |
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
 | 2026-12-13: Em 1 minuto, descubra se sua suíte falha quando o código quebra | tutoriais | [md](tutoriais/2026-12/M89CE/apostila.md) · [pdf](tutoriais/2026-12/M89CE/apostila.pdf) |
 | 2026-12-13: Tarefas do Gemini: paga compras até o limite que você define | tutoriais | [md](tutoriais/2026-12/M47ES/apostila.md) · [pdf](tutoriais/2026-12/M47ES/apostila.pdf) |

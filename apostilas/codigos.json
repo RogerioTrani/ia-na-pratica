@@ -3282,6 +3282,13 @@
   "rel": "apostilas/reportagens/2026-12/MJA3H",
   "titulo": "Anthropic e OpenAI antecipam criptografia pós-quântica para 2027"
  },
+ "MJA7F": {
+  "data": "2026-12-13",
+  "formato": "tutorial",
+  "pdf": "2026-12-13-cinco-scripts-python-para-ollama-local-sem-dependencias-extr-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MJA7F",
+  "titulo": "Cinco scripts Python para Ollama local, sem dependências extras"
+ },
  "MJBA3": {
   "data": "2026-12-12",
   "formato": "tutorial",
