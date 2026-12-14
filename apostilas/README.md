@@ -19,6 +19,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
 | 2026-12-14: 28% da crosta é silício, mas purificado sai mais caro que ouro | reportagens | [md](reportagens/2026-12/MT4E5/apostila.md) · [pdf](reportagens/2026-12/MT4E5/apostila.pdf) |
 | 2026-12-14: Gemini 4 já aparece em código antes de qualquer anúncio do Google | reportagens | [md](reportagens/2026-12/MRSAJ/apostila.md) · [pdf](reportagens/2026-12/MRSAJ/apostila.pdf) |
+| 2026-12-14: Seu resumo de IA chega em áudio antes das 8:30 | reportagens | [md](reportagens/2026-12/MRF9A/apostila.md) · [pdf](reportagens/2026-12/MRF9A/apostila.pdf) |
 | 2026-12-14: 76 anos de Inteligência Artificial em 2 minutos! 🫨 | reportagens | [md](reportagens/2026-12/MR6S2/apostila.md) · [pdf](reportagens/2026-12/MR6S2/apostila.pdf) |
 | 2026-12-14: Em 70 anos de IA, regra escrita à mão perde para computação | reportagens | [md](reportagens/2026-12/MQ2SD/apostila.md) · [pdf](reportagens/2026-12/MQ2SD/apostila.pdf) |
 | 2026-12-14: De 11 para quase 80 tokens por segundo, na mesma RTX 3070 | reportagens | [md](reportagens/2026-12/MPDWC/apostila.md) · [pdf](reportagens/2026-12/MPDWC/apostila.pdf) |
