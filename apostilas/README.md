@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
+| 2026-12-14: Codex CLI no Windows com conta gratuita do ChatGPT | tutoriais | [md](tutoriais/2026-12/MJMKF/apostila.md) · [pdf](tutoriais/2026-12/MJMKF/apostila.pdf) |
 | 2026-12-14: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
 | 2026-12-14: O que o `/FastFix Driver` acha quando o touchpad 'quebrou' do nada | tutoriais | [md](tutoriais/2026-12/M8XJM/apostila.md) · [pdf](tutoriais/2026-12/M8XJM/apostila.pdf) |
 | 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
