@@ -3387,6 +3387,13 @@
   "rel": "apostilas/filmes/2026-12/2026-12-07-comece-por-uma-skill-pequena-como-mostra-a-anthropic",
   "titulo": "Comece por uma skill pequena, como mostra a Anthropic"
  },
+ "MHN8V": {
+  "data": "2026-12-14",
+  "formato": "tutorial",
+  "pdf": "2026-12-14-imagens-docker-agora-moram-na-mesma-organizacao-dos-seus-mod-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MHN8V",
+  "titulo": "Imagens Docker agora moram na mesma organização dos seus modelos"
+ },
  "MHNK5": {
   "data": "2026-12-05",
   "formato": "noticia",

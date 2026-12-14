@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
 | 2026-12-14: Frota de GPUs: treino médio de LLM usa só 17,2% do pico | tutoriais | [md](tutoriais/2026-12/ML7YD/apostila.md) · [pdf](tutoriais/2026-12/ML7YD/apostila.pdf) |
 | 2026-12-14: Codex CLI no Windows com conta gratuita do ChatGPT | tutoriais | [md](tutoriais/2026-12/MJMKF/apostila.md) · [pdf](tutoriais/2026-12/MJMKF/apostila.pdf) |
+| 2026-12-14: Imagens Docker agora moram na mesma organização dos seus modelos | tutoriais | [md](tutoriais/2026-12/MHN8V/apostila.md) · [pdf](tutoriais/2026-12/MHN8V/apostila.pdf) |
 | 2026-12-14: Modelo local com 3,8 bilhões ativos compete com um bem maior | tutoriais | [md](tutoriais/2026-12/MFYFD/apostila.md) · [pdf](tutoriais/2026-12/MFYFD/apostila.pdf) |
 | 2026-12-14: Uma hora parada no Claude Code pode custar a sessão inteira de novo | tutoriais | [md](tutoriais/2026-12/MCLYZ/apostila.md) · [pdf](tutoriais/2026-12/MCLYZ/apostila.pdf) |
 | 2026-12-14: O que o `/FastFix Driver` acha quando o touchpad 'quebrou' do nada | tutoriais | [md](tutoriais/2026-12/M8XJM/apostila.md) · [pdf](tutoriais/2026-12/M8XJM/apostila.pdf) |
