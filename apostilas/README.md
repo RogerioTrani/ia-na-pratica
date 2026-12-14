@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
 | 2026-12-14: Sua pesquisa de criptografia com IA pode exigir credencial | noticias | [md](noticias/2026-12/MZXQ7/apostila.md) · [pdf](noticias/2026-12/MZXQ7/apostila.pdf) |
 | 2026-12-14: Seu agente de código espera menos com o ZAYA | noticias | [md](noticias/2026-12/MVM3U/apostila.md) · [pdf](noticias/2026-12/MVM3U/apostila.pdf) |
+| 2026-12-14: Seu rabisco do caderno pode virar jogo | noticias | [md](noticias/2026-12/MRVP9/apostila.md) · [pdf](noticias/2026-12/MRVP9/apostila.pdf) |
 | 2026-12-14: Seu PC talvez já rode um modelo grande de IA | noticias | [md](noticias/2026-12/MPK5D/apostila.md) · [pdf](noticias/2026-12/MPK5D/apostila.pdf) |
 | 2026-12-14: Agora dá para falar com uma IA no app de mensagens | noticias | [md](noticias/2026-12/MCUK7/apostila.md) · [pdf](noticias/2026-12/MCUK7/apostila.pdf) |
 | 2026-12-14: Tirar 3% do texto de treino já muda o modelo | noticias | [md](noticias/2026-12/MBYLH/apostila.md) · [pdf](noticias/2026-12/MBYLH/apostila.pdf) |
