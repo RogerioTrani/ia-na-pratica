@@ -40,6 +40,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
 | 2026-12-14: Em 2026, modelo mais capaz também fica mais difícil de vigiar | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
+| 2026-12-14: Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA' | reportagens | [md](reportagens/2026-12/M4R37/apostila.md) · [pdf](reportagens/2026-12/M4R37/apostila.pdf) |
 | 2026-12-14: Adam: pouco ajuste de parâmetros e pouca memória desde 2014 | reportagens | [md](reportagens/2026-12/M4PWB/apostila.md) · [pdf](reportagens/2026-12/M4PWB/apostila.pdf) |
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
 | 2026-12-14: Sua pesquisa de criptografia com IA pode exigir credencial | noticias | [md](noticias/2026-12/MZXQ7/apostila.md) · [pdf](noticias/2026-12/MZXQ7/apostila.pdf) |
