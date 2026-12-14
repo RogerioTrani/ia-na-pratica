@@ -3681,6 +3681,13 @@
   "rel": "apostilas/reportagens/2026-12/MPCVN",
   "titulo": "Gentileza com IA gasta energia de 6 mil casas brasileiras por dia"
  },
+ "MPDWC": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-de-11-para-quase-80-tokens-por-segundo-na-mesma-rtx-3070-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MPDWC",
+  "titulo": "De 11 para quase 80 tokens por segundo, na mesma RTX 3070"
+ },
  "MPGMX": {
   "data": "2026-12-03",
   "formato": "reportagem",
