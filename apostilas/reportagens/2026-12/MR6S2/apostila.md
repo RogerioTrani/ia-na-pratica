@@ -1,6 +1,6 @@
 # 76 anos de Inteligência Artificial em 2 minutos! 🫨
 
-_2026-12-09 · reportagem_
+_2026-12-14 · reportagem_
 
 Esta apostila explica a linha do tempo da Inteligência Artificial, da pergunta de Alan Turing, em 1950, até o ChatGPT, lançado em 2022. Você vai entender por que houve uma fase de euforia seguida de corte de verba, o que separa um programa que segue regras de uma máquina que aprende com dados e como o Transformer deu base ao ChatGPT. Ao final, você saberá identificar, em uma notícia de IA, quais ideias antigas aquela tecnologia herdou.
 
