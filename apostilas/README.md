@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: Rascunho de guardanapo vira casa 3D que você anda por dentro | reportagens | [md](reportagens/2026-12/MW4DB/apostila.md) · [pdf](reportagens/2026-12/MW4DB/apostila.pdf) |
+| 2026-12-14: Gemini 4 já aparece em código antes de qualquer anúncio do Google | reportagens | [md](reportagens/2026-12/MRSAJ/apostila.md) · [pdf](reportagens/2026-12/MRSAJ/apostila.pdf) |
 | 2026-12-14: De 11 para quase 80 tokens por segundo, na mesma RTX 3070 | reportagens | [md](reportagens/2026-12/MPDWC/apostila.md) · [pdf](reportagens/2026-12/MPDWC/apostila.pdf) |
 | 2026-12-14: Pagar US$ 0,19 por uma página pronta, sem tocar em nada | reportagens | [md](reportagens/2026-12/MAAHZ/apostila.md) · [pdf](reportagens/2026-12/MAAHZ/apostila.pdf) |
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
