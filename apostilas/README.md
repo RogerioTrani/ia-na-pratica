@@ -11,6 +11,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Toda conta nova do Muse já vem com a chave de treino ligada | tutoriais | [md](tutoriais/2026-12/M444S/apostila.md) · [pdf](tutoriais/2026-12/M444S/apostila.pdf) |
 | 2026-12-13: Phone Harness: seu agente mexe no iPhone sem instalar nada nele | tutoriais | [md](tutoriais/2026-12/M3NQA/apostila.md) · [pdf](tutoriais/2026-12/M3NQA/apostila.pdf) |
 | 2026-12-13: Acabou vasculhar fórum sobre IA com o last30days e Reddit | tutoriais | [md](tutoriais/2026-12/M3HGL/apostila.md) · [pdf](tutoriais/2026-12/M3HGL/apostila.pdf) |
+| 2026-12-13: Claude escreve, Codex revisa: o diff inteiro antes do merge | reportagens | [md](reportagens/2026-12/MYUG6/apostila.md) · [pdf](reportagens/2026-12/MYUG6/apostila.pdf) |
 | 2026-12-13: Mudou o horário da oficina? Edite, não refaça | reportagens | [md](reportagens/2026-12/MYQAT/apostila.md) · [pdf](reportagens/2026-12/MYQAT/apostila.pdf) |
 | 2026-12-13: Filtro de CPF deixa passar ata de R$ 195 milhões sem dado pessoal | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
 | 2026-12-13: Como 27 Terabytes de espionagem viraram a base de treino da IA moderna | reportagens | [md](reportagens/2026-12/MQLCK/apostila.md) · [pdf](reportagens/2026-12/MQLCK/apostila.pdf) |

@@ -4304,6 +4304,13 @@
   "rel": "apostilas/noticias/2026-12/MYT7P",
   "titulo": "Chatbot banido do WhatsApp pode voltar"
  },
+ "MYUG6": {
+  "data": "2026-12-13",
+  "formato": "reportagem",
+  "pdf": "2026-12-13-claude-escreve-codex-revisa-o-diff-inteiro-antes-do-merge-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MYUG6",
+  "titulo": "Claude escreve, Codex revisa: o diff inteiro antes do merge"
+ },
  "MYV9P": {
   "data": "2026-12-05",
   "formato": "reportagem",
