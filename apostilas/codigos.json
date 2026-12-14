@@ -3408,6 +3408,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-06-gates-quer-o-governo-a-frente-de-ciberseguranca-e-empregos-e",
   "titulo": "Gates quer o governo à frente de cibersegurança e empregos em IA"
  },
+ "MJLFL": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-avaliacao-do-gpt-6-2-cobre-cinco-tipos-de-falha-de-alinhamen-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MJLFL",
+  "titulo": "Avaliação do GPT-6.2 cobre cinco tipos de falha de alinhamento"
+ },
  "MJMKF": {
   "data": "2026-12-14",
   "formato": "tutorial",
