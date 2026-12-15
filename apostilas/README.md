@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: Um modelo refutou uma conjectura de 1946, e matemáticos confirmaram | reportagens | [md](reportagens/2026-12/MPEDA/apostila.md) · [pdf](reportagens/2026-12/MPEDA/apostila.pdf) |
 | 2026-12-15: OpenBot: o bot que roda na sua infraestrutura | reportagens | [md](reportagens/2026-12/MNF4P/apostila.md) · [pdf](reportagens/2026-12/MNF4P/apostila.pdf) |
 | 2026-12-15: IA pode achar seu tropeço de fala sem marcar emenda | reportagens | [md](reportagens/2026-12/MNEV8/apostila.md) · [pdf](reportagens/2026-12/MNEV8/apostila.pdf) |
+| 2026-12-15: Garagem, 50 protótipos e um Oculus Rift de 90 graus | reportagens | [md](reportagens/2026-12/MN5CT/apostila.md) · [pdf](reportagens/2026-12/MN5CT/apostila.pdf) |
 | 2026-12-15: Banco e empresa de mídia contratam dev em volume | reportagens | [md](reportagens/2026-12/MMBJJ/apostila.md) · [pdf](reportagens/2026-12/MMBJJ/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
 | 2026-12-15: Chip de IA com um terço a menos no preço | reportagens | [md](reportagens/2026-12/MA8WT/apostila.md) · [pdf](reportagens/2026-12/MA8WT/apostila.pdf) |
