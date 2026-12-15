@@ -1,4 +1,4 @@
-# Quem tem a palavra final no seu agente?
+# IA é mais imprevisível que software. E agora?
 
 _2026-12-15 · noticia_
 
