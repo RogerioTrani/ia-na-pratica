@@ -3667,6 +3667,13 @@
   "rel": "apostilas/reportagens/2026-12/MLAC4",
   "titulo": "Muse da Meta roda 24 horas, mas só rende se você configurar antes"
  },
+ "MLAX4": {
+  "data": "2026-12-15",
+  "formato": "noticia",
+  "pdf": "2026-12-15-semanas-esperando-um-mapa-3d-de-proteina-horas-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MLAX4",
+  "titulo": "Semanas esperando um mapa 3D de proteína? Horas"
+ },
  "MLCBB": {
   "data": "2026-12-01",
   "formato": "noticia",
