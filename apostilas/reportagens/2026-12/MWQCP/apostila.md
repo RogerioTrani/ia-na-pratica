@@ -1,6 +1,6 @@
-# Filtro de CPF deixa passar ata de R$ 195 milhões sem dado pessoal
+# O que a API vê quando o contrato sai da empresa?
 
-_2026-12-13 · reportagem_
+_2026-12-15 · reportagem_
 
 Esta apostila explica como uma empresa pode usar assistentes de IA sem deixar dados sensíveis saírem a cada pedido. Ela mostra por que um filtro que apaga CPF e nomes não basta, como o sistema classifica cada página de um documento em três níveis e como o texto só segue para a nuvem com marcadores no lugar dos valores reais. Também apresenta os três modelos locais da Dharma-AI, os números medidos e os limites ainda abertos. Ao terminar, você saberá avaliar se um documento pode sair da empresa, quais páginas exigem cuidado e onde testar o leitor público de documentos da equipe.
 
