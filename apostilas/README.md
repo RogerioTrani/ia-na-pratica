@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-15: O que a API vê quando o contrato sai da empresa? | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
+| 2026-12-15: Seu MoE roda um prompt por vez? Agrupe o lote | reportagens | [md](reportagens/2026-12/MRPDW/apostila.md) · [pdf](reportagens/2026-12/MRPDW/apostila.pdf) |
 | 2026-12-15: Mesmo modelo, 3,6 min contra 23,8 min por tarefa | reportagens | [md](reportagens/2026-12/MQUYB/apostila.md) · [pdf](reportagens/2026-12/MQUYB/apostila.pdf) |
 | 2026-12-15: Banco e empresa de mídia contratam dev em volume | reportagens | [md](reportagens/2026-12/MMBJJ/apostila.md) · [pdf](reportagens/2026-12/MMBJJ/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
