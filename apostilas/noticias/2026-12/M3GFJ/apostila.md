@@ -1,6 +1,6 @@
 # Uma máquina de mesa pode proteger dado da empresa?
 
-_2026-12-14 · noticia_
+_2026-12-15 · noticia_
 
 A Dharma-AI, uma das startups escolhidas pela Lenovo e pela NVIDIA, montou em um hackathon de dois dias um sistema que protege dados confidenciais antes que qualquer pedido saia da empresa rumo a uma IA externa. Esta apostila explica por que filtrar CPF não basta, como funciona a regra de três níveis de sensibilidade e o papel do anonimizador, do OCR e do modelo de decisão. Também mostra o que os números medidos dizem e o que não dizem. Ao final, você saberá avaliar uma proposta parecida: quais perguntas fazer, quais métricas olhar e por que uma única entidade perdida pode vazar um documento inteiro.
 

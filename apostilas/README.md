@@ -17,6 +17,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: Dario Amodei decide conversando com um cavalo | noticias | [md](noticias/2026-12/MT3Z8/apostila.md) · [pdf](noticias/2026-12/MT3Z8/apostila.pdf) |
 | 2026-12-15: Semanas esperando um mapa 3D de proteína? Horas | noticias | [md](noticias/2026-12/MLAX4/apostila.md) · [pdf](noticias/2026-12/MLAX4/apostila.pdf) |
 | 2026-12-15: Quem tem a palavra final no seu agente? | noticias | [md](noticias/2026-12/M84LY/apostila.md) · [pdf](noticias/2026-12/M84LY/apostila.pdf) |
+| 2026-12-15: Uma máquina de mesa pode proteger dado da empresa? | noticias | [md](noticias/2026-12/M3GFJ/apostila.md) · [pdf](noticias/2026-12/M3GFJ/apostila.pdf) |
 | 2026-12-15: Greenpeace pede pausa no G20. Sua nuvem pode sentir | noticias | [md](noticias/2026-12/M3EUC/apostila.md) · [pdf](noticias/2026-12/M3EUC/apostila.pdf) |
 | 2026-12-14: Sua bibliografia tem citação que não existe? | tutoriais | [md](tutoriais/2026-12/MVU2Y/apostila.md) · [pdf](tutoriais/2026-12/MVU2Y/apostila.pdf) |
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
@@ -79,7 +80,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Tirar 3% do texto de treino já muda o modelo | noticias | [md](noticias/2026-12/MBYLH/apostila.md) · [pdf](noticias/2026-12/MBYLH/apostila.pdf) |
 | 2026-12-14: Transforme suas anotações em quadrinhos sem desenhar | noticias | [md](noticias/2026-12/M87VJ/apostila.md) · [pdf](noticias/2026-12/M87VJ/apostila.pdf) |
 | 2026-12-14: 300 milhões de estrelas numa foto só | noticias | [md](noticias/2026-12/M6XW7/apostila.md) · [pdf](noticias/2026-12/M6XW7/apostila.pdf) |
-| 2026-12-14: Uma máquina de mesa pode proteger dado da empresa? | noticias | [md](noticias/2026-12/M3GFJ/apostila.md) · [pdf](noticias/2026-12/M3GFJ/apostila.pdf) |
 | 2026-12-13: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/MRXQ6/apostila.md) · [pdf](tutoriais/2026-12/MRXQ6/apostila.pdf) |
 | 2026-12-13: Cinco scripts Python para Ollama local, sem dependências extras | tutoriais | [md](tutoriais/2026-12/MJA7F/apostila.md) · [pdf](tutoriais/2026-12/MJA7F/apostila.pdf) |
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
