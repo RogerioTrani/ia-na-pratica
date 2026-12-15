@@ -1,6 +1,6 @@
 # Muse da Meta roda 24 horas, mas só rende se você configurar antes
 
-_2026-12-13 · reportagem_
+_2026-12-14 · reportagem_
 
 Esta apostila ensina a configurar o Muse, o assistente de IA da Meta que executa tarefas por você em vez de só responder perguntas. Você vai entender como um agente combina modelo de linguagem, ferramentas e rotinas, e como preparar o começo: dados do Instagram, conversas separadas por assunto e conexões. Também vai aprender a criar skills e rotinas, proteger seus dados, personalizar os arquivos do agente e reconhecer os limites atuais no Brasil. Ao final, você terá um caminho para testar tudo com tarefas pequenas antes de confiar ao Muse uma tarefa grande.
 

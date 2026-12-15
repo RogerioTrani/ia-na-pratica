@@ -31,6 +31,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Criador do Keras funda a Ndea com Mike Knoop, do Zapier | reportagens | [md](reportagens/2026-12/MMWMF/apostila.md) · [pdf](reportagens/2026-12/MMWMF/apostila.pdf) |
 | 2026-12-14: 26,3 KB que cobrem H200, B200, GB300 e A100 em produção | reportagens | [md](reportagens/2026-12/MMRZ9/apostila.md) · [pdf](reportagens/2026-12/MMRZ9/apostila.pdf) |
 | 2026-12-14: Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B | reportagens | [md](reportagens/2026-12/MLH28/apostila.md) · [pdf](reportagens/2026-12/MLH28/apostila.pdf) |
+| 2026-12-14: Muse da Meta roda 24 horas, mas só rende se você configurar antes | reportagens | [md](reportagens/2026-12/MLAC4/apostila.md) · [pdf](reportagens/2026-12/MLAC4/apostila.pdf) |
 | 2026-12-14: Qwen 3 0,6B aprende a raciocinar sem cadeias anotadas | reportagens | [md](reportagens/2026-12/MKA9M/apostila.md) · [pdf](reportagens/2026-12/MKA9M/apostila.pdf) |
 | 2026-12-14: Cadeado de 1.000 combinações sem testar uma por uma | reportagens | [md](reportagens/2026-12/MK5QL/apostila.md) · [pdf](reportagens/2026-12/MK5QL/apostila.pdf) |
 | 2026-12-14: Proposta quer 60 a 90 dias de pausa para modelos de fronteira | reportagens | [md](reportagens/2026-12/MJMTZ/apostila.md) · [pdf](reportagens/2026-12/MJMTZ/apostila.pdf) |
@@ -73,7 +74,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Mudou o horário da oficina? Edite, não refaça | reportagens | [md](reportagens/2026-12/MYQAT/apostila.md) · [pdf](reportagens/2026-12/MYQAT/apostila.pdf) |
 | 2026-12-13: Filtro de CPF deixa passar ata de R$ 195 milhões sem dado pessoal | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
 | 2026-12-13: Como 27 Terabytes de espionagem viraram a base de treino da IA moderna | reportagens | [md](reportagens/2026-12/MQLCK/apostila.md) · [pdf](reportagens/2026-12/MQLCK/apostila.pdf) |
-| 2026-12-13: Muse da Meta roda 24 horas, mas só rende se você configurar antes | reportagens | [md](reportagens/2026-12/MLAC4/apostila.md) · [pdf](reportagens/2026-12/MLAC4/apostila.pdf) |
 | 2026-12-13: Anthropic e OpenAI antecipam criptografia pós-quântica para 2027 | reportagens | [md](reportagens/2026-12/MJA3H/apostila.md) · [pdf](reportagens/2026-12/MJA3H/apostila.pdf) |
 | 2026-12-13: RTX 3050 de 6 GB ganha 17,9% de FPS sem trocar de placa | reportagens | [md](reportagens/2026-12/MGNBN/apostila.md) · [pdf](reportagens/2026-12/MGNBN/apostila.pdf) |
 | 2026-12-13: Seu agente paga para reler tudo a cada passo | reportagens | [md](reportagens/2026-12/MF8DK/apostila.md) · [pdf](reportagens/2026-12/MF8DK/apostila.pdf) |
