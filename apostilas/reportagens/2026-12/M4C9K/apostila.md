@@ -1,6 +1,6 @@
 # Colossus saiu em 122 dias, mas chip e dado ainda travam o treino
 
-_2026-12-13 · reportagem_
+_2026-12-14 · reportagem_
 
 Esta apostila explica o caso do Colossus, centro de dados da XAI montado em 122 dias para treinar o modelo da empresa. Mostra por que chips, dados e energia podem travar o treinamento de uma IA grande. Separa o que é fato verificado do que é plano apresentado como hipótese, e explica termos como centro de dados, treinamento e esfera de Dyson. Ao terminar, você saberá identificar os gargalos de infraestrutura de IA e ler anúncios desse tipo com mais critério.
 

@@ -54,6 +54,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA' | reportagens | [md](reportagens/2026-12/M4R37/apostila.md) · [pdf](reportagens/2026-12/M4R37/apostila.pdf) |
 | 2026-12-14: Adam: pouco ajuste de parâmetros e pouca memória desde 2014 | reportagens | [md](reportagens/2026-12/M4PWB/apostila.md) · [pdf](reportagens/2026-12/M4PWB/apostila.pdf) |
 | 2026-12-14: O que custava US$ 30 mil em matemático agora roda por US$ 100 | reportagens | [md](reportagens/2026-12/M4J2Q/apostila.md) · [pdf](reportagens/2026-12/M4J2Q/apostila.pdf) |
+| 2026-12-14: Colossus saiu em 122 dias, mas chip e dado ainda travam o treino | reportagens | [md](reportagens/2026-12/M4C9K/apostila.md) · [pdf](reportagens/2026-12/M4C9K/apostila.pdf) |
 | 2026-12-14: Sua pesquisa de criptografia com IA pode exigir credencial | noticias | [md](noticias/2026-12/MZXQ7/apostila.md) · [pdf](noticias/2026-12/MZXQ7/apostila.pdf) |
 | 2026-12-14: Seu agente de código espera menos com o ZAYA | noticias | [md](noticias/2026-12/MVM3U/apostila.md) · [pdf](noticias/2026-12/MVM3U/apostila.pdf) |
 | 2026-12-14: Seu rabisco do caderno pode virar jogo | noticias | [md](noticias/2026-12/MRVP9/apostila.md) · [pdf](noticias/2026-12/MRVP9/apostila.pdf) |
@@ -81,7 +82,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Sua IA ignora o formato que você pediu? | reportagens | [md](reportagens/2026-12/M9JPX/apostila.md) · [pdf](reportagens/2026-12/M9JPX/apostila.pdf) |
 | 2026-12-13: Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo | reportagens | [md](reportagens/2026-12/M97XY/apostila.md) · [pdf](reportagens/2026-12/M97XY/apostila.pdf) |
 | 2026-12-13: U1 conversa 24 horas, mas a bateria aguenta só 4 horas seguidas | reportagens | [md](reportagens/2026-12/M7QUX/apostila.md) · [pdf](reportagens/2026-12/M7QUX/apostila.pdf) |
-| 2026-12-13: Colossus saiu em 122 dias, mas chip e dado ainda travam o treino | reportagens | [md](reportagens/2026-12/M4C9K/apostila.md) · [pdf](reportagens/2026-12/M4C9K/apostila.pdf) |
 | 2026-12-13: Sua loja bloqueia o cliente que já tem o cartão na mão | reportagens | [md](reportagens/2026-12/M3H3V/apostila.md) · [pdf](reportagens/2026-12/M3H3V/apostila.pdf) |
 | 2026-12-13: Muse Ember 1.1: mais nota, menos custo por tarefa | noticias | [md](noticias/2026-12/MYAQZ/apostila.md) · [pdf](noticias/2026-12/MYAQZ/apostila.pdf) |
 | 2026-12-13: O ritmo da IA pode dobrar até 2028 | noticias | [md](noticias/2026-12/MVDRJ/apostila.md) · [pdf](noticias/2026-12/MVDRJ/apostila.pdf) |
