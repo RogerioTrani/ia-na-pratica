@@ -2596,6 +2596,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-04-crashtral-testes-de-colisao-em-segundos-nao-em-horas",
   "titulo": "Crashtral: testes de colisão em segundos, não em horas"
  },
+ "M7KU6": {
+  "data": "2026-12-14",
+  "formato": "reportagem",
+  "pdf": "2026-12-14-grokking-generalizacao-depois-do-overfitting-estudo-de-2022-0108-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M7KU6",
+  "titulo": "Grokking: generalização depois do overfitting, estudo de 2022"
+ },
  "M7L5S": {
   "data": "2026-12-11",
   "formato": "noticia",

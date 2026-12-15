@@ -47,6 +47,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Astryx, da Meta, ajuda o Claude a fugir da cara de site de IA | reportagens | [md](reportagens/2026-12/M9ACE/apostila.md) · [pdf](reportagens/2026-12/M9ACE/apostila.pdf) |
 | 2026-12-14: ARC mede aquisição de habilidade, não só desempenho em jogos | reportagens | [md](reportagens/2026-12/M93DX/apostila.md) · [pdf](reportagens/2026-12/M93DX/apostila.pdf) |
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
+| 2026-12-14: Grokking: generalização depois do overfitting, estudo de 2022 | reportagens | [md](reportagens/2026-12/M7KU6/apostila.md) · [pdf](reportagens/2026-12/M7KU6/apostila.pdf) |
 | 2026-12-14: Em 2026, modelo mais capaz também fica mais difícil de vigiar | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
 | 2026-12-14: Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA' | reportagens | [md](reportagens/2026-12/M4R37/apostila.md) · [pdf](reportagens/2026-12/M4R37/apostila.pdf) |
