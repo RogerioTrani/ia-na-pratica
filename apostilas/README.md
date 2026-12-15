@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: IA é mais imprevisível que software. E agora? | noticias | [md](noticias/2026-12/M84LY/apostila.md) · [pdf](noticias/2026-12/M84LY/apostila.pdf) |
 | 2026-12-15: Uma máquina de mesa pode proteger dado da empresa? | noticias | [md](noticias/2026-12/M3GFJ/apostila.md) · [pdf](noticias/2026-12/M3GFJ/apostila.pdf) |
 | 2026-12-15: Greenpeace pede pausa no G20. Sua nuvem pode sentir | noticias | [md](noticias/2026-12/M3EUC/apostila.md) · [pdf](noticias/2026-12/M3EUC/apostila.pdf) |
+| 2026-12-15: Salvou um Reel e esqueceu por que salvou | filmes | [md](filmes/2026-12/MZD9Q/apostila.md) · [pdf](filmes/2026-12/MZD9Q/apostila.pdf) |
 | 2026-12-14: Sua bibliografia tem citação que não existe? | tutoriais | [md](tutoriais/2026-12/MVU2Y/apostila.md) · [pdf](tutoriais/2026-12/MVU2Y/apostila.pdf) |
 | 2026-12-14: Prompt de 32K num Spark local responde em 6,22 segundos | tutoriais | [md](tutoriais/2026-12/MTTAR/apostila.md) · [pdf](tutoriais/2026-12/MTTAR/apostila.pdf) |
 | 2026-12-14: Frota de GPUs: treino médio de LLM usa só 17,2% do pico | tutoriais | [md](tutoriais/2026-12/ML7YD/apostila.md) · [pdf](tutoriais/2026-12/ML7YD/apostila.pdf) |
