@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: Garagem, 50 protótipos e um Oculus Rift de 90 graus | reportagens | [md](reportagens/2026-12/MN5CT/apostila.md) · [pdf](reportagens/2026-12/MN5CT/apostila.pdf) |
 | 2026-12-15: Banco e empresa de mídia contratam dev em volume | reportagens | [md](reportagens/2026-12/MMBJJ/apostila.md) · [pdf](reportagens/2026-12/MMBJJ/apostila.pdf) |
 | 2026-12-15: Medir sua marca na IA custa zero e leva minutos | reportagens | [md](reportagens/2026-12/ML5F8/apostila.md) · [pdf](reportagens/2026-12/ML5F8/apostila.pdf) |
+| 2026-12-15: DeepSeek V4.1 Flash: US$ 0,02 por milhão de tokens | reportagens | [md](reportagens/2026-12/MDREL/apostila.md) · [pdf](reportagens/2026-12/MDREL/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
 | 2026-12-15: Chip de IA com um terço a menos no preço | reportagens | [md](reportagens/2026-12/MA8WT/apostila.md) · [pdf](reportagens/2026-12/MA8WT/apostila.pdf) |
 | 2026-12-15: Seu agente consulta o RH com o acesso de quem? | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |

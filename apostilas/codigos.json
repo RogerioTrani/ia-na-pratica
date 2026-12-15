@@ -3170,6 +3170,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-05-madpot-ataques-a-ia-cresceram-800-entre-q1-e-q3",
   "titulo": "MadPot: ataques a IA cresceram 800% entre Q1 e Q3"
  },
+ "MDREL": {
+  "data": "2026-12-15",
+  "formato": "reportagem",
+  "pdf": "2026-12-15-deepseek-v4-1-flash-us-0-02-por-milhao-de-tokens-8870-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MDREL",
+  "titulo": "DeepSeek V4.1 Flash: US$ 0,02 por milhão de tokens"
+ },
  "MDSUX": {
   "data": "2026-12-05",
   "formato": "noticia",
