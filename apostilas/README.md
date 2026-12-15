@@ -64,6 +64,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: Tirar 3% do texto de treino já muda o modelo | noticias | [md](noticias/2026-12/MBYLH/apostila.md) · [pdf](noticias/2026-12/MBYLH/apostila.pdf) |
 | 2026-12-14: Transforme suas anotações em quadrinhos sem desenhar | noticias | [md](noticias/2026-12/M87VJ/apostila.md) · [pdf](noticias/2026-12/M87VJ/apostila.pdf) |
 | 2026-12-14: 300 milhões de estrelas numa foto só | noticias | [md](noticias/2026-12/M6XW7/apostila.md) · [pdf](noticias/2026-12/M6XW7/apostila.pdf) |
+| 2026-12-14: Uma máquina de mesa pode proteger dado da empresa? | noticias | [md](noticias/2026-12/M3GFJ/apostila.md) · [pdf](noticias/2026-12/M3GFJ/apostila.pdf) |
 | 2026-12-13: Acabou o problema de revisar tudo de novo após delegar ao Codex | tutoriais | [md](tutoriais/2026-12/MRXQ6/apostila.md) · [pdf](tutoriais/2026-12/MRXQ6/apostila.pdf) |
 | 2026-12-13: Cinco scripts Python para Ollama local, sem dependências extras | tutoriais | [md](tutoriais/2026-12/MJA7F/apostila.md) · [pdf](tutoriais/2026-12/MJA7F/apostila.pdf) |
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
