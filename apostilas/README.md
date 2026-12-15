@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: Seu MoE roda um prompt por vez? Agrupe o lote | reportagens | [md](reportagens/2026-12/MRPDW/apostila.md) · [pdf](reportagens/2026-12/MRPDW/apostila.pdf) |
 | 2026-12-15: Mesmo modelo, 3,6 min contra 23,8 min por tarefa | reportagens | [md](reportagens/2026-12/MQUYB/apostila.md) · [pdf](reportagens/2026-12/MQUYB/apostila.pdf) |
 | 2026-12-15: OpenBot: o bot que roda na sua infraestrutura | reportagens | [md](reportagens/2026-12/MNF4P/apostila.md) · [pdf](reportagens/2026-12/MNF4P/apostila.pdf) |
+| 2026-12-15: IA pode achar seu tropeço de fala sem marcar emenda | reportagens | [md](reportagens/2026-12/MNEV8/apostila.md) · [pdf](reportagens/2026-12/MNEV8/apostila.pdf) |
 | 2026-12-15: Banco e empresa de mídia contratam dev em volume | reportagens | [md](reportagens/2026-12/MMBJJ/apostila.md) · [pdf](reportagens/2026-12/MMBJJ/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
 | 2026-12-15: Chip de IA com um terço a menos no preço | reportagens | [md](reportagens/2026-12/MA8WT/apostila.md) · [pdf](reportagens/2026-12/MA8WT/apostila.pdf) |
