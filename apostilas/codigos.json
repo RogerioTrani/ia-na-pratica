@@ -4661,6 +4661,13 @@
   "rel": "apostilas/reportagens/2026-12/MYUG6",
   "titulo": "Claude escreve, Codex revisa: o diff inteiro antes do merge"
  },
+ "MYV4M": {
+  "data": "2026-12-14",
+  "formato": "noticia",
+  "pdf": "2026-12-14-seu-limite-do-gpt-6-3-astra-triplicou-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MYV4M",
+  "titulo": "Seu limite do GPT-6.3 Astra triplicou"
+ },
  "MYV9P": {
   "data": "2026-12-05",
   "formato": "reportagem",
