@@ -1,6 +1,6 @@
 # Toda conta nova do Muse já vem com a chave de treino ligada
 
-_2026-12-13 · tutorial_
+_2026-12-14 · tutorial_
 
 Esta apostila ensina a encontrar e desligar a opção que usa as suas conversas com o Muse, assistente de IA da Meta, para treinar os modelos da empresa. Você vai entender por que essa opção vem ligada desde a conta nova e como ela se relaciona com o que o assistente faz por você. Também vai testar o assistente com uma comparação de preço e uma reserva, parando na aprovação antes de confirmar qualquer compromisso. Ao final, você saberá conferir se a chave de treino está desligada e se o assistente continua funcionando normalmente.
 

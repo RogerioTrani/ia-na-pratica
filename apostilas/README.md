@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: O que o `/FastFix Driver` acha quando o touchpad 'quebrou' do nada | tutoriais | [md](tutoriais/2026-12/M8XJM/apostila.md) · [pdf](tutoriais/2026-12/M8XJM/apostila.pdf) |
 | 2026-12-14: OpenCode: dez modelos gratuitos para programar sem cartão | tutoriais | [md](tutoriais/2026-12/M6V6T/apostila.md) · [pdf](tutoriais/2026-12/M6V6T/apostila.pdf) |
 | 2026-12-14: Acabou o problema de racionar perguntas com 233,2 tok/s na sala | tutoriais | [md](tutoriais/2026-12/M522D/apostila.md) · [pdf](tutoriais/2026-12/M522D/apostila.pdf) |
+| 2026-12-14: Toda conta nova do Muse já vem com a chave de treino ligada | tutoriais | [md](tutoriais/2026-12/M444S/apostila.md) · [pdf](tutoriais/2026-12/M444S/apostila.pdf) |
 | 2026-12-14: Celular antigo sem root vira painel de CPU, GPU e RAM do PC | tutoriais | [md](tutoriais/2026-12/M3SV2/apostila.md) · [pdf](tutoriais/2026-12/M3SV2/apostila.pdf) |
 | 2026-12-14: Strata: modelo grande de IA no seu PC, sem API paga | tutoriais | [md](tutoriais/2026-12/M3A9U/apostila.md) · [pdf](tutoriais/2026-12/M3A9U/apostila.pdf) |
 | 2026-12-14: O que acontece entre a ideia e o jogo pronto? | reportagens | [md](reportagens/2026-12/MZC4C/apostila.md) · [pdf](reportagens/2026-12/MZC4C/apostila.pdf) |
@@ -68,7 +69,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-13: Planeje 1h30 antes e gaste menos token com a IA | tutoriais | [md](tutoriais/2026-12/MELVV/apostila.md) · [pdf](tutoriais/2026-12/MELVV/apostila.pdf) |
 | 2026-12-13: Em 1 minuto, descubra se sua suíte falha quando o código quebra | tutoriais | [md](tutoriais/2026-12/M89CE/apostila.md) · [pdf](tutoriais/2026-12/M89CE/apostila.pdf) |
 | 2026-12-13: Tarefas do Gemini: paga compras até o limite que você define | tutoriais | [md](tutoriais/2026-12/M47ES/apostila.md) · [pdf](tutoriais/2026-12/M47ES/apostila.pdf) |
-| 2026-12-13: Toda conta nova do Muse já vem com a chave de treino ligada | tutoriais | [md](tutoriais/2026-12/M444S/apostila.md) · [pdf](tutoriais/2026-12/M444S/apostila.pdf) |
 | 2026-12-13: Phone Harness: seu agente mexe no iPhone sem instalar nada nele | tutoriais | [md](tutoriais/2026-12/M3NQA/apostila.md) · [pdf](tutoriais/2026-12/M3NQA/apostila.pdf) |
 | 2026-12-13: Acabou vasculhar fórum sobre IA com o last30days e Reddit | tutoriais | [md](tutoriais/2026-12/M3HGL/apostila.md) · [pdf](tutoriais/2026-12/M3HGL/apostila.pdf) |
 | 2026-12-13: Claude escreve, Codex revisa: o diff inteiro antes do merge | reportagens | [md](reportagens/2026-12/MYUG6/apostila.md) · [pdf](reportagens/2026-12/MYUG6/apostila.pdf) |
