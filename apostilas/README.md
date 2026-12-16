@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-16: Qwen3.5-9B direto do UEFI, sem sistema operacional | reportagens | [md](reportagens/2026-12/MFVDH/apostila.md) · [pdf](reportagens/2026-12/MFVDH/apostila.pdf) |
 | 2026-12-16: IA acelerou a análise, e a fila foi parar na bancada | reportagens | [md](reportagens/2026-12/MEV8S/apostila.md) · [pdf](reportagens/2026-12/MEV8S/apostila.pdf) |
 | 2026-12-16: Rodou modelo local? A segurança agora é sua | noticias | [md](noticias/2026-12/MP95N/apostila.md) · [pdf](noticias/2026-12/MP95N/apostila.pdf) |
+| 2026-12-16: Mais de 100 criptógrafos contra o bloqueio da IA | noticias | [md](noticias/2026-12/M5JNH/apostila.md) · [pdf](noticias/2026-12/M5JNH/apostila.pdf) |
 | 2026-12-16: Você começa seu agente pelo caso errado | noticias | [md](noticias/2026-12/M57AT/apostila.md) · [pdf](noticias/2026-12/M57AT/apostila.pdf) |
 | 2026-12-15: O que a API vê quando o contrato sai da empresa? | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
 | 2026-12-15: Seu MoE roda um prompt por vez? Agrupe o lote | reportagens | [md](reportagens/2026-12/MRPDW/apostila.md) · [pdf](reportagens/2026-12/MRPDW/apostila.pdf) |
