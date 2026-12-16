@@ -3338,6 +3338,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-07-de-11-para-quase-80-tokens-por-segundo-na-mesma-rtx-3070",
   "titulo": "De 11 para quase 80 tokens por segundo, na mesma RTX 3070"
  },
+ "MFVDH": {
+  "data": "2026-12-16",
+  "formato": "reportagem",
+  "pdf": "2026-12-16-qwen3-5-9b-direto-do-uefi-sem-sistema-operacional-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MFVDH",
+  "titulo": "Qwen3.5-9B direto do UEFI, sem sistema operacional"
+ },
  "MFYFD": {
   "data": "2026-12-14",
   "formato": "tutorial",
