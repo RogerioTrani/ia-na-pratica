@@ -2344,6 +2344,13 @@
   "rel": "apostilas/tutoriais/2026-12/M47ES",
   "titulo": "Tarefas do Gemini: paga compras até o limite que você define"
  },
+ "M49DG": {
+  "data": "2026-12-17",
+  "formato": "noticia",
+  "pdf": "2026-12-17-a-ia-que-fez-a-prova-pode-quebrar-sua-criptografia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M49DG",
+  "titulo": "A IA que fez a prova pode quebrar sua criptografia"
+ },
  "M49V7": {
   "data": "2026-12-06",
   "formato": "reportagem",
