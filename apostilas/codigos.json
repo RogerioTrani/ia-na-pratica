@@ -2960,6 +2960,13 @@
   "rel": "apostilas/noticias/2026-12/MAF3M",
   "titulo": "Cohere Nano: 450 milhões de parâmetros rodam sem nuvem"
  },
+ "MANVN": {
+  "data": "2026-12-17",
+  "formato": "tutorial",
+  "pdf": "2026-12-17-claude-cria-um-app-que-abre-no-seu-computador-com-o-claude-f-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MANVN",
+  "titulo": "Claude cria um app que abre no seu computador com o Claude fechado"
+ },
  "MAPTB": {
   "data": "2026-12-07",
   "formato": "noticia",
