@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-17: Cada um vale US$ 1 milhão. A IA diz que resolveu três | noticias | [md](noticias/2026-12/MD8UH/apostila.md) · [pdf](noticias/2026-12/MD8UH/apostila.pdf) |
 | 2026-12-17: Você não vai usar essa IA. O método, sim. | noticias | [md](noticias/2026-12/M88QU/apostila.md) · [pdf](noticias/2026-12/M88QU/apostila.pdf) |
 | 2026-12-17: Nemotron 3.5: a IA da NVIDIA que pontua em vez de escrever | noticias | [md](noticias/2026-12/M6SJ9/apostila.md) · [pdf](noticias/2026-12/M6SJ9/apostila.pdf) |
+| 2026-12-17: O jurídico da Nvidia discordou do próprio CEO sobre os chips | noticias | [md](noticias/2026-12/M6J2B/apostila.md) · [pdf](noticias/2026-12/M6J2B/apostila.pdf) |
 | 2026-12-17: Você pode estar automatizando a tarefa errada | noticias | [md](noticias/2026-12/M57AT/apostila.md) · [pdf](noticias/2026-12/M57AT/apostila.pdf) |
 | 2026-12-17: A IA que fez a prova pode quebrar sua criptografia | noticias | [md](noticias/2026-12/M49DG/apostila.md) · [pdf](noticias/2026-12/M49DG/apostila.pdf) |
 | 2026-12-16: Qwen3.5-9B direto do UEFI, sem sistema operacional | reportagens | [md](reportagens/2026-12/MFVDH/apostila.md) · [pdf](reportagens/2026-12/MFVDH/apostila.pdf) |
