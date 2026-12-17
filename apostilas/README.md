@@ -11,6 +11,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-17: Você não precisa ser a Meta para rodar os prompts dela | noticias | [md](noticias/2026-12/MPHZ9/apostila.md) · [pdf](noticias/2026-12/MPHZ9/apostila.pdf) |
 | 2026-12-17: Perigoso demais para lançar? O CEO da Anthropic diz que não | noticias | [md](noticias/2026-12/MK9DB/apostila.md) · [pdf](noticias/2026-12/MK9DB/apostila.pdf) |
 | 2026-12-17: Quem assina o erro quando o agente decide sozinho? | noticias | [md](noticias/2026-12/MGCUZ/apostila.md) · [pdf](noticias/2026-12/MGCUZ/apostila.pdf) |
+| 2026-12-17: Ele segura sua migração por mais de 24 horas sem você | noticias | [md](noticias/2026-12/MDJNB/apostila.md) · [pdf](noticias/2026-12/MDJNB/apostila.pdf) |
 | 2026-12-17: Cada um vale US$ 1 milhão. A IA diz que resolveu três | noticias | [md](noticias/2026-12/MD8UH/apostila.md) · [pdf](noticias/2026-12/MD8UH/apostila.pdf) |
 | 2026-12-17: Você não vai usar essa IA. O método, sim. | noticias | [md](noticias/2026-12/M88QU/apostila.md) · [pdf](noticias/2026-12/M88QU/apostila.pdf) |
 | 2026-12-17: Nemotron 3.5: a IA da NVIDIA que pontua em vez de escrever | noticias | [md](noticias/2026-12/M6SJ9/apostila.md) · [pdf](noticias/2026-12/M6SJ9/apostila.pdf) |
@@ -150,7 +151,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Antes de ajustar o LFM3, leia o relatório | noticias | [md](noticias/2026-12/MGY2Y/apostila.md) · [pdf](noticias/2026-12/MGY2Y/apostila.pdf) |
 | 2026-12-12: Seu benchmark mostra o ritmo da IA tarde demais | noticias | [md](noticias/2026-12/MFLPQ/apostila.md) · [pdf](noticias/2026-12/MFLPQ/apostila.pdf) |
 | 2026-12-12: Seus agentes podem virar alvo de regra | noticias | [md](noticias/2026-12/ME7EW/apostila.md) · [pdf](noticias/2026-12/ME7EW/apostila.pdf) |
-| 2026-12-12: Sua IA pode trabalhar sozinha por mais de 24 horas | noticias | [md](noticias/2026-12/MDJNB/apostila.md) · [pdf](noticias/2026-12/MDJNB/apostila.pdf) |
 | 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-12: A conta da API sobe com o GPT-6.3 Astra? | noticias | [md](noticias/2026-12/MABZ8/apostila.md) · [pdf](noticias/2026-12/MABZ8/apostila.pdf) |
 | 2026-12-12: Torrent de música pode custar US$ 107,1 milhões | noticias | [md](noticias/2026-12/M9Z4Z/apostila.md) · [pdf](noticias/2026-12/M9Z4Z/apostila.pdf) |
