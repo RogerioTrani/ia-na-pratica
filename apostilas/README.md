@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-17: Claude cria um app que abre no seu computador com o Claude fechado | tutoriais | [md](tutoriais/2026-12/MANVN/apostila.md) · [pdf](tutoriais/2026-12/MANVN/apostila.pdf) |
 | 2026-12-17: DeepSeek V4.1 Flash: o agente que guarda menos e termina mais | reportagens | [md](reportagens/2026-12/MM624/apostila.md) · [pdf](reportagens/2026-12/MM624/apostila.pdf) |
+| 2026-12-17: Troque a notificação por uma voz de 11,5 MB | noticias | [md](noticias/2026-12/MUYS2/apostila.md) · [pdf](noticias/2026-12/MUYS2/apostila.pdf) |
 | 2026-12-17: Você deixaria um agente do Google mexer no seu e-mail? | noticias | [md](noticias/2026-12/MRVVC/apostila.md) · [pdf](noticias/2026-12/MRVVC/apostila.pdf) |
 | 2026-12-17: Você não sabe o tamanho real do seu time de IA | noticias | [md](noticias/2026-12/MQJBN/apostila.md) · [pdf](noticias/2026-12/MQJBN/apostila.pdf) |
 | 2026-12-17: Você não precisa ser a Meta para rodar os prompts dela | noticias | [md](noticias/2026-12/MPHZ9/apostila.md) · [pdf](noticias/2026-12/MPHZ9/apostila.pdf) |
