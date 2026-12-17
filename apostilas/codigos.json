@@ -3884,6 +3884,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-03-ia-barateia-a-tecnologia-mas-juros-altos-seguem-pesando-no-b",
   "titulo": "IA barateia a tecnologia, mas juros altos seguem pesando no Brasil"
  },
+ "MM624": {
+  "data": "2026-12-17",
+  "formato": "reportagem",
+  "pdf": "2026-12-17-deepseek-v4-1-flash-o-agente-que-guarda-menos-e-termina-mais-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MM624",
+  "titulo": "DeepSeek V4.1 Flash: o agente que guarda menos e termina mais"
+ },
  "MM7CT": {
   "data": "2026-12-07",
   "formato": "noticia",
