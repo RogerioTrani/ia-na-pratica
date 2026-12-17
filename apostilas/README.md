@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-17: Você deixaria um agente do Google mexer no seu e-mail? | noticias | [md](noticias/2026-12/MRVVC/apostila.md) · [pdf](noticias/2026-12/MRVVC/apostila.pdf) |
 | 2026-12-17: Você não sabe o tamanho real do seu time de IA | noticias | [md](noticias/2026-12/MQJBN/apostila.md) · [pdf](noticias/2026-12/MQJBN/apostila.pdf) |
 | 2026-12-17: Você não precisa ser a Meta para rodar os prompts dela | noticias | [md](noticias/2026-12/MPHZ9/apostila.md) · [pdf](noticias/2026-12/MPHZ9/apostila.pdf) |
+| 2026-12-17: Seu agente de código cabe no seu desktop | noticias | [md](noticias/2026-12/MNAQD/apostila.md) · [pdf](noticias/2026-12/MNAQD/apostila.pdf) |
 | 2026-12-17: Perigoso demais para lançar? O CEO da Anthropic diz que não | noticias | [md](noticias/2026-12/MK9DB/apostila.md) · [pdf](noticias/2026-12/MK9DB/apostila.pdf) |
 | 2026-12-17: Quem assina o erro quando o agente decide sozinho? | noticias | [md](noticias/2026-12/MGCUZ/apostila.md) · [pdf](noticias/2026-12/MGCUZ/apostila.pdf) |
 | 2026-12-17: Ele segura sua migração por mais de 24 horas sem você | noticias | [md](noticias/2026-12/MDJNB/apostila.md) · [pdf](noticias/2026-12/MDJNB/apostila.pdf) |
