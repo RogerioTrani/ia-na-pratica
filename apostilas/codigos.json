@@ -4143,6 +4143,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-03-ergo-74-2-no-deepswe-contra-71-3-do-claude-opus-5-5",
   "titulo": "Ergo: 74,2% no DeepSWE, contra 71,3% do Claude Opus 5.5"
  },
+ "MPHZ9": {
+  "data": "2026-12-17",
+  "formato": "noticia",
+  "pdf": "2026-12-17-voce-nao-precisa-ser-a-meta-para-rodar-os-prompts-dela-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MPHZ9",
+  "titulo": "Você não precisa ser a Meta para rodar os prompts dela"
+ },
  "MPJX3": {
   "data": "2026-12-05",
   "formato": "noticia",
