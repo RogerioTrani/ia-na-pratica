@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-17: DeepSeek V4.1 Flash: o agente que guarda menos e termina mais | reportagens | [md](reportagens/2026-12/MM624/apostila.md) · [pdf](reportagens/2026-12/MM624/apostila.pdf) |
 | 2026-12-17: Você não sabe o tamanho real do seu time de IA | noticias | [md](noticias/2026-12/MQJBN/apostila.md) · [pdf](noticias/2026-12/MQJBN/apostila.pdf) |
 | 2026-12-17: Quem assina o erro quando o agente decide sozinho? | noticias | [md](noticias/2026-12/MGCUZ/apostila.md) · [pdf](noticias/2026-12/MGCUZ/apostila.pdf) |
+| 2026-12-17: Nemotron 3.5: a IA da NVIDIA que pontua em vez de escrever | noticias | [md](noticias/2026-12/M6SJ9/apostila.md) · [pdf](noticias/2026-12/M6SJ9/apostila.pdf) |
 | 2026-12-16: Qwen3.5-9B direto do UEFI, sem sistema operacional | reportagens | [md](reportagens/2026-12/MFVDH/apostila.md) · [pdf](reportagens/2026-12/MFVDH/apostila.pdf) |
 | 2026-12-16: IA acelerou a análise, e a fila foi parar na bancada | reportagens | [md](reportagens/2026-12/MEV8S/apostila.md) · [pdf](reportagens/2026-12/MEV8S/apostila.pdf) |
 | 2026-12-16: Rodou modelo local? A segurança agora é sua | noticias | [md](noticias/2026-12/MP95N/apostila.md) · [pdf](noticias/2026-12/MP95N/apostila.pdf) |
