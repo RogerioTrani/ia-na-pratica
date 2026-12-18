@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
 | 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
+| 2026-12-18: Solar Mini 4.5: candidato a tarefa longa e barata | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
 | 2026-12-17: Claude cria um app que abre no seu computador com o Claude fechado | tutoriais | [md](tutoriais/2026-12/MANVN/apostila.md) · [pdf](tutoriais/2026-12/MANVN/apostila.pdf) |
 | 2026-12-17: DeepSeek V4.1 Flash: o agente que guarda menos e termina mais | reportagens | [md](reportagens/2026-12/MM624/apostila.md) · [pdf](reportagens/2026-12/MM624/apostila.pdf) |
 | 2026-12-17: Troque a notificação por uma voz de 11,5 MB | noticias | [md](noticias/2026-12/MUYS2/apostila.md) · [pdf](noticias/2026-12/MUYS2/apostila.pdf) |
@@ -206,7 +207,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-09: Uma tarde no Photoshop agora cabe em um pedido no Gemini | noticias | [md](noticias/2026-12/MQBGA/apostila.md) · [pdf](noticias/2026-12/MQBGA/apostila.pdf) |
 | 2026-12-09: Cohere Nano: 450 milhões de parâmetros rodam sem nuvem | noticias | [md](noticias/2026-12/MAF3M/apostila.md) · [pdf](noticias/2026-12/MAF3M/apostila.pdf) |
 | 2026-12-09: Claude: três pedidos que trocam opinião por resultado rodado | noticias | [md](noticias/2026-12/M7HK7/apostila.md) · [pdf](noticias/2026-12/M7HK7/apostila.pdf) |
-| 2026-12-09: Entrada a US$ 0,10 por milhão num modelo de raciocínio de 512 mil | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
 | 2026-12-09: Um dia depois da ByteDance, a Alibaba reorganiza a IA de empresas | noticias | [md](noticias/2026-12/M2MVU/apostila.md) · [pdf](noticias/2026-12/M2MVU/apostila.pdf) |
 | 2026-12-08: Do zero à primeira skill | tutoriais | [md](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-do-zero-a-primeira-skill/apostila.pdf) |
 | 2026-12-08: Deixe o Claude te entrevistar e ele escreve o pedido pronto | tutoriais | [md](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.md) · [pdf](tutoriais/2026-12/2026-12-08-deixe-o-claude-te-entrevistar-e-ele-escreve-o-pedido-pronto/apostila.pdf) |
