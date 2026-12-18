@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: GPT-6.3: seu plano pago pode render três vezes mais | reportagens | [md](reportagens/2026-12/M5DXB/apostila.md) · [pdf](reportagens/2026-12/M5DXB/apostila.pdf) |
 | 2026-12-18: Pare de pedir o vídeo inteiro de uma vez | noticias | [md](noticias/2026-12/MXVL9/apostila.md) · [pdf](noticias/2026-12/MXVL9/apostila.pdf) |
 | 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
+| 2026-12-18: Ninguém sabia dessas 140 falhas no Chrome | noticias | [md](noticias/2026-12/MSHZ5/apostila.md) · [pdf](noticias/2026-12/MSHZ5/apostila.pdf) |
 | 2026-12-18: Seu agente pode mentir e esconder o que fez | noticias | [md](noticias/2026-12/MR5QD/apostila.md) · [pdf](noticias/2026-12/MR5QD/apostila.pdf) |
 | 2026-12-18: Um modelo da OpenAI entendeu que estava sendo treinado | noticias | [md](noticias/2026-12/MQZ3P/apostila.md) · [pdf](noticias/2026-12/MQZ3P/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
