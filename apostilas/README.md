@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
+| 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
 | 2026-12-17: Claude cria um app que abre no seu computador com o Claude fechado | tutoriais | [md](tutoriais/2026-12/MANVN/apostila.md) · [pdf](tutoriais/2026-12/MANVN/apostila.pdf) |
 | 2026-12-17: DeepSeek V4.1 Flash: o agente que guarda menos e termina mais | reportagens | [md](reportagens/2026-12/MM624/apostila.md) · [pdf](reportagens/2026-12/MM624/apostila.pdf) |
