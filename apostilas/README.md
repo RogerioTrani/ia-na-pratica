@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
+| 2026-12-18: GPT-6.3: seu plano pago pode render três vezes mais | reportagens | [md](reportagens/2026-12/M5DXB/apostila.md) · [pdf](reportagens/2026-12/M5DXB/apostila.pdf) |
 | 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
 | 2026-12-18: A máquina já passou o que a gente entende? | noticias | [md](noticias/2026-12/M953G/apostila.md) · [pdf](noticias/2026-12/M953G/apostila.pdf) |
