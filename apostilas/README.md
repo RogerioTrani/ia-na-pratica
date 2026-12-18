@@ -17,6 +17,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: Fala enquanto você ainda termina a frase, em um só núcleo de CPU | noticias | [md](noticias/2026-12/MB5Y7/apostila.md) · [pdf](noticias/2026-12/MB5Y7/apostila.pdf) |
 | 2026-12-18: A máquina já passou o que a gente entende? | noticias | [md](noticias/2026-12/M953G/apostila.md) · [pdf](noticias/2026-12/M953G/apostila.pdf) |
 | 2026-12-18: Solar Mini 4.5: candidato a tarefa longa e barata | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
+| 2026-12-18: O cérebro do robô cabia em 8 GB — e o braço agiu sozinho | noticias | [md](noticias/2026-12/M2GBE/apostila.md) · [pdf](noticias/2026-12/M2GBE/apostila.pdf) |
 | 2026-12-17: Claude cria um app que abre no seu computador com o Claude fechado | tutoriais | [md](tutoriais/2026-12/MANVN/apostila.md) · [pdf](tutoriais/2026-12/MANVN/apostila.pdf) |
 | 2026-12-17: DeepSeek V4.1 Flash: o agente que guarda menos e termina mais | reportagens | [md](reportagens/2026-12/MM624/apostila.md) · [pdf](reportagens/2026-12/MM624/apostila.pdf) |
 | 2026-12-17: Troque a notificação por uma voz de 11,5 MB | noticias | [md](noticias/2026-12/MUYS2/apostila.md) · [pdf](noticias/2026-12/MUYS2/apostila.pdf) |
@@ -37,7 +38,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-16: IA acelerou a análise, e a fila foi parar na bancada | reportagens | [md](reportagens/2026-12/MEV8S/apostila.md) · [pdf](reportagens/2026-12/MEV8S/apostila.pdf) |
 | 2026-12-16: Rodou modelo local? A segurança agora é sua | noticias | [md](noticias/2026-12/MP95N/apostila.md) · [pdf](noticias/2026-12/MP95N/apostila.pdf) |
 | 2026-12-16: Mais de 100 criptógrafos contra o bloqueio da IA | noticias | [md](noticias/2026-12/M5JNH/apostila.md) · [pdf](noticias/2026-12/M5JNH/apostila.pdf) |
-| 2026-12-16: Esse braço de robô nunca viu demonstração real | noticias | [md](noticias/2026-12/M2GBE/apostila.md) · [pdf](noticias/2026-12/M2GBE/apostila.pdf) |
 | 2026-12-15: O que a API vê quando o contrato sai da empresa? | reportagens | [md](reportagens/2026-12/MWQCP/apostila.md) · [pdf](reportagens/2026-12/MWQCP/apostila.pdf) |
 | 2026-12-15: Seu MoE roda um prompt por vez? Agrupe o lote | reportagens | [md](reportagens/2026-12/MRPDW/apostila.md) · [pdf](reportagens/2026-12/MRPDW/apostila.pdf) |
 | 2026-12-15: Mesmo modelo, 3,6 min contra 23,8 min por tarefa | reportagens | [md](reportagens/2026-12/MQUYB/apostila.md) · [pdf](reportagens/2026-12/MQUYB/apostila.pdf) |
