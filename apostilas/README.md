@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: Ninguém sabia dessas 140 falhas no Chrome | noticias | [md](noticias/2026-12/MSHZ5/apostila.md) · [pdf](noticias/2026-12/MSHZ5/apostila.pdf) |
 | 2026-12-18: Seu agente pode mentir e esconder o que fez | noticias | [md](noticias/2026-12/MR5QD/apostila.md) · [pdf](noticias/2026-12/MR5QD/apostila.pdf) |
 | 2026-12-18: Um modelo da OpenAI entendeu que estava sendo treinado | noticias | [md](noticias/2026-12/MQZ3P/apostila.md) · [pdf](noticias/2026-12/MQZ3P/apostila.pdf) |
+| 2026-12-18: 35 mil robotáxis encomendados e você ainda não pode chamar um | noticias | [md](noticias/2026-12/MNDVX/apostila.md) · [pdf](noticias/2026-12/MNDVX/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
 | 2026-12-18: A IA achou a falha. Quem fecha a porta ainda é você | noticias | [md](noticias/2026-12/MBW4N/apostila.md) · [pdf](noticias/2026-12/MBW4N/apostila.pdf) |
 | 2026-12-18: Fala enquanto você ainda termina a frase, em um só núcleo de CPU | noticias | [md](noticias/2026-12/MB5Y7/apostila.md) · [pdf](noticias/2026-12/MB5Y7/apostila.pdf) |
