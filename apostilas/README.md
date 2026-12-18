@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
 | 2026-12-18: GPT-6.3: seu plano pago pode render três vezes mais | reportagens | [md](reportagens/2026-12/M5DXB/apostila.md) · [pdf](reportagens/2026-12/M5DXB/apostila.pdf) |
 | 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
+| 2026-12-18: Seu agente pode mentir e esconder o que fez | noticias | [md](noticias/2026-12/MR5QD/apostila.md) · [pdf](noticias/2026-12/MR5QD/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
 | 2026-12-18: A IA achou a falha. Quem fecha a porta ainda é você | noticias | [md](noticias/2026-12/MBW4N/apostila.md) · [pdf](noticias/2026-12/MBW4N/apostila.pdf) |
 | 2026-12-18: Fala enquanto você ainda termina a frase, em um só núcleo de CPU | noticias | [md](noticias/2026-12/MB5Y7/apostila.md) · [pdf](noticias/2026-12/MB5Y7/apostila.pdf) |
