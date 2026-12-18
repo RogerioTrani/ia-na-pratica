@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-18: GPT-6.3: seu plano pago pode render três vezes mais | reportagens | [md](reportagens/2026-12/M5DXB/apostila.md) · [pdf](reportagens/2026-12/M5DXB/apostila.pdf) |
 | 2026-12-18: A IA liga pra loja e pergunta o preço | noticias | [md](noticias/2026-12/MST4P/apostila.md) · [pdf](noticias/2026-12/MST4P/apostila.pdf) |
 | 2026-12-18: Sua empresa pode estar 8,1 vezes atrás da de fronteira | noticias | [md](noticias/2026-12/MHX2X/apostila.md) · [pdf](noticias/2026-12/MHX2X/apostila.pdf) |
+| 2026-12-18: Fala enquanto você ainda termina a frase, em um só núcleo de CPU | noticias | [md](noticias/2026-12/MB5Y7/apostila.md) · [pdf](noticias/2026-12/MB5Y7/apostila.pdf) |
 | 2026-12-18: A máquina já passou o que a gente entende? | noticias | [md](noticias/2026-12/M953G/apostila.md) · [pdf](noticias/2026-12/M953G/apostila.pdf) |
 | 2026-12-18: Solar Mini 4.5: candidato a tarefa longa e barata | noticias | [md](noticias/2026-12/M6M9C/apostila.md) · [pdf](noticias/2026-12/M6M9C/apostila.pdf) |
 | 2026-12-17: Claude cria um app que abre no seu computador com o Claude fechado | tutoriais | [md](tutoriais/2026-12/MANVN/apostila.md) · [pdf](tutoriais/2026-12/MANVN/apostila.pdf) |
