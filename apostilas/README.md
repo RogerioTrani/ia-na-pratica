@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: 370 horas não acharam a falha. 15 minutos acharam | noticias | [md](noticias/2026-12/MXYYT/apostila.md) · [pdf](noticias/2026-12/MXYYT/apostila.pdf) |
 | 2026-12-19: O campo vazio é o que derruba sua IA de tabela | noticias | [md](noticias/2026-12/MT6GV/apostila.md) · [pdf](noticias/2026-12/MT6GV/apostila.pdf) |
 | 2026-12-19: A IA que erra molécula quase de graça | noticias | [md](noticias/2026-12/MGL4Z/apostila.md) · [pdf](noticias/2026-12/MGL4Z/apostila.pdf) |
+| 2026-12-19: Direitos para a IA? A Anthropic avisa que isso pode elevar custos | noticias | [md](noticias/2026-12/ME3GC/apostila.md) · [pdf](noticias/2026-12/ME3GC/apostila.pdf) |
 | 2026-12-19: Sua fatura de IA pode cair 71% no fim do mês | noticias | [md](noticias/2026-12/M37TG/apostila.md) · [pdf](noticias/2026-12/M37TG/apostila.pdf) |
 | 2026-12-18: Antes de 2028 existe um 2029 no caminho | reportagens | [md](reportagens/2026-12/MUBZ5/apostila.md) · [pdf](reportagens/2026-12/MUBZ5/apostila.pdf) |
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
