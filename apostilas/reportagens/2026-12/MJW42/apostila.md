@@ -1,6 +1,6 @@
 # DeepSeek escreve o código do chip chinês
 
-_2026-12-18 · reportagem_
+_2026-12-19 · reportagem_
 
 A DeepSeek publicou o update 1214 do V4.1 Flash e afirma ter treinado essa versão em aceleradores Huawei Ascend 950DT junto com GPUs da Nvidia, usando o próprio modelo para escrever kernels do chip que rodam cerca de 3,57 vezes mais rápido que os da versão de outubro. A atualização já está no app de chat, no site e na API, com o mesmo nome e o mesmo preço, e o modelo agora opera o computador sozinho: lê a janela, decide onde clicar, o que digitar e quando rolar. Esta apostila explica o que é um kernel, por que o embargo aos chips Blackwell empurra a China para o hardware doméstico, o que cada número de hardware e de benchmark significa e o que é medição interna da empresa. Você vai aprender onde conferir a chave Computer use no DeepSeek Harness, quais sistemas operacionais são aceitos, como fica a tabela de preços por milhão de tokens no horário de pico e fora dele, e como baixar os pesos sob licença MIT para medir o resultado na sua própria máquina. No fim, há um roteiro de passos para testar hoje, os riscos de permissions em automação e o glossário dos termos que aparecem na história.
 
