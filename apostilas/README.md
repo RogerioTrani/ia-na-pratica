@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: A configuração que quase ninguém mexe no agente | noticias | [md](noticias/2026-12/MUGP8/apostila.md) · [pdf](noticias/2026-12/MUGP8/apostila.pdf) |
 | 2026-12-19: O modelo é do Google, mas quem acelerou ele foi a NVIDIA | noticias | [md](noticias/2026-12/MU5U4/apostila.md) · [pdf](noticias/2026-12/MU5U4/apostila.pdf) |
 | 2026-12-19: O campo vazio é o que derruba sua IA de tabela | noticias | [md](noticias/2026-12/MT6GV/apostila.md) · [pdf](noticias/2026-12/MT6GV/apostila.pdf) |
+| 2026-12-19: Publique suas apostas antes de ter a prova | noticias | [md](noticias/2026-12/MRZA7/apostila.md) · [pdf](noticias/2026-12/MRZA7/apostila.pdf) |
 | 2026-12-19: A Tidal prefere perder 29 milhões de faixas a ter IA | noticias | [md](noticias/2026-12/MRFWM/apostila.md) · [pdf](noticias/2026-12/MRFWM/apostila.pdf) |
 | 2026-12-19: Seu post de IA perde para um pedido de amém | noticias | [md](noticias/2026-12/MN68C/apostila.md) · [pdf](noticias/2026-12/MN68C/apostila.pdf) |
 | 2026-12-19: Seu prompt velho trava o Nano Banana 3 | noticias | [md](noticias/2026-12/MMVAX/apostila.md) · [pdf](noticias/2026-12/MMVAX/apostila.pdf) |
