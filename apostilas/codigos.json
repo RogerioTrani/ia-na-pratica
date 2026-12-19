@@ -3793,6 +3793,13 @@
   "rel": "apostilas/reportagens/2026-12/MKA9M",
   "titulo": "Qwen 3 0,6B aprende a raciocinar sem cadeias anotadas"
  },
+ "MKAD6": {
+  "data": "2026-12-19",
+  "formato": "noticia",
+  "pdf": "2026-12-19-a-ia-melhora-a-nota-nao-o-codigo-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MKAD6",
+  "titulo": "A IA melhora a nota, não o código"
+ },
  "MKBG8": {
   "data": "2026-12-05",
   "formato": "reportagem",
