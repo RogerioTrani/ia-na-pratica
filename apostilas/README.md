@@ -11,6 +11,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: DeepSeek escreve o código do chip chinês | reportagens | [md](reportagens/2026-12/MJW42/apostila.md) · [pdf](reportagens/2026-12/MJW42/apostila.pdf) |
 | 2026-12-19: Tira a cara de robô do texto sem mudar o que ele diz | reportagens | [md](reportagens/2026-12/MJG2H/apostila.md) · [pdf](reportagens/2026-12/MJG2H/apostila.pdf) |
 | 2026-12-19: Teardown: uma frase vira máquina que gira em 3D | reportagens | [md](reportagens/2026-12/MG6L5/apostila.md) · [pdf](reportagens/2026-12/MG6L5/apostila.pdf) |
+| 2026-12-19: Exija dados mínimos antes de dizer 'está certo' | reportagens | [md](reportagens/2026-12/M7TK6/apostila.md) · [pdf](reportagens/2026-12/M7TK6/apostila.pdf) |
 | 2026-12-19: 370 horas não acharam a falha. 15 minutos acharam | noticias | [md](noticias/2026-12/MXYYT/apostila.md) · [pdf](noticias/2026-12/MXYYT/apostila.pdf) |
 | 2026-12-19: O modelo é do Google, mas quem acelerou ele foi a NVIDIA | noticias | [md](noticias/2026-12/MU5U4/apostila.md) · [pdf](noticias/2026-12/MU5U4/apostila.pdf) |
 | 2026-12-19: O campo vazio é o que derruba sua IA de tabela | noticias | [md](noticias/2026-12/MT6GV/apostila.md) · [pdf](noticias/2026-12/MT6GV/apostila.pdf) |
