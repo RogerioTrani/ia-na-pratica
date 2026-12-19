@@ -4829,6 +4829,13 @@
   "rel": "apostilas/tutoriais/2026-12/2026-12-07-cinco-scripts-python-para-ollama-local-sem-dependencias-extr",
   "titulo": "Cinco scripts Python para Ollama local, sem dependências extras"
  },
+ "MUGP8": {
+  "data": "2026-12-19",
+  "formato": "noticia",
+  "pdf": "2026-12-19-a-configuracao-que-quase-ninguem-mexe-no-agente-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MUGP8",
+  "titulo": "A configuração que quase ninguém mexe no agente"
+ },
  "MUHU2": {
   "data": "2026-12-06",
   "formato": "tutorial",
