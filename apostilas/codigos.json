@@ -4269,6 +4269,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras",
   "titulo": "ViT: a imagem vira sequência de vetores, como as palavras"
  },
+ "MQ2PV": {
+  "data": "2026-12-19",
+  "formato": "tutorial",
+  "pdf": "2026-12-18-da-para-treinar-um-gpt-sem-placa-de-video-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MQ2PV",
+  "titulo": "Dá para treinar um GPT sem placa de vídeo?"
+ },
  "MQ2SD": {
   "data": "2026-12-14",
   "formato": "reportagem",

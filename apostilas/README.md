@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
 | 2026-12-18: Antes de 2028 existe um 2029 no caminho | reportagens | [md](reportagens/2026-12/MUBZ5/apostila.md) · [pdf](reportagens/2026-12/MUBZ5/apostila.pdf) |
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
 | 2026-12-18: 'Obrigado' não pesa nada, milhões deles pesam | reportagens | [md](reportagens/2026-12/MPCVN/apostila.md) · [pdf](reportagens/2026-12/MPCVN/apostila.pdf) |
