@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
+| 2026-12-19: O Qwen 4 Max para no meio do seu texto longo | reportagens | [md](reportagens/2026-12/MWMMS/apostila.md) · [pdf](reportagens/2026-12/MWMMS/apostila.pdf) |
 | 2026-12-19: Por que um modelo pequeno acerta mais que um gigante? | reportagens | [md](reportagens/2026-12/MPFAS/apostila.md) · [pdf](reportagens/2026-12/MPFAS/apostila.pdf) |
 | 2026-12-19: DeepSeek escreve o código do chip chinês | reportagens | [md](reportagens/2026-12/MJW42/apostila.md) · [pdf](reportagens/2026-12/MJW42/apostila.pdf) |
 | 2026-12-19: Tira a cara de robô do texto sem mudar o que ele diz | reportagens | [md](reportagens/2026-12/MJG2H/apostila.md) · [pdf](reportagens/2026-12/MJG2H/apostila.pdf) |

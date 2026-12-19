@@ -4941,6 +4941,13 @@
   "rel": "apostilas/noticias/2026-12/MWM9R",
   "titulo": "Um pedido ao Claude achou astro além de Netuno em menos de 5 horas"
  },
+ "MWMMS": {
+  "data": "2026-12-19",
+  "formato": "reportagem",
+  "pdf": "2026-12-19-o-qwen-4-max-para-no-meio-do-seu-texto-longo-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MWMMS",
+  "titulo": "O Qwen 4 Max para no meio do seu texto longo"
+ },
  "MWQCP": {
   "data": "2026-12-15",
   "formato": "reportagem",
