@@ -4486,6 +4486,13 @@
   "rel": "apostilas/reportagens/2026-12/MRF9A",
   "titulo": "Seu resumo de IA chega em áudio antes das 8:30"
  },
+ "MRFWM": {
+  "data": "2026-12-19",
+  "formato": "noticia",
+  "pdf": "2026-12-19-a-tidal-prefere-perder-29-milhoes-de-faixas-a-ter-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MRFWM",
+  "titulo": "A Tidal prefere perder 29 milhões de faixas a ter IA"
+ },
  "MRHLA": {
   "data": "2026-12-02",
   "formato": "tutorial",

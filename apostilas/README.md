@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: Teardown: uma frase vira máquina que gira em 3D | reportagens | [md](reportagens/2026-12/MG6L5/apostila.md) · [pdf](reportagens/2026-12/MG6L5/apostila.pdf) |
 | 2026-12-19: 370 horas não acharam a falha. 15 minutos acharam | noticias | [md](noticias/2026-12/MXYYT/apostila.md) · [pdf](noticias/2026-12/MXYYT/apostila.pdf) |
 | 2026-12-19: O campo vazio é o que derruba sua IA de tabela | noticias | [md](noticias/2026-12/MT6GV/apostila.md) · [pdf](noticias/2026-12/MT6GV/apostila.pdf) |
+| 2026-12-19: A Tidal prefere perder 29 milhões de faixas a ter IA | noticias | [md](noticias/2026-12/MRFWM/apostila.md) · [pdf](noticias/2026-12/MRFWM/apostila.pdf) |
 | 2026-12-19: Seu prompt velho trava o Nano Banana 3 | noticias | [md](noticias/2026-12/MMVAX/apostila.md) · [pdf](noticias/2026-12/MMVAX/apostila.pdf) |
 | 2026-12-19: A IA melhora a nota, não o código | noticias | [md](noticias/2026-12/MKAD6/apostila.md) · [pdf](noticias/2026-12/MKAD6/apostila.pdf) |
 | 2026-12-19: A IA que erra molécula quase de graça | noticias | [md](noticias/2026-12/MGL4Z/apostila.md) · [pdf](noticias/2026-12/MGL4Z/apostila.pdf) |
