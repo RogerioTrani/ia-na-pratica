@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
 | 2026-12-19: Tira a cara de robô do texto sem mudar o que ele diz | reportagens | [md](reportagens/2026-12/MJG2H/apostila.md) · [pdf](reportagens/2026-12/MJG2H/apostila.pdf) |
+| 2026-12-19: 370 horas não acharam a falha. 15 minutos acharam | noticias | [md](noticias/2026-12/MXYYT/apostila.md) · [pdf](noticias/2026-12/MXYYT/apostila.pdf) |
 | 2026-12-19: Sua fatura de IA pode cair 71% no fim do mês | noticias | [md](noticias/2026-12/M37TG/apostila.md) · [pdf](noticias/2026-12/M37TG/apostila.pdf) |
 | 2026-12-18: Antes de 2028 existe um 2029 no caminho | reportagens | [md](reportagens/2026-12/MUBZ5/apostila.md) · [pdf](reportagens/2026-12/MUBZ5/apostila.pdf) |
 | 2026-12-18: Titanium: a IA do Google que acha a falha e entrega o conserto | reportagens | [md](reportagens/2026-12/MPCYZ/apostila.md) · [pdf](reportagens/2026-12/MPCYZ/apostila.pdf) |
