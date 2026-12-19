@@ -4087,6 +4087,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-07-uma-chamada-de-api-para-imagem-voz-e-lip-sync-na-elevenlabs",
   "titulo": "Uma chamada de API para imagem, voz e lip sync na ElevenLabs"
  },
+ "MMVAX": {
+  "data": "2026-12-19",
+  "formato": "noticia",
+  "pdf": "2026-12-19-seu-prompt-velho-trava-o-nano-banana-3-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MMVAX",
+  "titulo": "Seu prompt velho trava o Nano Banana 3"
+ },
  "MMWMF": {
   "data": "2026-12-14",
   "formato": "reportagem",
