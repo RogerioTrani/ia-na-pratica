@@ -20,6 +20,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: A Tidal prefere perder 29 milhões de faixas a ter IA | noticias | [md](noticias/2026-12/MRFWM/apostila.md) · [pdf](noticias/2026-12/MRFWM/apostila.pdf) |
 | 2026-12-19: Seu post de IA perde para um pedido de amém | noticias | [md](noticias/2026-12/MN68C/apostila.md) · [pdf](noticias/2026-12/MN68C/apostila.pdf) |
 | 2026-12-19: Seu prompt velho trava o Nano Banana 3 | noticias | [md](noticias/2026-12/MMVAX/apostila.md) · [pdf](noticias/2026-12/MMVAX/apostila.pdf) |
+| 2026-12-19: O veto da Nvidia não obriga o seu fornecedor | noticias | [md](noticias/2026-12/MMDR9/apostila.md) · [pdf](noticias/2026-12/MMDR9/apostila.pdf) |
 | 2026-12-19: A IA melhora a nota, não o código | noticias | [md](noticias/2026-12/MKAD6/apostila.md) · [pdf](noticias/2026-12/MKAD6/apostila.pdf) |
 | 2026-12-19: A IA que erra molécula quase de graça | noticias | [md](noticias/2026-12/MGL4Z/apostila.md) · [pdf](noticias/2026-12/MGL4Z/apostila.pdf) |
 | 2026-12-19: Direitos para a IA? A Anthropic avisa que isso pode elevar custos | noticias | [md](noticias/2026-12/ME3GC/apostila.md) · [pdf](noticias/2026-12/ME3GC/apostila.pdf) |
