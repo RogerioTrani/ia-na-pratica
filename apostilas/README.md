@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-20: Monte uma skill no Claude Code sem escrever código | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
+| 2026-12-20: OpenSauce: o robô herda habilidade em vez de treinar | reportagens | [md](reportagens/2026-12/MCK89/apostila.md) · [pdf](reportagens/2026-12/MCK89/apostila.pdf) |
 | 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
 | 2026-12-20: Pare de dar tarefa de mil passos ao agente | noticias | [md](noticias/2026-12/MY2ED/apostila.md) · [pdf](noticias/2026-12/MY2ED/apostila.pdf) |
 | 2026-12-20: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
