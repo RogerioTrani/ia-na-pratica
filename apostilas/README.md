@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
 | 2026-12-20: O clone do Skydive foi escrito pelo próprio Skydive | noticias | [md](noticias/2026-12/MHT77/apostila.md) · [pdf](noticias/2026-12/MHT77/apostila.pdf) |
 | 2026-12-20: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
@@ -79,7 +80,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: DeepSeek V4.1 Flash: US$ 0,02 por milhão de tokens | reportagens | [md](reportagens/2026-12/MDREL/apostila.md) · [pdf](reportagens/2026-12/MDREL/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
 | 2026-12-15: Chip de IA com um terço a menos no preço | reportagens | [md](reportagens/2026-12/MA8WT/apostila.md) · [pdf](reportagens/2026-12/MA8WT/apostila.pdf) |
-| 2026-12-15: Seu agente consulta o RH com o acesso de quem? | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
 | 2026-12-15: Lean recusa qualquer salto lógico da IA | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-15: Notícia boa e a ação cai? Olhe o calendário | noticias | [md](noticias/2026-12/MUD2F/apostila.md) · [pdf](noticias/2026-12/MUD2F/apostila.pdf) |
 | 2026-12-15: Dario Amodei decide conversando com um cavalo | noticias | [md](noticias/2026-12/MT3Z8/apostila.md) · [pdf](noticias/2026-12/MT3Z8/apostila.pdf) |
