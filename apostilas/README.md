@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: Monte uma skill no Claude Code sem escrever código | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-20: ComfyUI: um comando baixa os 9,76 GiB e monta o vídeo com som | tutoriais | [md](tutoriais/2026-12/MPZLR/apostila.md) · [pdf](tutoriais/2026-12/MPZLR/apostila.pdf) |
 | 2026-12-20: Qwen SVG: como trocar a cor de uma cena de IA sem quebrar o resto | reportagens | [md](reportagens/2026-12/MTLR4/apostila.md) · [pdf](reportagens/2026-12/MTLR4/apostila.pdf) |
+| 2026-12-20: DeepSeek escreve o código do chip chinês | reportagens | [md](reportagens/2026-12/MJW42/apostila.md) · [pdf](reportagens/2026-12/MJW42/apostila.pdf) |
 | 2026-12-20: OpenSauce: o robô herda habilidade em vez de treinar | reportagens | [md](reportagens/2026-12/MCK89/apostila.md) · [pdf](reportagens/2026-12/MCK89/apostila.pdf) |
 | 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
 | 2026-12-20: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
@@ -22,7 +23,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: O Qwen 4 Max para no meio do seu texto longo | reportagens | [md](reportagens/2026-12/MWMMS/apostila.md) · [pdf](reportagens/2026-12/MWMMS/apostila.pdf) |
 | 2026-12-19: Por que um modelo pequeno acerta mais que um gigante? | reportagens | [md](reportagens/2026-12/MPFAS/apostila.md) · [pdf](reportagens/2026-12/MPFAS/apostila.pdf) |
 | 2026-12-19: Qual versão do DeepSeek respondeu seu teste? | reportagens | [md](reportagens/2026-12/MPF4F/apostila.md) · [pdf](reportagens/2026-12/MPF4F/apostila.pdf) |
-| 2026-12-19: DeepSeek escreve o código do chip chinês | reportagens | [md](reportagens/2026-12/MJW42/apostila.md) · [pdf](reportagens/2026-12/MJW42/apostila.pdf) |
 | 2026-12-19: Tira a cara de robô do texto sem mudar o que ele diz | reportagens | [md](reportagens/2026-12/MJG2H/apostila.md) · [pdf](reportagens/2026-12/MJG2H/apostila.pdf) |
 | 2026-12-19: Teardown: uma frase vira máquina que gira em 3D | reportagens | [md](reportagens/2026-12/MG6L5/apostila.md) · [pdf](reportagens/2026-12/MG6L5/apostila.pdf) |
 | 2026-12-19: Exija dados mínimos antes de dizer 'está certo' | reportagens | [md](reportagens/2026-12/M7TK6/apostila.md) · [pdf](reportagens/2026-12/M7TK6/apostila.pdf) |
