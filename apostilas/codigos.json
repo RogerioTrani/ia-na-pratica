@@ -4381,6 +4381,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-03-vit-a-imagem-vira-sequencia-de-vetores-como-as-palavras",
   "titulo": "ViT: a imagem vira sequência de vetores, como as palavras"
  },
+ "MPZLR": {
+  "data": "2026-12-20",
+  "formato": "tutorial",
+  "pdf": "2026-12-20-comfyui-um-comando-baixa-os-9-76-gib-e-monta-o-video-com-som-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MPZLR",
+  "titulo": "ComfyUI: um comando baixa os 9,76 GiB e monta o vídeo com som"
+ },
  "MQ2PV": {
   "data": "2026-12-19",
   "formato": "tutorial",
