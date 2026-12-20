@@ -2449,6 +2449,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-04-tradutor-de-ponta-em-3-5-dias-e-oito-gpus-com-41-8-bleu",
   "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
  },
+ "M4XSA": {
+  "data": "2026-12-20",
+  "formato": "noticia",
+  "pdf": "2026-12-20-a-anthropic-freou-o-proximo-opus-antes-de-perder-o-controle-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M4XSA",
+  "titulo": "A Anthropic freou o próximo Opus antes de perder o controle"
+ },
  "M522D": {
   "data": "2026-12-14",
   "formato": "tutorial",

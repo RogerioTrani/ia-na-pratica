@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: A China vai treinar suas IAs no Rio de Janeiro, só que não amanhã | noticias | [md](noticias/2026-12/MT7N8/apostila.md) · [pdf](noticias/2026-12/MT7N8/apostila.pdf) |
 | 2026-12-20: O clone do Skydive foi escrito pelo próprio Skydive | noticias | [md](noticias/2026-12/MHT77/apostila.md) · [pdf](noticias/2026-12/MHT77/apostila.pdf) |
 | 2026-12-20: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
+| 2026-12-20: A Anthropic freou o próximo Opus antes de perder o controle | noticias | [md](noticias/2026-12/M4XSA/apostila.md) · [pdf](noticias/2026-12/M4XSA/apostila.pdf) |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
 | 2026-12-19: O Qwen 4 Max para no meio do seu texto longo | reportagens | [md](reportagens/2026-12/MWMMS/apostila.md) · [pdf](reportagens/2026-12/MWMMS/apostila.pdf) |
 | 2026-12-19: Por que um modelo pequeno acerta mais que um gigante? | reportagens | [md](reportagens/2026-12/MPFAS/apostila.md) · [pdf](reportagens/2026-12/MPFAS/apostila.pdf) |
