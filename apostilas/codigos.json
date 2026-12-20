@@ -3450,6 +3450,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-07-de-11-para-quase-80-tokens-por-segundo-na-mesma-rtx-3070",
   "titulo": "De 11 para quase 80 tokens por segundo, na mesma RTX 3070"
  },
+ "MFV6P": {
+  "data": "2026-12-20",
+  "formato": "noticia",
+  "pdf": "2026-12-20-20-5-gib-rodando-num-notebook-de-16-gb-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MFV6P",
+  "titulo": "20,5 GiB rodando num notebook de 16 GB"
+ },
  "MFVDH": {
   "data": "2026-12-16",
   "formato": "reportagem",
