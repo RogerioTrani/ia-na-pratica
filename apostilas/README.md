@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: ComfyUI: um comando baixa os 9,76 GiB e monta o vídeo com som | tutoriais | [md](tutoriais/2026-12/MPZLR/apostila.md) · [pdf](tutoriais/2026-12/MPZLR/apostila.pdf) |
 | 2026-12-20: OpenSauce: o robô herda habilidade em vez de treinar | reportagens | [md](reportagens/2026-12/MCK89/apostila.md) · [pdf](reportagens/2026-12/MCK89/apostila.pdf) |
 | 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
+| 2026-12-20: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-20: Pare de dar tarefa de mil passos ao agente | noticias | [md](noticias/2026-12/MY2ED/apostila.md) · [pdf](noticias/2026-12/MY2ED/apostila.pdf) |
 | 2026-12-20: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
 | 2026-12-20: Seu agente de código some no dia do lançamento | noticias | [md](noticias/2026-12/MWQTQ/apostila.md) · [pdf](noticias/2026-12/MWQTQ/apostila.pdf) |
@@ -88,7 +89,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-15: DeepSeek V4.1 Flash: US$ 0,02 por milhão de tokens | reportagens | [md](reportagens/2026-12/MDREL/apostila.md) · [pdf](reportagens/2026-12/MDREL/apostila.pdf) |
 | 2026-12-15: A IA achou uma falha. Cadê a prova? | reportagens | [md](reportagens/2026-12/MAYKS/apostila.md) · [pdf](reportagens/2026-12/MAYKS/apostila.pdf) |
 | 2026-12-15: Chip de IA com um terço a menos no preço | reportagens | [md](reportagens/2026-12/MA8WT/apostila.md) · [pdf](reportagens/2026-12/MA8WT/apostila.pdf) |
-| 2026-12-15: Lean recusa qualquer salto lógico da IA | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-15: Notícia boa e a ação cai? Olhe o calendário | noticias | [md](noticias/2026-12/MUD2F/apostila.md) · [pdf](noticias/2026-12/MUD2F/apostila.pdf) |
 | 2026-12-15: Dario Amodei decide conversando com um cavalo | noticias | [md](noticias/2026-12/MT3Z8/apostila.md) · [pdf](noticias/2026-12/MT3Z8/apostila.pdf) |
 | 2026-12-15: Semanas esperando um mapa 3D de proteína? Horas | noticias | [md](noticias/2026-12/MLAX4/apostila.md) · [pdf](noticias/2026-12/MLAX4/apostila.pdf) |
