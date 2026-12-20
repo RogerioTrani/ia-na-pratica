@@ -5046,6 +5046,13 @@
   "rel": "apostilas/reportagens/2026-12/MWQCP",
   "titulo": "O que a API vê quando o contrato sai da empresa?"
  },
+ "MWQTQ": {
+  "data": "2026-12-20",
+  "formato": "noticia",
+  "pdf": "2026-12-20-seu-agente-de-codigo-some-no-dia-do-lancamento-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MWQTQ",
+  "titulo": "Seu agente de código some no dia do lançamento"
+ },
  "MWSY3": {
   "data": "2026-12-03",
   "formato": "noticia",
