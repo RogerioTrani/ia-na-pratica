@@ -4,6 +4,8 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-21: Seu ex-empregador pode virar seu investidor | noticias | [md](noticias/2026-12/M568R/apostila.md) · [pdf](noticias/2026-12/M568R/apostila.pdf) |
+| 2026-12-21: Sem digitar nada, a IA acertou 71% das letras | noticias | [md](noticias/2026-12/M2VMG/apostila.md) · [pdf](noticias/2026-12/M2VMG/apostila.pdf) |
 | 2026-12-20: Monte uma skill no Claude Code sem escrever código | tutoriais | [md](tutoriais/2026-12/MXNG8/apostila.md) · [pdf](tutoriais/2026-12/MXNG8/apostila.pdf) |
 | 2026-12-20: Desmonte um vídeo plano por plano e saia com a receita | tutoriais | [md](tutoriais/2026-12/MVG98/apostila.md) · [pdf](tutoriais/2026-12/MVG98/apostila.pdf) |
 | 2026-12-20: ComfyUI: um comando baixa os 9,76 GiB e monta o vídeo com som | tutoriais | [md](tutoriais/2026-12/MPZLR/apostila.md) · [pdf](tutoriais/2026-12/MPZLR/apostila.pdf) |
