@@ -3940,6 +3940,13 @@
   "rel": "apostilas/noticias/2026-12/MKFAW",
   "titulo": "Seu agente sempre pede a GPU mais cara"
  },
+ "MKL7E": {
+  "data": "2026-12-22",
+  "formato": "tutorial",
+  "pdf": "2026-12-22-duas-pessoas-digitam-no-mesmo-claude-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MKL7E",
+  "titulo": "Duas pessoas digitam no mesmo Claude"
+ },
  "MKNAF": {
   "data": "2026-12-06",
   "formato": "reportagem",
