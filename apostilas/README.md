@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-22: Claude 3D Builds: faça seu suporte de celular | tutoriais | [md](tutoriais/2026-12/MWDJD/apostila.md) · [pdf](tutoriais/2026-12/MWDJD/apostila.pdf) |
+| 2026-12-22: Claude 3D Builds: crie objetos reais sem saber CAD | reportagens | [md](reportagens/2026-12/MRRQC/apostila.md) · [pdf](reportagens/2026-12/MRRQC/apostila.pdf) |
 | 2026-12-22: O Astra agora vê e ouve o que você gravou | reportagens | [md](reportagens/2026-12/M23K4/apostila.md) · [pdf](reportagens/2026-12/M23K4/apostila.pdf) |
 | 2026-12-21: Você pediu um chip. Eles casaram e a OpenAI desligou tudo | noticias | [md](noticias/2026-12/MZQV3/apostila.md) · [pdf](noticias/2026-12/MZQV3/apostila.pdf) |
 | 2026-12-21: Troque ditar cada palavra por falar a intenção | noticias | [md](noticias/2026-12/ML6NF/apostila.md) · [pdf](noticias/2026-12/ML6NF/apostila.pdf) |
