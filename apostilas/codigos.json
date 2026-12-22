@@ -5123,6 +5123,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-03-coloquei-4-ias-para-programar-no-mesmo-codigo-e-quase-perdi-",
   "titulo": "Coloquei 4 IAs para programar no mesmo código (e quase perdi o projeto inteiro)"
  },
+ "MWDJD": {
+  "data": "2026-12-22",
+  "formato": "tutorial",
+  "pdf": "2026-12-22-claude-3d-builds-faca-seu-suporte-de-celular-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MWDJD",
+  "titulo": "Claude 3D Builds: faça seu suporte de celular"
+ },
  "MWFBA": {
   "data": "2026-12-11",
   "formato": "noticia",
