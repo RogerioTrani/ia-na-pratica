@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-21: Troque ditar cada palavra por falar a intenção | noticias | [md](noticias/2026-12/ML6NF/apostila.md) · [pdf](noticias/2026-12/ML6NF/apostila.pdf) |
 | 2026-12-21: Claude 5.6 saiu hoje e encarou 1.048 correções | noticias | [md](noticias/2026-12/MHUXG/apostila.md) · [pdf](noticias/2026-12/MHUXG/apostila.pdf) |
+| 2026-12-21: Fale e o e-mail se escreve, menos no terminal e na senha | noticias | [md](noticias/2026-12/M895Z/apostila.md) · [pdf](noticias/2026-12/M895Z/apostila.pdf) |
 | 2026-12-21: Seu ex-empregador pode virar seu investidor | noticias | [md](noticias/2026-12/M568R/apostila.md) · [pdf](noticias/2026-12/M568R/apostila.pdf) |
 | 2026-12-21: Seu agente pode largar a entrega por um casamento | noticias | [md](noticias/2026-12/M4S9Y/apostila.md) · [pdf](noticias/2026-12/M4S9Y/apostila.pdf) |
 | 2026-12-21: Três anúncios de IA. Nenhum prêmio liberado. | noticias | [md](noticias/2026-12/M39TJ/apostila.md) · [pdf](noticias/2026-12/M39TJ/apostila.pdf) |
