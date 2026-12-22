@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-22: Claude 3D Builds: crie objetos reais sem saber CAD | reportagens | [md](reportagens/2026-12/MRRQC/apostila.md) · [pdf](reportagens/2026-12/MRRQC/apostila.pdf) |
 | 2026-12-22: O Astra agora vê e ouve o que você gravou | reportagens | [md](reportagens/2026-12/M23K4/apostila.md) · [pdf](reportagens/2026-12/M23K4/apostila.pdf) |
 | 2026-12-22: Pegue 1 hora de vídeo e descubra onde a IA é surda | noticias | [md](noticias/2026-12/MVWL7/apostila.md) · [pdf](noticias/2026-12/MVWL7/apostila.pdf) |
+| 2026-12-22: Troque 'eu tinha que lembrar' por um pedido contínuo | noticias | [md](noticias/2026-12/MNGR7/apostila.md) · [pdf](noticias/2026-12/MNGR7/apostila.pdf) |
 | 2026-12-22: Você sabe conferir o que a IA entregou hoje? | noticias | [md](noticias/2026-12/MEYEU/apostila.md) · [pdf](noticias/2026-12/MEYEU/apostila.pdf) |
 | 2026-12-21: Você pediu um chip. Eles casaram e a OpenAI desligou tudo | noticias | [md](noticias/2026-12/MZQV3/apostila.md) · [pdf](noticias/2026-12/MZQV3/apostila.pdf) |
 | 2026-12-21: Troque ditar cada palavra por falar a intenção | noticias | [md](noticias/2026-12/ML6NF/apostila.md) · [pdf](noticias/2026-12/ML6NF/apostila.pdf) |
