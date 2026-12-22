@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-22: Claude 3D Builds: faça seu suporte de celular | tutoriais | [md](tutoriais/2026-12/MWDJD/apostila.md) · [pdf](tutoriais/2026-12/MWDJD/apostila.pdf) |
 | 2026-12-22: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
 | 2026-12-22: Claude 3D Builds: crie objetos reais sem saber CAD | reportagens | [md](reportagens/2026-12/MRRQC/apostila.md) · [pdf](reportagens/2026-12/MRRQC/apostila.pdf) |
+| 2026-12-22: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-22: O Astra agora vê e ouve o que você gravou | reportagens | [md](reportagens/2026-12/M23K4/apostila.md) · [pdf](reportagens/2026-12/M23K4/apostila.pdf) |
 | 2026-12-22: Pegue 1 hora de vídeo e descubra onde a IA é surda | noticias | [md](noticias/2026-12/MVWL7/apostila.md) · [pdf](noticias/2026-12/MVWL7/apostila.pdf) |
 | 2026-12-22: Troque 'eu tinha que lembrar' por um pedido contínuo | noticias | [md](noticias/2026-12/MNGR7/apostila.md) · [pdf](noticias/2026-12/MNGR7/apostila.pdf) |
@@ -27,7 +28,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: DeepSeek escreve o código do chip chinês | reportagens | [md](reportagens/2026-12/MJW42/apostila.md) · [pdf](reportagens/2026-12/MJW42/apostila.pdf) |
 | 2026-12-20: OpenSauce: o robô herda habilidade em vez de treinar | reportagens | [md](reportagens/2026-12/MCK89/apostila.md) · [pdf](reportagens/2026-12/MCK89/apostila.pdf) |
 | 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
-| 2026-12-20: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-20: Pare de dar tarefa de mil passos ao agente | noticias | [md](noticias/2026-12/MY2ED/apostila.md) · [pdf](noticias/2026-12/MY2ED/apostila.pdf) |
 | 2026-12-20: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
 | 2026-12-20: Seu agente de código some no dia do lançamento | noticias | [md](noticias/2026-12/MWQTQ/apostila.md) · [pdf](noticias/2026-12/MWQTQ/apostila.pdf) |
