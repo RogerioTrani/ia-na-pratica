@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-21: Você pediu um chip. Eles casaram e a OpenAI desligou tudo | noticias | [md](noticias/2026-12/MZQV3/apostila.md) · [pdf](noticias/2026-12/MZQV3/apostila.pdf) |
 | 2026-12-21: Troque ditar cada palavra por falar a intenção | noticias | [md](noticias/2026-12/ML6NF/apostila.md) · [pdf](noticias/2026-12/ML6NF/apostila.pdf) |
 | 2026-12-21: Claude 5.6 saiu hoje e encarou 1.048 correções | noticias | [md](noticias/2026-12/MHUXG/apostila.md) · [pdf](noticias/2026-12/MHUXG/apostila.pdf) |
 | 2026-12-21: Fale e o e-mail se escreve, menos no terminal e na senha | noticias | [md](noticias/2026-12/M895Z/apostila.md) · [pdf](noticias/2026-12/M895Z/apostila.pdf) |
