@@ -4115,6 +4115,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-04-acabou-o-problema-de-adivinhar-a-origem-de-um-texto-no-vibe",
   "titulo": "Acabou o problema de adivinhar a origem de um texto no Vibe"
  },
+ "MLQTS": {
+  "data": "2026-12-23",
+  "formato": "noticia",
+  "pdf": "2026-12-22-por-que-300-tokens-por-segundo-so-vale-na-rtx-5090-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MLQTS",
+  "titulo": "Por que 300 tokens por segundo só vale na RTX 5090"
+ },
  "MLWYZ": {
   "data": "2026-12-04",
   "formato": "reportagem",
