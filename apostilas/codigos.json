@@ -4997,6 +4997,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-07-claude-escreve-codex-revisa-o-diff-inteiro-antes-do-merge",
   "titulo": "Claude escreve, Codex revisa: o diff inteiro antes do merge"
  },
+ "MU9LJ": {
+  "data": "2026-12-23",
+  "formato": "noticia",
+  "pdf": "2026-12-23-troque-o-gemini-cli-por-quem-assume-a-tarefa-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MU9LJ",
+  "titulo": "Troque o Gemini CLI por quem assume a tarefa"
+ },
  "MUBZ5": {
   "data": "2026-12-18",
   "formato": "reportagem",
