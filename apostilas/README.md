@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-23: Você descreve, o Claude monta as engrenagens sem motor | noticias | [md](noticias/2026-12/MRHHZ/apostila.md) · [pdf](noticias/2026-12/MRHHZ/apostila.pdf) |
 | 2026-12-23: Por que 300 tokens por segundo só vale na RTX 5090 | noticias | [md](noticias/2026-12/MLQTS/apostila.md) · [pdf](noticias/2026-12/MLQTS/apostila.pdf) |
 | 2026-12-22: Claude 3D Builds: faça seu suporte de celular | tutoriais | [md](tutoriais/2026-12/MWDJD/apostila.md) · [pdf](tutoriais/2026-12/MWDJD/apostila.pdf) |
 | 2026-12-22: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
