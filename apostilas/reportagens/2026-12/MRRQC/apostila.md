@@ -1,6 +1,6 @@
 # Claude 3D Builds: crie objetos reais sem saber CAD
 
-_2026-12-22 · reportagem_
+_2026-12-23 · reportagem_
 
 O Claude 3D Builds transforma uma descrição em português no projeto de um objeto de verdade, para imprimir em 3D ou montar à mão. Esta apostila explica como o recurso funciona, da primeira frase até o arquivo pronto, para quem nunca abriu um programa de desenho técnico. Você vai saber escrever um bom pedido, corrigir medidas, testar a peça na simulação e escolher o formato certo de arquivo. Também vai entender por que uma peça aprovada no teste ainda pode quebrar, quem tem acesso e o que pesa no limite de uso do plano.
 
