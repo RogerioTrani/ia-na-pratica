@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-23: Troque o Gemini CLI por quem assume a tarefa | noticias | [md](noticias/2026-12/MU9LJ/apostila.md) · [pdf](noticias/2026-12/MU9LJ/apostila.pdf) |
 | 2026-12-23: Você descreve, o Claude monta as engrenagens sem motor | noticias | [md](noticias/2026-12/MRHHZ/apostila.md) · [pdf](noticias/2026-12/MRHHZ/apostila.pdf) |
 | 2026-12-23: Por que 300 tokens por segundo só vale na RTX 5090 | noticias | [md](noticias/2026-12/MLQTS/apostila.md) · [pdf](noticias/2026-12/MLQTS/apostila.pdf) |
+| 2026-12-23: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-23: Seu PDF virou programa de áudio com até dez vozes | noticias | [md](noticias/2026-12/M7ZQ6/apostila.md) · [pdf](noticias/2026-12/M7ZQ6/apostila.pdf) |
 | 2026-12-23: Seu número de tendência no AI insights nunca foi exato | noticias | [md](noticias/2026-12/M7SM4/apostila.md) · [pdf](noticias/2026-12/M7SM4/apostila.pdf) |
 | 2026-12-23: GLM-5.4 passa duas vezes pelas mesmas camadas antes de escrever | noticias | [md](noticias/2026-12/M5NHQ/apostila.md) · [pdf](noticias/2026-12/M5NHQ/apostila.pdf) |
@@ -40,7 +41,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: Seu agente de código some no dia do lançamento | noticias | [md](noticias/2026-12/MWQTQ/apostila.md) · [pdf](noticias/2026-12/MWQTQ/apostila.pdf) |
 | 2026-12-20: A China vai treinar suas IAs no Rio de Janeiro, só que não amanhã | noticias | [md](noticias/2026-12/MT7N8/apostila.md) · [pdf](noticias/2026-12/MT7N8/apostila.pdf) |
 | 2026-12-20: O clone do Skydive foi escrito pelo próprio Skydive | noticias | [md](noticias/2026-12/MHT77/apostila.md) · [pdf](noticias/2026-12/MHT77/apostila.pdf) |
-| 2026-12-20: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-20: US$ 230 bilhões em um dia e o teu Claude igual | noticias | [md](noticias/2026-12/M75KD/apostila.md) · [pdf](noticias/2026-12/M75KD/apostila.pdf) |
 | 2026-12-20: A Anthropic freou o próximo Opus antes de perder o controle | noticias | [md](noticias/2026-12/M4XSA/apostila.md) · [pdf](noticias/2026-12/M4XSA/apostila.pdf) |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |

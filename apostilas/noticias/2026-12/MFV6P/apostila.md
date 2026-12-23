@@ -1,6 +1,6 @@
 # 20,5 GiB rodando num notebook de 16 GB
 
-_2026-12-20 · noticia_
+_2026-12-23 · noticia_
 
 Duas novas versões do Qwen4-35B-A3B — Q3 (Balanced) e Q2 (Compact) — deixaram o modelo da Alibaba rodar com contexto cheio em laptops de 16 GB e 24 GB, usando o LiteRT-LM, motor open-source do Google para rodar IA no próprio aparelho. Ao ler esta apostila você entende por que um arquivo de 20,5 GiB coube numa máquina de 16 GB: o dicionário de embeddings de ~10 GiB fica no SSD, as camadas sensíveis ficam em 8 bits e só os experts MoE descem para 2–4 bits. Você vai saber comparar as três variantes (Q4, Q3, Q2) pelos números de memória, qualidade e velocidade medidos, escolher a que cabe na sua máquina e conferir se a escolha faz sentido para o seu tipo de tarefa. Também sai daqui com os comandos exatos de instalação, execução no Mac e em Windows/Linux com GPU NVIDIA RTX, e a montagem de um agente de código offline com o Hermes Agent. No fim, vê os limites desses números e o que a equipe do LiteRT-LM promete em seguida.
 
