@@ -1,6 +1,6 @@
 # Claude 3D Builds: faça seu suporte de celular
 
-_2026-12-22 · tutorial_
+_2026-12-23 · tutorial_
 
 Aqui você aprende a criar um suporte de celular sob medida com o Claude 3D Builds e a transformá-lo em um molde de papelão, para fazer com tesoura e cola. Depois de ler, você vai saber escrever um pedido com função, medidas, material e limite de peças, e conseguir um modelo em 3D em vez de um desenho parado. Também vai saber procurar defeitos por baixo da peça, testar o equilíbrio com um empurrão de força conhecida e voltar a uma versão anterior quando uma mudança der errado. Os números vêm de uma sessão real, com os tropeços incluídos. O suporte foi testado em simulação e ainda não foi cortado nem montado, por isso há um ensaio em retalho antes da montagem.
 
