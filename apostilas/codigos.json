@@ -4724,6 +4724,13 @@
   "rel": "apostilas/reportagens/2026-12/MRPDW",
   "titulo": "Seu MoE roda um prompt por vez? Agrupe o lote"
  },
+ "MRPWJ": {
+  "data": "2026-12-24",
+  "formato": "reportagem",
+  "pdf": "expressa-55654664-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MRPWJ",
+  "titulo": "Seu Claude pago roda até o dobro sem ativar nada"
+ },
  "MRRQC": {
   "data": "2026-12-23",
   "formato": "reportagem",
