@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-24: Claude Code: 30 versões erradas custam menos que 1 briefing perfeito | reportagens | [md](reportagens/2026-12/MFAHT/apostila.md) · [pdf](reportagens/2026-12/MFAHT/apostila.pdf) |
 | 2026-12-24: GPT-Ada: o modelo mais simples da expansão acelerada | noticias | [md](noticias/2026-12/MRJT2/apostila.md) · [pdf](noticias/2026-12/MRJT2/apostila.pdf) |
 | 2026-12-24: DeepSeek pode limitar as conversas grátis | noticias | [md](noticias/2026-12/MP8SU/apostila.md) · [pdf](noticias/2026-12/MP8SU/apostila.pdf) |
+| 2026-12-24: Sua senha em 10 tentativas, sem ver a tela | noticias | [md](noticias/2026-12/MJPRT/apostila.md) · [pdf](noticias/2026-12/MJPRT/apostila.pdf) |
 | 2026-12-24: Antigravity coloca seus agentes de IA na tela do celular | noticias | [md](noticias/2026-12/MHDUN/apostila.md) · [pdf](noticias/2026-12/MHDUN/apostila.pdf) |
 | 2026-12-24: Sua comparação tripla não pede ferramenta nova | noticias | [md](noticias/2026-12/M9P2E/apostila.md) · [pdf](noticias/2026-12/M9P2E/apostila.pdf) |
 | 2026-12-24: Instalei um app que nasceu de uma conversa | noticias | [md](noticias/2026-12/M8BR9/apostila.md) · [pdf](noticias/2026-12/M8BR9/apostila.pdf) |
