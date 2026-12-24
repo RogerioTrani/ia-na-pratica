@@ -2,7 +2,7 @@
 
 _2026-12-24 · reportagem_
 
-Um repositório no GitHub com mais de 71 mil estrelas reuniu as práticas de quem usa o Claude Code no dia a dia, e a conclusão central é contraintuitiva: o plano detalhado deixou de ser o primeiro passo, porque construir ficou barato demais para justificar descrever tudo antes de começar. Nesta apostila você vê como funciona o método de gerar 20 a 30 versões de uma entrega pequena em vez de escrever a especificação perfeita, e quais cuidados impedem que essas versões saiam todas erradas. Você vai aprender a pedir uma entrevista antes de executar, a cortar o trabalho em fatias verticais testáveis de ponta a ponta, a controlar a janela de contexto antes que a qualidade caia, a exigir prova em vez de corrigir pedaço por pedaço e a manter o arquivo de regras curto. No fim, há um passo a passo para aplicar o método hoje em uma entrega sua, os erros mais comuns e um glossário dos termos técnicos.
+Um repositório no GitHub com mais de 71 mil estrelas reuniu as práticas de quem usa o Claude Code no dia a dia, e a dica central é contraintuitiva: começar no modo de plano e prototipar em vez de escrever a especificação longa, porque construir ficou barato demais para justificar descrever tudo antes. Nesta apostila você vê como funciona o método de gerar 20 a 30 versões de uma entrega pequena em vez de escrever a especificação perfeita, e quais cuidados impedem que essas versões saiam todas erradas. Você vai aprender a pedir uma entrevista antes de executar, a cortar o trabalho em fatias verticais testáveis de ponta a ponta, a controlar a janela de contexto antes que a qualidade caia, a exigir prova em vez de corrigir pedaço por pedaço e a manter o arquivo de regras curto. No fim, há um passo a passo para aplicar o método hoje em uma entrega sua, os erros mais comuns e um glossário dos termos técnicos.
 
 ## Um repositório no GitHub virou a referência de como usar o Claude Code
 
@@ -16,7 +16,7 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 
 A regra que mais circula entre quem usa a ferramenta cabe em uma linha e está escrita assim no repositório: prototype > PRD, build 20-30 versions instead of writing specs, the cost of building is low so take many shots. PRD é o documento longo de requisitos, aquele arquivo que descreve cada tela, cada regra e cada exceção antes de qualquer linha existir.
 
-A lógica é econômica. Escrever a especificação perfeita custa caro em tempo e, mesmo assim, erra: você descreve de cabeça o que quer e só descobre o problema quando vê o resultado. Gerar 20 a 30 versões de uma entrega pequena custa pouco e produz algo pronto para olhe. O erro deixa de ser risco e vira material de escolha.
+A lógica é econômica. Escrever a especificação perfeita custa caro em tempo e, mesmo assim, erra: você descreve de cabeça o que quer e só descobre o problema quando vê o resultado. Gerar 20 a 30 versões de uma entrega pequena custa pouco e produz algo pronto para olhar. O erro deixa de ser risco e vira material de escolha.
 
 Na prática, você pega uma entrega miúda, um relatório, uma tela, e manda gerar as variações de uma vez, em vez de gastar a semana descrevendo. Depois decide olhando o que saiu pronto. Isso só funciona se você souber escolher rápido, e é por isso que as duas seções seguintes existem: uma evita que as versões nasçam tortas, a outra ensina a compará-las.
 
@@ -31,8 +31,8 @@ A entrevista inverte o papel de quem descreve. Em vez de você adivinhar o que a
 1. Pressione Shift+Tab para alternar entre os modos Ask, Plan e Auto até chegar no modo de plano. Resultado esperado: a conversa começa sem executar nada, apenas descrevendo e combinando.
 2. Escreva só o mínimo para entender a ideia, em vez de um documento de requisitos. Resultado esperado: um prompt curto, suficiente para a ferramenta saber o que ainda não sabe.
 3. Peça uma entrevista usando a ferramenta AskUserQuestion. Resultado esperado: a IA devolve perguntas sobre o que falta, como para quem é a entrega, qual o formato e o que não pode falhar.
-4. Responda às perguntas. Resultado esperado: O combinado está registrado na conversa, no lugar da sua suposição.
-5. Abra uma sessão nova, limpa, e manda executar só com o combinado no lugar. Resultado esperado: as versões partem do mesmo ponto de partida, sem carregar o histórico da discussão.
+4. Responda às perguntas. Resultado esperado: o combinado está registrado na conversa, no lugar da sua suposição.
+5. Abra uma sessão nova, limpa, e mande executar só com o combinado no lugar. Resultado esperado: as versões partem do mesmo ponto de partida, sem carregar o histórico da discussão.
 
 ```
 Shift+Tab → Ask / Plan / Auto
@@ -52,7 +52,7 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 
 ## Todos os fluxos dão no mesmo desenho
 
-A geração de muitas versões não é um caso isolado nem uma dica solta. O repositório lista os principais fluxos de trabalho da comunidade e afirma que todos convergem no mesmo padrão arquitetural: pesquisar, planejar, executar, revisar, entregar. Os três primeiros da lista passam de 300 mil estrelas cada um.
+A geração de muitas versões não é um caso isolado nem uma dica solta. O repositório lista os principais fluxos de trabalho da comunidade e afirma que todos convergem no mesmo padrão arquitetural: pesquisar, planejar, executar, revisar, entregar. Os repositórios dos três fluxos mais populares passam de 300 mil estrelas cada um.
 
 Repare onde o plano aparece nessa sequência: no começo do caminho, antes de executar e revisar. Ele não morreu, mas não precisa consumir sua semana: é um degrau. E a decisão se afina olhando o resultado, não só antes dele.
 
@@ -68,7 +68,7 @@ Cada número abaixo vem do repositório ou das práticas que ele documenta. Vale
 - 20 a 30 versões: a quantidade de variações que vale gerar para uma entrega pequena antes de escolher uma.
 - 1 milhão de tokens: o tamanho da janela de contexto do modelo com 1 milhão de contexto, isto é, a quantidade de texto que a conversa consegue carregar.
 - 300 mil a 400 mil tokens: onde o repositório diz que o context rot começa a agir no modelo de 1 milhão, não deixe a sessão passar desse ponto em trabalho que exige inteligência.
-- Cerca de 40% da janela: O ponto em que os resultados começam a cair, descrito como o momento em que você atinge um degradação perceptível.
+- Cerca de 40% da janela: O ponto em que os resultados começam a cair, descrito como o momento em que você atinge uma degradação perceptível.
 - 60% da janela: o limite que quem está começando deve ter em mente para pensar em encerrar a conversa.
 - Abaixo de 30%: O patamar que quem já tem experiência mantém de forma agressiva, chegando a 60% apenas em tarefas simples.
 - 200 linhas: o alvo de tamanho por arquivo de CLAUDE.md.
@@ -110,9 +110,9 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 
 ## Quando der errado, mande refazer em vez de emendar
 
-A segunda prática de revisão do repositório é sobre o que fazer depois de uma correção medíocre: em vez de emendar o que saiu ruim, mande refazer usando tudo o que a ferramenta já sabe naquela altura do trabalho. A frase registrada é exatamente esta, e o repositório marca essas dicas com um aviso de não ficar debabando a ferramenta.
+A segunda prática de revisão do repositório é sobre o que fazer depois de uma correção medíocre: em vez de emendar o que saiu ruim, mande refazer usando tudo o que a ferramenta já sabe naquela altura do trabalho. A frase registrada é exatamente esta, e o repositório marca essas dicas com um selo que quer dizer: não fique de babá da ferramenta.
 
-- A mesma seção recomenda não micromanagement: cola o bug, pede para corrigir e deixa a ferramenta resolver, porque na maior parte dos casos ela mesma corrige.
+- A mesma seção recomenda não microgerenciar: cole o bug, peça para corrigir e deixe a ferramenta resolver, porque na maior parte dos casos ela mesma corrige.
 
 ```
 knowing everything you know now, scrap this and implement the elegant solution
@@ -126,7 +126,7 @@ Cada resposta da ferramenta fecha um ponto de escolha. A prática documentada é
 
 Voltar vale mais que corrigir. A recomendação é usar /rewind (ou dois Esc) para voltar antes da tentativa que falhou e re-perguntar com o que você aprendeu, em vez de deixar as tentativas erradas mais as correções poluindo o contexto. Antes de voltar, dá para pedir um resumo a partir dali, como um recado que a versão futura da ferramenta deixa para a versão anterior.
 
-Entre resumir e zerar há uma diferença que muda o trabalho. O /compact é perda com favor ao ritmo: bom no meio da tarefa, quando detalhes imprecisos ainda servem. O /clear com um resumo curto dá mais trabalho, mas você controla exatamente o que continua, é o caminho certo quando o próximo passo é de alto risco. E o resumo automático não é neutro: ele dispara quando a conversa está no ponto mais fraco, então um /compact com pista do que manter rende mais do que deixar o automático agir.
+Entre resumir e zerar há uma diferença que muda o trabalho. O /compact perde detalhes para manter o ritmo: bom no meio da tarefa, quando detalhes imprecisos ainda servem. O /clear com um resumo curto dá mais trabalho, mas você controla exatamente o que continua, é o caminho certo quando o próximo passo é de alto risco. E o resumo automático não é neutro: ele dispara quando a conversa está no ponto mais fraco, então um /compact com pista do que manter rende mais do que deixar o automático agir.
 
 Na hora de resumir, diga o que deve ficar. Um exemplo de pista é pedir foco na refatoração de autenticação e descartar a depuração de teste. A quinta saída é o subagente, usado como gestão de contexto: a pergunta que você deve fazer é se vai precisar daquela saída de ferramenta de novo ou só da conclusão. Vinte leituras de arquivo, doze buscas e três becos sem saída ficam no contexto do agente filho, e só o relatório final volta para a conversa principal.
 
@@ -149,7 +149,7 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 
 ## O briefing fixo: CLAUDE.md e .claude/rules
 
-O método de gerar versões precisa de um chute fixo: o arquivo de regras que a ferramenta lê no começo de toda conversa. O CLAUDE.md é esse arquivo, e nele o tamanho manda. A recomendação é mirar abaixo de 200 linhas por arquivo, com 60 linhas como corte conservador usado por um time específico, número que a fonte marca como ainda não totalmente garantido.
+O método de gerar versões precisa de um ponto fixo: o arquivo de regras que a ferramenta lê no começo de toda conversa. O CLAUDE.md é esse arquivo, e nele o tamanho manda. A recomendação é mirar abaixo de 200 linhas por arquivo, com 60 linhas no arquivo da equipe HumanLayer, número que a fonte marca como ainda não totalmente garantido.
 
 Passou disso, dá para dividir as instruções. Os arquivos em .claude/rules/*.md carregam automaticamente em toda sessão, igual ao CLAUDE.md. Dá também para adicionar um frontmatter com paths e fazer o carregamento ser preguiçoso: a regra só entra quando a ferramenta mexe em arquivos que combinam com aquele padrão. E quando um arquivo cresce e a ferramenta começa a ignorar instruções de domínio, envolve a regra em uma tag important com um if, para reduzir a chance de ser descartada.
 
@@ -198,7 +198,7 @@ Comece com uma coisa só do seu dia: A página de vendas, o e-mail padrão, aque
 2. Escreva só o mínimo que dá para entender a ideia, sem documento de requisitos. Resultado esperado: um prompt curto e suficiente para a ferramenta saber o que perguntar.
 3. Abra no modo de plano com Shift+Tab, alternando entre Ask, Plan e Auto. Resultado esperado: a conversa começa sem executar nada.
 4. Peça a entrevista com a ferramenta AskUserQuestion e responda às perguntas. Resultado esperado: o combinado escrito no lugar das suas suposições.
-5. Abra uma sessão nova e manda executar uma fatia vertical: dados, serviço e tela no mesmo pedaço. Resultado esperado: dá para testar de ponta a ponta no dia em que a fatia nasce.
+5. Abra uma sessão nova e mande executar uma fatia vertical: dados, serviço e tela no mesmo pedaço. Resultado esperado: dá para testar de ponta a ponta no dia em que a fatia nasce.
 6. Gere 20 a 30 versões da entrega e compare olhando cada uma pronta. Resultado esperado: você escolhe pelo que está funcionando, não pela descrição.
 7. Antes de aceitar, exija prova: Peça que a ferramenta te interrogue sobre as mudanças e compare a sua branch com a main. Resultado esperado: a entrega só sai depois que você passa no teste.
 8. Ao trocar de tarefa, abra conversa nova; se continuar na mesma, volte com /rewind ou resuma com /compact dizendo o que deve ficar. Resultado esperado: a janela não envelhece com tentativas erradas dentro.
@@ -215,7 +215,7 @@ Quase todo fracasso nesse método tem uma causa repetida. Antes de confiar no qu
 - Deixar a IA entregar em camadas, banco, depois API, depois tela: o retorno de ponta a ponta fica adiado até a última fase e você só descobre o problema no fim.
 - Arrastar as tentativas erradas na mesma conversa: voltar com /rewind e re-perguntar vale mais do que corrigir por cima, porque as tentativas falhas somadas às correções poluem o contexto.
 - Confiar no resumo automático: Ele dispara quando a conversa está no ponto mais fraco, então um /compact com pista do que manter rende mais.
-- Confundir /compact com /clear: Compact é perda com favor ao ritmo e serve no meio da tarefa; clear com um resumo curto exige mais trabalho, mas você controla o que continua, use quando o próximo passo for de alto risco.
+- Confundir /compact com /clear: o /compact perde detalhes para manter o ritmo e serve no meio da tarefa; clear com um resumo curto exige mais trabalho, mas você controla o que continua, use quando o próximo passo for de alto risco.
 - Arquivo de regras longo demais: Passou disso, a IA passa a ignorar as instruções e elas viram ruído no meio do caminho.
 - Tratar 60 linhas como regra universal: Esse corte é a prática de um time e a própria fonte marca como ainda não totalmente garantido; o alvo geral é abaixo de 200 linhas por arquivo.
 - Colocar no CLAUDE.md o que o settings.json pode impor de forma determinística, como atribuição, permissões e modelo.
@@ -239,7 +239,7 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 - Dumb zone: Ponto em torno de 40% da janela em que os resultados começam a cair.
 - /rewind: volta a conversa para um momento anterior, antes da tentativa que falhou; dois Esc fazem o mesmo.
 - /clear: zera o contexto da conversa, e você recomeça com um resumo curto que escreve.
-- /compact: resume a conversa mantendo o que importa; é perda com favor ao ritmo.
+- /compact: resume a conversa mantendo o que importa; perde detalhes para manter o ritmo.
 - /context: mostra quanto da janela de contexto você já usou.
 - Subagente: Instância separada que trabalha numa tarefa e devolve só o resultado final, mantendo o contexto principal limpo.
 - CLAUDE.md: Arquivo de regras que a ferramenta lê no começo de toda conversa; o alvo é ficar abaixo de 200 linhas por arquivo.
@@ -252,7 +252,7 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 
 ## Para onde ir depois
 
-O repositório em siorienta o uso: Leia-o como curso, não como workflow ou skill, é material de referência primeiro, e as coisas você roda depois.
+O repositório em si orienta o uso: Leia-o como curso, não como workflow ou skill, é material de referência primeiro, e as coisas você roda depois.
 
 - Trate o repositório como curso de referência, não como um fluxo pronto para copiar.
 - Aprenda as primitivas, agentes, comandos, skills e hooks, e monte o seu próprio fluxo a partir delas.
@@ -268,12 +268,12 @@ Fonte: <https://github.com/shanraisshan/claude-code-best-practice>
 - Usar outros modelos dentro do Claude Code, Codex, Gemini, GPT, Kimi, DeepSeek e modelos locais, por plugin, por MCP ou por router; o musistudio/claude-code-router tem 34 mil estrelas e roteia a API para qualquer provedor compatível, com escolha de modelo por tarefa.
 - Onde cada primitiva mora no projeto: Subagentes em .claude/agents/<name>.md, comandos em .claude/commands/<name>.md, skills em .claude/skills/<name>/SKILL.md, hooks em .claude/hooks/.
 - Comandos repetidos viram skill ou comando: Se você faz algo mais de uma vez por dia, transforme em comando, e guarde em .claude/commands/ versionado no git.
-- Skills dão披露 progressiva: Pastas com references/, scripts/ e examples/, uma seção de Gotchas registrando os pontos onde a ferramenta falha, e a descrição escrita como gatilho de disparo, não como resumo.
+- Skills têm divulgação progressiva: Pastas com references/, scripts/ e examples/, uma seção de Gotchas registrando os pontos onde a ferramenta falha, e a descrição escrita como gatilho de disparo, não como resumo.
 - Hooks por demanda: /careful bloqueia comandos destrutivos, /freeze bloqueia edições fora de um diretório, e um hook de PostToolUse formata o código para evitar falha de CI.
 - Ultrareview em beta: /code-review ultra e claude ultrareview [target], com rastreamento de tarefas da revisão em andamento.
 - /loop para monitoramento recorrente local e /schedule para tarefas recorrentes na nuvem que rodam com a máquina desligada.
 - Dicas de Git: PRs pequenos e focados (mediana de 118 linhas em uma amostra de 141 PRs e 45 mil linhas alteradas em um dia), squash merge para histórico linear e commit ao menos uma vez por hora.
 - Auto mode em vez de dangerously-skip-permissions: um classificador baseado em modelo decide se cada comando é seguro e pausa para perguntar quando é arriscado; /sandbox reduz pedidos de permissão com isolamento de arquivo e rede, com 84% de redução registrada internamente.
 - /less-permission-prompts escaneia o histórico da sessão e devolve uma lista recomendada de comandos seguros para colar no settings.
-- Se você estourar o limite, confira Settings → Usage → Reset for free antes de pagar: a Anthropic concede resets gratuitos occasionalmente, e o reset feito na web também destrava o Claude Code nos planos Max ou Ultra.
+- Se você estourar o limite, confira Settings → Usage → Reset for free antes de pagar: a Anthropic concede resets gratuitos ocasionalmente, e o reset feito na web também destrava o Claude Code nos planos Max ou Ultra.
 - Busca agêntica com glob e grep supera RAG no Claude Code: bancos vetoriais foram testados e descartados porque o código sai de sincronismo e as permissões ficam complexas.
