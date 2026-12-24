@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
 | 2026-12-24: Obrigue sua automação a dizer em que estado parou | reportagens | [md](reportagens/2026-12/MLT79/apostila.md) · [pdf](reportagens/2026-12/MLT79/apostila.pdf) |
+| 2026-12-24: A loja pronta no Google AI Studio que você ainda não viu | reportagens | [md](reportagens/2026-12/MFXTW/apostila.md) · [pdf](reportagens/2026-12/MFXTW/apostila.pdf) |
 | 2026-12-24: Claude Code: 30 versões erradas custam menos que 1 briefing perfeito | reportagens | [md](reportagens/2026-12/MFAHT/apostila.md) · [pdf](reportagens/2026-12/MFAHT/apostila.pdf) |
 | 2026-12-24: Sua gravação de vídeo trava na IA mais barata | reportagens | [md](reportagens/2026-12/M46MV/apostila.md) · [pdf](reportagens/2026-12/M46MV/apostila.pdf) |
 | 2026-12-24: Feche o Claude: o cartão na sua tela continua buscando dado | noticias | [md](noticias/2026-12/MV3CN/apostila.md) · [pdf](noticias/2026-12/MV3CN/apostila.pdf) |

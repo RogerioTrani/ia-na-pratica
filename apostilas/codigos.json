@@ -3618,6 +3618,13 @@
   "rel": "apostilas/reportagens/2026-12/MFVDH",
   "titulo": "Qwen3.5-9B direto do UEFI, sem sistema operacional"
  },
+ "MFXTW": {
+  "data": "2026-12-24",
+  "formato": "reportagem",
+  "pdf": "2026-12-24-a-loja-pronta-no-google-ai-studio-que-voce-ainda-nao-viu-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MFXTW",
+  "titulo": "A loja pronta no Google AI Studio que você ainda não viu"
+ },
  "MFYFD": {
   "data": "2026-12-14",
   "formato": "tutorial",
