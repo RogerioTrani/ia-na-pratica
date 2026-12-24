@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-24: Seu texto de IA pode virar a posição da empresa | reportagens | [md](reportagens/2026-12/MSDXY/apostila.md) · [pdf](reportagens/2026-12/MSDXY/apostila.pdf) |
 | 2026-12-24: Troque o chute do primeiro olhar por um conferidor | reportagens | [md](reportagens/2026-12/MSCPG/apostila.md) · [pdf](reportagens/2026-12/MSCPG/apostila.pdf) |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
 | 2026-12-24: Obrigue sua automação a dizer em que estado parou | reportagens | [md](reportagens/2026-12/MLT79/apostila.md) · [pdf](reportagens/2026-12/MLT79/apostila.pdf) |
