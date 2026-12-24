@@ -8,7 +8,7 @@ O Google DeepMind colocou o Nano Banana 2.1 no centro da sua família de modelos
 
 O Google DeepMind apresentou o Nano Banana 2.1 como novidade da sua linha de modelos de gerar e editar imagem, a família Nano Banana, descrita na página oficial como "precise and intelligent image generation and editing models, built on Gemini". A página que trata do modelo abre com "Introducing Nano Banana 2.1" e resume a promessa em uma linha só: o modelo supera os Nano Banana anteriores, no texto original "outperforming previous Nano Banana models", para entregar melhor design visual, edição por máscara, consistência de sujeito e imagens com aparência mais natural.
 
-A novidade não chega sozinha: Ela é uma peça de uma família de três modelos, Nano Banana 3, Nano Banana 2.1 e Nano Banana 2 Lite, cada um com um papel declarado pela empresa, o mais preciso, o de consistência com velocidade e o de maior velocidade ao menor custo. Os três têm entrada direta na página oficial, com botão para testar no Gemini e opção "Build with" para quem vai construir software em cima do modelo.
+A novidade não chega sozinha: Ela é uma peça de uma família de três modelos, Nano Banana 3, Nano Banana 2.1 e Nano Banana 2 Lite, cada um com um papel declarado pela empresa, o mais preciso, o de consistência com velocidade e o de maior velocidade ao menor custo. Os três têm entrada direta na página oficial, com a opção "Build with" para quem vai construir software em cima do modelo, e o Nano Banana 3 tem ainda um botão para testar no Gemini.
 
 O que a página do Google DeepMind sustenta é a descrição do produto feita pela própria empresa: recursos, portas de acesso e os exemplos que ela escolheu mostrar. A comparação de desempenho entre versões também vem desse mesmo lugar, e isso importa na hora de decidir se você compromete prazo de entrega com base nela.
 
@@ -28,11 +28,11 @@ Fonte: <https://deepmind.google/models/nano-banana/flash/>
 
 ## Edição por máscara: mexer só na área, não na peça inteira
 
-Edição por máscara é marcar a região que muda. Você indica a área da imagem que quer trocar e o resto permanece intacto, pixel por pixel. A alternativa, que é o modo padrão de muita ferramenta de imagem, é regenerar a cena inteira e torcer por um resultado parecido com o anterior.
+Edição por máscara é marcar a região que muda. Você indica a área da imagem que quer trocar, e a proposta é preservar o resto. A alternativa, que é o modo padrão de muita ferramenta de imagem, é regenerar a cena inteira e torcer por um resultado parecido com o anterior.
 
 A diferença está no fluxo de trabalho, não na aparência. Em trabalho real, quase nunca se quer uma imagem nova: se quer a mesma imagem com outra parede, outra luz, outra cor de embalagem. Cada regeneração completa é um sorteio novo sobre tudo o que já estava aprovado, inclusive sobre o sujeito que você não pediu para mudar. A máscara reduz o sorteio ao pedaço que você de fato quer trocar.
 
-As duas novidades se encaixam, mas cada uma protege uma coisa diferente. A consistência de sujeito protege a identidade do personagem entre chamadas diferentes. A máscara protege o restante do enquadramento dentro de uma mesma chamada. Usadas juntas, elas atacam as duas fontes de retrabalho de uma sequência: o sujeito que muda de uma imagem para a outra e o fundo que muda junto quando só o sujeito deveria ficar.
+As duas novidades se encaixam, mas cada uma protege uma coisa diferente. A consistência de sujeito protege a identidade do personagem entre chamadas diferentes. A máscara busca proteger o restante do enquadramento dentro de uma mesma chamada. Usadas juntas, elas atacam as duas fontes de retrabalho de uma sequência: o sujeito que muda de uma imagem para a outra e o fundo que muda junto quando só o sujeito deveria ficar.
 
 A própria vitrine do produto ilustra o uso com um prompt que pede para mascarar o objeto dentro do esboço e colocá-lo num ambiente completamente diferente, sem alterar o tamanho nem a posição do objeto. É um caso extremo e útil de entender: quando a máscara funciona, a geometria do produto fica travada e só o cenário se move.
 
@@ -98,11 +98,11 @@ Fonte: <https://deepmind.google/models/nano-banana/flash/>
 
 ## Prompt pronto copiado da página oficial
 
-O bloco abaixo é o prompt que a vitrine do produto publica sob o rótulo "Mask-based editing", copiado exatamente como aparece, sem tradução e sem ajuste. Ele é interessante como treino porque pede quatro coisas de uma vez: isolar o objeto por máscara, mudar só o ambiente, preservar tamanho e posição do objeto e gerar cinco variações em proporção 16:9, cada uma em chamada separada, uma de cada vez.
+O bloco abaixo é um dos prompts de exemplo que a página do produto publica, copiado exatamente como aparece, sem tradução e sem ajuste. Ele é interessante como treino porque pede quatro coisas de uma vez: isolar o objeto por máscara, mudar só o ambiente, preservar tamanho e posição do objeto e gerar cinco variações em proporção 16:9, cada uma em chamada separada, uma de cada vez.
 
 Use-o com um esboço ou imagem que tenha um objeto bem delimitado. O resultado esperado é ver o mesmo objeto, no mesmo lugar do quadro e com as mesmas dimensões, aparecendo em ambientes distintos, o que é a assinatura de uma edição por máscara que respeitou a região não marcada.
 
-Se as cinco variações vierem com o objeto deformado ou reposicionado, o problema está no recorte da máscara, não no modelo: feche melhor a região marcada e repita antes de trocar de prompt.
+Se as cinco variações vierem com o objeto deformado ou reposicionado, revise primeiro o recorte da máscara: feche melhor a região marcada e repita antes de trocar de prompt. A falha também pode ser do modelo, porque edição por máscara às vezes deixa artefatos.
 
 ```
 mask the object inside the sketch and place in a completely different environment but don't change the size and position of the object itself, create 5 of these each 16:9, each it's own server call, one at a time
@@ -129,7 +129,7 @@ Fonte: <https://deepmind.google/models/nano-banana>
 
 Imagine que você produz as cenas de um único produto para um catálogo: o mesmo objeto, fundos diferentes, luz coerente, proporção padronizada. No fluxo antigo, cada variação nova era uma regeneração completa, e você aceitava que o produto mudasse um pouco em cada uma, depois corrigia no editor, uma a uma.
 
-Com consistência de sujeito, a unidade do produto deixa de ser consequência de sorte e vira requisito atendido pelo modelo. Com edição por máscara, a variação de fundo vira operação localizada: você marca a área de cenário e mantém o objeto intacto, incluindo tamanho e posição, como pede o exemplo publicado na vitrine. A unidade de trabalho muda de imagem inteira para região.
+Com consistência de sujeito, manter o mesmo produto de uma cena para outra deixa de depender só da sorte e vira proposta do modelo. Com edição por máscara, a variação de fundo vira operação localizada: você marca a área de cenário e pede que o objeto fique como está, incluindo tamanho e posição, como faz o exemplo publicado na vitrine. A unidade de trabalho muda de imagem inteira para região.
 
 A escolha de modelo passa a ser decisão de projeto, não de humor. O Nano Banana 3 entra quando a exigência é precisão visual, o 2.1 quando o trabalho é série com sujeito recorrente e prazo, e o 2 Lite quando o volume de tentativas manda e o critério é o de menor custo da linha, na descrição da própria Google.
 
@@ -160,7 +160,7 @@ Anote o resultado do teste em algum lugar. Sem registro, a impressão substitui 
 1. Escolha uma foto sua ou do seu produto e abra o Nano Banana 2.1 no Gemini ou no Google AI Studio, pelas entradas "Try in Gemini" e "Try in Google AI Studio" da página do produto. Resultado esperado: você está diante de um campo de prompt com a sua imagem carregada como referência.
 2. Peça dez cenas com o mesmo sujeito, variando cenário, luz e ângulo, sem variar a identidade do personagem ou do produto. Resultado esperado: dez imagens em que o sujeito deveria ser reconhecível como o mesmo.
 3. Conte quantas dessas dez você usaria sem retocar nada e registre como taxa. Resultado esperado: um número seu, que é o limite real antes de prometer entrega de imagem em escala para um cliente.
-4. Se a taxa vier alta, reposicione o catálogo: ele deixa de ser lote e vira ajuste fino, o cenário em que editar por máscara economiza tempo, porque só a área marcada muda e o resto fica intacto. Resultado esperado: retrabalho concentrado em regiões, não em peças.
+4. Se a taxa vier alta, reposicione o catálogo: ele deixa de ser lote e vira ajuste fino, o cenário em que editar por máscara economiza tempo, porque o pedido de mudança vale só para a área marcada. Resultado esperado: retrabalho concentrado em regiões, não em peças.
 5. Se a taxa vier baixa, repita o teste com prompt mais detalhado antes de trocar de modelo, seguindo a orientação oficial de que mais detalhe aproxima o resultado do que foi imaginado, e adicionando restrições explícitas ao que não deve aparecer. Resultado esperado: distinguir falha de descrição de falha do modelo.
 6. Para levar o resultado para dentro de um sistema, use a Gemini API, com a entrada "Build with Nano Banana 2.1" na página da família. Resultado esperado: um caminho de integração separado do teste manual, com o Google AI Studio como rota descrita da prompt à produção.
 
@@ -186,7 +186,7 @@ Fonte: <https://deepmind.google/models/nano-banana/flash/>
 
 - Nano Banana: Nome da família de modelos de gerar e editar imagem do Google DeepMind, construída sobre o Gemini.
 - Consistência de sujeito: Capacidade de o modelo repetir o mesmo rosto, a mesma roupa e o mesmo produto de uma cena para outra, sem mudar a identidade a cada geração.
-- Edição por máscara (mask-based editing): Marcar só a região que se quer trocar, mantendo o restante da imagem intacto, em vez de regenerar a cena inteira.
+- Edição por máscara (mask-based editing): Marcar só a região que se quer trocar, com a proposta de manter o restante da imagem, em vez de regenerar a cena inteira.
 - Ajuste fino: Trabalhar refinando poucos resultados já aprovados, em contraposição a gerar um lote grande e aceitar descarte.
 - Prompt: O texto que descreve a imagem desejada e as restrições do resultado; é a instrução que o modelo recebe.
 - Multimodal: Que aceita e combina mais de um tipo de entrada, como imagem e texto. A página afirma que os Gemini Image models são "natively multimodal".
