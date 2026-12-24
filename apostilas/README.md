@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
 | 2026-12-24: Obrigue sua automação a dizer em que estado parou | reportagens | [md](reportagens/2026-12/MLT79/apostila.md) · [pdf](reportagens/2026-12/MLT79/apostila.pdf) |
+| 2026-12-24: DeepSeek pode limitar as conversas grátis | noticias | [md](noticias/2026-12/MP8SU/apostila.md) · [pdf](noticias/2026-12/MP8SU/apostila.pdf) |
 | 2026-12-24: Seu tema pode sumir do AI insights | noticias | [md](noticias/2026-12/M7SM4/apostila.md) · [pdf](noticias/2026-12/M7SM4/apostila.pdf) |
 | 2026-12-24: A Anthropic reescreveu a constituição dos modelos Claude | noticias | [md](noticias/2026-12/M7LEC/apostila.md) · [pdf](noticias/2026-12/M7LEC/apostila.pdf) |
 | 2026-12-23: Claude 3D Builds: faça seu suporte de celular | tutoriais | [md](tutoriais/2026-12/MWDJD/apostila.md) · [pdf](tutoriais/2026-12/MWDJD/apostila.pdf) |
