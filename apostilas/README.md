@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
 | 2026-12-24: Obrigue sua automação a dizer em que estado parou | reportagens | [md](reportagens/2026-12/MLT79/apostila.md) · [pdf](reportagens/2026-12/MLT79/apostila.pdf) |
+| 2026-12-24: Seu tema pode sumir do AI insights | noticias | [md](noticias/2026-12/M7SM4/apostila.md) · [pdf](noticias/2026-12/M7SM4/apostila.pdf) |
 | 2026-12-24: A Anthropic reescreveu a constituição dos modelos Claude | noticias | [md](noticias/2026-12/M7LEC/apostila.md) · [pdf](noticias/2026-12/M7LEC/apostila.pdf) |
 | 2026-12-23: Claude 3D Builds: faça seu suporte de celular | tutoriais | [md](tutoriais/2026-12/MWDJD/apostila.md) · [pdf](tutoriais/2026-12/MWDJD/apostila.pdf) |
 | 2026-12-23: Claude 3D Builds: crie objetos reais sem saber CAD | reportagens | [md](reportagens/2026-12/MRRQC/apostila.md) · [pdf](reportagens/2026-12/MRRQC/apostila.pdf) |
@@ -16,7 +17,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-23: Por que 300 tokens por segundo só vale na RTX 5090 | noticias | [md](noticias/2026-12/MLQTS/apostila.md) · [pdf](noticias/2026-12/MLQTS/apostila.pdf) |
 | 2026-12-23: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-23: Seu PDF virou programa de áudio com até dez vozes | noticias | [md](noticias/2026-12/M7ZQ6/apostila.md) · [pdf](noticias/2026-12/M7ZQ6/apostila.pdf) |
-| 2026-12-23: Seu número de tendência no AI insights nunca foi exato | noticias | [md](noticias/2026-12/M7SM4/apostila.md) · [pdf](noticias/2026-12/M7SM4/apostila.pdf) |
 | 2026-12-23: GLM-5.4 passa duas vezes pelas mesmas camadas antes de escrever | noticias | [md](noticias/2026-12/M5NHQ/apostila.md) · [pdf](noticias/2026-12/M5NHQ/apostila.pdf) |
 | 2026-12-22: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
 | 2026-12-22: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
