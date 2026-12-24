@@ -2393,6 +2393,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-06-qwen4-35b-a3b-le-32-mil-tokens-em-43-5-s-num-strix-halo",
   "titulo": "Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo"
  },
+ "M4C76": {
+  "data": "2026-12-24",
+  "formato": "noticia",
+  "pdf": "2026-12-24-muse-comeca-a-chegar-aos-oculos-da-meta-em-beta-nos-eua-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M4C76",
+  "titulo": "Muse começa a chegar aos óculos da Meta em beta nos EUA"
+ },
  "M4C9K": {
   "data": "2026-12-14",
   "formato": "reportagem",
