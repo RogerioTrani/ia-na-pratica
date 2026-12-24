@@ -3499,6 +3499,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-04-ineffable-de-janeiro-de-2026-mira-superinteligencia-em-anos",
   "titulo": "Ineffable, de janeiro de 2026, mira superinteligência em anos"
  },
+ "MFAHT": {
+  "data": "2026-12-24",
+  "formato": "reportagem",
+  "pdf": "2026-12-24-claude-code-30-versoes-erradas-custam-menos-que-1-briefing-p-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MFAHT",
+  "titulo": "Claude Code: 30 versões erradas custam menos que 1 briefing perfeito"
+ },
  "MFDNK": {
   "data": "2026-12-01",
   "formato": "tutorial",
