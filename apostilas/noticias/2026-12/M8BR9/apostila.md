@@ -36,15 +36,11 @@ Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-a
 
 ## O botão Install as app
 
-![Com o artefato pronto, clique em Install as app.](figuras/04-o-botao-install-as-app.png)
-
-_Com o artefato pronto, clique em Install as app._
-
-Com o artefato pronto, a opção de instalação aparece escrita em inglês, Install as app. Basta clicar nela.
+Abra o artefato na janela principal do Claude Desktop. A opção aparece escrita em inglês, Install as app, em dois caminhos: no menu do título do artefato ou no clique com o botão direito sobre ele. Se não aparecer, procure em Details. Depois, confirme em Install.
 
 Um detalhe do pedido é o que decide se existe botão para usar. Se você pede só uma tela, o Claude pode entregar um site hospedado, e site não instala. Chamar o que você quer de aplicativo, em formato de artefato, é o que coloca o resultado no caminho certo.
 
-Com o artefato pronto, clique em Install as app:
+O nome que você procura no menu é este:
 
 ```
 Install as app
@@ -64,19 +60,21 @@ Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-a
 
 ## Os exemplos que a Anthropic publicou
 
-Para mostrar até onde o formato vai, a Anthropic divulgou aplicativos que ela mesma montou nesse caminho. O primeiro é um editor de imagens, com a cara de uma ferramenta profissional de edição. O segundo é um gerenciador de arquivos, com um visual que lembra o de cinema.
+Para mostrar até onde o formato vai, a Anthropic divulgou vários aplicativos que ela mesma montou nesse caminho. Entre eles estão um editor de imagens, com a cara de uma ferramenta profissional de edição, e um gerenciador de arquivos, com um visual que lembra o de cinema.
 
-Os dois nasceram de uma conversa, não de um time de programação. O resultado é software com aparência de produto instalado, feito a partir de um pedido, e não uma página decorativa.
+Eles nasceram de uma conversa, não de um time de programação. O resultado é software com aparência de produto instalado, feito a partir de um pedido, e não uma página decorativa.
 
 Vale registrar o recorte: São demonstrações feitas pela própria Anthropic, para mostrar o formato. Elas indicam o tipo de resultado possível, não o resultado esperado de qualquer pedido seu.
 
-Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app>
+Fonte: <http://youtu.be/yxl8YzE3rLM?is=6rioMBe7IOnq8d0H>
 
 ## Onde está disponível e em quais planos
 
 O recurso aparece no Claude Desktop de Mac, Windows e Linux. A versão web e o aplicativo de celular ficam fora: sem o Claude Desktop instalado, não há o caminho de instalação.
 
-O beta está em todos os planos: Gratuito, Pro, Max, Ultra, Team e Enterprise. Não é preciso assinar nada além do que você já usa para ver o ícone aparecer.
+O beta está em todos os planos: Gratuito, Pro, Max, Ultra, Team e Enterprise. No Enterprise ele vem desligado, e um owner da organização precisa ligar em Organization settings > Artifacts. No Team já vem ligado.
+
+Se a opção não aparece, atualize o Claude Desktop. No Mac e no Windows, o mínimo é a versão 6.28899.0; no Linux, a 18.19841.1.
 
 A exigência de plano pago que circula por aí é do Claude Code, o agente de programação da Anthropic que evoluiu de uma linha de comando interna. Ela não se aplica a este recurso. Mesmo no plano gratuito, o caminho é o mesmo: pedir o aplicativo, usar o Install as app e confirmar.
 
@@ -86,14 +84,9 @@ Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-a
 
 ## Os números
 
-![3 sistemas, 6 planos em beta, 2 exemplos publicados e 3 lugares do botão.](figuras/08-os-numeros.png)
-
-_3 sistemas, 6 planos em beta, 2 exemplos publicados e 3 lugares do botão._
-
 - 3 sistemas operacionais: Mac, Windows e Linux, todos dentro do Claude Desktop. A web e o celular não entram na conta.
-- 6 planos com o recurso em beta: gratuito, Pro, Max, Ultra, Team e Enterprise. O beta vale nos seis, então plano pago não é condição para testar.
-- 2 exemplos publicados pela Anthropic: um editor de imagens e um gerenciador de arquivos, ambos criados a partir de uma conversa.
-- Install as app: com o artefato pronto, clique na opção.
+- 6 planos com o recurso em beta: gratuito, Pro, Max, Ultra, Team e Enterprise. Plano pago não é condição para testar, mas no Enterprise um owner precisa ligar o recurso antes.
+- 3 lugares para achar o Install as app: menu do título do artefato, botão direito e Details.
 
 Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app>
 
@@ -109,20 +102,20 @@ Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-a
 
 ## Exemplo completo: um app de registro alimentar
 
-O pedido é escrito no Claude Desktop chamando aquilo de aplicativo e pedindo o resultado da semana: registrar tudo o que você come ao longo do dia, fechar a semana somando as calorias e ainda receber dicas de nutrição.
+O pedido chama aquilo de aplicativo e pede o resultado da semana: registrar tudo o que você come ao longo do dia, fechar a semana somando as calorias e ainda receber dicas de nutrição.
 
-A tela que o Claude entrega organiza as semanas e os dias da semana. Em cada dia você descreve a refeição, café da manhã, lanche da manhã, almoço —, informa o alimento e a porção e adiciona ao balanço. Há atalhos com alimentos comuns, como arroz branco, feijão carioca, frango grelhado e patinho moído, que já trazem os macros da comida, e ao clicar em adicionar o item entra na soma da semana.
+A tela que o Claude entrega organiza as semanas e os dias da semana. Em cada dia você descreve a refeição (café da manhã, lanche da manhã, almoço), informa o alimento e a porção e adiciona ao balanço. Há atalhos com alimentos comuns, como arroz branco, feijão carioca, frango grelhado e patinho moído, que já trazem os macros da comida, e ao clicar em adicionar o item entra na soma da semana.
 
 Depois de instalar como app, o registro continua fora da conversa: você fecha o chat e segue lançando refeições pelo ícone. E se a tela estiver carregada demais, o pedido de simplificação ou de outra cor no chat chega ao aplicativo instalado.
 
-Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app>
+Fonte: <http://youtu.be/yxl8YzE3rLM?is=6rioMBe7IOnq8d0H>
 
 ## O que fazer hoje
 
 1. Abra o Claude Desktop no Mac, no Windows ou no Linux e confira se você está logado. Resultado esperado: o aplicativo aberto e sua conta conectada, que é o que o app instalado vai exigir para abrir depois.
 2. Escreva o pedido chamando aquilo de aplicativo, em formato de artefato, e dizendo o que ele deve fazer. Resultado esperado: o Claude gera a tela como artefato, e não como um site hospedado.
 3. Revise a tela e peça os ajustes que faltarem no chat, como simplificar campos ou mudar cores. Resultado esperado: o artefato muda na conversa antes de você instalá-lo.
-4. Com o artefato pronto, clique em Install as app. Resultado esperado: a opção aparece e a instalação é oferecida.
+4. Abra o menu do título do artefato, ou clique nele com o botão direito, e escolha Install as app. Resultado esperado: o Claude pede para você confirmar a instalação.
 5. Confirme a instalação. Resultado esperado: A janela encolhe, vira ícone e se planta no sistema.
 6. Feche o Claude e abra o ícone depois, com internet e login no Claude Desktop. Resultado esperado: o programa abre fora do navegador e continua funcionando.
 
@@ -138,7 +131,7 @@ Antes de confiar no resultado, confira o que o recurso realmente é e o que ele 
 - Para abrir o app instalado é preciso estar online e logado no Claude Desktop.
 - Sem pedir aplicativo em formato de artefato, o Claude pode entregar um site hospedado, e site não instala.
 - O app muda junto com o artefato: Se você edita o artefato no chat, o aplicativo instalado muda também.
-- O plano pago que circula por aí é exigência do Claude Code, não deste recurso.
+- O plano pago que circula por aí é exigência do Claude Code, não deste recurso. No Enterprise, o que falta costuma ser um owner ligar o recurso.
 - Os exemplos de editor de imagens e de gerenciador de arquivos são demonstrações da Anthropic; eles mostram o formato possível, não o resultado garantido de qualquer pedido.
 
 Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app>
@@ -152,7 +145,7 @@ Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-a
 - Site hospedado: Página que fica num endereço na internet e não se instala no sistema; por isso não vira app.
 - Beta: Recurso liberado para teste, que pode mudar de lugar e de comportamento antes de virar definitivo.
 - Claude Code: O agente de programação da Anthropic, que começou como uma ferramenta interna de linha de comando; é dele a exigência de plano pago.
-- Opção Install as app: com o artefato pronto, clique nela.
+- Owner: Quem administra a conta da empresa no Claude e pode ligar o recurso para todos.
 - Cowork: Modo do Claude em que os artefatos ficam ao vivo; esses artefatos ficam de fora da instalação como app.
 
 Fonte: <https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app>
