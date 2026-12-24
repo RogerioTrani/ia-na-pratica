@@ -8,7 +8,7 @@ Esta apostila explica o que o relatório State of AI 2026 da OpenRouter mostra s
 
 A OpenRouter publicou o relatório State of AI 2026, que cobre de dezembro de 2025 a novembro de 2026 e cerca de 3,13 quadrilhões de tokens. Um dos achados é sobre o DeepSeek V4.1 Flash 1017. Ele custa, em média, US$ 0,02 por milhão de tokens e ficou em 19º no Artificial Analysis Intelligence Index, índice que mede a qualidade dos modelos em várias tarefas.
 
-Mesmo nessa posição, o V4.1 Flash 1017 e a versão original do V4.1 Flash, somados, responderam por mais de um terço de todos os tokens da plataforma no período analisado, que inclui novembro. Os dados vêm do tráfego real da OpenRouter, que atende muitos clientes ao mesmo tempo, e não de um teste de laboratório.
+Mesmo nessa posição, o V4.1 Flash 1017 e a versão original do V4.1 Flash, somados, responderam por mais de um terço de todos os tokens da plataforma em novembro. Os dados vêm do tráfego real da OpenRouter, que atende muitos clientes ao mesmo tempo, e não de um teste de laboratório.
 
 Fonte: <https://openrouter.ai/state-of-ai/2026>
 
