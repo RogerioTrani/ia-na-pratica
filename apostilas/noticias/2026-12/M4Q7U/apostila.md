@@ -44,30 +44,30 @@ A empresa também disse ter ampliado as medidas de segurança cibernética para 
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-anthropic-e-escolhido-a-pessoa-do-ano-pela-revista-time.shtml>
 
-## O contexto: a pausa de setembro
+## O contexto: o ritmo mais lento pedido em setembro
 
-![Comparação: a pausa trata do ritmo de criação de modelos; o veto trata do uso de um modelo](figuras/06-o-contexto-a-pausa-de-setembro.png)
+![Comparação: o pedido de setembro trata da velocidade com que a IA avança; o veto trata do uso de um modelo](figuras/06-o-contexto-o-ritmo-mais-lento-pedido-em-.png)
 
-_Comparação: a pausa trata do ritmo de criação de modelos; o veto trata do uso de um modelo_
+_Comparação: o pedido de setembro trata da velocidade com que a IA avança; o veto trata do uso de um modelo_
 
-O veto não é um caso isolado na trajetória da empresa. Em setembro, a Anthropic já tinha defendido uma pausa no desenvolvimento da IA, sendo uma das primeiras empresas do setor a fazê-lo. A reportagem coloca o veto como mais um passo na mesma linha de cautela.
+O veto não é um caso isolado na trajetória da empresa. Em setembro de 2026, Dario Amodei publicou um ensaio em que defende avançar as capacidades da IA em ritmo mais lento, para que a prevenção de riscos tenha tempo de acompanhar. A reportagem da Folha resume o pedido como uma pausa, mas o ensaio diz que desacelerar não significa parar o treino de modelos nem o progresso técnico.
 
-Uma pausa no desenvolvimento e um veto de uso são medidas diferentes. A pausa fala do ritmo de criação de modelos. O veto fala do que se pode fazer com um modelo já existente. Entender essa diferença ajuda a ler as duas notícias sem misturá-las.
+Pedir um ritmo mais lento e vetar um uso são medidas diferentes. O ritmo fala de quão rápido os modelos ganham capacidade. O veto fala do que se pode fazer com um modelo já existente. Entender essa diferença ajuda a ler as duas notícias sem misturá-las.
 
-Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-anthropic-e-escolhido-a-pessoa-do-ano-pela-revista-time.shtml>
+Fonte: <https://darioamodei.com/post/we-must-pace-the-frontier>
 
 ## Os números e datas
 
-![Linha do tempo com as datas citadas: 1927, setembro, veto de 8 de dezembro e escolha de 10](figuras/07-os-numeros-e-datas.png)
+![Linha do tempo: o ensaio de setembro, o veto de 8 de dezembro e a escolha de 10 de dezembro](figuras/07-os-numeros-e-datas.png)
 
-_Linha do tempo com as datas citadas: 1927, setembro, veto de 8 de dezembro e escolha de 10_
+_Linha do tempo: o ensaio de setembro, o veto de 8 de dezembro e a escolha de 10 de dezembro_
 
 A notícia traz poucos números, e cada um tem um significado próprio. Eles servem para situar o leitor no tempo e na escala do caso.
 
 - Menos de seis anos: tempo de existência da Anthropic. É pouco para uma empresa virar referência no setor, o que explica a atenção sobre a escolha.
 - 1927: ano em que a revista Time passou a eleger a Pessoa do Ano.
 - Terça-feira (8) de dezembro: data em que a Anthropic anunciou o veto. Quinta-feira (10): data da escolha de Amodei pela Time.
-- Setembro: mês em que a empresa defendeu a pausa no desenvolvimento da IA. A notícia não informa o ano desse anúncio no texto; ele é anterior ao veto.
+- Setembro de 2026: mês do ensaio em que Dario Amodei defende um ritmo mais lento no avanço da IA.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-anthropic-e-escolhido-a-pessoa-do-ano-pela-revista-time.shtml>
 
