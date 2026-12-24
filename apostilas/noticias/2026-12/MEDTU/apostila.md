@@ -68,7 +68,7 @@ Fonte: <https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B>
 
 ## Qualidade: mais capacidade por parâmetro
 
-Espremido não quer dizer fraco. A OpenBMB afirma que o MiniCPM5-15B-A2.5B supera, em capacidade geral, o Qwen3.6-35B-A3B, que tem menos da metade do número de parâmetros totais. A página chama essa relação de densidade de capacidade: quanto de capacidade o modelo entrega para cada parâmetro que carrega.
+Espremido não quer dizer fraco. A OpenBMB afirma que o MiniCPM5-15B-A2.5B supera, em capacidade geral, o Qwen3.6-35B-A3B, com menos da metade do total de parâmetros dele. A página chama essa relação de densidade de capacidade: quanto de capacidade o modelo entrega para cada parâmetro que carrega.
 
 A comparação aparece no AA-Index, um benchmark que compara modelos. O MiniCPM5-15B-A2.5B tira 11 nesse índice e lidera entre os modelos com menos de 20 bilhões de parâmetros. Benchmark é um conjunto de tarefas padronizadas usado para comparar modelos. A nota só diz algo sobre as tarefas daquele conjunto, não sobre todo uso que você fará do modelo.
 
