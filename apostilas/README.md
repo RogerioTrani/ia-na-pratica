@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-24: GPT-Ada: o modelo mais simples da expansão acelerada | noticias | [md](noticias/2026-12/MRJT2/apostila.md) · [pdf](noticias/2026-12/MRJT2/apostila.pdf) |
 | 2026-12-24: DeepSeek pode limitar as conversas grátis | noticias | [md](noticias/2026-12/MP8SU/apostila.md) · [pdf](noticias/2026-12/MP8SU/apostila.pdf) |
 | 2026-12-24: Antigravity coloca seus agentes de IA na tela do celular | noticias | [md](noticias/2026-12/MHDUN/apostila.md) · [pdf](noticias/2026-12/MHDUN/apostila.pdf) |
+| 2026-12-24: Instalei um app que nasceu de uma conversa | noticias | [md](noticias/2026-12/M8BR9/apostila.md) · [pdf](noticias/2026-12/M8BR9/apostila.pdf) |
 | 2026-12-24: Seu tema pode sumir do AI insights | noticias | [md](noticias/2026-12/M7SM4/apostila.md) · [pdf](noticias/2026-12/M7SM4/apostila.pdf) |
 | 2026-12-24: A Anthropic reescreveu a constituição dos modelos Claude | noticias | [md](noticias/2026-12/M7LEC/apostila.md) · [pdf](noticias/2026-12/M7LEC/apostila.pdf) |
 | 2026-12-24: SMAT foi de 1 para 147 agentes sem nenhum chefe | noticias | [md](noticias/2026-12/M2SDF/apostila.md) · [pdf](noticias/2026-12/M2SDF/apostila.pdf) |
