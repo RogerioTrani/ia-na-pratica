@@ -3457,6 +3457,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-06-modelo-de-109-milhoes-treinado-so-com-wikipedia-supera-qwen2",
   "titulo": "Modelo de 109 milhões treinado só com Wikipédia supera Qwen2.5-72B"
  },
+ "ME9GF": {
+  "data": "2026-12-24",
+  "formato": "reportagem",
+  "pdf": "2026-12-24-voce-paga-por-servidor-antes-de-precisar-dele-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/ME9GF",
+  "titulo": "Você paga por servidor antes de precisar dele"
+ },
  "MEB6G": {
   "data": "2026-12-05",
   "formato": "noticia",
