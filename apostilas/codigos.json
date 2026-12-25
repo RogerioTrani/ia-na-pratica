@@ -4087,6 +4087,13 @@
   "rel": "apostilas/noticias/2026-12/MKFAW",
   "titulo": "Seu agente sempre pede a GPU mais cara"
  },
+ "MKFDS": {
+  "data": "2026-12-25",
+  "formato": "reportagem",
+  "pdf": "2026-12-25-tem-modelo-de-ia-que-voce-nao-pode-baixar-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MKFDS",
+  "titulo": "Tem modelo de IA que você não pode baixar"
+ },
  "MKL7E": {
   "data": "2026-12-22",
   "formato": "tutorial",
