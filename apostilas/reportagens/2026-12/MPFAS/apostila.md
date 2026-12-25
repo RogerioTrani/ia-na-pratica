@@ -1,6 +1,6 @@
 # Por que um modelo pequeno acerta mais que um gigante?
 
-_2026-12-19 · reportagem_
+_2026-12-24 · reportagem_
 
 Este material mostra como um modelo de linguagem é construído do texto cru da web até virar um modelo de raciocínio: filtragem de dados, tokenização, arquitetura, pré-treino, distribuição em milhares de GPUs, mid-training, ajuste supervisionado e treinamento de preferência. Cada seção traz os números com o que eles significam, os limites de cada medição e o que você pode aplicar na base de conhecimento da sua própria operação.
 

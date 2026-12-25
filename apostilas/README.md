@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-24: Seu texto de IA pode virar a posição da empresa | reportagens | [md](reportagens/2026-12/MSDXY/apostila.md) · [pdf](reportagens/2026-12/MSDXY/apostila.pdf) |
 | 2026-12-24: Troque o chute do primeiro olhar por um conferidor | reportagens | [md](reportagens/2026-12/MSCPG/apostila.md) · [pdf](reportagens/2026-12/MSCPG/apostila.pdf) |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
+| 2026-12-24: Por que um modelo pequeno acerta mais que um gigante? | reportagens | [md](reportagens/2026-12/MPFAS/apostila.md) · [pdf](reportagens/2026-12/MPFAS/apostila.pdf) |
 | 2026-12-24: Obrigue sua automação a dizer em que estado parou | reportagens | [md](reportagens/2026-12/MLT79/apostila.md) · [pdf](reportagens/2026-12/MLT79/apostila.pdf) |
 | 2026-12-24: A loja pronta no Google AI Studio que você ainda não viu | reportagens | [md](reportagens/2026-12/MFXTW/apostila.md) · [pdf](reportagens/2026-12/MFXTW/apostila.pdf) |
 | 2026-12-24: Claude Code: 30 versões erradas custam menos que 1 briefing perfeito | reportagens | [md](reportagens/2026-12/MFAHT/apostila.md) · [pdf](reportagens/2026-12/MFAHT/apostila.pdf) |
@@ -65,7 +66,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: A Anthropic freou o próximo Opus antes de perder o controle | noticias | [md](noticias/2026-12/M4XSA/apostila.md) · [pdf](noticias/2026-12/M4XSA/apostila.pdf) |
 | 2026-12-19: Dá para treinar um GPT sem placa de vídeo? | tutoriais | [md](tutoriais/2026-12/MQ2PV/apostila.md) · [pdf](tutoriais/2026-12/MQ2PV/apostila.pdf) |
 | 2026-12-19: O Qwen 4 Max para no meio do seu texto longo | reportagens | [md](reportagens/2026-12/MWMMS/apostila.md) · [pdf](reportagens/2026-12/MWMMS/apostila.pdf) |
-| 2026-12-19: Por que um modelo pequeno acerta mais que um gigante? | reportagens | [md](reportagens/2026-12/MPFAS/apostila.md) · [pdf](reportagens/2026-12/MPFAS/apostila.pdf) |
 | 2026-12-19: Qual versão do DeepSeek respondeu seu teste? | reportagens | [md](reportagens/2026-12/MPF4F/apostila.md) · [pdf](reportagens/2026-12/MPF4F/apostila.pdf) |
 | 2026-12-19: Tira a cara de robô do texto sem mudar o que ele diz | reportagens | [md](reportagens/2026-12/MJG2H/apostila.md) · [pdf](reportagens/2026-12/MJG2H/apostila.pdf) |
 | 2026-12-19: Teardown: uma frase vira máquina que gira em 3D | reportagens | [md](reportagens/2026-12/MG6L5/apostila.md) · [pdf](reportagens/2026-12/MG6L5/apostila.pdf) |
