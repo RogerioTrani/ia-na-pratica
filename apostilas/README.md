@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: Dez contas no TikTok sem comprar mais celular | reportagens | [md](reportagens/2026-12/MSBBZ/apostila.md) · [pdf](reportagens/2026-12/MSBBZ/apostila.pdf) |
 | 2026-12-25: Reels no Claude: anime só a abertura de 3 segundos | reportagens | [md](reportagens/2026-12/MLWGC/apostila.md) · [pdf](reportagens/2026-12/MLWGC/apostila.pdf) |
 | 2026-12-25: Tem modelo de IA que você não pode baixar | reportagens | [md](reportagens/2026-12/MKFDS/apostila.md) · [pdf](reportagens/2026-12/MKFDS/apostila.pdf) |
+| 2026-12-25: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
 | 2026-12-25: A IA monta seu Pix. Quem autoriza? | noticias | [md](noticias/2026-12/MRSGS/apostila.md) · [pdf](noticias/2026-12/MRSGS/apostila.pdf) |
 | 2026-12-25: Você fala a tarefa e não toca no teclado | noticias | [md](noticias/2026-12/MR9AF/apostila.md) · [pdf](noticias/2026-12/MR9AF/apostila.pdf) |
 | 2026-12-25: Google vai permitir que escolas escolham uma Busca sem resumos de IA | noticias | [md](noticias/2026-12/MPTLB/apostila.md) · [pdf](noticias/2026-12/MPTLB/apostila.pdf) |
@@ -71,7 +72,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-20: OpenSauce: o robô herda habilidade em vez de treinar | reportagens | [md](reportagens/2026-12/MCK89/apostila.md) · [pdf](reportagens/2026-12/MCK89/apostila.pdf) |
 | 2026-12-20: Sua IA própria desaba com uma mudança que ninguém testou | reportagens | [md](reportagens/2026-12/MA4KN/apostila.md) · [pdf](reportagens/2026-12/MA4KN/apostila.pdf) |
 | 2026-12-20: Pare de dar tarefa de mil passos ao agente | noticias | [md](noticias/2026-12/MY2ED/apostila.md) · [pdf](noticias/2026-12/MY2ED/apostila.pdf) |
-| 2026-12-20: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
 | 2026-12-20: Seu agente de código some no dia do lançamento | noticias | [md](noticias/2026-12/MWQTQ/apostila.md) · [pdf](noticias/2026-12/MWQTQ/apostila.pdf) |
 | 2026-12-20: A China vai treinar suas IAs no Rio de Janeiro, só que não amanhã | noticias | [md](noticias/2026-12/MT7N8/apostila.md) · [pdf](noticias/2026-12/MT7N8/apostila.pdf) |
 | 2026-12-20: O clone do Skydive foi escrito pelo próprio Skydive | noticias | [md](noticias/2026-12/MHT77/apostila.md) · [pdf](noticias/2026-12/MHT77/apostila.pdf) |

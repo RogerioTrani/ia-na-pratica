@@ -1,6 +1,6 @@
 # Troque a imagem parada por um arquivo que se mexe
 
-_2026-12-20 · noticia_
+_2026-12-25 · noticia_
 
 A Mistral abriu em 17 de dezembro de 2026 o preview público do Mistral 5 Flash e do Mistral 5 Nano, dois modelos de pesos abertos construídos com a NVIDIA e apresentados com demonstrações como uma cena de mar escrita em um único arquivo HTML. Nesta apostila você entende o que são parâmetros totais e parâmetros ativos, o que cada nota independente e cada teste interno realmente mede, quanto cada modelo cobra por milhão de tokens e quanto sai por tarefa na medição da Artificial Analysis. Você também vê onde o Flash fica atrás dos rivais, o que a licença abre e onde ela cobra acordo comercial, e como entrar nesses modelos pela API, pelo OpenRouter, pelos pesos no Hugging Face ou pelo Mistral Vibe. No fim, sai daqui com um caminho para testar os dois nas suas próprias tarefas antes de trocar o que já roda.
 
