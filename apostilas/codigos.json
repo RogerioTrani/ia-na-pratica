@@ -2603,6 +2603,13 @@
   "rel": "apostilas/reportagens/2026-12/M5TG9",
   "titulo": "Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram"
  },
+ "M5U34": {
+  "data": "2026-12-25",
+  "formato": "tutorial",
+  "pdf": "2026-12-25-seu-agente-do-gemini-erra-por-um-arquivo-que-falta-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M5U34",
+  "titulo": "Seu agente do Gemini erra por um arquivo que falta"
+ },
  "M5US6": {
   "data": "2026-12-03",
   "formato": "noticia",
