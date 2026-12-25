@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: Reels no Claude: anime só a abertura de 3 segundos | reportagens | [md](reportagens/2026-12/MLWGC/apostila.md) · [pdf](reportagens/2026-12/MLWGC/apostila.pdf) |
 | 2026-12-25: Tem modelo de IA que você não pode baixar | reportagens | [md](reportagens/2026-12/MKFDS/apostila.md) · [pdf](reportagens/2026-12/MKFDS/apostila.pdf) |
 | 2026-12-25: Troque a imagem parada por um arquivo que se mexe | noticias | [md](noticias/2026-12/MX4B5/apostila.md) · [pdf](noticias/2026-12/MX4B5/apostila.pdf) |
+| 2026-12-25: Google Research acertou 19 de 20 moléculas de primeira | noticias | [md](noticias/2026-12/MSQR8/apostila.md) · [pdf](noticias/2026-12/MSQR8/apostila.pdf) |
 | 2026-12-25: A IA monta seu Pix. Quem autoriza? | noticias | [md](noticias/2026-12/MRSGS/apostila.md) · [pdf](noticias/2026-12/MRSGS/apostila.pdf) |
 | 2026-12-25: Você fala a tarefa e não toca no teclado | noticias | [md](noticias/2026-12/MR9AF/apostila.md) · [pdf](noticias/2026-12/MR9AF/apostila.pdf) |
 | 2026-12-25: Google vai permitir que escolas escolham uma Busca sem resumos de IA | noticias | [md](noticias/2026-12/MPTLB/apostila.md) · [pdf](noticias/2026-12/MPTLB/apostila.pdf) |
