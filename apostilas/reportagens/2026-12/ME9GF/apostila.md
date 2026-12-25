@@ -6,10 +6,6 @@ Esta apostila ensina o JAX, a biblioteca de Python para cálculo de arrays volta
 
 ## O contexto: escrever uma vez e rodar em qualquer lugar
 
-![O mesmo cálculo escrito uma vez roda em CPU, GPU e TPU, sem reescrever o projeto.](figuras/01-o-contexto-escrever-uma-vez-e-rodar-em-q.png)
-
-_O mesmo cálculo escrito uma vez roda em CPU, GPU e TPU, sem reescrever o projeto._
-
 Trocar de chip, num projeto de cálculo, costuma custar a reescrita do projeto inteiro: o código nasce amarrado à peça que roda, e cada mudança de hardware empurra trabalho de volta para a pessoa que programa. O JAX entra exatamente nesse ponto. Ele é descrito pelo próprio time como uma biblioteca de Python para cálculo de arrays voltado a acelerador e transformação de programas, projetada para computação numérica de alto desempenho e aprendizado de máquina em larga escala. A promessa cabe numa frase: o mesmo cálculo roda em CPU, GPU e TPU sem tocar no código.
 
 A porta de entrada é baixa porque a API é no estilo NumPy. Quem já organiza números em tabelas e faz contas com elas reconhece os nomes e os formatos, e por isso a escrita continua parecida com a do Python que você já usa: ninguém começa do zero. O que muda é o destino da conta, a biblioteca reescreve a operação para rodar rápido na peça certa.
@@ -180,7 +176,7 @@ Fonte: <https://docs.jax.dev/en/latest>
 
 Flax é a camada de redes neurais do ecossistema JAX: uma biblioteca de redes neurais para JAX desenhada para flexibilidade. É aqui que o modelo ganha forma, camadas, inicialização de pesos e o laço de treino, apoiada na base de cálculo que já roda em vários chips.
 
-A filosofia declarada no repositório explica o desenho: tente novas formas de treino garfando um exemplo e modificando o laço de treino, e não adicionando recursos a um framework. Em vez de entregar um treinador fechado que você configura por parâmetro, Flax entrega peças e deixa o laço visível, o que combina com o JAX ser um sistema de transformações compostas.
+A filosofia declarada no repositório explica o desenho: tente novas formas de treino fazendo fork de um exemplo e modificando o laço de treino, e não adicionando recursos a um framework. Em vez de entregar um treinador fechado que você configura por parâmetro, Flax entrega peças e deixa o laço visível, o que combina com o JAX ser um sistema de transformações compostas.
 
 A API atual é a flax.nnx, lançada em 2024, que traz suporte de primeira classe à semântica de referência do Python: modelos escritos como objetos Python comuns, com compartilhamento de referências e mutabilidade. Ela evoluiu da Flax Linen, de 2020, escrita por engenheiros e pesquisadores do Google Brain em colaboração estreita com o time do JAX, e a Linen tem site de documentação próprio, porque muita coisa ainda roda sobre ela. O exemplo abaixo é o MLP oficial do repositório: Linear, Dropout com taxa 0,1 e BatchNorm montados dentro de um nnx.Module, com os pesos inicializados por nnx.Rngs.
 
@@ -189,7 +185,7 @@ A biblioteca vem com os blocos de rede mais usados, Linear, Conv, BatchNorm, Lay
 - Instalação a partir do PyPI: Use o bloco abaixo, depois de instalar o JAX para CPU, GPU ou TPU.
 - Para atualizar para a versão de desenvolvimento mais recente do repositório: pip install --upgrade git+https://github.com/google/flax.git
 - Dependências extras não incluídas por padrão, como matplotlib: pip install "flax[all]"
-- Para entender a abstração Module e as práticas recomendadas, o repositório aponta a página Why Flax NNX e o guia de evolução da Linen para a NNX.
+- Para entender a abstração Module, o repositório aponta a documentação do Flax e a introdução ampla à abstração.
 
 ```
 class MLP(nnx.Module):
@@ -233,15 +229,15 @@ Fonte: <https://github.com/google-deepmind/optax>
 
 ## MaxText: o outro extremo do caminho
 
-MaxText é a biblioteca de LLM listada na documentação do JAX. Ele mostra o destino do caminho inteiro, da conta isolada ao texto gerado.
+MaxText é um projeto de modelo de linguagem de grande escala sobre JAX: uma biblioteca de LLM e implementação de referência, de alto desempenho e alta escala, escrita em Python puro sobre JAX e mirando TPUs e GPUs do Google Cloud para treino. Ele mostra o destino do caminho inteiro, da conta isolada ao texto gerado.
 
-MaxText é uma biblioteca de LLM sobre JAX, listada na documentação do JAX. É a ponta mais alta da escada que começa em um array na CPU do seu notebook.
+O catálogo de modelos inclui Gemma, Llama, DeepSeek, Qwen e Mistral. Para cada um deles o projeto declara suporte a pré-treino, até dezenas de milhares de chips, e a pós-treino escalável, com Supervised Fine-Tuning (SFT), GRPO e GSPO, as duas últimas técnicas de aprendizado por reforço. É a ponta mais alta da escada que começa em um array na CPU do seu notebook.
 
-MFU (Model FLOPs Utilization) e tokens por segundo só significam coisa comparados a outra execução sua, no mesmo hardware e no mesmo lote; isolados, eles dizem o que foi medido, não quanto a sua corrida vai render.
+A alegação de eficiência é expressa em duas métricas: Model FLOPs Utilization (MFU) e tokens por segundo, do host único a clusters muito grandes, mantendo o projeto simples e em grande parte 'sem otimização manual' justamente porque o trabalho pesado fica com o JAX e com o compilador XLA. MFU e tokens por segundo só significam coisa comparados a outra execução sua, no mesmo hardware e no mesmo lote; isolados, eles dizem o que foi medido, não quanto a sua corrida vai render.
 
-A recomendação de uso é experimental primeiro, depois garfe: comece rodando como ele vem e modifique o garfo para atender à sua necessidade. Requisitos de Python, liberação do PyPI, imagem de container, ramo de referência e execução fora do Google Cloud: confirme cada um no repositório do MaxText antes de fechar o ambiente. Para modelos de difusão, confirme qual repositório atende seu caso.
+A recomendação de uso é experimental primeiro, depois fork: comece rodando o MaxText como ele vem e modifique a sua cópia para atender à sua necessidade. Requisitos e avisos do projeto: Python 3.12 é a versão primária de suporte e outras podem ter problemas de compatibilidade; use a última liberação do PyPI ou a imagem de container pré-montada correspondente, porque o ramo main não se espera pronto para produção. Existe um modo desacoplado, para rodar sem nenhuma dependência do Google Cloud, e para modelos de difusão como Wan 2.1 e Flux o caminho é o MaxDiffusion, na mesma organização. Em 29 de junho de 2026 o projeto anunciou a migração da Linen para o Flax NNX, com a expectativa de que cargas existentes continuem rodando normalmente.
 
-A lista de modelos suportados anda rápido, e ela é o melhor termômetro do que chegou ao JAX em escala: confirme nomes, tamanhos e datas no repositório do MaxText antes de citar qualquer exemplo.
+A lista de modelos suportados anda rápido, e ela é o melhor termômetro do que chegou ao JAX em escala: DeepSeek V4 Pro (1600B) em 23 de outubro de 2026, Kimi-K3 (2,8T no total, 104B ativos) em 18 de novembro de 2026 e DeepSeek V4.1 Flash (749B, texto e multimodal) em 15 de dezembro de 2026 são exemplos diretos.
 
 Fonte: <https://github.com/AI-Hypercomputer/maxtext>
 
@@ -296,23 +292,18 @@ Fonte: <https://github.com/jax-ml/jax>
 
 ## Linha do tempo
 
-![Sequência do JAX: 2018, versão inicial com XLA; 2020, lançamento da API Flax Linen.](figuras/13-linha-do-tempo.png)
-
-_Sequência do JAX: 2018, versão inicial com XLA; 2020, lançamento da API Flax Linen._
-
 As datas abaixo não são curiosidade: Elas mostram a ordem em que o JAX ganhou camadas, primeiro o cálculo derivável e a compilação, depois as bibliotecas de treino e, por último, os projetos de modelo de linguagem em escala. Quem entende a sequência entende por que o núcleo é pequeno e por que o ecossistema é grande.
 
 - 2018: uma versão inicial do JAX, com diferenciação automática e compilação para XLA, é descrita em paper apresentado no SysML 2018; a entrada de citação do repositório também usa 2018 como ano do lançamento em código aberto.
 - 2020: a API Flax Linen é lançada por engenheiros e pesquisadores do Google Brain, em colaboração estreita com o time do JAX.
-- MaxText: biblioteca JAX para LLMs, listada na documentação do JAX.
 - 2024: é lançada a Flax NNX, a API simplificada do Flax, com suporte de primeira classe à semântica de referência do Python.
-- Treino distribuído no MaxText: confirme no repositório o que o projeto declara hoje.
-- Modelos suportados no MaxText: confirme lista e datas no repositório.
-- Modelos no MaxText: confirme lista e data no repositório.
-- Recursos e modelos novos no MaxText: confirme nomes e tamanho no repositório.
-- Modelos grandes no MaxText: confirme os parâmetros no repositório.
-- Base de API do MaxText: confirme a migração no repositório.
-- Suporte a modelos de texto e multimodal no MaxText: confirme lista e data no repositório.
+- 29 de junho de 2026: o MaxText migra do Linen para a Flax NNX.
+- 19 de agosto de 2026: MaxText passa a suportar treino distribuído com baixa comunicação usando Streaming DiLoCo, para escalar LLMs e MoEs por clusters multi-slice de TPU e redes DCN/WAN de baixa banda.
+- 15 de outubro de 2026: Qwen3.8 2,4T entra na lista de modelos suportados pelo MaxText.
+- 23 de outubro de 2026: DeepSeek V4 Pro (1600B) entra no MaxText.
+- 13 de novembro de 2026: GLM-5.1 (744B) e GLM-5.2 (744B), com Cross-Layer IndexShare, entram no MaxText.
+- 18 de novembro de 2026: Kimi-K3 (2,8T no total, 104B ativos) entra no MaxText.
+- 15 de dezembro de 2026: DeepSeek V4.1 Flash (749B, texto e multimodal) passa a ser suportada no MaxText.
 
 Fonte: <https://github.com/AI-Hypercomputer/maxtext>
 
@@ -322,9 +313,9 @@ Ganha quem começa pequeno e não sabe ainda o tamanho do problema. Como o códi
 
 Ganha também quem já vive de NumPy. A API familiar encurta a curva, e quem já escreve operações de array recebe de graça a derivação automática, o lote sem laço e a compilação. Para times de pesquisa, a peça mais valiosa é a composição: gradientes de ordem superior, jacobiana, gradiente por exemplo e sharding entram como camadas sobre a mesma função, e não como bibliotecas concorrentes.
 
-Quem já opera clusters grandes é outro perfil beneficiado, mas por motivos diferentes: o JAX oferece sharding e paralelização automática, e o MaxText é uma biblioteca JAX para LLMs.
+Quem já opera clusters grandes é outro perfil beneficiado, mas por motivos diferentes: os três modos de escala dão controle progressivo, e o modo manual atende quem precisa decidir a comunicação entre dispositivos. O MaxText é a demonstração de que esse caminho chega a dezenas de milhares de chips com modelos conhecidos.
 
-Perde quem precisa de produto pronto com garantia de produto. Flax e MaxText são bibliotecas do ecossistema JAX.
+Perde quem precisa de produto pronto com garantia de produto. O repositório declara que o JAX é um projeto de pesquisa, não um produto oficial do Google, e recomenda esperar sharp edges, apontando o caderno de pegadinhas comuns. Flax e MaxText carregam avisos parecidos no próprio território: um não é produto oficial do Google, o outro pede para não usar o ramo main como se fosse estável.
 
 Perde também quem tem um ambiente azarado na matriz de suporte, a combinação mais incômoda é Windows x86_64 com NVIDIA GPU, marcada como não suportada, e quem queria que o JAX resolvesse tudo sozinho. Quem procura um treinador completo com dados, métricas e checkpointing prontos precisa montar o conjunto com as bibliotecas de fora, e essa montagem é trabalho seu.
 
@@ -340,9 +331,9 @@ Antes de apostar no JAX para um projeto, existe uma fronteira que você precisa 
 - Escopo: O JAX cobre operações eficientes de arrays e transformações de programa. Rede neural, otimizador, carregamento de dados e checkpointing vêm de bibliotecas de fora, Flax, Optax, Grain e Orbax, entre outras, e caberá a você integrar essas peças.
 - Controle de fluxo: Usar jax.jit restringe o tipo de controle de fluxo Python que a função pode usar, e isso muda o desenho de código com muitas condições. Antes de confiar na aceleração, consulte o tutorial de controle de fluxo com JIT.
 - Suporte por sistema: Não existe 'roda em qualquer lugar' para acelerador sem qualifier. Windows x86_64 não tem NVIDIA GPU suportada; Google TPU aparece só em Linux x86_64; Apple GPU e Intel GPU estão listadas como experimentais. Confirme sua linha na matriz antes de planejar infraestrutura.
-- Versão de Python: confirme a versão exigida por Flax e MaxText na documentação de cada projeto antes de montar o ambiente. Esse é o tipo de requisito que quebra um ambiente no meio do projeto.
-- Estabilidade de API: consulte o Changelog e os avisos de deprecação do Flax antes de confiar em código antigo.
-- Ramo errado como dependência: verifique no repositório do MaxText qual versão ou imagem usar em produção.
+- Versão de Python: O Flax exige Python 3.12 ou mais novo e o MaxText recomenda 3.12 como versão primária, alertando que outras podem ter problemas de compatibilidade. Esse é o tipo de requisito que quebra um ambiente no meio do projeto.
+- Estabilidade de API: O time do Flax não espera mudanças destrutivas significativas na API central e usa Changelog e avisos de deprecação, mas a API nova é a NNX, e o próprio MaxText migrou da Linen para ela em 29 de junho de 2026: código antigo pode estar em território de transição.
+- Ramo errado como dependência: O MaxText recomenda a última liberação do PyPI ou a imagem de container correspondente e avisa que o ramo main não se espera pronto para produção.
 - Métricas de rendimento: MFU e tokens por segundo, citados pelo MaxText, são números de corrida de treino. Eles comparam execuções no mesmo hardware e configuração; não servem para prever o seu throughput em outra máquina.
 - Número de ganho do jit: O exemplo de compilação mede as duas versões com %timeit -n10 -r3 e publica o método, não o resultado. O ganho que vale é o que sai na sua execução, na sua matriz.
 - Estado mutável: A própria documentação joga autodiff com estado mutável no degrau 301, depois de tracing e pytrees. Se o seu código depende de mutação, você está em faixa avançada, não de entrada.
@@ -387,7 +378,7 @@ Fonte: <https://docs.jax.dev/en/latest>
 - MFU: Model FLOPs Utilization, a fração da capacidade bruta de cálculo que o treino efetivamente aproveita.
 - SFT: Supervised Fine-Tuning, ajuste de um modelo com pares de entrada e saída exemplares.
 - GRPO e GSPO: Técnicas de aprendizado por reforço suportadas no pós-treino do MaxText.
-- Boa pergunta, ruim de resposta: confirme no repositório do MaxText como o projeto roda fora do Google Cloud, se roda.
+- Decoupled mode: O modo do MaxText que roda o projeto sem nenhuma dependência do Google Cloud.
 
 Fonte: <https://docs.jax.dev/en/latest>
 
@@ -417,9 +408,9 @@ Fonte: <https://github.com/jax-ml/jax>
 - O Optax recomenda abrir uma issue antes de propor um novo otimizador, e descreve a meta de acelerar adoção de ideias facilitando contribuição de qualquer pessoa.
 - O Optax lista como referências de benchmark o trabalho de Dahl e outros de 2023 sobre algoritmos de treino, o de Schmidt e outros de 2021 sobre otimizados em profundidade, o Benchopt para benchmarks reproduzíveis e o Deep Learning Tuning Playbook como manual de ajuste.
 - A seção de escala do JAX fala explicitamente em levar computação a milhares de dispositivos, e a paralelização automática aceita restrições declaradas pelo usuário para guiar a decisão do compilador.
-- Para modelos de difusão, confirme qual repositório do ecossistema JAX atende seu caso antes de escolher.
-- Biblioteca de habilidades para assistentes de código no MaxText: confirme no repositório o que existe hoje antes de montar seu processo.
-- Antes de apostar num modelo novo no MaxText, confirme no repositório se ele já é suportado e o que o guia cobre.
+- A organização AI Hypercomputer mantém o MaxDiffusion, repositório irmão do MaxText para modelos de difusão como Wan 2.1 e Flux.
+- Em 17 de novembro de 2026 o MaxText anunciou uma biblioteca de habilidades para assistentes de código, com fluxos reutilizáveis para trazer um modelo novo do Hugging Face, estimar políticas de remat e tamanho de lote por dispositivo antes de ter o hardware, medir Goodput e Badput nos registros e preparar pull requests.
+- Em 11 de dezembro de 2026 o modelo Muse-Spark-Open-816B-A42B passou a ser suportado no MaxText, com guia de conversão de checkpoint, pré-treino, ajuste fino e decodificação.
 - A documentação do JAX mantém a página Newly documented, que reúne os recursos cobertos pela primeira vez, voltada a quem já usa a biblioteca.
 - O JAX orienta reportar problemas no rastreador de issues do próprio repositório e avisa que contribui com o projeto quem experimenta e conta o que achou.
 - A documentação de exemplo do Flax inclui padrões de utilidade além das camadas: treino replicado, serialização e checkpointing, métricas e prefetch no dispositivo.
