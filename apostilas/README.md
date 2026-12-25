@@ -10,6 +10,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: Você troca de modelo porque não sabe dirigir | noticias | [md](noticias/2026-12/MC5XH/apostila.md) · [pdf](noticias/2026-12/MC5XH/apostila.pdf) |
 | 2026-12-25: Seu Photoshop avisa onde a IA mexeu na foto? | noticias | [md](noticias/2026-12/M9HEE/apostila.md) · [pdf](noticias/2026-12/M9HEE/apostila.pdf) |
 | 2026-12-25: Por que a IA ainda não entrou na sua cozinha | noticias | [md](noticias/2026-12/M8PPT/apostila.md) · [pdf](noticias/2026-12/M8PPT/apostila.pdf) |
+| 2026-12-25: Pare de refazer um clipe por vez no Flow | noticias | [md](noticias/2026-12/M7PCT/apostila.md) · [pdf](noticias/2026-12/M7PCT/apostila.pdf) |
 | 2026-12-24: Seu texto de IA pode virar a posição da empresa | reportagens | [md](reportagens/2026-12/MSDXY/apostila.md) · [pdf](reportagens/2026-12/MSDXY/apostila.pdf) |
 | 2026-12-24: Troque o chute do primeiro olhar por um conferidor | reportagens | [md](reportagens/2026-12/MSCPG/apostila.md) · [pdf](reportagens/2026-12/MSCPG/apostila.pdf) |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
