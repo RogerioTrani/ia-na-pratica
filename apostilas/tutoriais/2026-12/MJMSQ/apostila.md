@@ -1,4 +1,4 @@
-# Tire a cara de IA do texto sem reler cada parágrafo
+# Humanizer em português do Brasil: tire a cara de IA do texto
 
 _2026-12-25 · tutorial_
 

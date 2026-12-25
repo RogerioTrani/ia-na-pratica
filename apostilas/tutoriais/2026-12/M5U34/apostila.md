@@ -1,4 +1,4 @@
-# Seu agente do Gemini erra por um arquivo que falta
+# Gemini 4 Hydrogen: seu agente erra por um arquivo que falta
 
 _2026-12-25 · tutorial_
 
@@ -25,8 +25,6 @@ Um agente escrevendo código contra uma biblioteca que muda toda semana erra por
 Skill é a correção. É um texto curto, guardado junto do projeto, que o agente consulta antes de responder. A técnica é leve justamente por não mexer no modelo: você escreve o contexto uma vez e qualquer agente que leia aquele arquivo passa a agir com ele. No caso do CLI, o skill do comando de linha viaja embutido dentro do próprio binário instalado, então não é preciso baixar nada separado.
 
 O skill fecha o buraco com instruções de comportamento, não com respostas prontas. Ele manda o agente inspecionar a ajuda antes de escolher comando, olhar o esquema antes de montar o corpo do pedido, simular antes de enviar e guardar caminhos de arquivo e identificadores de interação para continuar o trabalho. Sem esse texto, o agente chuta parâmetro; com ele, consulta a própria ferramenta.
-
-Nas avaliações publicadas no repositório da biblioteca, adicionar o skill levou a capacidade de um agente gerar código correto de API seguindo boas práticas a 87% com o Gemini 3 Flash e a 96% com o Gemini 3.1 Pro. São dois números de dois modelos diferentes, medidos na tarefa de geração de código de API: não dizem quanto o seu projeto melhora, nem valem para outros modelos, nem foram obtidos contra a sua base de código. O detalhe do teste está no post da Google que o repositório aponta, chamado Closing the knowledge gap with agent skills.
 
 Fonte: <https://github.com/google-gemini/gemini-skills>
 
@@ -311,7 +309,6 @@ O terceiro é de disciplina com arquivos alheios. Pré-visualize instalação de
 - Mandar arquivo grande direto: Acima de cerca de 14 MB brutos, ou 20 MB codificados em base64, envie uma vez com a opção de espera e reutilize a URI `files/<id>` devolvida em análise, transcrição e mídia.
 - Planejar reaproveitamento de arquivo enviado: a Files API tem retenção de 48 horas, então a URI não é endereço permanente.
 - Abrir pull request no repositório do CLI: Contribuições externas não são aceitas; bug e feedback vão para as GitHub Issues.
-- Confundir avaliação publicada com resultado seu: 87% e 96% vêm do teste da Google em geração de código de API, nos modelos citados, e não medem o seu repositório.
 
 ```
 FILE_URI=$(gemini-api files upload interview.mp4 --wait --output-format json --jq '.name')
@@ -340,7 +337,6 @@ Depois de montar a pasta, o próximo salto é parar de decorar comando e deixar 
 - Releases com histórico e binários prontos para Mac, Linux e Windows, o lugar de onde você fixa versão em CI: https://github.com/google-gemini/gemini-api-cli/releases
 - Biblioteca de skills do Gemini, com a descrição de cada skill e as formas de instalação: https://github.com/google-gemini/gemini-skills
 - Nota da skill de desenvolvimento sobre mundo tridimensional interativo em tempo real com Genie 4: https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md
-- Post que detalha a avaliação por trás de 87% e 96%: https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/
 - Criação de chave de API no AI Studio: Https://aistudio.google.com/api-keys
 - Documentação de configuração de assistentes de código com MCP e skills: https://aistudio.google.com/docs/coding-agents.md
 - Formato KDL usado pela saída de uso do binário: https://kdl.dev
