@@ -4605,6 +4605,13 @@
   "rel": "apostilas/noticias/2026-12/MPMPS",
   "titulo": "Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo"
  },
+ "MPTLB": {
+  "data": "2026-12-25",
+  "formato": "noticia",
+  "pdf": "2026-12-25-google-vai-permitir-que-escolas-escolham-uma-busca-sem-resum-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MPTLB",
+  "titulo": "Google vai permitir que escolas escolham uma Busca sem resumos de IA"
+ },
  "MPXEY": {
   "data": "2026-12-06",
   "formato": "reportagem",
