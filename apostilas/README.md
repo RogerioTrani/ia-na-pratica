@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-25: Dez contas no TikTok sem comprar mais celular | reportagens | [md](reportagens/2026-12/MSBBZ/apostila.md) · [pdf](reportagens/2026-12/MSBBZ/apostila.pdf) |
+| 2026-12-25: A IA monta seu Pix. Quem autoriza? | noticias | [md](noticias/2026-12/MRSGS/apostila.md) · [pdf](noticias/2026-12/MRSGS/apostila.pdf) |
 | 2026-12-25: Google vai permitir que escolas escolham uma Busca sem resumos de IA | noticias | [md](noticias/2026-12/MPTLB/apostila.md) · [pdf](noticias/2026-12/MPTLB/apostila.pdf) |
 | 2026-12-25: Você troca de modelo porque não sabe dirigir | noticias | [md](noticias/2026-12/MC5XH/apostila.md) · [pdf](noticias/2026-12/MC5XH/apostila.pdf) |
 | 2026-12-25: Seu Photoshop avisa onde a IA mexeu na foto? | noticias | [md](noticias/2026-12/M9HEE/apostila.md) · [pdf](noticias/2026-12/M9HEE/apostila.pdf) |
