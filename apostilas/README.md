@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-25: Tire a cara de IA do texto sem reler cada parágrafo | tutoriais | [md](tutoriais/2026-12/MJMSQ/apostila.md) · [pdf](tutoriais/2026-12/MJMSQ/apostila.pdf) |
 | 2026-12-25: Seu agente do Gemini erra por um arquivo que falta | tutoriais | [md](tutoriais/2026-12/M5U34/apostila.md) · [pdf](tutoriais/2026-12/M5U34/apostila.pdf) |
 | 2026-12-25: Dez contas no TikTok sem comprar mais celular | reportagens | [md](reportagens/2026-12/MSBBZ/apostila.md) · [pdf](reportagens/2026-12/MSBBZ/apostila.pdf) |
 | 2026-12-25: Reels no Claude: anime só a abertura de 3 segundos | reportagens | [md](reportagens/2026-12/MLWGC/apostila.md) · [pdf](reportagens/2026-12/MLWGC/apostila.pdf) |

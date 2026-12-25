@@ -3989,6 +3989,13 @@
   "rel": "apostilas/tutoriais/2026-12/MJMKF",
   "titulo": "Codex CLI no Windows com conta gratuita do ChatGPT"
  },
+ "MJMSQ": {
+  "data": "2026-12-25",
+  "formato": "tutorial",
+  "pdf": "2026-12-25-tire-a-cara-de-ia-do-texto-sem-reler-cada-paragrafo-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MJMSQ",
+  "titulo": "Tire a cara de IA do texto sem reler cada parágrafo"
+ },
  "MJMTZ": {
   "data": "2026-12-14",
   "formato": "reportagem",
