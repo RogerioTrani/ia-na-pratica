@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: Você fala a tarefa e não toca no teclado | noticias | [md](noticias/2026-12/MR9AF/apostila.md) · [pdf](noticias/2026-12/MR9AF/apostila.pdf) |
 | 2026-12-25: Google vai permitir que escolas escolham uma Busca sem resumos de IA | noticias | [md](noticias/2026-12/MPTLB/apostila.md) · [pdf](noticias/2026-12/MPTLB/apostila.pdf) |
 | 2026-12-25: Seu agente guarda um recibo que você nunca viu | noticias | [md](noticias/2026-12/MPKQB/apostila.md) · [pdf](noticias/2026-12/MPKQB/apostila.pdf) |
+| 2026-12-25: A Meta AI devolve três palpites por uma pergunta | noticias | [md](noticias/2026-12/MHDTF/apostila.md) · [pdf](noticias/2026-12/MHDTF/apostila.pdf) |
 | 2026-12-25: Não explique o erro: circule o lugar na tela | noticias | [md](noticias/2026-12/MH8D6/apostila.md) · [pdf](noticias/2026-12/MH8D6/apostila.pdf) |
 | 2026-12-25: Você peneira contratos sem abrir um por um | noticias | [md](noticias/2026-12/MD4FF/apostila.md) · [pdf](noticias/2026-12/MD4FF/apostila.pdf) |
 | 2026-12-25: Você troca de modelo porque não sabe dirigir | noticias | [md](noticias/2026-12/MC5XH/apostila.md) · [pdf](noticias/2026-12/MC5XH/apostila.pdf) |
