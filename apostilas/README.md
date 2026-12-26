@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-26: Moonshot e Tencent: a briga de preço joga a teu favor | noticias | [md](noticias/2026-12/MA4MZ/apostila.md) · [pdf](noticias/2026-12/MA4MZ/apostila.pdf) |
 | 2026-12-26: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-26: Sua pergunta vira lista de dúvidas nessa IA | noticias | [md](noticias/2026-12/M4MRK/apostila.md) · [pdf](noticias/2026-12/M4MRK/apostila.pdf) |
+| 2026-12-26: Claude Opus 5.6 guarda os dados da sua empresa por 30 dias | noticias | [md](noticias/2026-12/M2KT5/apostila.md) · [pdf](noticias/2026-12/M2KT5/apostila.pdf) |
 | 2026-12-25: Humanizer em português do Brasil: tire a cara de IA do texto | tutoriais | [md](tutoriais/2026-12/MJMSQ/apostila.md) · [pdf](tutoriais/2026-12/MJMSQ/apostila.pdf) |
 | 2026-12-25: Gemini 4 Hydrogen: seu agente erra por um arquivo que falta | tutoriais | [md](tutoriais/2026-12/M5U34/apostila.md) · [pdf](tutoriais/2026-12/M5U34/apostila.pdf) |
 | 2026-12-25: Dez contas no TikTok sem comprar mais celular | reportagens | [md](reportagens/2026-12/MSBBZ/apostila.md) · [pdf](reportagens/2026-12/MSBBZ/apostila.pdf) |

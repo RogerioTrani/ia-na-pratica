@@ -2190,6 +2190,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-05-quase-9x-mais-rapido-que-o-gpt-transcribe-diz-a-mai",
   "titulo": "Quase 9x mais rápido que o GPT-Transcribe, diz a MAI"
  },
+ "M2KT5": {
+  "data": "2026-12-26",
+  "formato": "noticia",
+  "pdf": "2026-12-26-claude-opus-5-6-guarda-os-dados-da-sua-empresa-por-30-dias-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M2KT5",
+  "titulo": "Claude Opus 5.6 guarda os dados da sua empresa por 30 dias"
+ },
  "M2MVM": {
   "data": "2026-12-05",
   "formato": "noticia",
