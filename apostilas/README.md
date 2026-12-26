@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-26: Open WebUI responde no seu PC com a internet desligada | tutoriais | [md](tutoriais/2026-12/MU5J9/apostila.md) · [pdf](tutoriais/2026-12/MU5J9/apostila.pdf) |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
 | 2026-12-26: Troque recomeçar a imagem por três correções | reportagens | [md](reportagens/2026-12/M9TS8/apostila.md) · [pdf](reportagens/2026-12/M9TS8/apostila.pdf) |
 | 2026-12-26: Mais velocidade na IA local sem comprar placa nova | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
