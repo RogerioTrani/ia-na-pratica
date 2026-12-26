@@ -2386,6 +2386,13 @@
   "rel": "apostilas/tutoriais/2026-12/M47ES",
   "titulo": "Tarefas do Gemini: paga compras até o limite que você define"
  },
+ "M48ER": {
+  "data": "2026-12-26",
+  "formato": "tutorial",
+  "pdf": "2026-12-25-hyperframes-escreva-uma-frase-e-o-app-edita-o-seu-video-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/M48ER",
+  "titulo": "HyperFrames: escreva uma frase e o app edita o seu vídeo"
+ },
  "M49DG": {
   "data": "2026-12-17",
   "formato": "noticia",
