@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-26: Troque recomeçar a imagem por três correções | reportagens | [md](reportagens/2026-12/M9TS8/apostila.md) · [pdf](reportagens/2026-12/M9TS8/apostila.pdf) |
 | 2026-12-26: Mais velocidade na IA local sem comprar placa nova | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
 | 2026-12-26: A OpenAI inteira está convidada para um seminário de matemática | noticias | [md](noticias/2026-12/MZ5BS/apostila.md) · [pdf](noticias/2026-12/MZ5BS/apostila.pdf) |
+| 2026-12-26: O modelo dos agentes que se casaram volta ao uso interno na OpenAI | noticias | [md](noticias/2026-12/MY2JJ/apostila.md) · [pdf](noticias/2026-12/MY2JJ/apostila.pdf) |
 | 2026-12-26: Coloque um agente de IA no pulso sem programar | noticias | [md](noticias/2026-12/MUCSW/apostila.md) · [pdf](noticias/2026-12/MUCSW/apostila.pdf) |
 | 2026-12-26: Sam Altman defende agência federal para fiscalizar IA | noticias | [md](noticias/2026-12/MTLZP/apostila.md) · [pdf](noticias/2026-12/MTLZP/apostila.pdf) |
 | 2026-12-26: Troque o carteiro: seus projetos do Claude Code se falam | noticias | [md](noticias/2026-12/MQPLN/apostila.md) · [pdf](noticias/2026-12/MQPLN/apostila.pdf) |
