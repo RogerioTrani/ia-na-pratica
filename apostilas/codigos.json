@@ -5214,6 +5214,13 @@
   "rel": "apostilas/reportagens/2026-12/MTLR4",
   "titulo": "Qwen SVG: como trocar a cor de uma cena de IA sem quebrar o resto"
  },
+ "MTLZP": {
+  "data": "2026-12-26",
+  "formato": "noticia",
+  "pdf": "2026-12-26-sam-altman-defende-agencia-federal-para-fiscalizar-ia-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MTLZP",
+  "titulo": "Sam Altman defende agência federal para fiscalizar IA"
+ },
  "MTP2G": {
   "data": "2026-12-01",
   "formato": "filme",
