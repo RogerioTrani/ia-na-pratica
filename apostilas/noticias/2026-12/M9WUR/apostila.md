@@ -2,11 +2,11 @@
 
 _2026-12-26 · noticia_
 
-A OpenAI colocou geração de som em alta fidelidade dentro do ChatGPT e do Codex, com um modelo novo treinado especificamente para gerar áudio a partir de texto: efeitos sonoros, ambência, música instrumental e fala. Esta apostila explica o que o sistema entrega, como escrever o pedido, qual é a condição de uso em plano pago a partir do Go e onde ele não chega, porque a fala precisa de roteiro e porque o modelo não edita gravação existente. Você vai entender as três classes de violação descritas pela empresa, os dois classificadores que triam o pedido e o áudio pronto, e o que os números da Tabela 1 significam fora do teste. Entra ainda a marca d'água SynthID e o passo a passo para verificar um arquivo na ferramenta pública da OpenAI. No fim, você sabe escrever um roteiro, descrever a cena sonora, gerar faixas novas e compará-las com a sua narração em um editor separado.
+A OpenAI colocou geração de som em alta fidelidade dentro do ChatGPT e do Codex, com um modelo novo treinado especificamente para gerar áudio a partir de texto: efeitos sonoros, ambiência, música instrumental e fala. Esta apostila explica o que o sistema entrega, como escrever o pedido, qual é a condição de uso em plano pago a partir do Go e onde ele não chega, porque a fala precisa de roteiro e porque o modelo não edita gravação existente. Você vai entender as três classes de violação descritas pela empresa, os dois classificadores que triam o pedido e o áudio pronto, e o que os números da Tabela 1 significam fora do teste. Entra ainda a marca d'água SynthID e o passo a passo para verificar um arquivo na ferramenta pública da OpenAI. No fim, você sabe escrever um roteiro, descrever a cena sonora, gerar faixas novas e compará-las com a sua narração em um editor separado.
 
 ## O fato
 
-A OpenAI levou geração de som em alta fidelidade para dentro do ChatGPT e do Codex, para que as pessoas criem efeitos sonoros, ambência, música instrumental e fala destinados a jogos, vídeos e animações. A descrição está no Sound System Card, publicado no Deployment Safety Hub da empresa.
+A OpenAI levou geração de som em alta fidelidade para dentro do ChatGPT e do Codex, para que as pessoas criem efeitos sonoros, ambiência, música instrumental e fala destinados a jogos, vídeos e animações. A descrição está no Sound System Card, publicado no Deployment Safety Hub da empresa.
 
 A capacidade vem de um modelo novo, treinado especificamente para gerar áudio a partir de texto. Quem usa descreve o que quer ouvir, incluindo como algo deve soar e quando cada som deve ocorrer. O modelo gera áudio novo a partir desse texto e não suporta edição de gravações de áudio existentes.
 
@@ -32,10 +32,10 @@ Fonte: <https://deploymentsafety.openai.com/sound>
 
 O uso anunciado cobre quatro tipos de áudio. Cada faixa nasce da descrição em texto de como o som deve soar, e os quatro podem ser pedidos no mesmo fluxo, dentro do ChatGPT ou do Codex.
 
-A divisão importa porque cada tipo responde a uma necessidade diferente da cena. Efeito marca um acontecimento pontual, ambência sustenta o espaço, música instrumental carrega emoção sem palavra e fala entrega informação. Saber qual dos quatro você quer evita pedidos genéricos, que são os que mais costumam voltar decepcionando.
+A divisão importa porque cada tipo responde a uma necessidade diferente da cena. Efeito marca um acontecimento pontual, ambiência sustenta o espaço, música instrumental carrega emoção sem palavra e fala entrega informação. Saber qual dos quatro você quer evita pedidos genéricos, que são os que mais costumam voltar decepcionando.
 
 - Efeitos sonoros: Sons pontuais que marcam uma ação da cena, como um passo, uma porta ou um impacto.
-- Ambência: O som de fundo de um lugar, que dá a sensação de espaço e permanece sob a ação.
+- Ambiência: O som de fundo de um lugar, que dá a sensação de espaço e permanece sob a ação.
 - Música instrumental: Trilha sem voz, para sustentar ritmo ou clima da sequência.
 - Fala: Voz que dá leitura a um roteiro que você fornece; é o tipo que depende de texto escrito para sair confiável.
 - Destino anunciado dos quatro tipos: Jogos, vídeos e animações.
@@ -231,7 +231,7 @@ Fonte: <https://deploymentsafety.openai.com/sound>
 
 ## Glossário
 
-- Ambência: O som de fundo de um lugar, que sustenta a sensação de espaço numa cena.
+- Ambiência: O som de fundo de um lugar, que sustenta a sensação de espaço numa cena.
 - Alta fidelidade: Qualidade de som elevada, como a OpenAI descreve a geração agora disponível no ChatGPT e no Codex.
 - Text-to-speech (texto para fala): Sistema feito para dar voz a um texto fornecido por quem usa.
 - Classificador: Checagem automática de conteúdo que decide se um pedido ou um resultado fere a política.
@@ -258,7 +258,7 @@ Fonte: <https://deploymentsafety.openai.com/sound>
 - Compare as condições de plano antes de gerar: https://chatgpt.com/pricing
 - Confira os produtos onde a geração foi anunciada: https://chatgpt.com/ e https://openai.com/codex/
 - Pratique a habilidade que decide o resultado: pegue um pedido que ficou vago e reescreva em três partes de descrição, o som, como ele soa e quando entra.
-- Monte um kit de cena: Um roteiro curto, uma ambência, uma faixa de efeitos e uma música instrumental original sobre o mesmo texto, para comparar no editor separado.
+- Monte um kit de cena: Um roteiro curto, uma ambiência, uma faixa de efeitos e uma música instrumental original sobre o mesmo texto, para comparar no editor separado.
 - Crie o hábito de checagem: Antes de publicar material com voz gerada, verifique o sinal e anote o que o laudo diz e o que ele não diz.
 
 Fonte: <https://deploymentsafety.openai.com/sound>
