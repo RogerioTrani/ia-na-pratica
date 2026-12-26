@@ -18,6 +18,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-26: Seu agente abre a ferramenta errada e você paga por isso | noticias | [md](noticias/2026-12/MDMQP/apostila.md) · [pdf](noticias/2026-12/MDMQP/apostila.pdf) |
 | 2026-12-26: A IA que você assina pode ter o Google por dentro | noticias | [md](noticias/2026-12/MAXZ7/apostila.md) · [pdf](noticias/2026-12/MAXZ7/apostila.pdf) |
 | 2026-12-26: Moonshot e Tencent: a briga de preço joga a teu favor | noticias | [md](noticias/2026-12/MA4MZ/apostila.md) · [pdf](noticias/2026-12/MA4MZ/apostila.pdf) |
+| 2026-12-26: No ChatGPT, o som do seu vídeo sai de um texto só | noticias | [md](noticias/2026-12/M9WUR/apostila.md) · [pdf](noticias/2026-12/M9WUR/apostila.pdf) |
 | 2026-12-26: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-26: Sua pergunta vira lista de dúvidas nessa IA | noticias | [md](noticias/2026-12/M4MRK/apostila.md) · [pdf](noticias/2026-12/M4MRK/apostila.pdf) |
 | 2026-12-26: Claude Opus 5.6 guarda os dados da sua empresa por 30 dias | noticias | [md](noticias/2026-12/M2KT5/apostila.md) · [pdf](noticias/2026-12/M2KT5/apostila.pdf) |
