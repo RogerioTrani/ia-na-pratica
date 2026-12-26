@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
+| 2026-12-26: Coloque um agente de IA no pulso sem programar | noticias | [md](noticias/2026-12/MUCSW/apostila.md) · [pdf](noticias/2026-12/MUCSW/apostila.pdf) |
 | 2026-12-26: Sam Altman defende agência federal para fiscalizar IA | noticias | [md](noticias/2026-12/MTLZP/apostila.md) · [pdf](noticias/2026-12/MTLZP/apostila.pdf) |
 | 2026-12-26: Troque o carteiro: seus projetos do Claude Code se falam | noticias | [md](noticias/2026-12/MQPLN/apostila.md) · [pdf](noticias/2026-12/MQPLN/apostila.pdf) |
 | 2026-12-26: Moonshot e Tencent: a briga de preço joga a teu favor | noticias | [md](noticias/2026-12/MA4MZ/apostila.md) · [pdf](noticias/2026-12/MA4MZ/apostila.pdf) |
