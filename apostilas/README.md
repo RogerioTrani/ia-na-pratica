@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-26: Coloque um agente de IA no pulso sem programar | noticias | [md](noticias/2026-12/MUCSW/apostila.md) · [pdf](noticias/2026-12/MUCSW/apostila.pdf) |
 | 2026-12-26: Sam Altman defende agência federal para fiscalizar IA | noticias | [md](noticias/2026-12/MTLZP/apostila.md) · [pdf](noticias/2026-12/MTLZP/apostila.pdf) |
 | 2026-12-26: Troque o carteiro: seus projetos do Claude Code se falam | noticias | [md](noticias/2026-12/MQPLN/apostila.md) · [pdf](noticias/2026-12/MQPLN/apostila.pdf) |
+| 2026-12-26: A IA que você assina pode ter o Google por dentro | noticias | [md](noticias/2026-12/MAXZ7/apostila.md) · [pdf](noticias/2026-12/MAXZ7/apostila.pdf) |
 | 2026-12-26: Moonshot e Tencent: a briga de preço joga a teu favor | noticias | [md](noticias/2026-12/MA4MZ/apostila.md) · [pdf](noticias/2026-12/MA4MZ/apostila.pdf) |
 | 2026-12-26: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-26: Sua pergunta vira lista de dúvidas nessa IA | noticias | [md](noticias/2026-12/M4MRK/apostila.md) · [pdf](noticias/2026-12/M4MRK/apostila.pdf) |
