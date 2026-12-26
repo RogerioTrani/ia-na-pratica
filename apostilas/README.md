@@ -23,6 +23,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-25: Por que a IA ainda não entrou na sua cozinha | noticias | [md](noticias/2026-12/M8PPT/apostila.md) · [pdf](noticias/2026-12/M8PPT/apostila.pdf) |
 | 2026-12-25: Pare de refazer um clipe por vez no Flow | noticias | [md](noticias/2026-12/M7PCT/apostila.md) · [pdf](noticias/2026-12/M7PCT/apostila.pdf) |
+| 2026-12-25: O botão do Claude que pula a tela de cadastro | noticias | [md](noticias/2026-12/M6NWM/apostila.md) · [pdf](noticias/2026-12/M6NWM/apostila.pdf) |
 | 2026-12-24: Seu texto de IA pode virar a posição da empresa | reportagens | [md](reportagens/2026-12/MSDXY/apostila.md) · [pdf](reportagens/2026-12/MSDXY/apostila.pdf) |
 | 2026-12-24: Troque o chute do primeiro olhar por um conferidor | reportagens | [md](reportagens/2026-12/MSCPG/apostila.md) · [pdf](reportagens/2026-12/MSCPG/apostila.pdf) |
 | 2026-12-24: Seu Claude pago roda até o dobro sem ativar nada | reportagens | [md](reportagens/2026-12/MRPWJ/apostila.md) · [pdf](reportagens/2026-12/MRPWJ/apostila.pdf) |
