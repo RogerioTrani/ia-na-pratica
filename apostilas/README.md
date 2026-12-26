@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
 | 2026-12-26: Troque recomeçar a imagem por três correções | reportagens | [md](reportagens/2026-12/M9TS8/apostila.md) · [pdf](reportagens/2026-12/M9TS8/apostila.pdf) |
+| 2026-12-26: Mais velocidade na IA local sem comprar placa nova | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
 | 2026-12-26: A OpenAI inteira está convidada para um seminário de matemática | noticias | [md](noticias/2026-12/MZ5BS/apostila.md) · [pdf](noticias/2026-12/MZ5BS/apostila.pdf) |
 | 2026-12-26: Coloque um agente de IA no pulso sem programar | noticias | [md](noticias/2026-12/MUCSW/apostila.md) · [pdf](noticias/2026-12/MUCSW/apostila.pdf) |
 | 2026-12-26: Sam Altman defende agência federal para fiscalizar IA | noticias | [md](noticias/2026-12/MTLZP/apostila.md) · [pdf](noticias/2026-12/MTLZP/apostila.pdf) |
@@ -219,7 +220,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-14: ARC mede aquisição de habilidade, não só desempenho em jogos | reportagens | [md](reportagens/2026-12/M93DX/apostila.md) · [pdf](reportagens/2026-12/M93DX/apostila.pdf) |
 | 2026-12-14: Antes de codar, 3 entradas viram 8 casos para tratar | reportagens | [md](reportagens/2026-12/M8M2Z/apostila.md) · [pdf](reportagens/2026-12/M8M2Z/apostila.pdf) |
 | 2026-12-14: Grokking: generalização depois do overfitting, estudo de 2022 | reportagens | [md](reportagens/2026-12/M7KU6/apostila.md) · [pdf](reportagens/2026-12/M7KU6/apostila.pdf) |
-| 2026-12-14: Em 2026, modelo mais capaz também fica mais difícil de vigiar | reportagens | [md](reportagens/2026-12/M63L5/apostila.md) · [pdf](reportagens/2026-12/M63L5/apostila.pdf) |
 | 2026-12-14: Com modelo 9B, só o Hermes fechou as 3 tarefas; os outros zeraram | reportagens | [md](reportagens/2026-12/M5TG9/apostila.md) · [pdf](reportagens/2026-12/M5TG9/apostila.pdf) |
 | 2026-12-14: Vídeo com som ou imagem de IA agora mostra o rótulo 'Criado com IA' | reportagens | [md](reportagens/2026-12/M4R37/apostila.md) · [pdf](reportagens/2026-12/M4R37/apostila.pdf) |
 | 2026-12-14: Adam: pouco ajuste de parâmetros e pouca memória desde 2014 | reportagens | [md](reportagens/2026-12/M4PWB/apostila.md) · [pdf](reportagens/2026-12/M4PWB/apostila.pdf) |
