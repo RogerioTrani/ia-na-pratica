@@ -3009,6 +3009,13 @@
   "rel": "apostilas/reportagens/2026-12/M97XY",
   "titulo": "Qwen4-35B-A3B lê 32 mil tokens em 43,5 s num Strix Halo"
  },
+ "M99MT": {
+  "data": "2026-12-25",
+  "formato": "noticia",
+  "pdf": "2026-12-25-a-caixa-recebeu-18-dezenas-de-tres-ias-na-mega-da-virada-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M99MT",
+  "titulo": "A Caixa recebeu 18 dezenas de três IAs na Mega da Virada"
+ },
  "M9ACE": {
   "data": "2026-12-14",
   "formato": "reportagem",
