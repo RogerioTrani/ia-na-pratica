@@ -1,6 +1,6 @@
 # A Caixa recebeu 18 dezenas de três IAs na Mega da Virada
 
-_2026-12-25 · noticia_
+_2026-12-26 · noticia_
 
 A Caixa Econômica Federal consultou ChatGPT, Gemini e Meta AI para a Mega da Virada 2026 e recebeu de cada uma uma combinação de seis dezenas, sempre acompanhada de critério e de ressalva. Nesta apostila você entende o que cada ferramenta respondeu, por que as coincidências entre elas acontecem e o que o comportamento delas revela sobre como um assistente de IA lida com uma pergunta que não tem resposta previsível. Você vai saber reproduzir a mesma pergunta, comparar os critérios declarados em vez dos números, conferir as quatro etapas para apostar no site da Caixa e separar o que é fato do que é hipótese nesse tipo de teste.
 
@@ -92,7 +92,7 @@ Somando as três combinações principais, são 18 posições marcadas e 14 deze
 
 Conferir casa a casa é simples e vale como método sempre que um número agregado aparecer numa comparação entre ferramentas: escreva as três listas lado a lado e marque as ocorrências. É assim que se separa coincidência de acordo real.
 
-Um detalhe que costuma passar despercebido: o palpite do Gemini traz 33 e 34 lado a lado, uma sequência consecutiva exatamente do tipo que o ChatGPT declarou ter evitado. Dois assistentes recebem a mesma pergunta e escolhemcritérios opostos sem que ninguém tenha dito qual está certo. Isso é informação sobre comportamento de modelo, não sobre o sorteio.
+Um detalhe que costuma passar despercebido: o palpite do Gemini traz 33 e 34 lado a lado, uma sequência consecutiva exatamente do tipo que o ChatGPT declarou ter evitado. Dois assistentes recebem a mesma pergunta e chegam a números diferentes, sem que ninguém tenha dito qual está certo. Isso é informação sobre comportamento de modelo, não sobre o sorteio.
 
 - 07 aparece no ChatGPT e na Meta AI.
 - 18 aparece no ChatGPT e no Gemini.

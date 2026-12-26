@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
+| 2026-12-26: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-26: Sua pergunta vira lista de dúvidas nessa IA | noticias | [md](noticias/2026-12/M4MRK/apostila.md) · [pdf](noticias/2026-12/M4MRK/apostila.pdf) |
 | 2026-12-25: Humanizer em português do Brasil: tire a cara de IA do texto | tutoriais | [md](tutoriais/2026-12/MJMSQ/apostila.md) · [pdf](tutoriais/2026-12/MJMSQ/apostila.pdf) |
 | 2026-12-25: Gemini 4 Hydrogen: seu agente erra por um arquivo que falta | tutoriais | [md](tutoriais/2026-12/M5U34/apostila.md) · [pdf](tutoriais/2026-12/M5U34/apostila.pdf) |
@@ -22,7 +23,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-25: Você peneira contratos sem abrir um por um | noticias | [md](noticias/2026-12/MD4FF/apostila.md) · [pdf](noticias/2026-12/MD4FF/apostila.pdf) |
 | 2026-12-25: Você troca de modelo porque não sabe dirigir | noticias | [md](noticias/2026-12/MC5XH/apostila.md) · [pdf](noticias/2026-12/MC5XH/apostila.pdf) |
 | 2026-12-25: Seu Photoshop avisa onde a IA mexeu na foto? | noticias | [md](noticias/2026-12/M9HEE/apostila.md) · [pdf](noticias/2026-12/M9HEE/apostila.pdf) |
-| 2026-12-25: A Caixa recebeu 18 dezenas de três IAs na Mega da Virada | noticias | [md](noticias/2026-12/M99MT/apostila.md) · [pdf](noticias/2026-12/M99MT/apostila.pdf) |
 | 2026-12-25: Por que a IA ainda não entrou na sua cozinha | noticias | [md](noticias/2026-12/M8PPT/apostila.md) · [pdf](noticias/2026-12/M8PPT/apostila.pdf) |
 | 2026-12-25: Pare de refazer um clipe por vez no Flow | noticias | [md](noticias/2026-12/M7PCT/apostila.md) · [pdf](noticias/2026-12/M7PCT/apostila.pdf) |
 | 2026-12-25: O botão do Claude que pula a tela de cadastro | noticias | [md](noticias/2026-12/M6NWM/apostila.md) · [pdf](noticias/2026-12/M6NWM/apostila.pdf) |
