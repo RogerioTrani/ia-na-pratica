@@ -322,7 +322,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-11: Sua tarefa longa no Codex pode render bem mais | noticias | [md](noticias/2026-12/MB75X/apostila.md) · [pdf](noticias/2026-12/MB75X/apostila.pdf) |
 | 2026-12-11: GPT-6.3 Astra chega ao topo e pede menos permissão | noticias | [md](noticias/2026-12/M88W8/apostila.md) · [pdf](noticias/2026-12/M88W8/apostila.pdf) |
 | 2026-12-11: Só trocar o executor no NeMo transcreve até 3,3 vezes mais rápido | noticias | [md](noticias/2026-12/M884R/apostila.md) · [pdf](noticias/2026-12/M884R/apostila.pdf) |
-| 2026-12-11: Sexta pode mexer com seu fundo de ações na Anthropic | noticias | [md](noticias/2026-12/M7L5S/apostila.md) · [pdf](noticias/2026-12/M7L5S/apostila.pdf) |
+| 2026-12-11: 11/12 pode mexer com seu fundo de ações na Anthropic | noticias | [md](noticias/2026-12/M7L5S/apostila.md) · [pdf](noticias/2026-12/M7L5S/apostila.pdf) |
 | 2026-12-11: Anthropic tem menos de 6 anos e já manda no jogo | noticias | [md](noticias/2026-12/M4Q7U/apostila.md) · [pdf](noticias/2026-12/M4Q7U/apostila.pdf) |
 | 2026-12-11: Seu PC de 32 GB roda um modelo de 235 bilhões? | noticias | [md](noticias/2026-12/M3T33/apostila.md) · [pdf](noticias/2026-12/M3T33/apostila.pdf) |
 | 2026-12-10: Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo | noticias | [md](noticias/2026-12/MPMPS/apostila.md) · [pdf](noticias/2026-12/MPMPS/apostila.pdf) |

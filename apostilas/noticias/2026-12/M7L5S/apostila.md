@@ -1,12 +1,12 @@
-# Sexta pode mexer com seu fundo de ações na Anthropic
+# 11/12 pode mexer com seu fundo de ações na Anthropic
 
 _2026-12-11 · noticia_
 
-Esta apostila explica a reconstituição extra dos índices FTSE Russell que vai incluir a Anthropic, empresa de inteligência artificial, na sexta-feira citada pela Reuters. Você vai entender o que são os índices Russell e por que duas reconstituições no mesmo ano são raras. Vai ver os números estimados para o volume de negociação e para o peso da SpaceX, e entender por que previsões desse tipo são arriscadas. No fim, saberá como acompanhar o movimento sem tomar decisão só com base em estimativas.
+Esta apostila explica a reconstituição extra dos índices FTSE Russell que vai incluir a Anthropic, empresa de inteligência artificial, na sexta-feira, 11 de dezembro de 2026. Você vai entender o que são os índices Russell e por que duas reconstituições no mesmo ano são raras. Vai ver os números estimados para o volume de negociação e para o peso da SpaceX, e entender por que previsões desse tipo são arriscadas. No fim, saberá como acompanhar o movimento sem tomar decisão só com base em estimativas.
 
 ## O fato
 
-Segundo a Reuters, em reportagem de 11 de dezembro de 2026, a Anthropic, empresa de inteligência artificial, vai integrar os índices FTSE Russell após o fechamento do pregão de sexta-feira. A entrada acontece numa reconstituição extra, marcada para essa mesma sexta-feira. A Anthropic estreou na bolsa em 19 de novembro, mas a inclusão dela ficou para depois.
+Segundo a Reuters, em reportagem de 11 de dezembro de 2026, a Anthropic, empresa de inteligência artificial, vai integrar os índices FTSE Russell após o fechamento do pregão de sexta-feira, 11 de dezembro de 2026. A entrada acontece numa reconstituição extra, marcada para essa mesma sexta-feira. A Anthropic estreou na bolsa em 19 de novembro, mas a inclusão dela ficou para depois.
 
 Os índices Russell têm cerca de US$ 12,5 trilhões em ativos referenciados a eles e foram reconstituídos pela última vez em junho. A FTSE Russell afirmou que a Anthropic terá recomendação de estilo de 100% growth.
 
@@ -68,8 +68,8 @@ Ele afirma que essas grandes oscilações foram muito perturbadoras e distorcera
 
 _Volume estimado de US$ 88 bilhões na sexta-feira, abaixo dos US$ 150 bilhões de junho._
 
-- Volume estimado para a sexta-feira: cerca de US$ 88 bilhões, segundo a analista Melissa Roberts, da Stephens. Isso é o dinheiro negociado no dia da reconstituição. Ele fica abaixo dos US$ 150 bilhões que a mesma empresa estimou para o rebalanceamento de junho. Não é possível concluir daí o preço das ações, só o tamanho do movimento previsto.
-- Volume de referência de junho: US$ 150 bilhões, estimados pela Stephens. Serve de comparação com a sexta-feira. É uma estimativa, não um valor realizado.
+- Volume estimado para sexta-feira, 11 de dezembro: cerca de US$ 88 bilhões, segundo a analista Melissa Roberts, da Stephens. Isso é o dinheiro negociado no dia da reconstituição. Ele fica abaixo dos US$ 150 bilhões que a mesma empresa estimou para o rebalanceamento de junho. Não é possível concluir daí o preço das ações, só o tamanho do movimento previsto.
+- Volume de referência de junho: US$ 150 bilhões, estimados pela Stephens. Serve de comparação com sexta-feira, 11 de dezembro. É uma estimativa, não um valor realizado.
 - Peso da SpaceX no Russell 1000 Growth: de 25 para 93 pontos-base, segundo a Jefferies. Mostra que a fatia da empresa tende a crescer nesse índice.
 - Peso da SpaceX no Russell 1000 Value: de 2 para 27 pontos-base, segundo a Jefferies. A mudança é menor em número absoluto, mas grande em termos relativos.
 - Ativos referenciados aos índices Russell: cerca de US$ 12,5 trilhões. Esse é o tamanho do dinheiro que segue essas listas, e explica por que cada reconstituição mexe com tanto volume.
@@ -82,9 +82,9 @@ O efeito principal não é uma previsão de alta ou de queda. É a forma como os
 
 ## O que fazer hoje
 
-1. anote a sexta-feira da reconstituição extra indicada na reportagem. Resultado esperado: você sabe o dia em que o movimento deve se concentrar.
-2. observe o volume de negociação perto do fechamento do pregão nessa sexta-feira. Resultado esperado: você vê se o volume ficou próximo dos US$ 88 bilhões estimados pela Stephens ou se foi diferente.
-3. compare o volume da sexta-feira com os US$ 150 bilhões estimados para a reconstituição de junho. Resultado esperado: você entende se a sexta foi menor, como previsto, ou não.
+1. anote a data da reconstituição extra: sexta-feira, 11 de dezembro de 2026. Resultado esperado: você sabe o dia em que o movimento deve se concentrar.
+2. observe o volume de negociação do dia todo na sexta-feira, 11 de dezembro. Resultado esperado: você vê se o volume ficou próximo dos US$ 88 bilhões estimados pela Stephens ou se foi diferente.
+3. compare o volume de sexta-feira, 11 de dezembro, com os US$ 150 bilhões estimados para a reconstituição de junho. Resultado esperado: você entende se a sexta foi menor, como previsto, ou não.
 4. antes de agir com base em qualquer previsão, lembre que as estimativas são de analistas e podem estar erradas. Resultado esperado: você decide com base no que aconteceu, e não só no que foi estimado.
 
 ## O que conferir
@@ -118,4 +118,4 @@ O efeito principal não é uma previsão de alta ou de queda. É a forma como os
 ## Além do vídeo
 
 - Regra de entrada rápida da FTSE Russell, criada em maio: permitiu que grandes ofertas públicas iniciais fossem incluídas nos índices após o fechamento do pregão no quinto dia de negociação. Foi por essa regra que a SpaceX entrou rapidamente nos índices Russell.
-- A FTSE Russell afirmou que a reconstituição planejada para sexta-feira foi acrescentada no ano passado, e não em dezembro, como resposta a mudanças no mercado dos Estados Unidos.
+- A FTSE Russell afirmou em 2025 que acrescentou a reconstituição planejada para sexta-feira, 11 de dezembro de 2026, como resposta a mudanças no mercado dos Estados Unidos.
