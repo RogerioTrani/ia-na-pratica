@@ -1,8 +1,8 @@
-# Ataque hacker parou a LG Energy Solution em todo o grupo
+# Ataque hacker parou toda a LG Energy Solution
 
 _2026-12-07 · noticia_
 
-Este material mostra como um ataque hacker à LG Energy Solution parou a produção de todo o grupo e por que o prejuízo chega além da área de segurança. Você vai entender como a paralisação atingiu fábricas, portos, finanças e a operação de sistemas, e por que a retomada acontece em etapas. Também vai ver o que significam os números de incidentes de segurança no Japão e o que eles não permitem concluir. Ao final, você terá um roteiro simples para checar, na sua empresa, quem decide parar a produção e quem reabre cada unidade.
+Aqui você vê como um ataque hacker à LG Energy Solution provocou uma paralisação em toda a empresa e por que o prejuízo chega além da área de segurança. Vai entender como a paralisação atingiu fábricas e a operação de sistemas, e por que a retomada acontece em etapas. Também vai ver o que significam os números de incidentes de segurança no Japão e o que eles não permitem concluir. Ao final, um roteiro simples para checar, na sua empresa, quem decide parar a produção e quem reabre cada unidade.
 
 ## O fato
 
@@ -24,7 +24,7 @@ Para quem depende de um fornecedor como esse, a informação útil é a proporç
 
 ## Os portos também param
 
-A Transnet, operadora de logística estatal da África do Sul, também foi afetada. Segundo o presidente-executivo de sua unidade portuária, cinco terminais de contêineres foram atingidos por um ataque cibernético no fim de semana. A empresa esperava que todos estivessem totalmente operacionais até o final da segunda-feira.
+A Transnet, estatal sul-africana de logística, também foi afetada. Segundo o presidente-executivo de sua unidade portuária, cinco terminais de contêineres foram atingidos por um ataque cibernético no fim de semana anterior a 7/12/2026. A empresa esperava todos totalmente operacionais até o fim daquela segunda-feira.
 
 Esse caso mostra que um ataque não precisa atingir uma fábrica para afetar cadeias de produção. Um terminal parado atrasa a entrada e a saída de contêineres, e esse atraso se espalha para quem depende deles.
 
@@ -36,7 +36,7 @@ O ponto para o leitor é que o custo de um ataque também aparece no calendário
 
 ## Dívida: a emissão de títulos é cancelada
 
-A Rakuten, grupo japonês de comércio eletrônico, cancelou no mês passado uma emissão planejada de 200 bilhões de ienes em títulos corporativos. A decisão veio depois de uma violação de dados na corretora subsidiária do grupo. Títulos corporativos são papéis de dívida que empresas vendem a investidores para captar dinheiro.
+A Rakuten, grupo japonês de comércio eletrônico, cancelou em novembro de 2026 emissão planejada de 200 bilhões de ienes em títulos corporativos. A decisão veio após uma violação de dados na corretora subsidiária do grupo. Títulos corporativos são papéis de dívida que empresas vendem a investidores para captar dinheiro.
 
 A Rakuten citou "várias circunstâncias" para o cancelamento. Duas pessoas, ouvidas pela reportagem, afirmaram que a empresa concluiu que precisava avaliar o risco de crédito potencial e o impacto nos lucros após o ataque. Essa explicação vem de fontes anônimas, então deve ser lida como relato, e não como declaração oficial.
 
@@ -106,7 +106,7 @@ Para você, a mudança é olhar para o incidente como problema de negócio. Ante
 
 ## Além do vídeo
 
-- A Transnet espera que os cinco terminais de contêineres afetados estejam operacionais até o final da segunda-feira.
+- A Transnet espera os cinco terminais de contêineres afetados totalmente operacionais até o fim desta segunda, 7/12.
 - O Standard Chartered restabeleceu o banco móvel em Cingapura e Hong Kong após suspender temporariamente os serviços em vários mercados.
 - A LG CNS opera sistemas em nuvem para várias afiliadas do grupo e detectou sinais de possíveis invasões.
 - A Rakuten citou "várias circunstâncias" para cancelar a emissão, e duas pessoas afirmaram que a empresa avaliava risco de crédito e impacto nos lucros.
