@@ -1,4 +1,4 @@
-# Seu prompt velho trava o Nano Banana 3
+# Rode seu prompt velho no Nano Banana 3
 
 _2026-12-19 · noticia_
 
@@ -22,7 +22,7 @@ O efeito prático para quem usa imagem no trabalho está aí: um pedido escrito 
 
 O outro motivo para prestar atenção é o método. O anúncio traz vídeo e descrição de recursos, não comparativo com a versão anterior nem medida de qualidade. Julgar se serve para você é trabalho de olhar imagem e comparar. E comparação só existe quando o texto do pedido é o mesmo nas duas rodadas: trocar modelo e texto ao mesmo tempo apaga a conclusão.
 
-Vale registrar para quem depende disso profissionalmente: a empresa trata o assunto como em curso, não encerrado. Numeral no nome significa versão, e versão significa ciclo de atualização. Quem monta processo em cima de um modelo novo já deve montar o processo de testar o próximo.
+Vale registrar para quem depende disso profissionalmente: o numeral no nome sugere que novas versões podem vir. Quem monta processo em cima de um modelo novo já deve prever testar as seguintes.
 
 Fonte: <https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app>
 
@@ -114,11 +114,11 @@ Fonte: <https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-
 
 ## O numeral no nome
 
-Nano Banana 3 carrega um número, e número em nome de produto quer dizer versão. Versão quer dizer ciclo de atualização: vem outra depois. O nome é conservado, o sufixo muda, e isso sinaliza que a empresa está tratando modelo de imagem como linha de produto em evolução, não como lançamento único.
+Nano Banana 3 carrega um número, e número em nome de produto quer dizer versão. O nome é conservado e o número muda, o que sugere que outra versão pode vir depois.
 
 Para quem depende de imagem no trabalho, o recado é prático e não tem nada a ver com a novidade em si: a ferramenta vai se mexer de novo. Quem monta processo em cima do comportamento exato de uma versão específica paga por essa fragilidade toda vez que o numeral sobe. Quem monta processo em cima de um método de teste troca de modelo sem perder o trabalho.
 
-Aqui vale a distinção entre o que o nome diz e o que ele não diz. O numeral indica versão e ciclo; não é nota, não é ranking, não é posição em nenhum teste comparativo. Nada no anúncio apresenta medição de qualidade do Nano Banana 3 contra outra versão ou contra produto de outra empresa.
+Aqui vale a distinção entre o que o nome diz e o que ele não diz. O numeral indica a versão; não é nota, não é ranking, não é posição em nenhum teste comparativo. Nada no anúncio apresenta medição de qualidade do Nano Banana 3 contra outra versão ou contra produto de outra empresa.
 
 Fonte: <https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app>
 

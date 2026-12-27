@@ -122,7 +122,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: Publique suas apostas antes de ter a prova | noticias | [md](noticias/2026-12/MRZA7/apostila.md) · [pdf](noticias/2026-12/MRZA7/apostila.pdf) |
 | 2026-12-19: A Tidal prefere perder 29 milhões de faixas a ter IA | noticias | [md](noticias/2026-12/MRFWM/apostila.md) · [pdf](noticias/2026-12/MRFWM/apostila.pdf) |
 | 2026-12-19: Seu post de IA perde para um pedido de amém | noticias | [md](noticias/2026-12/MN68C/apostila.md) · [pdf](noticias/2026-12/MN68C/apostila.pdf) |
-| 2026-12-19: Seu prompt velho trava o Nano Banana 3 | noticias | [md](noticias/2026-12/MMVAX/apostila.md) · [pdf](noticias/2026-12/MMVAX/apostila.pdf) |
+| 2026-12-19: Rode seu prompt velho no Nano Banana 3 | noticias | [md](noticias/2026-12/MMVAX/apostila.md) · [pdf](noticias/2026-12/MMVAX/apostila.pdf) |
 | 2026-12-19: O veto da Nvidia não obriga o seu fornecedor | noticias | [md](noticias/2026-12/MMDR9/apostila.md) · [pdf](noticias/2026-12/MMDR9/apostila.pdf) |
 | 2026-12-19: Neste teste, o agente pediu GPUs caras | noticias | [md](noticias/2026-12/MKFAW/apostila.md) · [pdf](noticias/2026-12/MKFAW/apostila.pdf) |
 | 2026-12-19: A IA melhora a nota, não o código | noticias | [md](noticias/2026-12/MKAD6/apostila.md) · [pdf](noticias/2026-12/MKAD6/apostila.pdf) |
