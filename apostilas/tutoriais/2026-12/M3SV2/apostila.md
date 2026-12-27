@@ -91,7 +91,7 @@ Se você mudou o layout e nada aparece no celular, confirme o Save. A pré-visua
 
 Se o QR code não aparece depois de ligar a conexão sem cabo, o Wi-Fi ainda não está aplicado. Salve, reinicie o agente com Restart to apply e tente de novo.
 
-A conexão sem cabo deve ficar ligada só na sua rede de casa. O pareamento guarda o vínculo entre o celular e o computador, e o celular abre o painel sozinho quando a conexão sobe.
+A conexão sem cabo deve ficar ligada só na sua rede de casa. O pareamento guarda o vínculo entre o celular e o computador. A abertura automática do painel ao conectar é descrita só para o cabo USB.
 
 O Wi-Fi do agente usa HTTPS na porta 8766, com certificado fixado e chave pareada. As configurações e as rotas de pareamento ficam restritas ao computador, em 127.0.0.1:8765.
 
@@ -137,14 +137,14 @@ Fonte: <https://github.com/ersinkoc/phonebox>
 
 ## Além do vídeo
 
-- Instalação por Scoop e winget, com os comandos de adição de bucket e de instalação, além das manifestações em packaging/winget.
+- Instalação por Scoop e winget, com os comandos de adição de bucket e de instalação, além dos manifestos em packaging/winget.
 - Instalação a partir do código-fonte, com o guia de desenvolvimento e os comandos de build do APK.
 - Configuração do Tailscale para acessar o painel fora da rede de casa.
 - Widgets de Discord, Slack, Home Assistant, MQTT, impressoras Klipper, Bambu Lab e OctoPrint, cada um com guia próprio.
 - Control Deck, com controle de áudio, mídia, OBS e atalhos, e seus requisitos específicos por plataforma.
 - Integração com CodexBar, que acrescenta provedores de cota e um resumo de custo.
 - Monitoramento de sites, widget Steam e integração com o Copilot CLI pelo webhook.
-- Execução do agente no QNAP por Container Station e o widget Homelab para servidores Linux.
+- Execução do agente no QNAP por Container Station e o add-on comunitário Homelab para Linux.
 - Add-ons da comunidade, com a ressalva de que são mantidos pelos autores e podem alterar as configurações do PhoneBox.
 - App para iPhone experimental, com o código do companion iOS em ios/PhoneBox, sem releases oficiais.
 - Página de configurações e rotas de pareamento, com a política de privacidade e as conexões externas que cada widget pode fazer.
