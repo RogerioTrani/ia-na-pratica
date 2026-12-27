@@ -2,15 +2,15 @@
 
 _2026-12-05 · noticia_
 
-Esta apostila explica a exigência anunciada pela Nvidia em 30 de novembro: provedores de nuvem de IA fora dos Estados Unidos passaram a ser obrigados a usar o Fleet Intelligence, ferramenta de telemetria que prova onde está cada GPU. Você vai entender o que ela faz, por que a telemetria virou instrumento de controle de exportação e o que o BIS checa numa auditoria. A apostila depois destrincha as mais de 11 horas de depoimento de Jensen Huang, sob juramento, diante de quatro deputados da Câmara, e por que eles saíram insatisfeitos. Você verá também o papel da Megaspeed, a situação do Blackwell, a taxa de 25% sobre as vendas de H200 e a doação de US$ 25 milhões aprovada pelo conselho. No fim, você sabe quais números sustentam o caso, o que é fato confirmado, o que é relato de reportagem e o que fazer se opera, compra ou vende capacidade de GPU fora dos EUA.
+Esta apostila explica o anúncio da Nvidia em 30 de novembro: a empresa disse que vai exigir que provedores menores de nuvem de IA fora dos Estados Unidos usem uma ferramenta de telemetria que rastreia onde está cada GPU. Você vai entender o que ela faz e por que a telemetria virou instrumento de controle de exportação. A apostila depois destrincha as mais de 11 horas de depoimento de Jensen Huang, sob juramento, diante de quatro deputados da Câmara, e por que eles saíram insatisfeitos. Você verá também o papel da Megaspeed, a situação do Blackwell, a taxa de 25% sobre as vendas de H200 e a doação de US$ 25 milhões ao salão de baile da Casa Branca. No fim, você sabe quais números sustentam o caso, o que é fato confirmado, o que é relato de reportagem e o que fazer se opera, compra ou vende capacidade de GPU fora dos EUA.
 
 ## O fato
 
-Em 30 de novembro de 2026, a Nvidia tornou obrigatório o uso do Fleet Intelligence por provedores de nuvem de IA sediados fora dos Estados Unidos, as chamadas neoclouds. Trata-se de um software de telemetria que verifica a identidade e a localização das GPUs da empresa, o que permite comprovar onde o hardware está físico quando o Bureau of Industry and Security (BIS), do Departamento de Comércio dos EUA, faz uma auditoria. No mesmo anúncio, a Nvidia criou o cargo de Chief Compliance Officer, ligado ao CEO e ao Conselho, com a missão de supervisionar controles de exportação.
+Em 30 de novembro de 2026, a Nvidia disse que vai exigir o uso de uma ferramenta de telemetria por provedores menores de nuvem de IA sediados fora dos Estados Unidos, as chamadas neoclouds. Trata-se de um software que verifica a identidade e a localização das GPUs da empresa, o que permite saber onde o hardware está fisicamente. No mesmo anúncio, a Nvidia criou o cargo de Chief Compliance Officer, ligado ao CEO e ao Conselho, com a missão de supervisionar controles de exportação.
 
 Um dia depois do anúncio, o CEO Jensen Huang se apresentou voluntariamente a uma sessão a portas fechadas da Câmara dos Representantes e respondeu, sob juramento, por mais de 11 horas. Diante dele, quatro deputados: Brian Mast e John Moolenaar pelos republicanos, Gregory Meeks e Ro Khanna pelos democranos. A transcrição oficial do depoimento tem 253 páginas.
 
-O resultado público foi um grupo de parlamentares declaradamente insatisfeito. Mast, presidente da Comissão de Relações Exteriores, disse que a frase mais repetida na sala foi “não lembro” ou “não sei”. Assim, uma história que começou como escândalo pessoal virou questão oficial de segurança nacional, com consequências contratuais para quem opera nuvem fora dos Estados Unidos.
+O resultado público foi um grupo de parlamentares declaradamente insatisfeito. Mast, presidente da Comissão de Relações Exteriores, disse que a frase mais repetida na sala foi “não lembro” ou “não sei”. Assim, o que era escândalo pessoal virou questão de segurança nacional, e a Nvidia anunciou que vai exigir de nuvens menores no exterior uma ferramenta de rastreio de chips.
 
 Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs>
 
@@ -26,13 +26,13 @@ Por fim, há o peso político. Quando o presidente de uma comissão da Câmara a
 
 Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs>
 
-## O Fleet Intelligence: o que a Nvidia passou a exigir
+## A ferramenta da Nvidia: o que ela vai exigir
 
-O Fleet Intelligence é o software da Nvidia que rastreia a frota de GPUs: ele verifica a identidade de cada acelerador e a sua localização física. A empresa o tornou obrigatório, em 30 de novembro, para provedores de nuvem de IA sediados fora dos Estados Unidos. Na prática, o dado que antes vivia na planilha do cliente agora precisa sair da própria infraestrutura, de forma auditável, e sustentar a resposta a uma auditoria do BIS.
+O software da Nvidia rastreia a frota de GPUs: ele verifica a identidade de cada acelerador e a sua localização física. Em 30 de novembro, a empresa disse que vai exigir o uso pelas nuvens de IA menores fora dos Estados Unidos. Na prática, o dado que antes vivia na planilha do cliente passa a vir da própria infraestrutura.
 
 A ferramenta não é uma novidade que nasce com a exigência: ela já roda em mais de 100 mil GPUs. Isso muda o debate de “isto é viável?” para “quem ainda não adotou?”. Para uma neocloud que já usa o Fleet Intelligence, o efeito é de rotina e de contrato. Para uma que não usa, o efeito é precisar levantar inventário, expor telemetria para um fornecedor externo e aceitar que a prova de localização passa a ser parte do serviço entregue ao cliente.
 
-Um ponto que muita leitura apressada erra: a nota pública da Nvidia descreve a exigência como algo em vigor e não fixa um prazo-limite de adequação para as neoclouds. Quem precisa se organizar tem de tirar a data do próprio contrato ou do contato com a Nvidia, e não de uma tabela de vencimento publicada. O escopo confirmado pela nota é o uso do Fleet Intelligence pelas neoclouds fora dos Estados Unidos, com auditorias do BIS e a base de mais de 100 mil GPUs já cobertas.
+Um ponto que muita leitura apressada erra: o que a Nvidia anunciou na segunda-feira, 30 de novembro, é uma exigência futura, não uma obrigação já em vigor. Quem precisa se organizar tem de tirar a data do próprio contrato ou do contato com a Nvidia, e não de uma tabela de vencimento publicada. O escopo anunciado é o uso da ferramenta pelas neoclouds menores fora dos Estados Unidos.
 
 Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs>
 
@@ -40,7 +40,7 @@ Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-se
 
 No mesmo anúncio de 30 de novembro, a Nvidia criou o cargo de Chief Compliance Officer, com reporte direto ao CEO e ao Conselho. Colocar conformidade de exportação na linha do comando e do Conselho é a forma institucional de dizer que o assunto deixou de ser problema jurídico de fim de fila: virou item de governança, com dono, com acesso ao topo e com obrigação de responder por ele.
 
-A leitura que os próprios deputados fizeram é que a pressão já estava movendo a empresa antes do depoimento. O anúncio veio na segunda-feira, o interrogatório na terça. Isso importa para quem compra e para quem vende: quando uma exigência técnica aparece nesse intervalo, ela tende a ser tratada como resposta a um risco regulatorio concreto, e não como lançamento de produto.
+Segundo a reportagem do The Washington Sun, a pressão já havia levado a Nvidia a agir antes do depoimento. O anúncio veio na segunda-feira, o interrogatório na terça. Isso importa para quem compra e para quem vende: quando uma exigência técnica aparece nesse intervalo, ela tende a ser tratada como resposta a um risco regulatorio concreto, e não como lançamento de produto.
 
 Há ainda um sinal que veio da própria sala fechada. Segundo Moolenaar, Huang disse aos parlamentares que apoia projetos mais rígidos de exportação de chips que senadores querem aprovar ainda neste ano como parte da lei anual de defesa, e resumiu a posição dizendo que o setor precisa de um regime forte de controle de exportação. Ao mesmo tempo, a Nvidia já havia anunciado novos controles de exportação. Ou seja: a empresa se posiciona a favor de regra mais dura e, na mesma fala, mantém o interesse comercial de vender seu chip mais avançado para a China. Essas duas coisas convivem, e é essa convivência que os parlamentares contestam.
 
@@ -48,11 +48,11 @@ Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-se
 
 ## As mais de 11 horas a portas fechadas
 
-Huang se apresentou voluntariamente e ficou mais de 11 horas sob juramento diante de um painel de quatro deputados da Câmara, a portas fechadas, na terça-feira. Estavam na sala Brian Mast, presidente da Comissão de Relações Exteriores, e John Moolenaar, presidente do comitê seleto sobre a China, pelos republicanos, e Gregory Meeks, democrata de maior hierarquia na Comissão de Relações Exteriores, com Ro Khanna, democrata de maior hierarquia no comitê sobre a China. A transcrição oficial tem 253 páginas.
+Huang se apresentou voluntariamente e ficou mais de 11 horas sob juramento diante de um painel de quatro deputados da Câmara, a portas fechadas, na terça-feira, 1º de dezembro de 2026. Estavam na sala Brian Mast, presidente da Comissão de Relações Exteriores, e John Moolenaar, presidente do comitê seleto sobre a China, pelos republicanos, e Gregory Meeks, democrata de maior hierarquia na Comissão de Relações Exteriores, com Ro Khanna, democrata de maior hierarquia no comitê sobre a China.
 
 Dois detalhes dizem muito sobre o formato. Primeiro, Huang não invocou privilégio executivo nem a Quinta Emenda, o que retira a defesa clássica de quem se recusa a responder. Segundo, ele não fez nenhum comentário público aos repórteres que esperavam do lado de fora da reunião fechada, e havia oito advogados dentro da sala, com mais advogados do lado de fora — algo que Moolenaar destacou ao dizer que preferia muito mais transparência.
 
-Foi o interrogatório mais extenso que Huang enfrentou desde o episódio de três semanas em que deixou o cargo de CEO e voltou ao comando da empresa a pedido do presidente Donald Trump. O depoimento teve também uma sequência anunciada: o diretor-geral jurídico da Nvidia, Tim Teter, foi agendado para a própria entrevista fechada com os mesmos parlamentares, na quarta-feira às 9h, e Huang deve depor publicamente no Senado na quinta-feira.
+Foi o interrogatório mais extenso que Huang enfrentou desde o episódio de três semanas em que deixou o cargo de CEO e voltou ao comando a pedido do presidente Donald Trump. Havia também uma sequência anunciada: Tim Teter, diretor-geral jurídico da Nvidia, foi agendado para entrevista fechada com os mesmos deputados, na quarta-feira, 2 de dezembro, às 9h, e Huang deporia publicamente no Senado na quinta-feira, 3 de dezembro.
 
 Huang deixou na mesa compromissos concretos. Segundo Meeks, ele concordou em voltar, em colocar funcionários da Nvidia à disposição e em preservar registros. Também admitiu que apaga com frequência mensagens em aplicativos de conversa, inclusive mensagens de Trump — confissão que, num caso em que se pede rastreabilidade, pesa por conta própria.
 
@@ -66,7 +66,7 @@ Moolenaar também fez a observação mais operativa sobre como a sessão correu:
 
 Havia ainda a questão da estrutura de decisão. Mast e Meeks relataram que Huang apontava com frequência o diretor-geral jurídico Tim Teter como o responsável por decisões em assuntos que, disse ele, não chegavam até sua mesa. Na declaração preparada que apresentou, Huang enquadrou cada negativa como crença pessoal e afirmou nunca ter recebido um briefing de inteligência defensiva sobre Alice Huang. É uma construção cuidadosa: em vez de negar o fato, ele descreve o que acreditava.
 
-No lado comercial, a discordância foi explícita. Mast disse que Huang afirmou querer continuar vendendo o Blackwell, o chip mais avançado da Nvidia no mercado hoje, para a China — e declarou publicamente não confiar que Huang seja a pessoa certa para comandar a empresa, porque não aceita um chefe de Nvidia que diga estar confortável vendendo Blackwells para a China. Moolenaar, por sua vez, resumiu Huang como “muito ingênuo” em relação ao Partido Comunista Chinês. Meeks acrescentou que existe uma aparência de impropriedade ou favorecimento e que a comissão vai ouvir outras testemunhas e seguir os fatos.
+No lado comercial, a discordância foi explícita. Mast disse que Huang afirmou querer continuar vendendo o Blackwell, o chip mais avançado da Nvidia hoje, para a China — e declarou não confiar que Huang seja a pessoa certa para comandar a empresa, porque não aceita um chefe de Nvidia que diga estar confortável vendendo Blackwells à China. Moolenaar resumiu Huang como “muito ingênuo” em relação ao Partido Comunista Chinês. Meeks ligou a doação ao salão de baile à liberação do H200 para a China e viu aí aparência de impropriedade ou favorecimento; a comissão vai ouvir outras testemunhas e seguir os fatos.
 
 Fonte: <https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo>
 
@@ -78,7 +78,7 @@ Os números circulam por estimativa, não por contabilidade oficial. Diversos ve
 
 O que a Megaspeed tem dentro da Nvidia também foi tema. Segundo Moolenaar, Huang disse aos parlamentares que em algum momento tomou conhecimento de que a Megaspeed estava numa lista interna de não vender da Nvidia — e Moolenaar respondeu que não achou isso creditável considerando o volume de vendas para a empresa e a relação pessoal. Mast foi na mesma direção: é muito difícil acreditar que ele não soubesse de muito mais sobre um cliente tão substancial. Houve ainda o relato, divulgado por veículos de imprensa, de que a Nvidia continuou trabalhando com a Megaspeed depois de incluí-la em uma block list. A Megaspeed nega irregularidade.
 
-Sobre o reconhecimento mais citado da semana, a precisão importa. Huang admitiu, sob juramento e pela primeira vez, que chips restritos da Nvidia foram contrabandeados para a China — mudança em relação às vezes anteriores, em que minimizou as acusações. Mas Meeks observou que Huang não disse que os chips em causa eram da Nvidia. A empresa afirma que cumpre a lei, e Huang disse não saber como o contrabando ocorreu. Fica, portanto, uma admissão de que o desvio existe e uma negativa de que se saiba o caminho dele — as duas coisas juntas, não uma no lugar da outra.
+A precisão importa no reconhecimento feito no depoimento de 1º de dezembro de 2026. Huang admitiu, sob juramento, que chips foram contrabandeados para a China. Mas, segundo Meeks, ele não disse que os chips em causa eram da Nvidia. Fica a admissão de que o desvio existe, sem a atribuição dos chips à Nvidia — as duas coisas juntas, não uma no lugar da outra.
 
 Outros fios foram puxados. Meeks contou que autoridades de Singapura lhe disseram, em reunião, que o país investiga Alice Huang, e que pediram ajuda ao secretário de Comércio dos EUA, Howard Lutnick. Diversos veículos relataram que Singapura deteve Alice Huang e retenho seu passaporte. Huang também não reconheceu conhecer Kang Wei, marido de Alice Huang, que construiu data centers com apoio estatal na China. Segundo relatos de inteligência, Alice Huang teria vínculos com o serviço de espionagem chinês — relato, não conclusão oficial apresentada na sessão.
 
@@ -88,7 +88,7 @@ Fonte: <https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo>
 
 O Blackwell é a linha mais nova e mais avançada de aceleradores que a Nvidia tem hoje no mercado. Ele entra na discussão por um motivo simples: esses aceleradores são proibidos para venda à China e, ainda assim, aparecem em uso por empresas chinesas. É essa distância entre a regra e o que roda nos data centers que coloca o Blackwell no centro da investigação.
 
-Mast disse que Huang afirmou querer vender o Blackwell ao mercado chinês. A frase política veio em seguida: o parlamentar declarou pessoalmente não querer à frente da Nvidia, sob qualquer nome, alguém que diga estar bem com a venda de Blackwells para a China. Note o nível da afirmação — não é que a venda tenha ocorrido; é o desejo declarado de vender que passou a ser critério de confiança para o regulador e para o Congresso.
+Mast disse que Huang afirmou querer vender o Blackwell ao mercado chinês. A frase política veio em seguida: o parlamentar declarou pessoalmente não querer à frente da Nvidia, sob qualquer nome, alguém que diga estar bem com a venda de Blackwells para a China. Note o nível da afirmação — não é que a venda tenha ocorrido; é o desejo declarado de vender que, para Mast, pesa contra a confiança em Huang.
 
 Para quem trabalha com infraestrutura, a leitura é de risco operacional. Um produto pode ser simultaneamente o mais avançado disponível, o mais restrito para exportação e o mais disputado no mercado cinza. Isso significa contrato de cliente com cláusula de localização, auditoria, e possibilidade real de o fornecedor perder acesso ao chip conforme o clima político mudar.
 
@@ -96,11 +96,11 @@ Fonte: <https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo>
 
 ## A Casa Branca no meio: a taxa de 25% e a doação de US$ 25 milhões
 
-O clima político não é uniforme. Enquanto os parlamentares das duas comissões envolvidas se disseram insatisfeitos, o presidente Donald Trump respaldou Huang ao longo de todo o escândalo e disse na terça que esperava vê-lo de volta à rotina de negócios depois das audiências da semana. Os advogados de Huang chegaram a entregar ao comitê um memorando da administração Trump orientando o executivo a depor “responsavelmente”.
+O clima político não é uniforme. Enquanto os parlamentares das duas comissões envolvidas se disseram insatisfeitos, o presidente Donald Trump respaldou Huang ao longo do escândalo e disse na terça, 1º de dezembro de 2026, que esperava vê-lo de volta aos negócios depois das audiências. Os advogados de Huang entregaram ao comitê um memorando da administração Trump orientando o executivo a depor “responsavelmente”.
 
 Dois números vieram da própria sessão. Mast relatou que Huang contou aos parlamentares que Trump primeiro pressionou por uma fatia de 50% sobre as vendas recém-licenciadas do H200 para a China e que o valor foi negociado para baixo, até 25% — com Huang dizendo aos deputados que ele mesmo conduziu essa negociação. A taxa incide sobre chips como o H200 vendidos à China.
 
-O outro número é a doação. Meeks disse que Huang contou que a administração pediu à Nvidia uma contribuição para o salão de festas da Casa Branca, que o conselho aprovou e que a empresa doou US$ 25 milhões. Meeks afirmou que, dentro de poucos meses após a doação, a administração liberou as vendas de H200 para a China. É exatamente esse encadeamento temporal que sustenta a fala dele sobre aparência de impropriedade ou favorecimento. Curiosamente, o tema da doação foi o ponto em que Mast disse concordar com Huang: chamou as respostas sobre o salão de festas de “fantásticas” e a doação de algo com que ele concorda.
+O outro número é a doação. Meeks disse que Huang contou que a administração pediu à Nvidia uma contribuição para o salão de festas da Casa Branca e que a empresa doou US$ 25 milhões. Meeks afirmou que, dentro de poucos meses após a doação, a administração liberou as vendas de H200 para a China. É exatamente esse encadeamento temporal que sustenta a fala dele sobre aparência de impropriedade ou favorecimento. Curiosamente, o tema da doação foi o ponto em que Mast disse concordar com Huang: chamou as respostas sobre o salão de festas de “fantásticas” e a doação de algo com que ele concorda.
 
 Huang também abriu um pouco da relação pessoal com o presidente. Segundo Mast, ele disse que fala com Trump cerca de uma a duas vezes por trimestre e que não teve contato com o presidente nos dias que antecederam ou seguiram a sua reconstituição no cargo. São informações que não mudam a regra de exportação, mas mudam o julgamento político do caso — e ajudam a explicar por que a pressão sobre a empresa não vem apenas de um lado do espectro.
 
@@ -111,20 +111,20 @@ Fonte: <https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-h
 Cada número abaixo vem de um lugar diferente — nota oficial da Nvidia, transcrição e relatos da sessão fechada, estimativas citadas por deputados e reportagens sobre a Megaspeed. A coluna de significado existe justamente para impedir que se compare coisa com coisa.
 
 - 30 de novembro de 2026: data do anúncio da Nvidia tornando o Fleet Intelligence obrigatório para neoclouds fora dos EUA e criando o cargo de Chief Compliance Officer. É o único marco de tempo que a nota fixa — não há prazo-limite de adequação publicado.
-- Mais de 11 horas: duração do interrogatório de Huang, sob juramento, a portas fechadas, na terça. É uma medida de extensão da sessão, não de gravidade das acusações.
+- Mais de 11 horas: duração do interrogatório de Huang, sob juramento, a portas fechadas, na terça, 1º/12/2026. Mede extensão da sessão, não a gravidade das acusações.
 - 253 páginas: tamanho da transcrição oficial do depoimento. É o documento primário: qualquer afirmação sobre o que foi dito deve ser conferida ali.
 - 4 deputados na sala: Brian Mast e John Moolenaar pelos republicanos, Gregory Meeks e Ro Khanna pelos democranos. Formato bipartidário, o que reduz a leitura de caça política isolada.
 - 8 advogados dentro da sala, mais advogados do lado de fora: dado citado por Moolenaar para explicar a insatisfação com o nível de transparência.
 - Mais de 100 mil GPUs: base em que o Fleet Intelligence já roda. Significa que a ferramenta é infraestrutura em produção, não piloto — e não é o censo mundial de GPUs da Nvidia.
-- 1 dia: intervalo entre o anúncio da Nvidia (segunda) e o depoimento (terça). Não é prazo de adequação das neoclouds.
+- 1 dia: do anúncio da Nvidia (30/11/2026) ao depoimento (1º/12/2026). Não é prazo de adequação das neoclouds.
 - 25%: taxa negociada incidente sobre vendas de chips como o H200 à China, informada por Huang segundo os parlamentares. Não é preço do chip nem alíquota de imposto geral.
 - 50%: valor que, segundo relato de Mast, Trump pediu inicialmente antes de a negociação chegar a 25%. Relato de parlamentar sobre fala em sessão fechada.
-- US$ 25 milhões: doação aprovada pelo conselho da Nvidia à Casa Branca, pedida pela administração, destinada ao salão de festas. Doação, não multa nem receita.
+- US$ 25 milhões: doação da Nvidia à Casa Branca, pedida pela administração, destinada ao salão de festas. Doação, não multa nem receita.
 - Poucos meses: intervalo relatado por Meeks entre a doação e a liberação das vendas de H200 para a China. É tempo narrado por um deputado, não calendário oficial publicado.
 - US$ 13,3 bilhões: contratos de hardware de exportação controlada atribuídos à Megaspeed, segundo reportagens de diversos veículos. Valor reportado, não cifra contábil confirmada em juízo.
 - Cerca de US$ 10 bilhões em aproximadamente um ano e meio: estimativa de Mast para as compras da Megaspeed. Convive com o número acima e não é a mesma medição.
-- Quarta-feira às 9h: entrevista fechada prevista de Tim Teter, diretor-geral jurídico da Nvidia, com os mesmos parlamentares.
-- Quinta-feira: depoimento público previsto de Huang no Senado.
+- Quarta, 2/12/2026, 9h: entrevista fechada prevista de Tim Teter, diretor-geral jurídico da Nvidia, com os mesmos deputados.
+- Quinta, 3/12/2026: Huang deporia publicamente no Senado.
 
 Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs>
 
@@ -146,7 +146,7 @@ Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-se
 4. Separe a documentação que sustenta cada máquina: contrato de compra ou de locação, nota fiscal, comprovante de entrega no site e cláusula sobre revenda ou remanejamento. Resultado esperado: para cada GPU, um pacote que liga o número de série ao endereço físico e ao papel que autorizou aquela máquina ali.
 5. Se você compra capacidade, envie ao fornecedor duas perguntas objetivas: a telemetria da frota está ativa e quem responde por auditoria do BIS. Resultado esperado: resposta com nome e evidência, ou a confirmação de que o risco de conformidade ficou com você.
 6. Leia a transcrição oficial do depoimento antes de confiar em qualquer resumo circulando nas redes. Resultado esperado: você identifica as afirmações pelas quais Huang de fato respondeu e as que são interpretação de parlamentar.
-7. Marque na agenda os próximos compromissos: a entrevista fechada de Tim Teter com os mesmos parlamentares, na quarta-feira às 9h, e o depoimento público de Huang no Senado, na quinta-feira. Resultado esperado: você acompanha o caso pelo calendário oficial, não por rumores de bastidor.
+7. Compromissos então agendados: a entrevista fechada de Tim Teter com os mesmos parlamentares, em 2/12/2026 às 9h, e o depoimento público de Huang no Senado, em 3/12/2026. Resultado esperado: você acompanha o caso pelo calendário oficial, não por rumores de bastidor.
 
 Fonte: <https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/>
 
@@ -162,17 +162,17 @@ Relato de parlamentar sobre fala em sessão fechada: a vontade de vender Blackwe
 
 Estimativa, não contabilidade: US$ 13,3 bilhões em contratos atribuídos à Megaspeed, citados por diversos veículos, e cerca de US$ 10 bilhões em um ano e meio, número de Mast. Diferentemente da base de mais de 100 mil GPUs onde a ferramenta roda, esses valores não são uma medição técnica verificável na nota oficial.
 
-Suspensão de leitura mais importante: não existe prazo de adequação publicado. A nota pública da Nvidia não fixa uma data-limite para as neoclouds, então qualquer calendário de “adequação até” que você vir por aí é inferência de outra pessoa. Descreva a exigência como em vigor e confirme obrigações contratuais no seu próprio acordo.
+O alerta de leitura mais importante: o que a Nvidia anunciou na segunda-feira, 30 de novembro, é uma exigência futura, não uma obrigação em vigor. Qualquer calendário de “adequação até” que você vir por aí é inferência de outra pessoa. Descreva a exigência como anunciada e confirme obrigações contratuais no seu próprio acordo.
 
 Cuidado com a qualidade da descrição sobre a Megaspeed. A formulação precisa é entidade de Singapura previamente ligada a Alice Huang, hoje investigada pelas autoridades locais. Dizer que ela é dirigida por Alice Huang hoje é uma afirmação sem confirmação, e a própria Megaspeed nega irregularidade.
 
-Igual cuidado com a admissão de Huang: ele reconheceu que chips restritos foram contrabandeados para a China, mas disse não saber como o contrabando ocorreu, afirmou que a empresa cumpre a lei e, segundo Meeks, não disse que os chips em causa eram da Nvidia. Admitir que existe desvio não é admitir responsabilidade da empresa pelo desvio.
+Igual cuidado com a admissão de Huang: ele reconheceu que chips foram contrabandeados para a China e, segundo Meeks, não disse que os chips eram da Nvidia. Admitir que existe desvio não é admitir responsabilidade da empresa pelo desvio.
 
 Regra de ouro antes de confiar num resumo: verifique se o número que você está repetindo vem da nota oficial, da transcrição, de uma estimativa de deputado ou de uma reportagem sobre a Megaspeed. As quatro fontes têm pesos completamente diferentes.
 
 - Confirme na transcrição oficial, e não em postagens, o que Huang respondeu sobre a Megaspeed.
 - Confirme na nota oficial da Nvidia o escopo da exigência do Fleet Intelligence: neoclouds fora dos EUA, prova de identidade e localização das GPUs, auditorias do BIS.
-- Não trate a ausência de data-limite na nota como liberdade de prazo: trate como obrigação em vigor com adequação definida contrato a contrato.
+- Não trate o anúncio como liberdade de prazo: a Nvidia disse que passaria a exigir de nuvens menores no exterior ferramenta de rastreio de chips.
 - Distingua H200, Blackwell e a base de GPUs sob telemetria: são recortes diferentes e não se somam.
 - Lembre que depoimento a portas fechadas não tem contraditório público na hora: a interpretação é dos parlamentares presentes.
 - Trate como relato de imprensa os itens sobre continuísmo de trabalho com a Megaspeed após inclusão em block list e sobre detenção e retenção de passaporte em Singapura.
@@ -205,7 +205,7 @@ Fonte: <https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcr
 - Consulte o comunicado oficial da Nvidia sobre os programas de segurança nacional e controles de exportação, em https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs.
 - Acompanhe a cobertura do depoimento, da Megaspeed, de Alice Huang e dos chips Blackwell na BBC News, em https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo.
 - Compare as cinco conclusões do questionamento em Washington, incluindo a taxa de 25% e a doação de US$ 25 milhões, na Bloomberg, em https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington.
-- Siga os dois compromissos marcados: a entrevista fechada do diretor-geral jurídico da Nvidia, Tim Teter, com os mesmos parlamentares na quarta-feira às 9h, e o depoimento público de Huang no Senado na quinta-feira.
+- Dois compromissos estavam marcados: a entrevista fechada de Tim Teter, diretor-geral jurídico da Nvidia, com os mesmos parlamentares, em 2/12/2026, às 9h, e o depoimento público de Huang no Senado em 3/12/2026.
 - Pratique a parte de infraestrutura: monte hoje o inventário da sua frota de GPUs com endereço físico e modelo, e teste se você consegue provar a localização de cada máquina em menos de uma hora.
 
 Fonte: <https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs>
