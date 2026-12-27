@@ -18,7 +18,7 @@ Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvi
 
 ## Por que isso importa
 
-Os Problemas do Milênio formam a lista mais conhecida da matemática justamente porque são perguntas que résistiram a décadas de tentativa. Uma afirmação de resolução não é um resultado de laboratório qualquer: ela mexe com uma referência simbólica da área e por isso circula rápido, mesmo quando publicada sem qualquer explicação.
+Os Problemas do Milênio formam a lista mais conhecida da matemática justamente porque são perguntas que résistiram a décadas de tentativa. Uma afirmação de resolução não é um resultado de laboratório qualquer: ela mexe com uma referência simbólica da área e por isso circula rápido, mesmo quando publicada sem um texto explicativo detalhado.
 
 O ponto que change a rotina de quem trabalha com IA é outro. Historicamente, o esforço dominante num resultado matemático é encontrar o argumento. Aqui, o conteúdo divulgado aparece pronto, extenso, acompanhado de uma máquina capaz de conferir a validade lógica dele. O trabalho pesado migra da produção para a conferência.
 
@@ -30,13 +30,13 @@ Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvi
 
 ## A conjectura de Birch e Swinnerton-Dyer
 
-É uma questão em aberto há cerca de 60 anos, sobre as soluções de equações que descrevem curvas elípticas. Em palavras simples, ninguém conseguia dizer quais soluções essas equações realmente têm, e é isso que a OpenAI afirma ter respondido.
+É uma questão em aberto há cerca de 60 anos, sobre as soluções de equações que descrevem curvas elípticas. Em palavras simples, a conjectura trata dessas soluções, e é essa questão que a OpenAI afirma ter resolvido.
 
-Para entender o tipo de pergunta, imagine uma família de equações em que cada escolha de coeficientes gera uma curva diferente. O que se quer não é a solução de um caso isolado, e sim uma regra geral que diga, para cada equação da família, o que existe e o que não existe de solução ali. Problemas nesse formato são difíceis porque exigem um argumento que vale para infinitos casos de uma vez, e não para um exemplo bem escolhido.
+Para entender o tipo de pergunta, imagine uma família de equações em que cada escolha de coeficientes gera uma curva diferente. O que se quer não é a solução de um caso isolado, e sim um argumento que valha para a família inteira. Problemas nesse formato são difíceis porque exigem que a demonstração cubra infinitos casos de uma vez, e não um exemplo bem escolhido.
 
 Esse é também o motivo pelo qual uma alegação nesse terreno é tão pesada e tão frágil ao mesmo tempo. Um argumento pode estar certo em todos os exemplos que alguém testou e continuar sem cobrir o caso geral. Por isso a palavra "solução" aqui significa um encadeamento lógico completo, que outra pessoa consiga percorrer e aprovar, e não um resultado numérico que parece bom.
 
-O anúncio da OpenAI diz respeito a esse encadeamento. O anúncio não traz um texto em prosa que explique a linha de raciocínio a quem quiser acompanhá-la por conta própria: a conferência é que precisa fazer esse trabalho.
+O anúncio da OpenAI diz respeito a esse encadeamento. Não veio comunicado oficial nem texto explicativo detalhado: além da prova em Lean, há um manuscrito de 900 páginas, e a análise fica por conta dos matemáticos.
 
 Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvido-mais-um-problema-do-premio-do-milenio-na-matematica/>
 
@@ -58,7 +58,7 @@ Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvi
 
 ## Lean e a verificação formal da prova
 
-Lean é o repositório oficial da linguagem de prova: a apresentação do projeto descreve o Lean 4 como linguagem de programação e demonstrador de teoremas. A ferramenta permite verificar formalmente a validade de um argumento sem exigir o acompanhamento passo a passo do raciocínio matemático por trás dele.
+Lean é a linguagem em que foi escrita a prova computacional. A ferramenta permite verificar formalmente a validade de um argumento sem exigir o acompanhamento passo a passo do raciocínio matemático por trás dele.
 
 A diferença entre conferir uma prova tradicional e rodar uma verificação formal está no que se exige de quem confere. Num texto comum, o matemático precisa reconstruir a intenção do autor a cada etapa para decidir se a passagem faz sentido. Numa prova formal, o argumento é reescrito num formato que a ferramenta consegue checar linha a linha, e ela devolve se a estrutura se sustenta, sem precisar adivinhar nada.
 
@@ -88,7 +88,7 @@ Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvi
 
 Existe uma discussão sobre se trabalhos desenvolvidos com o auxílio de IA atendem aos requisitos do Prêmio do Milênio. Martin Bridson, presidente do Clay Institute, já declarou à BBC News que não está claro se autores que recorreram a ferramentas de inteligência artificial têm direito à recompensa.
 
-Ele lembrou que as regras "foram redigidas em uma era pré-IA". O nó não é uma falha de redação: as normas pressupõem um autor humano que assina, responde por questionamentos e sustenta o trabalho perante a comunidade. Num caso em que os créditos vão para um modelo interno sem nome, publicado por um pesquisador de laboratório, esse encaixe deixa de ser automático.
+Ele lembrou que as regras "foram redigidas em uma era pré-IA". Segundo Bridson, não está claro se autores que recorreram a ferramentas de IA têm direito à recompensa. Num caso em que os créditos vão para um modelo interno sem nome, publicado por um pesquisador de laboratório, a dúvida fica mais aguda.
 
 O efeito prático é que há duas perguntas em aberto, e elas precisam de respostas separadas. A primeira é técnica: o argumento se sustenta. A segunda é de regra: quem, nesse arranjo, seria o destinatário do reconhecimento e do valor. Uma prova aceita pela comunidade ainda não responde a segunda.
 
@@ -98,7 +98,7 @@ Fonte: <https://olhardigital.com.br/2026-12-20/pro/ia-da-openai-pode-ter-resolvi
 
 ## Setembro: o problema de Navier-Stokes
 
-Em setembro, a OpenAI declarou ter resolvido o problema de Navier-Stokes, relacionado à dinâmica dos fluidos, a matemática de como líquidos e gases se movem. Na página oficial da empresa, o anúncio aparece com o título "An OpenAI model proposes a solution to the Navier–Stokes problem", na seção de pesquisa, datado de 8 de setembro de 2026.
+Em setembro, a OpenAI declarou ter resolvido o problema de Navier-Stokes, relacionado à dinâmica dos fluidos, a matemática de como líquidos e gases se movem.
 
 Navier-Stokes é o tipo de equação que descreve escoamento, e o problema em aberto envolve garantir propriedades das soluções dessas equações em condições gerais. É uma pergunta com consequência direta para áreas que simulam fluidos, e por isso o anúncio teve visibilidade alta.
 
@@ -112,7 +112,7 @@ A hipótese de Riemann foi a segunda questão da lista anunciada como resolvida 
 
 Em novembro, o matemático Levent Alpöge, ligado à Anthropic, afirmou ter solucionado a hipótese com auxílio do Claude, o produto de IA da Anthropic. A empresa deixou o protagonismo nas mãos dele, e as postagens informais nas redes sociais irritaram boa parte dos especialistas.
 
-O detalhe relevante é o formato. Uma alegação desse porte entregue em posts informais não organiza o material para conferência nem define o que é resultado e o que é comentário. A irritação da comunidade não é sobre a IA usada, e sobre o peso de conferir uma afirmação grande apresentada sem estrutura.
+O detalhe relevante é o formato. Uma alegação desse porte entregue em posts informais não organiza o material para conferência nem define o que é resultado e o que é comentário. As postagens de Alpöge nas redes sociais irritaram boa parte dos especialistas.
 
 Na mesma semana da notícia sobre a conjectura de Birch e Swinnerton-Dyer, a Anthropic também divulgou uma série de supostas "descobertas" na biologia. O quadro, portanto, não é de um laboratório exagerando uma vez, e sim de um comportamento que se repete em casas diferentes e em áreas diferentes.
 
@@ -122,7 +122,7 @@ Fonte: <https://claude.ai>
 
 A soma dos sinais sugere uma mudança de tática. Publicar o conteúdo num repositório, anunciar em uma linha e não oferecer comunicado nem explicação retira do laboratório o papel de fiador da alegação e transfere integralmente à comunidade a tarefa de analisar.
 
-Essa postura reduz o desgaste de reputação em caso de derrubada e ao mesmo tempo coloca o resultado no mundo público, que é o que a regra do Clay exige como primeiro passo. É uma forma de ganhar encaixe regulatório sem gastar capital simbólico.
+Essa postura reduz o desgaste de reputação em caso de derrubada e ao mesmo tempo coloca o resultado no mundo público. A regra do Clay exige publicação em veículo qualificado. É uma forma de ganhar visibilidade sem gastar capital simbólico.
 
 O movimento ocorre enquanto cientistas reagem com dureza crescente. As críticas apontam a enxurrada de conteúdos de baixa qualidade produzidos com auxílio de sistemas de IA e o esforço desproporcional necessário para verificar e contextualizar essas descobertas. O custo da conferência recai sobre gente que não pediu por ele.
 
@@ -188,7 +188,7 @@ Alguns limites merecem atenção específica neste caso.
 
 - Problemas do Milênio: Lista de sete problemas matemáticos de grande dificuldade, mantida pelo Clay Mathematics Institute, com recompensa de US$ 1 milhão por problema resolvido.
 - Conjectura de Birch e Swinnerton-Dyer: Questão em aberto há cerca de 60 anos sobre as soluções de equações que descrevem curvas elípticas; um dos sete Problemas do Milênio.
-- Curva elíptica: Objeto matemático descrito por uma equação, que forma uma família de curvas sobre as quais se estudam soluções.
+- Curva elíptica: Objeto matemático que é uma curva descrita por um tipo específico de equação, cujas soluções são estudadas.
 - Clay Mathematics Institute: Instituição responsável pelo Prêmio do Milênio, que reconhece as resoluções e paga a recompensa.
 - Reconhecimento público: Ato pelo qual o Clay passa a tratar a prova como aceita; é diferente de pagar o prêmio e, neste caso, não aconteceu.
 - Aceitação geral: Condição das regras do prêmio em que a comunidade matemática global adota a prova como válida depois do período mínimo de dois anos de análise.
@@ -216,9 +216,9 @@ Fonte: <https://openai.com>
 
 - O texto integral da publicação que anunciou a atualização: "We made a millennial update to our math repo.", de Dan Roberts, em 20 de dezembro de 2026.
 - A notícia situa o caso como padrão: "como ocorre com boa parte dos anúncios científicos vindos de laboratórios de IA", o resultado ainda não passou por verificação independente.
-- A comparação com a divulgação de resultados menos expressivos da OpenAI no início do ano, citada junto do alarde e das polêmicas da investida anterior.
+- A comparação com a divulgação de resultados menos expressivos da OpenAI no início de 2026, citada junto ao alarde e às polêmicas da investida anterior.
 - A descrição da mudança de tática como "um novo padrão entre os laboratórios de IA", e não como comportamento de uma única empresa.
 - As dúvidas listadas sobre critérios de reconhecimento de trabalhos anteriores, o que afeta como se atribui prioridade a resultados parciais.
 - Os custos computacionais envolvidos, apontados como dúvida em aberto e sem valor informado.
 - A nota de que a Anthropic deixou o protagonismo das postagens sobre a hipótese de Riemann nas mãos de Levent Alpöge, em vez de conduzir a comunicação.
-- A seção de pesquisa da página oficial da OpenAI traz o anúncio de Navier-Stokes datado de 8 de setembro de 2026, com a formulação "proposes a solution".
+- Em setembro de 2026, a OpenAI declarou ter resolvido o problema de Navier-Stokes.
