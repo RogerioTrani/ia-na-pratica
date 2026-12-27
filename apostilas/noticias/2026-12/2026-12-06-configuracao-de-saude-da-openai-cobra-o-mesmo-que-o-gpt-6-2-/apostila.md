@@ -2,7 +2,7 @@
 
 _2026-12-06 · noticia_
 
-Em 24 de novembro de 2026 a OpenAI publicou no changelog da API as configurações de saúde dos seus modelos, com os identificadores gpt-6.2-astra-healthcare e gpt-6.2-sol-healthcare cobrando exatamente o preço dos modelos base nas duas bandas de contexto. O medidor ficou igual; o que mudou é o que fica em volta do modelo: um arnês para perguntas clínicas e, quando a busca web está ligada, um índice dedicado de fontes médicas. Esta apostila explica como os quatro IDs da linha de saúde se distribuem por geração, onde a tabela de preços é idêntica coluna por coluna ao base, o que é necessário para chamar e para processar dados protegidos de saúde, e por que nenhum número publicado de desempenho é da configuração em si. Depois de ler, você sabe refazer a conta de custo nas duas bandas, verificar a elegibilidade da sua organização, separar o que é resultado de modelo base do que é resultado da configuração e medir no seu próprio fluxo antes de migrar qualquer atendimento.
+Em 24 de novembro de 2026 a OpenAI publicou no changelog da API as configurações de saúde dos seus modelos, com os identificadores gpt-6.2-astra-healthcare e gpt-6.2-sol-healthcare cobrando exatamente o preço dos modelos base nas duas bandas de contexto. O medidor ficou igual; o que mudou é o que fica em volta do modelo: um arnês para perguntas clínicas e, quando a busca web está ligada, um índice dedicado de fontes médicas. Esta apostila explica como os quatro IDs da linha de saúde se distribuem por geração, onde a tabela de preços é idêntica coluna por coluna ao base, o que é necessário para chamar e para processar dados protegidos de saúde, e por que o número publicado da configuração em si, 74,4%, vem só do próprio fornecedor. Depois de ler, você sabe refazer a conta de custo nas duas bandas, verificar a elegibilidade da sua organização, separar o que é resultado de modelo base do que é resultado da configuração e medir no seu próprio fluxo antes de migrar qualquer atendimento.
 
 ## O fato
 
@@ -20,7 +20,7 @@ Clínica e operadora de saúde que já roda IA no dia a dia costuma montar a pla
 
 Importa também pelo lado inverso: preço igual não torna a configuração intercambiável com o modelo base. O arnês clínico altera a busca e o comportamento, e o checkpoint por baixo é o de sempre, com as falhas conhecidas. A decisão de compra se desloca do custo por token para duas perguntas que a tabela não responde — o que existe dentro do índice médico e o que a configuração entrega no seu fluxo real.
 
-A leitura honesta do lançamento é estreita: a linha de saúde subiu para os checkpoints 6.2, o preço não se moveu, e quase tudo que um comprador precisaria saber antes de comprometer um fluxo clínico ainda não foi escrito. Isso não é um detalhe de marketing; é o estado do produto nesta data.
+A leitura honesta do lançamento é estreita: a linha de saúde subiu aos checkpoints 6.2, o preço não mudou, e quase tudo que um comprador precisa saber antes de comprometer um fluxo clínico ainda não foi escrito. Isso não é detalhe de marketing; é o estado do produto em 25 de novembro de 2026.
 
 Fonte: <https://developers.openai.com/api/docs/pricing>
 
@@ -44,9 +44,9 @@ _A faixa de saúde carregou apenas o Sol na 6.1 e retomou o Astra na 6.2, com qu
 
 A entrada do changelog anexa quatro IDs, e o conjunto não é ordenado: ele revela como a linha de saúde foi mantida ao longo das gerações. A faixa de saúde carregou apenas o Sol pela geração 6.1 e retomou o Astra na 6.2.
 
-Existe uma consequência prática nesse formato. Um pipeline clínico que estivesse preso a um Astra de saúde não tinha parada intermediária: o único caminho de upgrade até esta semana era justamente a entrada 6.2 que acabou de aparecer. Para essas equipes, qualquer avaliação feita agora é um salto de duas gerações, não de uma — e a diferença medida não é atribuível a um único passo da linha.
+Existe uma consequência prática nesse formato. Um pipeline clínico preso a um Astra de saúde não tinha parada intermediária: o único caminho de upgrade era a entrada 6.2, publicada no changelog em 24 de novembro de 2026. Para essas equipes, a avaliação entre o 6 e o 6.2 é um salto de duas gerações, não de uma — e a diferença medida não é atribuível a um único passo da linha.
 
-Note também que os preços das gerações antigas não acompanham os da 6.2: o gpt-6-astra-healthcare custa mais que o gpt-6.2-astra-healthcare, e o gpt-6.1-sol-healthcare tem tabela própria, sem preço de escrita em cache listado.
+Note também que nem todo preço antigo acompanha o da 6.2: o gpt-6-astra-healthcare custa mais que o gpt-6.2-astra-healthcare, enquanto o gpt-6.1-sol-healthcare repete os US$ 2, US$ 10 e US$ 0,10 do 6.2 Sol.
 
 - gpt-6-astra-healthcare — primeira entrada da linha de saúde, sobre a geração GPT-6: US$ 10,00 de entrada, US$ 50,00 de saída e US$ 1,00 de entrada em cache por milhão de tokens.
 - gpt-6.1-sol-healthcare — o modelo pequeno levado à geração 6.1: US$ 2,00 de entrada e US$ 10,00 de saída por milhão de tokens, entrada em cache a US$ 0,10. Nenhum preço de escrita em cache é listado para ele.
@@ -150,7 +150,7 @@ O retrato independente do lado de agentes é mais duro. O DAYJOB: Healthcare, da
 
 A Surge descreveu o resultado do Sol como uma regressão de 8 pontos em relação aos 25,2% do GPT-6.1 Sol e como a maior regressão que mediu naquele dia. Espelhos de terceiros dessa mesma tabela mostram valores diferentes para configurações mais antigas, então cite os números do próprio operador ou não cite nenhum — mas a direção é consistente entre eles: o modelo barato não é o que se coloca sozinho diante de trabalho clínico.
 
-De novo, o recorte: nenhum dos dois benchmarks — nem este, nem o índice de saúde — mediu as configurações com sufixo “-healthcare”. Os dois medem o que acontece quando o modelo base é jogado numa tarefa longa, com ferramentas e nota tudo-ou-nada. É o proxy mais próximo que existe, e não é um proxy favorável.
+De novo, o recorte: nenhum dos dois benchmarks mediu as configurações com sufixo “-healthcare”. O da Surge avalia o modelo base numa tarefa longa, com ferramentas e nota tudo-ou-nada; o índice de saúde agrega várias avaliações, todas sobre o base. É o proxy mais próximo que existe, e não é favorável.
 
 - 50 tarefas clínicas e administrativas corrigidas por especialistas no DAYJOB: Healthcare — o tamanho da amostra define o quanto o número pode oscilar entre execuções.
 - GPT-6.2 Astra: 34,4%. GPT-6.2 Sol: 17,2%. Claude Opus 5.5: 48,3%, na liderança. Todas as três medidas são de modelos base, no esforço máximo.
@@ -168,7 +168,7 @@ Cada valor abaixo vem de uma superfície diferente — tabela de preço, materia
 - US$ 0,40: entrada em cache do gpt-6.2-astra-healthcare por milhão de tokens, igual ao base. Depende de acerto de cache, então não aparece numa conta feita só com entrada e saída.
 - US$ 16,00 / US$ 60,00 / US$ 0,80: a mesma configuração na banda acima de 272 mil tokens de entrada — o dobro na entrada, 1,5 vez na saída. Vale para requisições individuais muito longas, não para volume acumulado no mês.
 - US$ 2,00 / US$ 10,00 / US$ 0,10: entrada, saída e cache do gpt-6.2-sol-healthcare até 272 mil tokens de entrada; US$ 4,00 / US$ 15,00 / US$ 0,20 acima disso. Mesmos valores do Sol base.
-- US$ 10,00 / US$ 50,00 / US$ 1,00: entrada, saída e cache do gpt-6-astra-healthcare, a entrada mais antiga da linha — é o dobro da entrada da versão 6.2, o que torna a migração da geração 6 para a 6.2 uma troca com redução de preço.
+- US$ 10,00 / US$ 50,00 / US$ 1,00: entrada, saída e cache do gpt-6-astra-healthcare, a entrada mais antiga da linha — US$ 10 contra US$ 8 do Astra 6.2, 25% a mais, o que torna a migração da 6 para a 6.2 uma troca mais barata.
 - 31 de dezembro de 2026: piso do preço promocional declarado para as quatro configurações de saúde. É uma data mínima, não um prazo firme; depois dela, a paridade com o base depende de decisão comercial.
 - 74,4%: pontuação reportada pela OpenAI no HealthBench Professional para o GPT-6.2 Astra com a configuração de saúde, 6,3 pontos acima do melhor sistema não-OpenAI. É número do fornecedor, não reproduzido, e anterior à entrada do changelog.
 - US$ 1,37 contra US$ 2,90 e 23 segundos contra quase três minutos: custo por resposta e tempo médio de resposta divulgados pela OpenAI contra um sistema de comparação. Só dizem respeito a esse teste do fornecedor, não ao seu fluxo.
@@ -242,7 +242,7 @@ Fonte: <https://developers.openai.com/api/docs/pricing>
 Três marcos dizem quando este assunto deixa de ser observação e passa a ser decisão de compra, e todos são verificáveis sem esperar por anúncio.
 
 - Aparição dos IDs de saúde no catálogo público de modelos, acompanhada de janela de contexto e tabela de limite de taxa: sinal de que o formato da oferta parou de se mover.
-- 31 de dezembro de 2026, data-limite do preço promocional declarado. Antes dela, reconfirme a tabela das duas bandas e o que consta no contrato.
+- 31 de dezembro de 2026: o preço promocional declarado vale pelo menos até essa data. Antes, reconfirme a tabela das duas bandas e o contrato.
 - Primeira avaliação independente que cite um SKU com sufixo “-healthcare”, e não o modelo base. É esse o momento em que a configuração pode ser comparada a qualquer outra coisa com honestidade.
 - Enquanto esses três não chegam, o trabalho que rende é interno: montar o seu conjunto de tarefas clínicas e rodar base e configuração sobre ele, com o mesmo prompt, as mesmas ferramentas e o mesmo esforço de raciocínio.
 - Leve para a conversa com o time de contas três perguntas específicas: o conteúdo e a cadência do índice médico, a política de retratação e se a configuração atual já resolve para os IDs 6.2.
@@ -250,8 +250,8 @@ Três marcos dizem quando este assunto deixa de ser observação e passa a ser d
 ## Além do vídeo
 
 - O post de saúde da OpenAI, de 16 de novembro, descreve a configuração como um conceito único de produto, não nomeia os identificadores individuais e é anterior à entrada de 6.2 no changelog.
-- A listagem dos modelos base na mesma página de preços registra throughput de 89 tok/s para o GPT-6.2 Astra e 72 tok/s para o GPT-6.2 Sol — nenhum valor de velocidade existe para os SKUs de saúde.
+- Os cartões de modelos no artigo da OrcaRouter registram 89 tok/s para o GPT-6.2 Astra e 72 tok/s para o GPT-6.2 Sol — nenhum valor de velocidade existe para os SKUs de saúde.
 - A tabela de preços comparada na página traz outros modelos do mercado na mesma época, entre eles o Claude Opus 5.5 a US$ 4,00 de entrada e US$ 20,00 de saída por milhão de tokens.
-- O seletor de modelos do Playground, filtrado por “health”, exibe cinco resultados, incluindo o GPT-6 — observação feita por terceiros em captura de tela, não por página oficial.
+- Em 24 de novembro de 2026, o seletor do Playground filtrado por “health” exibia cinco resultados, incluindo o GPT-6 — visto em captura de terceiros, não em página oficial.
 - Não existe gpt-6.1-astra-healthcare: a linha de saúde carry só o Sol pela geração 6.1, o que obriga quem pulou essa geração a uma comparação de dois passos, não de um.
 - A configuração é listada na seção de preços ao lado de outras especializadas, como o Astra for Law, o que reforça a leitura de invólucro sobre checkpoint em vez de modelo treinado à parte.
