@@ -20,7 +20,7 @@ Ter essa arquitetura em mente muda a leitura de tudo que vem depois. O debate n�
 
 ## A hipótese que sustenta tudo: 1 em cada 25 mensagens
 
-A conta começa com uma suposição declarada: 1 em cada 25 mensagens enviadas a um assistente de IA chega com 'por favor' ou 'obrigado'. É uma fração pequena, quase nada — e essa é a intenção do raciocínio. Ela existe para mostrar que um comportamento irrelevante em nível individual deixa de ser irrelevante quando se aplica a tudo o que o mundo conversa com a IA em um dia inteiro.
+A conta começa com uma suposição declarada: 1 em cada 25 mensagens enviadas ao ChatGPT chega com 'por favor' ou 'obrigado'. É uma fração pequena, quase nada — e essa é a intenção do raciocínio. Ela existe para mostrar que um comportamento irrelevante em nível individual deixa de ser irrelevante quando se aplica a tudo o que se conversa com o ChatGPT em um dia inteiro.
 
 Uma hipótese desse tipo é uma parede mestra: todos os números seguintes estão apoiados nela. Se a proporção real de mensagens educadas for maior, o volume sobe junto; se for menor, desce junto. Não existe aqui um resultado que fique de pé independentemente da premissa — existe uma direção que fica, e uma grandeza que se move.
 
@@ -32,7 +32,7 @@ Um segundo detalhe importa para não errar a leitura: a hipótese fala de mensag
 
 Aplicada a essa proporção, a conta chega a 100 milhões de mensagens educadas por dia, só com 'por favor' e 'obrigado'. A unidade é mensagens por dia, e o que se compara é o resultado agregado de um hábito individual distribuído ao longo de um dia inteiro de conversas.
 
-Esse número não diz quantas mensagens o mundo inteiro troca com assistentes de IA — ele diz quantas, dentro desse total, carregariam uma das duas palavras. Também não é a leitura de um contador ligado a uma infraestrutura específica: é o produto da proporção assumida com o volume de conversas do cenário. Ler o número como censo de uma empresa seria passar do que ele sustenta.
+Esse número não diz quantas mensagens o ChatGPT recebe — ele diz quantas, dentro desse total, carregariam uma das duas palavras. Também não é a leitura de um contador ligado a uma infraestrutura específica: é o produto da proporção assumida com o volume de conversas do cenário. Ler o número como contagem medida seria passar do que ele sustenta.
 
 A força dele está exatamente na natureza das mensagens: nenhuma delas, isoladamente, parece capaz de gerar gasto. São 100 milhões de gestos que individualmente não pesam nada, e é por isso que o consumo passa batido. O acúmulo é o mecanismo; a palavra é só o gatilho.
 
@@ -147,7 +147,7 @@ A parte prática é curta, mas vale para quem tem conversas automatizadas rodand
 
 ## Além do vídeo
 
-- No vídeo de origem, a pergunta é formulada sobre o ChatGPT, mas as cifras do cenário não são atribuídas a esse produto nem a qualquer outro assistente específico.
+- No vídeo de origem, a pergunta é formulada sobre o ChatGPT, e as cifras respondem a ela como um cenário hipotético: se 1 em cada 25 mensagens for educada.
 - A pesquisa da Future, de dezembro de 2024, aparece listada como referência sem que seja detalhado o que ela mediu.
 - A resposta de Sam Altman ao tema, registrada como postagem de abril de 2025 no X, é apontada como referência sem que o conteúdo da resposta seja reproduzido.
 - A nota de transparência de que as cenas são desenhadas, sem relação com as marcas citadas.
