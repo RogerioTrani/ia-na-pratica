@@ -34,7 +34,7 @@ Carmack levou o aparelho para a maior feira de games do mundo, onde milhares de 
 
 ## A compra pelo Facebook
 
-Em 25 de março de 2014, o Facebook anunciou o acordo para comprar o Oculus VR por cerca de 2 bilhões de dólares. A oferta foi feita por Mark Zuckerberg, e veio cerca de um ano e meio depois da feira de games.
+Em 25 de março de 2014, o Facebook anunciou o acordo para comprar o Oculus VR por cerca de 2 bilhões de dólares. A oferta foi feita por Mark Zuckerberg.
 
 Para quem começou o projeto em casa, um valor desses mudava a vida. Palmer tinha 19 anos quando largou a faculdade, porque o hobby tinha virado um projeto grande demais para esperar. Segundo ele, aceitou a proposta menos pelo dinheiro e mais pela promessa de investir mais de 1 bilhão de dólares por ano em pesquisa de realidade virtual, que era o grande sonho dele.
 
@@ -94,7 +94,7 @@ _Marcos da trajetória de Palmer, da garagem dos pais até a crise de 2016 e a s
 
 ## Quem ganha e quem perde
 
-Palmer ganhou a visibilidade que veio com a venda do Oculus e, segundo a história divulgada, uma indenização de pelo menos 100 milhões de dólares depois do processo contra o Facebook. Com esse dinheiro, fundou a Anduril, que hoje tem contratos com o governo dos Estados Unidos.
+Palmer ganhou a visibilidade que veio com a venda do Oculus e, segundo a história divulgada, uma indenização de pelo menos 100 milhões de dólares depois do processo contra o Facebook. Em 2017, fundou a Anduril, que hoje tem contratos com o governo dos Estados Unidos.
 
 Mark Zuckerberg e o Facebook ficaram com o Oculus e com o controle da empresa. Palmer perdeu o papel de liderança no projeto que criou e saiu da empresa antes do fim da disputa.
 
