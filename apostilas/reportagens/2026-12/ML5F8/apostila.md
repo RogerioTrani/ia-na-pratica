@@ -36,7 +36,7 @@ _A IA pode ler 37 lugares diferentes antes de indicar uma empresa._
 
 O número 37 é a quantidade de lugares que a IA pode ler sobre uma empresa. Ele não significa que toda empresa precisa estar em todos eles. Serve como mapa para você saber onde pode existir informação sobre a sua marca.
 
-O número quatro ou cinco é o que costuma aparecer em auditorias comuns: uma empresa, em média, tem presença em quatro ou cinco desses 37 lugares. Isso quer dizer que a maior parte dos lugares fica sem nada da empresa. A IA só usa o que encontra, então esses espaços vazios são justamente onde o concorrente pode passar à frente.
+O número quatro ou cinco é o que costuma aparecer quando a agência de Neil Patel audita uma empresa: ela tem presença em quatro ou cinco desses 37 lugares. Isso quer dizer que a maior parte dos lugares fica sem nada da empresa. A IA só usa o que encontra, então esses espaços vazios são justamente onde o concorrente pode passar à frente.
 
 ## A ferramenta AI Search Grader
 
