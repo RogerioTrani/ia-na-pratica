@@ -1,4 +1,4 @@
-# Mais de 10 mil GPUs Blackwell Ultra testam óptica no pacote
+# Óptica no pacote e plugável em 10 mil GPUs Blackwell Ultra
 
 _2026-12-05 · noticia_
 
@@ -104,7 +104,7 @@ Fonte: <https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/>
 
 ## O teste da Lambda
 
-A Lambda tem mais de 10.000 GPUs NVIDIA Blackwell Ultra divididas entre óptica plugável e óptica co-empacotada. Como os dois tipos rodam no mesmo ambiente, a comparação é direta: a mesma carga, o mesmo período e a mesma infraestrutura, com uma diferença de óptica.
+A Lambda tem mais de 10.000 GPUs NVIDIA Blackwell Ultra divididas entre óptica plugável e óptica co-empacotada. Como os dois tipos estão na mesma fábrica, a comparação foi feita lado a lado, com uma diferença de óptica.
 
 Os resultados citados foram de latência, temperatura, vazão e taxa de erro. A latência caiu 10% quando o teste foi ampliado para um pod completo de 16 racks. Os módulos co-empacotados ficaram 15 graus Celsius mais frios que os plugáveis. Vazão e taxa de erro se mantiveram estáveis.
 

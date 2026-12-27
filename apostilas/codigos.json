@@ -3926,6 +3926,13 @@
   "rel": "apostilas/noticias/2026-12/MH8D6",
   "titulo": "Não explique o erro: circule o lugar na tela"
  },
+ "MH9DS": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-mais-de-10-mil-gpus-blackwell-ultra-testam-optica-no-pacote-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-mais-de-10-mil-gpus-blackwell-ultra-testam-optica-no-pacote",
+  "titulo": "Óptica no pacote e plugável em 10 mil GPUs Blackwell Ultra"
+ },
  "MH9Z2": {
   "data": "2026-12-05",
   "formato": "noticia",
