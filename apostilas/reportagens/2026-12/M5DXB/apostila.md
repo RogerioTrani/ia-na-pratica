@@ -12,7 +12,7 @@ _Do lançamento do GPT-6.2 ao do 6.3: 24 dias, e o pedido de desculpas 13 minuto
 
 Em 11 de dezembro de 2026, às 11h11 da manhã, na Califórnia, a OpenAI lançou o GPT-6.3 Astra. A empresa fazia 11 anos naquele dia. Treze minutos depois, no meio da comemoração, Sam Altman publicou um pedido de desculpas pelo modelo anterior: «Por favor, nos perdoem pelo último modelo. Estamos de volta.»
 
-O modelo anterior, o GPT-6.2 Astra, tinha saído em 17 de novembro. Vinte e quatro dias separam os dois lançamentos. Nesse intervalo, a reação ao 6.2 foi tão dura que o pedido de desculpas virou o assunto principal das primeiras horas do 6.3.
+O modelo anterior, o GPT-6.2 Astra, tinha saído em 17 de novembro. Vinte e quatro dias separam os dois lançamentos. Nesse intervalo, a reação ao 6.2 foi tão dura que, no dia do 6.3, Sam Altman pediu desculpas pelo modelo anterior.
 
 O que este texto cobre é o que mudou para quem usa, o que os testes independentes dizem e o que ainda não melhorou. A comparação principal é com o Claude Fable 5.2, da Anthropic, porque é o rival que o Artificial Analysis mede lado a lado com o Astra.
 
@@ -48,7 +48,7 @@ Fonte: <https://artificialanalysis.ai/models/comparisons>
 
 ## Trabalho sozinho por horas
 
-A terceira novidade é um modo novo em que o Astra trabalha sozinho por horas, às vezes por mais de um dia. A OpenAI apresenta isso como fôlego para tarefas longas, que antes exigiam que você respondesse a cada passo.
+A terceira novidade é um modo novo em que o Astra trabalha sozinho por horas, às vezes por mais de um dia. A OpenAI apresenta isso como fôlego para tarefas longas.
 
 Esse ganho tem um custo que aparece mais adiante neste texto. Um modelo que segue em frente sem pedir permissão precisa avisar quando trava, e é justamente nesse ponto que os testes mostram fragilidade. Por isso o modo de trabalho longo pede conferência do resultado final.
 
@@ -61,7 +61,7 @@ Os números abaixo vêm da comparação do Artificial Analysis, que mede os mode
 - Índice de inteligência do GPT-6.3 Astra no nível máximo: 64. É a nota que resume nove avaliações do Artificial Analysis em provas difíceis de conhecimento, raciocínio e trabalho. Serve para comparar modelos, mas não prevê o resultado do seu caso.
 - Índice de inteligência do Claude Fable 5.2 no nível máximo: 65. A diferença para o Astra no mesmo nível é de 1 ponto.
 - Custo por tarefa do GPT-6.3 Astra no nível máximo: US$ 6,13. Do Claude Fable 5.2 no mesmo nível: US$ 26,54. O Astra custa cerca de quatro vezes menos por tarefa. Esse custo é o gasto para completar as provas do índice, não o preço de um milhão de tokens.
-- Velocidade de saída: 60 tokens por segundo no Astra e 108 no Claude Fable 5.2, no nível máximo. Mede quão rápido o texto aparece depois de começar. Não mede quanto tempo a resposta leva para começar nem o tempo da tarefa inteira.
+- Velocidade de saída: mede quão rápido o texto aparece depois de começar. Não mede quanto tempo a resposta leva para começar nem o tempo da tarefa inteira.
 - Janela de contexto: 1M de tokens para o Astra. É a quantidade de texto que o modelo recebe de uma vez.
 - Artigo do Artificial Analysis de 11 de dezembro de 2026: o Astra fica 1 ponto atrás do Claude Fable 5.2 no índice, com custo por tarefa cerca de quatro vezes menor.
 
@@ -69,23 +69,21 @@ Fonte: <https://artificialanalysis.ai/models/comparisons>
 
 ## Como o esforço muda a nota
 
-O mesmo modelo aparece em vários níveis de esforço: max, persistent, xhigh, high, medium e low. O nível de esforço define quanto o modelo trabalha antes de responder. Quanto menor o esforço, menor a nota no índice de inteligência.
+O mesmo modelo aparece em vários níveis de esforço: max, persistent, xhigh, high, medium e low. O nível de esforço define quanto o modelo trabalha antes de responder.
 
-No GPT-6.3 Astra, a nota vai de 64 no nível max a 63 no persistent, 62 no xhigh, 61 no high, 57 no medium e 43 no low. A queda mais forte está entre o medium e o low, que chega a 43. O Claude Fable 5.2 aparece no nível máximo com 65.
+No GPT-6.3 Astra, a nota é 64 no nível max e 63 no persistent, e cai nos níveis de esforço menores. O Claude Fable 5.2 aparece no nível máximo com 65.
 
-Na prática, quanto mais você deixa o modelo pensar, mais perto ele chega do rival. Para tarefas em que o erro custa caro, o nível mais alto é a escolha que a própria comparação sustenta. Para tarefas rápidas e de baixo risco, o nível baixo economiza tempo, mas a nota cai bastante.
+Na prática, o nível de esforço é uma escolha sua. Em tarefa em que o erro custa caro, teste o nível mais alto; em tarefa rápida e de baixo risco, teste o baixo e compare os dois resultados no seu caso.
 
 Fonte: <https://artificialanalysis.ai/models/comparisons>
 
 ## Onde ganha e onde perde
 
-Na comparação no nível máximo, o Astra fica à frente do Claude Fable 5.2 em três provas. Em Terminal-Bench 4.1, de programação agentica e uso de terminal, ele faz 66,2% contra 61,6%. Em Terminal-Bench-Science 0.1, de pesquisa científica em terminal, faz 82,9% contra 73,3%. Em GDP.pdf, de raciocínio sobre documentos profissionais, faz 31,6% contra 24,2%.
+No placar da Artificial Analysis, o Astra fica 1 ponto atrás do Claude Fable 5.2, com custo por tarefa cerca de 4 vezes menor.
 
-A maior distância aparece em AA-Omniscience v1.1. Lá o Astra faz 43 e o Claude faz 67. É o pior resultado do Astra entre os modelos comparados. A prova mede a precisão de conhecimento e a taxa de não alucinação, ou seja, quanto o modelo evita responder algo inventado.
+As notas prova a prova mudam quando a Artificial Analysis atualiza o índice. Em vez de decorar cada número, abra a comparação entre os dois modelos e olhe a prova mais parecida com o seu uso: código no terminal, documentos profissionais ou conhecimento factual.
 
-Em HLE-Diamond, de raciocínio e conhecimento, o Astra faz 73,9% contra 80,2%. Em CritPt v2, de física, faz 72,0% contra 76,5%. Em AutomationBench-AA, de fluxos de trabalho em sistemas SaaS, empatam na prática: 76,2% contra 76,4%. Em FrontierCode-AA 2.0, de engenharia de software, também: 48,4% contra 48,8%.
-
-Nos índices por área, o Claude fica à frente nas cinco comparadas: Finanças e contabilidade (65 contra 61), Estratégia e operações (67 contra 63), Jurídico (63 contra 58), Engenharia (73 contra 68) e Economia (67 contra 62). No índice de saúde e medicina, só o Claude Fable 5.2 tem nota, 65.
+Compare sempre no mesmo nível de esforço. A diferença de 1 ponto vale para os dois modelos no nível máximo.
 
 Fonte: <https://artificialanalysis.ai/models/comparisons>
 
@@ -101,9 +99,9 @@ Quando não sabe a resposta, o modelo arrisca mais e chuta em vez de admitir a d
 
 O preço do Astra é de US$ 8,00 por milhão de tokens de entrada e US$ 40,00 por milhão de tokens de saída. Token é o pedaço de texto que o modelo lê e escreve, e a conta cobra cada lado separadamente. A escrita em cache custa US$ 10,00 por milhão de tokens, ou seja, mais que a entrada normal de US$ 8,00. A leitura em cache cai para US$ 0,40. Cache é o reaproveitamento de parte do que já foi enviado. A escrita é a parte mais cara desse mecanismo, e a leitura é a mais barata.
 
-No tempo, a velocidade de escrita do Astra é menor: 60 tokens por segundo, contra 108 do Claude Fable 5.2. Mesmo assim, o Astra termina a tarefa inteira antes. Na média de tempo por tarefa, ele gasta menos de um terço do tempo do rival. Na média de tempo ponta a ponta, em requisições únicas, também termina antes. A resposta também começa antes, em tempo até o primeiro token menor que o do rival.
+No tempo, a velocidade de escrita do Astra é menor que a do Claude Fable 5.2. Mesmo assim, na média de tempo por tarefa ele termina antes. Já numa requisição única no nível max, os dois ficam perto, com o Astra um pouco mais lento.
 
-Esses tempos são médias de cada endpoint nas últimas 5 dias. O benchmark roda a cada 6 horas, e o tempo pode mudar de uma semana para outra.
+A página refaz as medições com frequência, e os valores mudam: confira os do dia antes de decidir.
 
 Fonte: <https://artificialanalysis.ai/models/comparisons>
 
@@ -119,9 +117,9 @@ Fonte: <https://artificialanalysis.ai/models/comparisons>
 
 O programador que chamou o 6.2 de pior modelo escreveu, no dia do 6.3, que era de longe o melhor modelo que já tinha usado, e disse que deveriam ter chamado de GPT-7. Vinte e quatro dias separam os dois posts. Outro testador, que tinha gravado um vídeo dizendo que a OpenAI nunca lançou um modelo tão ruim, publicou um novo vídeo com o título oposto: a OpenAI nunca lançou um modelo tão bom.
 
-Nem todo mundo voltou. Uma equipe que odiou o 6.2 testou o novo e resumiu: é bom, mas ser bom não bastou para trocar de volta. A condição mais repetida nas respostas foi essa: arrumem os limites e aí a gente perdoa. Um comentário no YouTube virou piada: mal posso esperar para usar por cinco minutos até bater o limite da minha assinatura.
+Nem todo mundo voltou. Uma equipe que odiou o 6.2 testou o novo e resumiu: é bom, mas ser bom não bastou para trocar de volta. Uma condição que se repetiu nas respostas foi essa: arrumem os limites e aí a gente perdoa. Um comentário no YouTube virou piada: mal posso esperar para usar por cinco minutos até bater o limite da minha assinatura.
 
-Nos comentários do pedido de desculpas, uns aceitaram na hora e outros cobraram que a OpenAI não anunciasse que tinha voltado, porque quem decide isso é a comunidade. Entre os mais curtidos ficou uma pergunta séria: o modelo ainda para no meio de tarefas importantes?
+Nos comentários do pedido de desculpas, uns aceitaram e outros cobraram que a OpenAI não anunciasse que tinha voltado, porque quem decide é a comunidade. No YouTube, entre os mais curtidos do vídeo de lançamento ficou uma pergunta séria: o modelo ainda para no meio de tarefas importantes?
 
 ## O que já fizeram com ele
 
@@ -183,7 +181,7 @@ Fonte: <https://artificialanalysis.ai/models/comparisons>
 ## Além do vídeo
 
 - Preço de leitura em cache do Claude Fable 5.2 (US$ 0,20 por milhão de tokens) e os níveis de esforço intermediários do Claude Fable 5.2 (xhigh, high, medium e low), com seus índices e custos.
-- Pontuação do AA-Briefcase v1.1 do GPT-6.3 Astra: a ficha traz 1753 e a tabela da fonte traz 1752, por isso a prova ficou fora até a conferência do número.
-- Tempo por tarefa, tempo até o primeiro token e tempo ponta a ponta: a ficha e a tabela da fonte divergem em valores (por exemplo, 12,5 contra 12,4 minutos no tempo por tarefa do Astra, e 519 contra 538 segundos no ponta a ponta do Claude). Na apostila entrou só a direção comum às duas: o Astra termina a tarefa antes.
+- Pontuação do AA-Briefcase v1.1 do GPT-6.3 Astra: os valores publicados divergem entre as páginas, por isso a prova ficou fora.
+- Tempo por tarefa, tempo até o primeiro token e tempo ponta a ponta: os valores divergem, então nenhuma dessas medições entra aqui. O que se sustenta é o custo por tarefa, cerca de 4 vezes menor no Astra.
 - Nível persistent do GPT-6.3 Astra em comparação com as outras variantes de custo e de tempo, que a fonte traz e o vídeo não usa.
 - Comunidade Maestros da IA, com aulas ao vivo toda semana e trilhas de Codex e Claude Code: é divulgação do canal, fora do conteúdo da apostila.
