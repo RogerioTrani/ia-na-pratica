@@ -204,7 +204,7 @@ A terceira é a definição dos grupos. Empresas fronteira são o top 10% das em
 
 A quarta é a própria ressalva da OpenAI: a empresa opera sob diferentes restrições da maioria das organizações, e sua experiência interna é apresentada como um vislumbre, não como padrão de mercado. Os números de uso de plugins, skills e ferramentas de computador entre funcionários da OpenAI refletem esse contexto.
 
-A quinta é sobre acesso. Pela primeira vez, clientes empresariais podem entrar com a conta ChatGPT Enterprise para comparar sua organização com empresas fronteira em vários benchmarks. Essa comparação, no entanto, está disponível apenas para usuários selecionados do ChatGPT Enterprise com acesso ao Enterprise Signals aprovado por administrador — não é uma功能 aberta a qualquer conta.
+A quinta é sobre acesso. Pela primeira vez, clientes empresariais podem entrar com a conta ChatGPT Enterprise para comparar sua organização com empresas fronteira em vários benchmarks. Essa comparação, no entanto, está disponível apenas para usuários selecionados do ChatGPT Enterprise com acesso ao Enterprise Signals aprovado por administrador — não é uma função aberta a qualquer conta.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
