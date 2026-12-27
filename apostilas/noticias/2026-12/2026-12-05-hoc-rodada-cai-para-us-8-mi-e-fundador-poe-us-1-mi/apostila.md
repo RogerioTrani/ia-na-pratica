@@ -26,7 +26,7 @@ Fonte: <https://x.com/VictorTaelin/status/2119102876521824572>
 
 A HOC vai captar até US$ 8 milhões nesta rodada. O valor é um teto: a empresa pode captar menos. O post define o preço máximo de entrada com um teto pós-money de US$ 120 milhões, ou seja, a avaliação da empresa depois de somar o dinheiro captado não passa desse valor para quem entra nessa rodada.
 
-As condições são estas: a entrada é por ordem de chegada (primeiro a chegar, primeiro atendido), o aporte mínimo é de US$ 100 mil e o instrumento é o SAFE. O autor indica que o fechamento acontece nesta semana. Ele também diz que a rodada é para investidores acreditados, termo que aparece no post como o perfil de quem pode participar. Para contato, o post indica o e-mail taelin @ higherorderco [.com].
+As condições são estas: a entrada é por ordem de chegada, o aporte mínimo é de US$ 100 mil e o instrumento é o SAFE. O autor escreveu em 7/11/2026 que o fechamento seria naquela semana, em novembro. Ele também diz que a rodada é para investidores acreditados, termo que define quem pode participar. Para contato, o e-mail indicado: taelin @ higherorderco [.com].
 
 Fonte: <https://x.com/VictorTaelin/status/2119102876521824572>
 
@@ -95,7 +95,7 @@ _Ler o post, abrir o deck e, se for investidor acreditado, enviar o valor deseja
 
 1. Leia o post original no X, em https://x.com/VictorTaelin/status/2119102876521824572. Resultado esperado: você consegue citar as três decisões do autor e as condições da rodada, com teto pós-money de US$ 120 milhões e aporte mínimo de US$ 100 mil.
 2. Abra o deck citado pelo autor, em https://bend-lang.com/deck.pdf. Resultado esperado: você tem o material de apresentação que o autor indicou para interessados, para comparar com o que está no post.
-3. Se você é investidor acreditado e tem interesse, envie o valor desejado para o e-mail taelin @ higherorderco [.com], conforme o autor pediu. Resultado esperado: a sua intenção chega ao autor antes do fechamento, que o post marca para esta semana.
+3. Se você é investidor acreditado e tem interesse, envie o valor desejado para o e-mail taelin @ higherorderco [.com], como o autor pediu. Resultado buscado: sua intenção chegar ao autor antes do fechamento, marcado na semana de 7/11/2026.
 4. Acompanhe o Bend pelo endereço bend-lang.com e os anúncios do autor sobre os primeiros modelos SAI. Resultado esperado: você vê as atualizações quando forem publicadas, sem depender de data prometida.
 
 Fonte: <https://x.com/VictorTaelin/status/2119102876521824572>
@@ -137,7 +137,7 @@ Fonte: <https://x.com/VictorTaelin/status/2119102876521824572>
 
 ## Além do vídeo
 
-- Uma pessoa sugeriu que a HOC focasse em um produto menor. O autor recusou a sugestão e a chamou de bobagem.
+- Algumas pessoas sugeriram que a HOC focasse em um produto menor. O autor recusou a sugestão e a chamou de bobagem.
 - O autor afirma que o Bend provavelmente continua open source e gratuito, e que o desenvolvimento dele já é quase totalmente automatizado.
 - A versão Bend3 está quase pronta, segundo o autor.
 - O autor diz que o Bend segue com menos tokens do que gostaria, mas que o projeto continua sendo mantido.
