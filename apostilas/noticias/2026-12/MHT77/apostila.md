@@ -1,16 +1,16 @@
-# O clone do Skydive foi escrito pelo próprio Skydive
+# Clonaram o Skydive usando o próprio Skydive
 
 _2026-12-20 · noticia_
 
-O Freefall é um agente de voz e de tela de código aberto: você segura Control + Espaço, fala o pedido, ele lê a sua tela e executa a ação no Mac. O repositório walidboulanouar/freefall foi criado em 15 de dezembro de 2026, se apresenta como a alternativa aberta número um ao Skydive da OpenAI e somava 28.038 estrelas três dias depois. Esta apostila explica o que o agente faz, como ele pensa (dois modelos e um portão de segurança), onde roda, o que exige e o que sai da sua máquina. Depois de ler, você consegue instalar em uma linha no terminal, liberar as três permissões do macOS corretamente, escolher o modelo e a chave (ou usar o modo Demo, sem chave), testar em dry-run antes de deixar o agente clicar e diagnosticar o que estiver faltando. Você também vai saber em que pé estão Windows e Linux, por que existem dois projetos chamados Freefall no GitHub e quais afirmativas são do repositório e quais são relato de quem criou.
+O Freefall é um agente de voz e de tela de código aberto: você segura Control + Espaço, fala o pedido, ele lê a sua tela e executa a ação no Mac. O repositório walidboulanouar/freefall foi criado em 15 de dezembro de 2026, se apresenta como a alternativa aberta número um ao Skydive da OpenAI e passava de 44 mil estrelas em 27 de dezembro. Esta apostila explica o que o agente faz, como ele pensa (dois modelos e um portão de segurança), onde roda, o que exige e o que sai da sua máquina. Depois de ler, você consegue instalar em uma linha no terminal, liberar as três permissões do macOS corretamente, escolher o modelo e a chave (ou usar o modo Demo, sem chave), testar em dry-run antes de deixar o agente clicar e diagnosticar o que estiver faltando. Você também vai saber em que pé estão Windows e Linux, por que existem dois projetos chamados Freefall no GitHub e quais afirmativas são do repositório e quais são relato de quem criou.
 
 ## O fato
 
 O Freefall é um agente de voz e de tela para Mac, Windows e Linux: você fala, ele olha o que está na sua tela e age. Abre o Gmail, escreve a resposta, clica no botão necessário. O repositório walidboulanouar/freefall se apresenta com o texto 'The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.' O Skydive é o agente de tela da OpenAI; o Freefall percorre o mesmo caminho com o código aberto, publicado no GitHub para quem quiser ler linha por linha o que roda na própria máquina.
 
-O projeto foi criado em 15 de dezembro de 2026 e, em 18 de dezembro de 2026, a contagem conferida no repositório era de 28.038 estrelas. A versão 0.3.0, de 17 de dezembro de 2026, sai para as três plataformas, mas o próprio repositório marca Windows e Linux como preview: a experiência completa hoje é a do Mac.
+O projeto foi criado em 15 de dezembro de 2026 e, em 27 de dezembro de 2026, o repositório passava de 44 mil estrelas. A versão 0.3.0, de 17 de dezembro de 2026, sai para as três plataformas, mas o próprio repositório marca Windows e Linux como preview: a experiência completa hoje é a do Mac.
 
-A origem tem uma virada que o autor do projeto conta do jeito seguinte: ele abriu o Skydive, descreveu em voz alta o clone que queria e deixou a própria ferramenta escrever o código. Foram 30 minutos. No uso, o caminho é curto: uma linha no terminal instala o app, três permissões liberam a tela, o clique e o microfone, você escolhe o modelo de IA que vai pensar e segura Control + Espaço para falar.
+A origem tem uma virada que o autor do projeto conta do jeito seguinte: ele usou o próprio Skydive para fazer a engenharia reversa do Skydive e recriar a ferramenta. Foram 30 minutos. No uso, o caminho é curto: uma linha no terminal instala o app, três permissões liberam a tela, o clique e o microfone, você escolhe o modelo de IA que vai pensar e segura Control + Espaço para falar.
 
 Fonte: <https://github.com/walidboulanouar/freefall>
 
@@ -28,7 +28,7 @@ Os 30 minutos dizem outra coisa, mais ampla: uma categoria inteira de ferramenta
 
 A entrada principal é o push to talk: você segura o atalho de falar, ⌃Space por padrão, que é o Control + Espaço, e diz o pedido. A outra entrada é clicar no ícone do app na barra de menu e digitar. O Freefall transmite a tela e a voz ao mesmo tempo e trabalha com transcrições parciais, o que significa que ele confere o que você já disse enquanto você ainda está dizendo; assim que o pedido fica completo, ele começa, antes de você terminar a frase.
 
-Na tela aparece um companheiro que mostra onde ele está prestes a agir. Isso é o que torna o agente utilizável em vez de assustador: você vê o alvo antes do clique e pode interferir. As respostas vêm escritas na tela; falar as respostas é opcional e vem desligado, e ao ligar em Settings > Voice cada reply é dito no seu Mac, sem chave e sem rede, com uma voz da OpenAI como opção. O atalho de falar ou a tecla Esc param tudo na hora.
+Na tela aparece um companheiro que mostra onde ele está prestes a agir. Isso é o que torna o agente utilizável em vez de assustador: você vê o alvo antes do clique e pode interferir. As respostas vêm escritas na tela; falar as respostas é opcional e vem desligado, e ao ligar em Settings > Voice cada reply é dito no seu Mac, sem chave e sem rede, com uma voz da OpenAI como opção.
 
 O app traz quatro modos de entrada, e escolher o modo certo é metade do trabalho. Eles vão do 'não toca em nada' ao 'executa por mim', com dois caminhos intermediários que resolvem a maior parte das situações do dia.
 
@@ -53,7 +53,7 @@ Entre o plano e a sua máquina existe um portão. Cada linha escrita pelo planej
 - O modelo planejador escreve um comando por linha, e cada linha segue assim que é escrita, sem esperar o plano inteiro.
 - O portão de segurança filtra a linha por regra, risco e necessidade de confirmação.
 - O executor age no seu Mac com mouse e teclado, e as telas novas voltam para o stream.
-- Os dois freios são seus: Esc duas vezes para tudo, e tocar no mouse ou no teclado pausa a execução.
+- O freio é seu: Esc duas vezes interrompe tudo. No modo Background, que é o padrão, mexer no mouse ou no teclado não pausa o agente.
 
 Fonte: <https://github.com/walidboulanouar/freefall>
 
@@ -197,14 +197,14 @@ Fonte: <https://github.com/kendrekaran/freefall>
 
 ## Os números
 
-![28.038 estrelas em 18 de dezembro de 2026, três dias depois da criação do projeto.](figuras/13-os-numeros.png)
+![Mais de 44 mil estrelas em 27 de dezembro de 2026, doze dias depois da criação do projeto.](figuras/13-os-numeros.png)
 
-_28.038 estrelas em 18 de dezembro de 2026, três dias depois da criação do projeto._
+_Mais de 44 mil estrelas em 27 de dezembro de 2026, doze dias depois da criação do projeto._
 
 Os números abaixo são os que sustentam a história do Freefall, cada um com o que ele significa e o que não se pode concluir dele. Dois deles, a contagem de estrelas e os minutos da origem, são os mais fáceis de ler errado.
 
-- 28.038 estrelas: contagem conferida em walidboulanouar/freefall em 18 de dezembro de 2026, três dias depois da criação do projeto, em 15 de dezembro de 2026. É sinal de atenção da comunidade, não de qualidade nem de segurança auditada.
-- 30 minutos: o tempo que quem criou o Freefall conta ter levado para escrever o clone usando o próprio Skydive. É relato de origem, não medida de desempenho nem promessa de que qualquer clone sai nesse prazo.
+- Mais de 44 mil estrelas: contagem conferida em walidboulanouar/freefall em 27 de dezembro de 2026, doze dias depois da criação do projeto, em 15 de dezembro de 2026. É sinal de atenção da comunidade, não de qualidade nem de segurança auditada.
+- 30 minutos: o tempo que quem criou o Freefall conta ter levado para recriar a ferramenta usando o próprio Skydive. É relato de origem, não medida de desempenho nem promessa de que qualquer clone sai nesse prazo.
 - 0.3.0, de 17 de dezembro de 2026: a versão distribuída para Mac, Windows e Linux, sendo os dois últimos em preview. Ela diz o tamanho do projeto: semanas, não anos.
 - macOS 14 ou posterior em Apple silicon: a exigência no Mac, com Intel fora. Comparada ao Glide, que pede macOS 14 ou posterior em Apple Silicon ou Intel, a diferença é a ausência de suporte a Intel.
 - 3 permissões no macOS: gravação de tela e áudio do sistema, acessibilidade e microfone. Sem uma delas o agente fica incompleto: sem a primeira não vê, sem a segunda não clica, sem a terceira não ouve.
