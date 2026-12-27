@@ -38,7 +38,7 @@ Em 855 pedidos de criação de sites, avaliadores preferiram os sites do 6.3 aos
 
 Nem todo teste coloca o Astra na frente. Na tabela da OpenAI, o Claude Fable 5.2 fica um pouco acima no AA Intelligence Index, com 64,8 contra 64,0, e no FrontierCode-AA 2.0, com 48,8% contra 48,4%. Nos dois casos, o Fable custa bem mais por tarefa.
 
-Na página da Vals AI, o pior resultado relativo é o Tax Agent Bench, sobre tarefas de imposto, com 31,03% e 38º lugar entre 96 modelos. No índice de finanças da Vals, ele fica em 10º entre 51. Se o seu uso é contabilidade ou imposto, o placar geral diz pouco sobre o seu caso.
+Na página da Vals AI, o pior resultado relativo é o Tax Agent Bench, sobre tarefas de imposto, com 31,03% e 38º lugar entre 96 modelos. Se o seu uso é contabilidade ou imposto, o placar geral diz pouco sobre o seu caso.
 
 ## Áudio e vídeo sem transcrição
 
