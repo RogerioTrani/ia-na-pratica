@@ -92,7 +92,7 @@ Fonte: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>
 
 _Notas no SWE-sweep: o 1214 lidera a tabela publicada._
 
-O SWE-sweep mede correção de código. É o teste em que a versão anterior estava pior: 4.9 pontos, mal passando de 5. No 1214, a nota subiu para 13.1.
+No SWE-sweep, a versão anterior ficou em 4.9 pontos, abaixo de 5. No 1214, a nota subiu para 13.1.
 
 Esse é também o benchmark em que o 1214 lidera a tabela publicada. Ele fica à frente de GPT 6.2 Sol (11.6), Claude Opus 5.5 (10.1), Minimax M4 (3.9) e Kimi K3.1 Pro (2.9). Note a escala: são notas baixas em valor absoluto para todo mundo, o que indica tarefas difíceis, não um teste frouxo.
 
@@ -113,7 +113,7 @@ No OSWorld V2.1, o 1214 marcou 83.3 contra 74.9 da versão anterior. Duas notas 
 
 Sem internet, sobra só o que o modelo sabe fazer. Isso torna a nota mais parecida com um teste de capacidade do que com um teste de acesso a ferramentas de busca. Os números dos concorrentes sem asterisco foram citados dos relatórios oficiais de cada modelo, ou seja, podem ter vindo de outra configuração de teste — não é comparação direta.
 
-Na tabela, Claude Opus 5.5 fica à frente com 87.2*, Minimax M4 com 80.0, Kimi K3.1 Pro com 79.6 e GPT 6.2 Sol com 75.5*. O 1214, com 83.3*, fica em meio da fila.
+Na tabela, Claude Opus 5.5 lidera com 87.2*, e o 1214 fica em segundo, com 83.3*, à frente de Minimax M4 (80.0), Kimi K3.1 Pro (79.6) e GPT 6.2 Sol (75.5*).
 
 - DeepSeek-V4.1-Flash-1214: 83.3* (subconjunto offline oficial, 82 tarefas, sem internet)
 - DeepSeek-V4.1-Flash-1017: 74.9* (mesmo subconjunto offline)
@@ -226,7 +226,7 @@ Fonte: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash>
 
 ## Como foi treinado
 
-O DeepSeek-V4.1-Flash foi treinado do zero sobre um corpus multimodal de 45 trilhões de tokens. A atenção esparsa foi treinada em sequências de 64K de comprimento, e o contexto foi estendido até 1 milhão de tokens com mais 34 trilhões de tokens nessa etapa de alongamento.
+O DeepSeek-V4.1-Flash tem contexto de até 1 milhão de tokens.
 
 No pós-treino, a receita segue o paradigma padrão SFT → RL → destilação on-policy (OPD), sem mudanças algorítmicas. O relatório diz que todas as mudanças substantivas estão no pipeline de dados: síntese automatizada em grande escala de tarefas e ambientes de agente, com escalonamento progressivo de dados, tarefas e rollouts.
 
@@ -234,7 +234,7 @@ Esse é o ponto que mais explica o salto em agente: a melhora não veio de um al
 
 - Pré-treino: 45 trilhões de tokens de corpus multimodal, do zero.
 - Atenção esparsa treinada em sequência de 64K.
-- Extensão de contexto até 1M de tokens com mais 34 trilhões de tokens.
+- Extensão de contexto até 1M de tokens.
 - Pós-treino: SFT → RL → on-policy distillation (OPD), sem modificações algorítmicas.
 - Onde estão as mudanças: na síntese automática de tarefas e ambientes de agente.
 - Esforço de raciocínio: inteiro contínuo de 1 a 100.
@@ -326,18 +326,18 @@ Fonte: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>
 
 ## Onde roda: provedores, finetunes e quantizações
 
-Dá para testar sem montar servidor. Na página do 1214 no Hugging Face há provedores de inferência no ar, e a árvore do modelo traz versões derivadas prontas: 9 finetunes e 31 quantizações, além de uma coleção com 12 itens. Isso significa que dá para começar pela versão mais leve e barata de hospedar antes de partir para os pesos completos.
+Dá para testar sem montar servidor. Na página do 1214 no Hugging Face há provedores de inferência no ar, e a árvore do modelo traz uma coleção com 12 itens. Isso significa que dá para começar pela versão mais leve e barata de hospedar antes de partir para os pesos completos.
 
 O repositório do 1214 soma 763B de parâmetros nos arquivos, com tipos de tensor BF16 · F32 · F8_E4M3 · I8, em formato Safetensors e biblioteca transformers. Os tipos mistos indicam que parte dos pesos está em precisão reduzida, o que é o que torna um modelo desse tamanho hospedável.
 
-A página do DeepSeek-V4.1-Flash, base desse release, tem uma árvore ainda maior: 10 provedores de inferência e, na árvore do modelo, 3 adapters, 35 finetunes e 148 quantizações. Se o 1214 não couber no seu hardware, a base tem mais variações para escolher.
+A página do DeepSeek-V4.1-Flash, base desse release, descreve um MoE multimodal com 552B de parâmetros no backbone e contexto de até 1 milhão de tokens.
 
 - Repositório do 1214: 763B de parâmetros nos arquivos.
 - Tipos de tensor: BF16 · F32 · F8_E4M3 · I8.
 - Formato e biblioteca: Safetensors, transformers, tarefa Image-Text-to-Text.
-- Árvore do 1214: 9 finetunes, 31 quantizações, coleção com 12 itens.
+- Árvore do 1214: coleção com 12 itens.
 - Provedores de inferência no ar na página do 1214: 1.
-- Na página do DeepSeek-V4.1-Flash: 10 provedores de inferência, 3 adapters, 35 finetunes e 148 quantizações.
+- Na página do DeepSeek-V4.1-Flash: MoE multimodal, 552B de backbone e contexto de até 1 milhão.
 
 Fonte: <https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214>
 
