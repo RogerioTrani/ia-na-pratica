@@ -38,7 +38,7 @@ Em termos percentuais, a Microsoft afirma que o novo modelo oferece cerca de 98%
 
 _Custo médio por tarefa: $0,309 (MAI Code 2), $0,761 (GPT-6.1 Sol) e $6,306 (Claude Opus 5._
 
-O principal argumento da Microsoft é o custo de uso. Em uma tarefa típica, o MAI Code 2 custa, em média, $0,309. O GPT-6.1 Sol custa $0,761 na mesma comparação, cerca de 60% a mais.
+O principal argumento da Microsoft é o custo de uso. Em uma tarefa típica, o MAI Code 2 custa, em média, $0,309. O GPT-6.1 Sol custa $0,761 na mesma comparação; o da Microsoft sai cerca de 60% mais barato.
 
 Frente ao Claude Opus 5.5, a diferença chega a vinte vezes: $6,306 por tarefa, contra $0,309 do MAI Code 2, que fica em cerca de 5% desse custo. Para estimar o gasto de um time, é preciso saber quantas tarefas ele executa. O valor por tarefa, sozinho, não diz esse total.
 
