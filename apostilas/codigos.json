@@ -2433,7 +2433,7 @@
   "formato": "reportagem",
   "pdf": "2026-12-14-colossus-saiu-em-122-dias-mas-chip-e-dado-ainda-travam-o-tre-material.pdf",
   "rel": "apostilas/reportagens/2026-12/M4C9K",
-  "titulo": "Colossus saiu em 122 dias, mas chip e dado ainda travam o treino"
+  "titulo": "Colossus saiu em 122 dias; para chip e dado, Terafab e Cursor"
  },
  "M4DT6": {
   "data": "2026-12-07",
@@ -5948,6 +5948,13 @@
   "pdf": "2026-12-19-nao-automatize-sua-pilha-de-salvos-antes-do-primeiro-reel-material.pdf",
   "rel": "apostilas/filmes/2026-12/MZD9Q",
   "titulo": "Não automatize sua pilha de salvos antes do primeiro Reel"
+ },
+ "MZFY9": {
+  "data": "2026-12-05",
+  "formato": "noticia",
+  "pdf": "2026-12-05-google-libera-opt-out-de-treino-de-ia-sem-desligar-o-histori-material.pdf",
+  "rel": "apostilas/noticias/2026-12/2026-12-05-google-libera-opt-out-de-treino-de-ia-sem-desligar-o-histori",
+  "titulo": "Google vai permitir sair do treino de IA sem desligar o histórico"
  },
  "MZG4A": {
   "data": "2026-12-04",

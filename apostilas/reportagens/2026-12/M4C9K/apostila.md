@@ -1,4 +1,4 @@
-# Colossus saiu em 122 dias, mas chip e dado ainda travam o treino
+# Colossus saiu em 122 dias; para chip e dado, Terafab e Cursor
 
 _2026-12-14 · reportagem_
 
@@ -28,17 +28,17 @@ O Colossus é o centro de dados que a XAI usa para treinar o próprio modelo. El
 
 Quando se fala em prazo de 122 dias, a leitura correta é esta: é o tempo de construção do centro de dados, e não o tempo de treinamento do modelo. Um não substitui o outro. Ficar pronto rápido permite começar a treinar antes, mas o treinamento em si pode levar mais tempo.
 
-## Chips e a fábrica Terafeb
+## Chips e a fábrica Terafab
 
 Chips são os componentes que executam os cálculos do treinamento. Se eles não chegam no prazo, o treinamento para ou atrasa, porque as máquinas ficam sem o que processar.
 
-A resposta apresentada para esse risco é a Terafeb, descrita como a fábrica de chips própria do plano. A ideia é produzir os próprios chips, em vez de depender só de fornecedores que vendem no mercado. Na prática, isso significa controlar uma etapa crítica da cadeia, mas também assumir os custos e os riscos de fabricar.
+A resposta apresentada para esse risco é a Terafab, descrita como a fábrica de chips própria do plano. A ideia é produzir os próprios chips, em vez de depender só de fornecedores que vendem no mercado. Na prática, isso significa controlar uma etapa crítica da cadeia, mas também assumir os custos e os riscos de fabricar.
 
-## Dados e a compra do CarSor
+## Dados e a compra da Cursor
 
 Dados de treinamento são a matéria-prima do modelo: é com eles que o sistema aprende padrões da linguagem, de imagens e de outros conteúdos. Sem dados suficientes, o treinamento não avança, mesmo com chips e prédio prontos.
 
-Para esse gargalo, o plano apresenta a compra do CarSor, por 60 bilhões de dólares, como forma de obter a matéria-prima que faltaria. O valor é o da compra anunciada. Ele não diz, sozinho, quanto de dado a empresa recebeu nem como esse dado será usado.
+Para esse gargalo, o plano apresenta a compra da Cursor, por 60 bilhões de dólares, como forma de obter a matéria-prima que faltaria. O valor é o da compra anunciada. Ele não diz, sozinho, quanto de dado a empresa recebeu nem como esse dado será usado.
 
 ## Além da Terra: energia e espaço
 
@@ -59,7 +59,7 @@ Como o plano a coloca no fim da sequência, ela deve ser lida como a parte mais 
 _Prazo de 122 dias: tempo de construção do Colossus, não de treinamento._
 
 - 122 dias: tempo de construção do Colossus, medido em dias corridos. Não diz quanto tempo o modelo levou para treinar nem quanto a estrutura custou.
-- 60 bilhões de dólares: valor da compra do CarSor. É um valor de negócio, não de custo de produção de dados, e não mostra o retorno que a compra vai gerar.
+- 60 bilhões de dólares: valor da compra da Cursor. É um valor de negócio, não de custo de produção de dados, e não mostra o retorno que a compra vai gerar.
 
 ## O que muda para você
 
@@ -69,7 +69,7 @@ Essa leitura vale para qualquer notícia de IA. Quando o texto fala em chips, da
 
 ## O que conferir
 
-O núcleo verificável deste caso é o Colossus e o prazo de 122 dias. Os demais passos, como a fábrica de chips Terafeb, a compra do CarSor e as viagens espaciais, são apresentados como plano. Trate-os como intenção até que apareçam resultados concretos.
+O núcleo verificável deste caso é o Colossus, o prazo de 122 dias e a compra da Cursor, já concluída. Os demais passos, como a fábrica de chips Terafab e as viagens espaciais, são apresentados como plano. Trate-os como intenção até que apareçam resultados concretos.
 
 A narrativa do conteúdo é dramatizada, com a sequência de movimentos contada como se fosse um plano secreto. Essa forma ajuda a lembrar os gargalos, mas não substitui a conferência de cada afirmação com fonte própria antes de repeti-la.
 
