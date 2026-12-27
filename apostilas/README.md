@@ -285,7 +285,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Colar documento enorme na IA não garante que ela lembre | noticias | [md](noticias/2026-12/MNBPL/apostila.md) · [pdf](noticias/2026-12/MNBPL/apostila.pdf) |
 | 2026-12-12: MiniMax: IA comprometeu algoritmos enviados ao NIST | noticias | [md](noticias/2026-12/MML4Q/apostila.md) · [pdf](noticias/2026-12/MML4Q/apostila.pdf) |
 | 2026-12-12: Devs preferiram painéis do MAI Code 2 às cegas | noticias | [md](noticias/2026-12/MJYQG/apostila.md) · [pdf](noticias/2026-12/MJYQG/apostila.pdf) |
-| 2026-12-12: Quem manda na IA que você usa no código? | noticias | [md](noticias/2026-12/MJFBS/apostila.md) · [pdf](noticias/2026-12/MJFBS/apostila.pdf) |
+| 2026-12-12: Quem comanda a Anthropic? | noticias | [md](noticias/2026-12/MJFBS/apostila.md) · [pdf](noticias/2026-12/MJFBS/apostila.pdf) |
 | 2026-12-12: Sua conta de luz paga quando a linha enche | noticias | [md](noticias/2026-12/MJ2WD/apostila.md) · [pdf](noticias/2026-12/MJ2WD/apostila.pdf) |
 | 2026-12-12: Antes de ajustar o LFM3, leia o relatório | noticias | [md](noticias/2026-12/MGY2Y/apostila.md) · [pdf](noticias/2026-12/MGY2Y/apostila.pdf) |
 | 2026-12-12: Seu benchmark mostra o ritmo da IA tarde demais | noticias | [md](noticias/2026-12/MFLPQ/apostila.md) · [pdf](noticias/2026-12/MFLPQ/apostila.pdf) |

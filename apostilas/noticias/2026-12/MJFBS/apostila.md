@@ -1,4 +1,4 @@
-# Quem manda na IA que você usa no código?
+# Quem comanda a Anthropic?
 
 _2026-12-12 · noticia_
 
@@ -103,5 +103,5 @@ Separe o que é fato do que é leitura. A escolha, a data da entrevista e os tí
 ## Além do vídeo
 
 - Jalen Brunson foi nomeado Athlete of the Year pela Time na mesma semana da escolha de Amodei.
-- A Time realizou um evento em Manhattan na noite de quinta-feira em que Nathan Fielder e Jennifer Lawrence falaram sobre o filme e outros temas.
+- A Time realizou um evento em Manhattan na noite de 10 de dezembro em que Nathan Fielder e Jennifer Lawrence falaram sobre o filme e outros temas.
 - O filme “You Can See Everything”, de Nathan Fielder, em que ele atua e dirige, é o trabalho que motivou o título de Entertainer of the Year.
