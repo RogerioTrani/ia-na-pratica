@@ -2,7 +2,7 @@
 
 _2026-12-13 · noticia_
 
-Esta apostila explica o novo formato de anúncio que a OpenAI testa no ChatGPT no Brasil, o agente patrocinado, que responde dúvidas sobre produtos dentro da conversa em vez de mandar a pessoa para o site. Você vai entender como o formato funciona, quais marcas participam, o que a empresa recebe de volta e o que não muda na resposta normal do chat. Também vai ver como desativar a personalização dos anúncios e quais limites conferir antes de confiar nessas conversas. No fim, você sabe reconhecer um agente patrocinado e decidir como lidar com ele.
+Esta apostila explica o novo formato de anúncio que a OpenAI testa no ChatGPT no Brasil, o agente patrocinado, que responde dúvidas sobre produtos dentro da conversa e pode levar ao site da marca para concluir a compra. Você vai entender como o formato funciona, quais marcas participam, o que a empresa recebe de volta e o que não muda na resposta normal do chat. Também vai ver como desativar a personalização dos anúncios e quais limites conferir antes de confiar nessas conversas. No fim, você sabe reconhecer um agente patrocinado e decidir como lidar com ele.
 
 ## O fato
 
