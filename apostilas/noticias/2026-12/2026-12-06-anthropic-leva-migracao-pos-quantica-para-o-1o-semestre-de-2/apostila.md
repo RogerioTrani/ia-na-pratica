@@ -26,7 +26,7 @@ Fonte: <https://openai.com/index/joint-statement-recent-advances-cryptography/>
 
 A criptografia pós-quântica é um conjunto de novos padrões criados para resistir a computadores quânticos, máquinas que, quando forem suficientemente grandes, poderiam quebrar algumas das proteções usadas hoje. O NIST é o instituto de padronização dos Estados Unidos que define esses padrões.
 
-As duas empresas dizem que os padrões do NIST não são afetados pelos achados. Segundo elas, os novos padrões se apoiam em princípios matemáticos diferentes, que não compartilham as mesmas fraquezas. Isso significa que o caminho apontado pelas empresas é trocar de base, e não remendar a antiga.
+As duas empresas dizem que os padrões pós-quânticos do NIST não são afetados pelos achados. Segundo elas, os novos padrões se apoiam em princípios matemáticos diferentes, que não compartilham as mesmas fraquezas. Isso significa que o caminho apontado pelas empresas é trocar de base, e não remendar a antiga.
 
 Vale notar que as fraquezas também não têm relação com os estudos recentes da Anthropic sobre lattice cryptography, outra área da matemática criptográfica. Ou seja, um achado não deve ser lido como resultado de outro.
 
@@ -42,10 +42,6 @@ Fonte: <https://openai.com/index/joint-statement-recent-advances-cryptography/>
 
 ## Migração antecipada para o primeiro semestre de 2027
 
-![A migração para pós-quântica passa de vários anos à frente para o primeiro semestre de 202](figuras/05-migracao-antecipada-para-o-primeiro-seme.png)
-
-_A migração para pós-quântica passa de vários anos à frente para o primeiro semestre de 202_
-
 Segundo a declaração, a OpenAI e a Anthropic estão antecipando a migração dos próprios sistemas. O plano original era de vários anos à frente, e agora o prazo é o primeiro semestre de 2027. Os sistemas críticos devem terminar a migração antes desse prazo.
 
 Migrar um sistema significa trocar o algoritmo de criptografia por outro, em todos os pontos onde ele é usado. Esse trabalho costuma ser longo porque envolve sistemas diferentes, acordos de comunicação e cuidados para não deixar brechas durante a troca. Por isso a ordem, com os sistemas críticos primeiro, importa tanto quanto o prazo final.
@@ -54,7 +50,7 @@ Fonte: <https://openai.com/index/joint-statement-recent-advances-cryptography/>
 
 ## Por que a pesquisa não deve ser freada
 
-A declaração cita a criptógrafa Shafi Goldwasser, ganhadora do Turing Award, que escreveu que frear a pesquisa legítima não impede adversários de fazer descobertas semelhantes. A ideia é simples: se uma fraqueza pode ser encontrada, alguém mal-intencionado pode encontrá-la por conta própria.
+A declaração cita a criptógrafa Shafi Goldwasser, ganhadora do Turing Award, que escreveu na semana da declaração, no início de dezembro de 2026, que frear a pesquisa legítima não impede adversários de fazer descobertas semelhantes. A ideia é simples: se uma fraqueza pode ser encontrada, alguém mal-intencionado pode encontrá-la por conta própria.
 
 Por isso, para as empresas, esperar não protege ninguém. O que muda a situação é encontrar a fraqueza antes e dar tempo para quem defende sistemas se preparar.
 
@@ -76,7 +72,7 @@ _Três datas marcam o calendário: o anúncio do governo, a declaração conjunt
 
 O texto traz poucos números, e todos são datas ou prazos. Eles importam porque marcam o calendário da notícia e o compromisso das empresas.
 
-- 2 de dezembro de 2026: data do anúncio do governo dos Estados Unidos que citou as descobertas. Ela mostra que a resposta oficial veio poucos dias depois da declaração conjunta.
+- 2 de dezembro de 2026: data do anúncio do governo dos Estados Unidos que citou as descobertas. Ela mostra que a resposta oficial veio três dias antes da declaração conjunta.
 - 5 de dezembro de 2026: data da declaração conjunta da OpenAI e da Anthropic. É a data em que as empresas tornaram público o que haviam encontrado.
 - Primeiro semestre de 2027: prazo declarado para a migração dos sistemas das duas empresas. Ele é uma meta anunciada, e o texto não detalha as etapas até lá.
 
@@ -94,7 +90,7 @@ Fonte: <https://openai.com/index/joint-statement-recent-advances-cryptography/>
 
 ## O que conferir
 
-- O que é afirmação das empresas: que as fraquezas são reais, que não afetam os padrões do NIST e que não há ameaça imediata ao público. Essas são declarações conjuntas, e não resultados que você possa verificar sozinho pelo texto.
+- O que é afirmação das empresas: que as fraquezas são reais, que não afetam os padrões pós-quânticos do NIST e que não há ameaça imediata ao público. Essas são declarações conjuntas, e não resultados que você possa verificar sozinho pelo texto.
 - O que é prazo anunciado: o primeiro semestre de 2027 para a migração dos sistemas das empresas. Um prazo de migração interna não significa que todos os sistemas do mercado seguirão o mesmo calendário.
 - O que não foi divulgado: os métodos usados nas descobertas e os prazos exatos de cada achado. Sem esses detalhes, não dá para avaliar a dimensão técnica completa das fraquezas.
 - O que é hipótese: qualquer conclusão de que um serviço específico está ou não exposto. O texto não trata de produtos ou sistemas de terceiros, então essa conclusão não se tira dele.
