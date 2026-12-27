@@ -47,7 +47,7 @@ Fonte: <https://github.com/anthropics/claude-code>
 3. Rode phone-harness config set platform ios no Mac. O resultado esperado é que as chamadas seguintes mirem o iPhone sem você repetir a escolha.
 4. Mande o bloco de exemplo do repositório pelo phone-harness no terminal. O resultado esperado é o app Notas abrindo, uma nota nova sendo criada, a frase digitada e a lista de textos da tela voltando impressa.
 5. Entregue ao agente um pedido real em linguagem natural e deixe que ele escolha onde tocar. O resultado esperado é o agente abrir o app, achar o texto na tela, tocar e reler a tela para conferir.
-6. Rode só a leitura da tela, com o iPhone destravado e a nota ainda aberta. O resultado esperado é a frase digitada voltar impressa no terminal, lida direto da tela do iPhone.
+6. Rode só a leitura da tela, com o iPhone bloqueado e o espelhamento ativo, e a nota aberta. O esperado é a frase digitada voltar impressa no terminal, lida da tela do iPhone.
 
 Fonte: <https://github.com/phone-harness/phone-harness>
 
@@ -65,7 +65,7 @@ Fonte: <https://github.com/phone-harness/phone-harness>
 
 Antes de escrever qualquer script, rode o teste geral. O comando verifica a instalação e a configuração do ambiente de uma vez, e a saída mostra o que falta liberar. Isso economiza tempo, porque você descobre cedo as permissões pendentes.
 
-No iPhone, as permissões que mais travam o setup são Acessibilidade e Gravação de Tela. Se alguma aparecer como pendente, libere-a nas configurações do Mac e rode o comando de novo até não restar pendência.
+No Mac, o setup exige as permissões de Acessibilidade e Gravação de Tela. Se alguma aparecer como pendente, libere-a nas configurações do Mac e rode o comando de novo até não restar pendência.
 
 ```
 phone-harness doctor
@@ -91,7 +91,7 @@ Esse é o exemplo oficial do repositório, simples de propósito. Cada linha é 
 
 Esse script valida o canal inteiro. A entrada, que é tocar e digitar, e a leitura, que é ver a tela de volta, precisam funcionar juntas. O agente vai usar as mesmas funções depois, quando você pedir uma tarefa em linguagem natural.
 
-Se o texto não voltar na leitura, o motivo mais comum é um controle sem rótulo. Como a leitura só pega texto escrito, esse controle não aparece na lista. Nesse caso, a solução indicada é um print da tela enviado a um modelo de visão, que enxerga os ícones.
+Se o texto não voltar na leitura, um motivo possível é o alvo ser um controle sem rótulo. Como a leitura só pega texto escrito, esse controle não aparece na lista. Nesse caso, a solução indicada é um print da tela enviado a um modelo de visão, que enxerga os ícones.
 
 ```
 phone-harness <<'PY'
@@ -118,9 +118,9 @@ Fonte: <https://github.com/phone-harness/phone-harness>
 
 ## Teste de pronto
 
-- [ ] Com o iPhone destravado e a nota aberta, a frase “hello from the harness” aparece na saída do comando de leitura.
+- [ ] Com o iPhone bloqueado e a nota aberta, a frase “hello from the harness” aparece na saída do comando de leitura.
 - [ ] A saída traz uma lista de textos da tela, e a frase digitada está entre eles.
-- [ ] Se a lista vier vazia ou sem a frase, confira primeiro se o iPhone está destravado e com a tela acesa, e depois se o controle que você quer tocar tem rótulo de texto.
+- [ ] Se a lista vier vazia ou sem a frase, confira primeiro se o iPhone está bloqueado e o espelhamento ativo, e depois se o controle que você quer tocar tem rótulo de texto.
 
 ```
 print([o["text"] for o in screen()][:10])
@@ -161,7 +161,7 @@ Fonte: <https://github.com/phone-harness/phone-harness>
 - Dia 2: rode phone-harness doctor e resolva as pendências de permissão que aparecerem.
 - Dia 3: rode phone-harness config set platform ios e confirme que o iPhone ficou como padrão.
 - Dia 4: rode o primeiro script e confira se as Notas abrem e a frase volta lida.
-- Dia 5: faça o teste de leitura com o iPhone destravado e a nota aberta.
+- Dia 5: faça o teste de leitura com a nota aberta e o iPhone bloqueado.
 - Dia 6: entregue ao agente um pedido real e confira se ele relê a tela para conferir.
 - Dia 7: repita o pedido do dia 6 e compare o resultado com o que foi descrito no passo a passo.
 
@@ -183,4 +183,4 @@ Fonte: <https://github.com/phone-harness/phone-harness>
 - Plugin para Hermes Agent, instalado com hermes plugins install phone-harness/phone-harness/integrations/hermes.
 - Plugin para OpenClaw, instalado com openclaw plugins install clawhub:phone-harness.
 - Atualização da linha de comando com phone-harness update, e a variável PHONE_HARNESS_NO_UPDATE_CHECK=1 para silenciar o aviso de nova versão.
-- Lista de ajudantes de leitura e toque, com a descrição de cada função, no arquivo helpers.py do repositório.
+- Lista completa de ajudantes de leitura e toque no arquivo helpers.py do repositório.
