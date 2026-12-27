@@ -42,7 +42,7 @@ Huang passou a conta adiante. Disse aos parlamentares que a responsabilidade fin
 
 Essa escolha de enquadramento é relevante porque define onde o controle mora. Quando a responsabilidade final é atribuída ao jurídico, a empresa apresenta a conformidade como matéria de revisão jurídica: um processo que roda em cima das vendas, com o advogado como porta de saída. É uma resposta tecnicamente plausível em qualquer organização grande — e é também a resposta que protege o topo da pirâmide, porque desloca o questionamento para outra pessoa.
 
-Foi essa a frase que fez o jurídico ser convocado a falar. E foi sobre ela que Teter, ao depor, ofereceu outra descrição do mesmo trabalho.
+Huang e Teter depuseram a pedido do Congresso. Sobre essa mesma responsabilidade, Teter ofereceu outra descrição do trabalho.
 
 Fonte: <https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript>
 
@@ -76,7 +76,7 @@ Fonte: <https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-differ
 
 Aqui entra o nome que aperta a história. Megaspeed é uma empresa de Singapura dirigida por Alice Huang, pessoa com quem Jensen Huang tem um caso. Em outubro de 2025, a Nvidia barrou a venda de chips para ela e colocou o nome na lista negra — a relação interna de clientes com quem a empresa se recusa a fechar negócio.
 
-As duas versões se chocam no que o CEO sabia. Huang disse aos parlamentares que não conseguia confirmar quando nem por que isso aconteceu. Teter afirmou que avisou o CEO na hora. Repare que a divergência aqui não é sobre o fato de a trava ter existido — os dois tratam o bloqueio como algo que aconteceu em outubro de 2025. A divergência é sobre o tempo do aviso: se a informação subiu imediatamente para a chefia máxima ou se ela nunca ficou registrada na memória do executivo.
+As duas versões se chocam no que o CEO sabia. Huang disse aos parlamentares que não conseguia confirmar quando nem por que isso aconteceu. Teter afirmou que avisou o CEO na hora. Repare que a divergência aqui não é sobre o fato de a trava ter existido — Teter situa o bloqueio em outubro de 2025; Huang não confirma quando. A divergência é sobre o tempo do aviso: se a informação subiu imediatamente para a chefia máxima ou se ela nunca ficou registrada na memória do executivo.
 
 Esse é o tipo de desencontro que define o restante do caso. Uma empresa que barra uma venda cumpre a regra. Um CEO que não consegue dizer quando foi comunicado de um bloqueio envolvendo uma pessoa com quem tem relação pessoal cria a pergunta que um senador faria sob juramento — e que, na leitura dele, foi mal respondida.
 
@@ -158,7 +158,7 @@ Casos de depoimento ao Congresso produzem muito barulho e pouco dado. Os pontos 
 - Confira a grafia dos nomes antes de publicar ou pesquisá-la: o correto é Ruben Gallego, como consta no site oficial do Senado, e o sobrenome do chefe do jurídico da Nvidia é Teter.
 - O caso trata de declarações ao governo americano sobre uma lei de exportação dos Estados Unidos. Ele não informa desempenho de produto, preço ou disponibilidade de nenhum modelo específico de chip, e não serve de argumento técnico para escolher hardware.
 - Contrato de procedência e exigência de responsável pelo controle interno são matéria jurídica. Leve a cláusula que você redigir para revisão humana do seu departamento jurídico ou do seu advogado antes de assinar: quem valida o texto tem de ser um profissional responsável pela sua operação, não um resumo de notícia.
-- Se aparecer versão dizendo que as duas falas na verdade batem, confira qual frase exata de cada transcrição está sendo usada para sustentar isso. A comparação só vale quando as duas citações são completas e têm a mesma comissão e a mesma data.
+- Se aparecer versão dizendo que as duas falas batem, confira a frase exata de cada transcrição usada para sustentar isso. Os dois depuseram em audiências separadas: a comparação deve usar citações completas, com a comissão e a data de cada uma.
 
 Fonte: <https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript>
 
@@ -194,9 +194,9 @@ Fonte: <https://www.gallego.senate.gov/news/press-releases/gallego-reacts-to-jen
 
 ## Além do vídeo
 
-- A fala literal de Teter na Comissão de Relações Exteriores da Câmara: “Eu diria que o comitê de compliance [do conselho da Nvidia] é o que mais chegou perto de tratar a conformidade em toda a empresa”, segundo a transcrição divulgada na segunda-feira.
+- A fala literal de Teter na Comissão de Relações Exteriores da Câmara: “Eu diria que o comitê de compliance [do conselho da Nvidia] é o que mais chegou perto de tratar a conformidade em toda a empresa”, segundo a transcrição de 7 de dezembro de 2026.
 - A designação exata do cargo de Tim Teter: general counsel da Nvidia, o posto máximo do jurídico da empresa.
 - O comunicado oficial de Ruben Gallego no site do Senado, publicado como reação ao depoimento de Jensen Huang, classificando a conduta como temerária e movida por ganância e apontando risco à segurança nacional dos Estados Unidos.
-- A publicação da reação do senador no X, no dia 7 de dezembro de 2026, marcada como resposta direta a Huang.
+- A publicação da reação do senador no X, no dia 7 de dezembro de 2026, com menção direta a Huang.
 - A reportagem relacionada do mesmo veículo sobre um suposto acordo sigiloso da Nvidia com a China para contornar as leis de exportação americanas — o pano de fundo que o vídeo não chegou a tratar.
 - O enquadramento dado pela cobertura do Congresso: as alegações de falso testemunho contra o CEO da Nvidia, que transformaram a divergência entre os depoimentos em questão de juramento, não apenas de governança corporativa.
