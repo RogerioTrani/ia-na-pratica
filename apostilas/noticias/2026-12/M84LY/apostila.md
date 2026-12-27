@@ -109,6 +109,6 @@ Se a regra reprovar o caso, ele vai para uma pessoa. Assim, o modelo continua aj
 - Dario Amodei foi eleito Personalidade do Ano 2026 pela revista Time, com base em dezenas de horas de entrevistas a mais de 40 pessoas.
 - Amodei disse que, sem garantias de que a próxima geração de IA pode ser desenvolvida sem escapar ao controle humano, ela não deveria ser criada.
 - Amodei disse que não considera que as ferramentas de IA devam ser treinadas para substituir a decisão humana ou dizer às pessoas o que devem fazer.
-- Em novembro passado, a Anthropic fez a maior oferta pública inicial de ações de uma empresa da história e, em algumas ocasiões, desacelerou o desenvolvimento de modelos por razões de segurança.
+- Em novembro de 2026, a Anthropic fez a maior oferta pública inicial de ações de uma empresa da história e, em algumas ocasiões, desacelerou o desenvolvimento de modelos por razões de segurança.
 - Em 8 de dezembro, a Anthropic bloqueou o Claude para impedir falhas na encriptação que protegem pagamentos e mensagens, após detectar fragilidades matemáticas em conjunto com a OpenAI. O filtro afeta todos os clientes.
 - A Anthropic reforçou medidas para impedir que seus modelos sejam usados para comprometer sistemas criptográficos reais.
