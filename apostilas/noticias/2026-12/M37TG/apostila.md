@@ -1,8 +1,8 @@
-# Sua fatura de IA pode cair 71% no fim do mês
+# Amazon relata 71% menos custo de inferência
 
 _2026-12-19 · noticia_
 
-Um case publicado pela PyTorch Foundation mostra a Amazon Advertising reduzindo em 71% o custo de inference e ganhando escala com PyTorch, TorchServe e AWS Inferentia. Esta apostila pega esse número pelo avesso: explica o que é inference, por que ele mora numa camada da stack que quase ninguém escolhe, e quais peças existem nessa camada. Você vai entender o caminho do modelo treinado até a resposta ao usuário, ler a página oficial de instalação sem se perder entre Stable, Preview e plataformas de acelerador, e montar a régua de comparação que o case usa: preço por mil pedidos em cada hardware de inference disponível. No fim, dá para abrir a sua fatura, listar as opções que cada provedor oferece além do padrão e refazer o cálculo com os seus números, que é o único que vira valor fixo no fim do mês.
+Um case publicado pela PyTorch Foundation mostra a Amazon Advertising reduzindo em 71% o custo de inference e ganhando escala com PyTorch, TorchServe e AWS Inferentia. Esta apostila pega esse número pelo avesso: explica o que é inference, por que ele mora numa camada da stack que quase ninguém escolhe, e quais peças existem nessa camada. Você vai entender o caminho do modelo treinado até a resposta ao usuário, ler a página oficial de instalação sem se perder entre Stable, Preview e plataformas de acelerador, e montar a régua de comparação desta apostila: preço por mil pedidos em cada hardware de inference disponível. No fim, dá para abrir a sua fatura, listar as opções que cada provedor oferece além do padrão e refazer o cálculo com os seus números, que é o único que vira valor fixo no fim do mês.
 
 ## Como usar esta lista
 
@@ -23,10 +23,10 @@ Fonte: <https://pytorch.org>
 
 ## Por onde começar
 
-Nenhum passo aqui exige a infraestrutura da Amazon. O case é o ponto de partida da conversa, não o pré-requisito dela: o método de chegar nesse número cabe em qualquer fatura, e as três perguntas que o time da Amazon teve de responder são as mesmas que o seu provedor recebe hoje.
+Nenhum passo aqui exige a infraestrutura da Amazon. O case é o ponto de partida da conversa, não o pré-requisito dela: o número vem do stack da Amazon Advertising, PyTorch, TorchServe e AWS Inferentia, e as perguntas que ele levanta você pode fazer hoje ao seu provedor.
 
 1. Separe, na sua fatura do último mês, quanto você paga para responder pedidos ao modelo do que paga para treinar. Resultado esperado: uma linha de custo de serving isolada, que é o número que vai descer ou subir depois.
-2. Escolha a tarefa que roda todo dia no seu produto, aquela com volume mais constante. Resultado esperado: uma única tarefa de referência, com volume diário estável, em vez de um的平均 de cargas heterogêneas.
+2. Escolha a tarefa que roda todo dia no seu produto, aquela com volume mais constante. Resultado esperado: uma única tarefa de referência, com volume diário estável, em vez de uma média de cargas heterogêneas.
 3. Peça a cada provedor que atende você a lista de hardware de inference disponível além do acelerador padrão que já está no contrato. Resultado esperado: nomes concretos de chip e instância, não a categoria genérica de GPU.
 4. Para cada opção da lista, peça o preço de cada mil pedidos da sua tarefa de referência. Resultado esperado: todas as opções medidas na mesma régua, com o seu volume, o que torna o percentual comparável.
 5. Refaça o cálculo da sua tarefa com os números que voltaram e compare com a linha de base separada no primeiro passo. Resultado esperado: o percentual de economia virar um valor fixo esperado no fim do mês, em vez de uma promessa.
@@ -98,7 +98,7 @@ Inferentia é o hardware de inference da AWS, e é o componente nomeado no case 
 
 A lição que atravessa qualquer nuvem está aí: você não escolhe só o preço da máquina, escolhe qual chip de inference está do outro lado. Dois contratos com o mesmo valor por hora podem ter silicons diferentes para a mesma tarefa, e a diferença aparece na fatura quando o volume é constante. O hardware de inference que faz a economia acontecer é justamente aquele que o provedor oferece fora do padrão que te vendem por padrão.
 
-Um exemplo para tornar a pergunta concreta: imagine que seu produto roda hoje no acelerador que veio habilitado na conta. Antes de qualquer migração, a pergunta ao provedor é quais outras opções de hardware de inference existem para a mesma tarefa e quanto custa cada mil pedidos nelas. Só depois faz sentido falar em迁移.
+Um exemplo para tornar a pergunta concreta: imagine que seu produto roda hoje no acelerador que veio habilitado na conta. Antes de qualquer migração, a pergunta ao provedor é quais outras opções de hardware de inference existem para a mesma tarefa e quanto custa cada mil pedidos nelas. Só depois faz sentido falar em migração.
 
 O limite precisa ficar junto do número. A economia do case mora dentro da AWS, no hardware que a própria AWS oferece. Ela aparece se a sua carga já roda lá ou se você migra para lá. E não foi testada por quem escreve esta apostila: no seu produto, o caminho é uma hipótese até você medir.
 
@@ -111,9 +111,9 @@ Fonte: <https://pytorch.org>
 
 ## PyTorch 2.16 e o backend Mooncake no transporte distribuído
 
-No dia 17 de dezembro de 2026, a PyTorch Foundation anunciou o release 2.16. Entre as mudanças listadas no anúncio está o suporte ao Mooncake em torch.distributed._transport, um backend novo de transporte distribuído. É obra de infraestrutura: o transporte distribuído é a peça que conecta várias máquinas trabalhando juntas numa mesma tarefa de treinamento.
+No dia 17 de dezembro de 2026, a PyTorch Foundation anunciou o release 2.16. Entre as mudanças listadas no anúncio está o suporte ao Mooncake em torch.distributed._transport, um backend novo de transporte distribuído. É obra de infraestrutura: o novo transporte move pesos e tensores entre quem treina e os motores de inferência.
 
-Para quem treina em um único servidor, isso não muda nada hoje. Para quem treina em vários, muda a divisão do tempo: o treino distribuído passa boa parte do relógio trocando dados entre máquinas, e cada ganho nessa troca vira tempo que sobra para o modelo. A escalabilidade do treinamento distribuído é justamente o que o backend torch.distributed do PyTorch se propõe a entregar, em pesquisa e em produção.
+Para quem não usa torch.distributed, isso não muda nada hoje. Para quem usa em vários servidores, vale abrir as notas da versão 2.16 e conferir para que cargas o novo transporte serve antes de contar com ele.
 
 O ponto de método aqui é acompanhar release notes como quem acompanha contrato. Um lançamento novo no ecossistema não significa que você deve atualizar no mesmo dia; significa que existe uma lista do que mudou, datada, e que essa lista responde perguntas antes de você abrir um chamado.
 
@@ -121,7 +121,7 @@ Como começar: Leia o anúncio do 2.16 no blog oficial e verifique se a sua carg
 
 - Data do anúncio: 17 de dezembro de 2026.
 - Item citado: Suporte ao Mooncake em torch.distributed._transport.
-- Para quem interessa: Times que treinam em mais de um servidor.
+- Para quem usa torch.distributed em mais de um servidor.
 - Onde conferir: Blog e release notes da PyTorch Foundation.
 
 ```
@@ -237,13 +237,13 @@ Fonte: <https://pytorch.org>
 
 ## Processo de intake e associação à PyTorch Foundation
 
-Para quem constrói ferramenta, existe porta de entrada. O repositório da fundação no GitHub, em github.com/pytorch-fdn, define o processo de intake, que é o caminho que um projeto de código aberto percorre até ser hospedado oficialmente pela PyTorch Foundation. O arquivo existe para que a conversa não dependa de indicação pessoal: há critérios, etapas e responsáveis descritos.
+Para quem constrói ferramenta, existe porta de entrada. O repositório da fundação no GitHub, em github.com/pytorch-fdn, define o processo de intake para projetos de código aberto que buscam hospedagem oficial na PyTorch Foundation.
 
 Um projeto hospedado ganha credibilidade de fundação e dividem-se a mantença e a governança com outras pessoas, o que muda a vida de quem mantém uma biblioteca interna de IA e depende de uma única pessoa para ela não parar. Em troca, o projeto passa a seguir o processo, a documentação e as expectativas da comunidade que o recebe.
 
 Para empresas, a fundação oferece um caminho de associação. Quem entra como membro tem acesso a recursos para atuar como guardião de bases de código estáveis, seguras e duradouras, e pode colaborar em treinamento, eventos locais e regionais, ferramentas abertas de desenvolvimento, pesquisa acadêmica e guias para novos usuários e contribuidores.
 
-Um exemplo para situar: Imagine que seu time construiu uma biblioteca interna de avaliação de latência que resolve um problema comum. Antes de abrir o código num repositório órfão, ler o processo de intake responde três perguntas: o que a fundação espera do projeto, quem revisa e quanto tempo leva. Isso é decisão de arquitetura organizacional, e o caminho está publicado.
+Um exemplo para situar: Imagine que seu time construiu uma biblioteca interna de avaliação de latência que resolve um problema comum. Antes de abrir o código num repositório órfão, vale ler o processo de intake e verificar o que ele pede. Isso é decisão de arquitetura organizacional, e o caminho está publicado.
 
 - Onde está definido o intake: Github.com/pytorch-fdn.
 - O que o processo regula: Hospedagem oficial de projetos sob a PyTorch Foundation.
@@ -254,7 +254,7 @@ Fonte: <https://github.com/pytorch-fdn>
 
 ## PyTorch Conference Europe 2027
 
-A PyTorch Conference Europe acontece nos dias 8 e 9 de abril de 2027, em Amsterdã, na Holanda, e a fundação está aceitando propostas de palestra. É o tipo de agenda que só interessa por um motivo específico: número de produção que reduz fatura vira referência de mercado quando alguém o apresenta em público, e o palco existe antes dessa referência se cristalizar.
+A PyTorch Conference Europe acontece nos dias 8 e 9 de abril de 2027, em Amsterdã, na Holanda. Em 18 de dezembro de 2026, o site da fundação convidava a enviar propostas de palestra. É uma agenda que só interessa por um motivo: número de produção que reduz fatura vira referência de mercado quando apresentado em público, e o palco existe antes disso se firmar.
 
 Se a sua equipe refizer a conta da forma descrita nesta apostila, tiver o preço por mil pedidos em cada opção de hardware e medir o resultado na tarefa mais constante do produto, você tem exatamente o conteúdo que uma proposta de palestra precisa: um número, a situação em que ele vale e o método para chegar a ele. O que não sustenta submissão é número sem recorte.
 
@@ -264,7 +264,7 @@ Como começar: Anote as datas no calendário do time de plataforma e defina agor
 
 - Datas: 8 e 9 de abril de 2027.
 - Local: Amsterdã, Holanda.
-- Aberto a propostas de palestra no momento da publicação.
+- Propostas de palestra abertas em 18/12/2026.
 - Pré-requisito prático de conteúdo: Um número medido na sua carga, com o recorte em que ele vale.
 
 Fonte: <https://pytorch.org>
@@ -335,7 +335,7 @@ Fonte: <https://pytorch.org>
 
 - Salesforce aparece na lista de quem usa PyTorch, com trabalho em estado da arte de NLP e aprendizado multi-tarefa.
 - Stanford University aparece na mesma lista, pelo uso da flexibilidade do PyTorch para pesquisar novas abordagens algorítmicas com eficiência.
-- A PyTorch Foundation mantém um programa de Embaixadores, com um balanço de comunidade publicado em 16 de dezembro de 2026, e um prêmio a contribuidores (Contributor Award).
+- A PyTorch Foundation mantém um programa de Embaixadores, com um balanço de comunidade publicado em 17 de dezembro de 2026, e um prêmio a contribuidores (Contributor Award).
 - Existe PyTorch Certification na área de aprendizado do site, para quem quer formalizar o domínio do framework.
 - A fundação lista um Cloud Credit Program entre as opções disponíveis para quem participa.
 - Working Groups e Meeting Calendar compõem a área de comunidade, onde grupos de trabalho se reúnem por tema.
