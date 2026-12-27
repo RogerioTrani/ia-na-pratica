@@ -14,9 +14,9 @@ Fonte: <https://openai.com/index/mazda-openai-automotive-design-astra>
 
 ## Por que isso importa
 
-![O modelo digital é dividido em elementos pequenos (malha) antes da simulação de fluidos.](figuras/02-por-que-isso-importa.png)
+![O modelo digital é dividido em elementos pequenos (malha) antes da simulação de impacto.](figuras/02-por-que-isso-importa.png)
 
-_O modelo digital é dividido em elementos pequenos (malha) antes da simulação de fluidos._
+_O modelo digital é dividido em elementos pequenos (malha) antes da simulação de impacto._
 
 Projetar uma peça é relativamente rápido. Testar cada nova forma é que demora. Cada versão precisa de simulação do ar que passa por ela, e uma simulação de alta fidelidade pode levar dias ou semanas por projeto. Por isso, muitas equipes escolhem poucas ideias e torcem para acertar.
 
@@ -42,7 +42,7 @@ Fonte: <https://openai.com/index/mazda-openai-automotive-design-astra>
 
 Além do nariz, a OpenAI descreve um caso da equipe de segurança em colisão. O crash can é uma peça atrás do para-choque que se amassa para absorver energia numa batida. O objetivo é absorver o máximo de energia sem transmitir ao resto do veículo uma força de pico acima de um limite definido.
 
-O trabalho começou com um bloco retangular simples. A Mazda incorporou suas diretrizes de projeto e de simulação em Codex skills, que são instruções reutilizáveis para o agente. Com elas, o Astra explorou formas diferentes no Siemens NX, preparou os modelos para simulação no HyperMesh, dividindo-os em elementos menores, e rodou simulações complexas de impacto.
+O trabalho começou com um bloco retangular simples. A equipe da OpenAI incorporou as diretrizes de projeto e de simulação da Mazda em Codex skills, que são instruções reutilizáveis para o agente. Com elas, o Astra explorou formas diferentes no Siemens NX, preparou os modelos para simulação no HyperMesh, dividindo-os em elementos menores, e rodou simulações complexas de impacto.
 
 Depois de analisar como a peça dobrou na simulação, o Astra decidiu onde e como mudar a forma tridimensional para a rodada seguinte. Após dezenas de iterações, chegou a um design que, em simulação, absorveu quase o dobro de energia do bloco retangular, com menos peso e a mesma força de pico transmitida.
 
@@ -140,7 +140,7 @@ Fonte: <https://openai.com/index/mazda-openai-automotive-design-astra>
 - O erro médio de previsão do arrasto cai com mais dados de treino, mas não zera: ficou em 0,95% no melhor caso citado.
 - As comparações com o Domino da NVIDIA e com o modelo interno são afirmações da OpenAI. Elas não foram verificadas de forma independente nesta apostila.
 - Revisão humana continua necessária. Os engenheiros conferem o resultado na simulação precisa e os designers decidem o que cabe na estética do carro.
-- OpenFOAM é marca registrada da OpenCFD Limited. Segundo a OpenAI, o uso do software no caso não é aprovado nem endossado pela OpenCFD.
+- OpenFOAM é marca registrada da OpenCFD Limited. Segundo a OpenAI, sua oferta não é aprovada nem endossada pela OpenCFD.
 
 Fonte: <https://openai.com/index/mazda-openai-automotive-design-astra>
 
@@ -172,4 +172,4 @@ Fonte: <https://openai.com/index/mazda-openai-automotive-design-astra>
 
 - Depoimento de Akihiro Nakata, engenheiro principal da Mazda: o valor do Astra vai além de automatizar tarefas e encurtar ciclos de desenvolvimento, porque reúne o design distintivo da Mazda e o desempenho aerodinâmico sem tratar um como concessão ao outro.
 - Depoimento de Tsuyoshi Nishihara, líder técnico da Mazda: com agentes de IA, a empresa pode explorar uma gama muito maior de projetos, já que há mais combinações de componentes do que seria possível testar.
-- Aviso sobre o OpenFOAM: a OpenAI informa que o uso do software não é aprovado nem endossado pela OpenCFD Limited, que produz e distribui o OpenFOAM e é dona das marcas OPENFOAM e OpenCFD.
+- Aviso sobre o OpenFOAM: a OpenAI informa que sua oferta não é aprovada nem endossada pela OpenCFD Limited, que produz e distribui o OpenFOAM e é dona das marcas OPENFOAM e OpenCFD.
