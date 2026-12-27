@@ -60,10 +60,6 @@ A escolha de cores, formas e iluminação influencia diretamente como o jogador 
 
 ## Como funciona na prática
 
-![Cinco áreas trabalham no pulo de um jogo de plataforma, uma depois da outra.](figuras/07-como-funciona-na-pratica.png)
-
-_Cinco áreas trabalham no pulo de um jogo de plataforma, uma depois da outra._
-
 Imagine um jogo simples de plataforma, em que o personagem precisa pular entre as plataformas. O game designer planeja como esse pulo deve funcionar, quanto tempo ele dura, a altura que alcança e qual controle o jogador terá. O programador transforma essas regras em código, conectando o botão de pulo à verificação de estar no chão. O level designer organiza as fases e os desafios, posicionando plataformas em sequência que ensinam o pulo. O artista 2D cria o personagem e seus elementos visuais. O game tester verifica se tudo funciona e documenta o que está errado.
 
 Esse processo não acontece uma única vez. A equipe testa, corrige e modifica várias coisas até chegar ao resultado desejado. Cada área depende das outras para que o jogo funcione como um todo.
