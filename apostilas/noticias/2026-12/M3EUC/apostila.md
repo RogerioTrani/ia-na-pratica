@@ -6,7 +6,7 @@ Esta apostila explica o pedido do Greenpeace ao G20 para suspender novos centros
 
 ## O fato
 
-No domingo, 13 de dezembro de 2026, ativistas do Greenpeace protestaram em Doral, cidade nos arredores de Miami, nos Estados Unidos. O ato foi na véspera da Cúpula de Líderes do G20, marcada para os dias 14 e 15 de dezembro. Segundo a Agência EFE, a organização pediu que os líderes do G20 impeçam as grandes empresas de tecnologia de ditar o futuro da inteligência artificial.
+No domingo, 13 de dezembro de 2026, ativistas do Greenpeace protestaram em Miami, nos Estados Unidos. O ato foi na véspera da Cúpula de Líderes do G20, marcada para os dias 14 e 15 de dezembro em Doral. Segundo a Agência EFE, a organização pediu que os líderes do G20 impeçam as grandes empresas de tecnologia de ditar o futuro da inteligência artificial.
 
 O Greenpeace também quer a paralisação da construção de novos centros de dados até que existam regras que protejam comunidades e o meio ambiente. O protesto teve retratos de bilionários da tecnologia, como Jensen Huang, Elon Musk e Jeff Bezos, e de líderes mundiais, colocados nas águas da Baía de Vizcaya, com a frase “A ganância tecnológica nos afogará a todos”.
 
@@ -54,7 +54,7 @@ Ele também lembrou uma proposta recente de cinco princípios para orientar futu
 
 ## Salvaguardas que já existem
 
-Na semana passada, a Anthropic ampliou suas salvaguardas para impedir que seus modelos sejam usados para violar sistemas criptográficos reais. Salvaguarda é uma proteção aplicada ao próprio produto, como uma regra que bloqueia certos usos. Sistemas criptográficos são os que protegem dados e comunicações, e violá-los sem autorização é um ataque.
+A Anthropic ampliou suas salvaguardas para impedir que seus modelos sejam usados para violar sistemas criptográficos reais. Salvaguarda é uma proteção aplicada ao próprio produto, como uma regra que bloqueia certos usos. Sistemas criptográficos são os que protegem dados e comunicações, e violá-los sem autorização é um ataque.
 
 A diferença entre discurso e prática é o ponto aqui. A empresa não se limitou a defender segurança em entrevistas; ela alterou o que o modelo aceita fazer. Ainda assim, a notícia não diz como essas salvaguardas funcionam por dentro, então o alcance delas é o que a própria empresa anunciou.
 
@@ -112,5 +112,5 @@ Revisão humana continua necessária. Qualquer decisão de contrato, de arquitet
 - Amodei contou que consulta o Claude, modelo da sua empresa, para avaliar decisões de negócios, mas que a escolha final cabe sempre ao usuário.
 - Amodei não acredita que essas ferramentas devam ser treinadas para substituir a capacidade de decisão humana.
 - Questionado sobre a posição do presidente Donald Trump em relação à segurança da IA, Amodei concordou que a superinteligência será “realmente super”, mas ponderou que ela poderia ser “super demais”.
-- Amodei citou executivos como Jensen Huang e Mark Zuckerberg ao falar de ética no setor, sem atribuir a eles nenhuma ação específica.
+- Amodei disse que executivos como Jensen Huang e Mark Zuckerberg devem desenvolver uma ética voltada a fazer as coisas da maneira correta.
 - O protesto colocou também retratos de líderes mundiais nas águas da Baía de Vizcaya, em Miami.
