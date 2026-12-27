@@ -2,7 +2,7 @@
 
 _2026-12-18 · noticia_
 
-O Google lançou na segunda-feira, 14 de dezembro de 2026, um agente de inteligência artificial dentro do aplicativo Gemini: ele responde e-mails, coloca compromissos na agenda, acompanha preços, fecha compras e ainda liga para a loja para checar estoque, valor e horário. Esta apostila explica o que é esse agente, como a aba Agent se conecta ao Gmail, à Agenda e ao Drive, onde ele já funciona, o que custa, e onde está a trava que impede a ação importante sem a sua aprovação. Na segunda metade, você aprende o efeito disso para quem vende: informação que só existe dentro de uma imagem fica invisível para quem chega por um agente, e preço, estoque e prazo precisam estar escritos em texto. No fim, você sabe testar a sua própria página como um agente testaria, entende cada termo técnico envolvido e tem um roteiro prático para aplicar ainda hoje.
+O Google lançou na segunda-feira, 14 de dezembro de 2026, um agente de inteligência artificial no aplicativo Gemini: ele responde e-mails, coloca compromissos na agenda, acompanha preços, fecha compras e ainda liga para a loja para checar estoque, valor e horário. Esta apostila explica o que é esse agente, como a aba Agent se conecta ao Gmail, à Agenda e ao Drive, onde ele já funciona, o que custa, e onde está a trava que impede a ação importante sem a sua aprovação. Na segunda metade, você aprende o efeito disso para quem vende: informação que só existe numa imagem pode passar despercebida para quem chega por um agente, e preço, estoque e prazo precisam estar escritos em texto. No fim, você sabe testar a sua própria página como um agente testaria, entende cada termo técnico envolvido e tem um roteiro prático para aplicar ainda hoje.
 
 ## O fato
 
@@ -14,7 +14,7 @@ Na parte de compras, o agente pesquisa produtos, acompanha preços ao longo do d
 
 Segundo a empresa, ações importantes, como finalizar uma compra ou enviar uma mensagem, dependem da aprovação do usuário. A liberação começou por quatro países: Estados Unidos, Canadá, Austrália e Coreia do Sul. O recurso funciona em Android, iOS, navegador, macOS e Windows, é gratuito para usuários elegíveis com limites de uso, e o Google afirma que haverá uma versão paga para quem usar a ferramenta com mais intensidade.
 
-A empresa declarou que novos países devem receber o agente no início do próximo ano, sem detalhar quais. O Brasil não está nessa primeira lista.
+A empresa declarou que novos países devem receber o agente no início de 2027, sem detalhar quais. O Brasil ainda não tem data.
 
 Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho/>
 
@@ -24,9 +24,9 @@ Um agente é um passo além do assistente de perguntas e respostas. Um chatbot d
 
 É por isso que a ligação telefônica chama atenção. Pesquisar preço em site já era esperado. Discar para um estabelecimento e perguntar se tem estoque, quanto custa e até que horário atende é outra natureza de tarefa: envolve falar em tempo real, com uma pessoa do outro lado, usando informação que não estava publicada em lugar nenhum. Quando a resposta só existe no balcão, o agente vai buscar no balcão.
 
-O efeito mais largo é para quem vende. Se a decisão de compra começa dentro de um agente, o que pesa deixa de ser a vitrine e passa a ser o que está escrito e pode ser lido por máquina. Nome, preço, estoque e prazo que só aparecem dentro de uma foto de cardápio ou de uma arte de promoção simplesmente não existem nessa visita. Não é questão de design: é questão de formato.
+O efeito mais largo é para quem vende. Se a decisão de compra começa num agente, o que pesa deixa de ser a vitrine e passa a ser o que está escrito e pode ser lido por máquina. Nome, preço, estoque e prazo que só aparecem numa foto de cardápio ou numa arte de promoção podem ser mais difíceis de aproveitar por um agente. Não é questão de design: é questão de formato.
 
-Para o leitor, a mudança é dupla. De um lado, uma ferramenta que organiza agenda e e-mail e faz compra sob sua aprovação. De outro, um novo filtro na frente do cliente: quem escreve as informações em texto passa a ser elegível para essa vitrine; quem só mostra imagem, não. Essa segunda parte vale mesmo para quem nunca vai abrir a aba Agent, e é o motivo de este assunto ultrapassar o circuito de novidades.
+Para o leitor, a mudança é dupla. De um lado, uma ferramenta que organiza agenda e e-mail e faz compra sob sua aprovação. De outro, um novo filtro na frente do cliente: quem escreve as informações em texto tende a facilitar a leitura por agentes; quem só mostra imagem pode não ser lido. Essa parte vale até para quem nunca abrir a aba Agent, e é o motivo de este tema ultrapassar o circuito de novidades.
 
 Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho/>
 
@@ -71,7 +71,7 @@ Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ga
 
 A empresa afirma que ações importantes dependem da aprovação do usuário. Foram citadas como exemplos finalizar uma compra e enviar uma mensagem. São justamente as duas ações que têm consequência externa: a primeira move dinheiro, a segunda move palavras em seu nome para outra pessoa.
 
-Isso define a fronteira entre o que roda sozinho e o que exige o seu sim. Pesquisar preço, acompanhar variação, garimpar data em mensagem, escrever rascunho e ligar para perguntar disponibilidade são etapas de coleta e preparação. O resultado de todas elas chega até você montado. O passo que transforma preparação em efeito no mundo vem depois da sua confirmação.
+Isso define a fronteira entre o que roda sozinho e o que exige o seu sim. A empresa cita finalizar compra e enviar mensagem como ações que pedem o seu sim; não detalha se as ligações e as outras etapas também pedem. O resultado de todas elas chega até você montado. O passo que transforma preparação em efeito no mundo vem depois da sua confirmação.
 
 A leitura prática é que o valor do agente está na delegação do trabalho de levantamento, não na delegação da decisão. Você troca horas de pesquisa por minutos de revisão. Para isso funcionar bem, a revisão precisa ser real: aprovar no automático devolve o risco que a trava existe para tirar.
 
@@ -81,7 +81,7 @@ Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ga
 
 ## Onde já saiu e quanto custa
 
-A liberação começou por quatro países: Estados Unidos, Canadá, Austrália e Coreia do Sul. Quem está fora dessa lista ainda não tem acesso, e a empresa declarou que novos países devem entrar no início do próximo ano, sem detalhar quais.
+A liberação começou por quatro países: Estados Unidos, Canadá, Austrália e Coreia do Sul. Quem está fora dessa lista ainda não tem acesso, e a empresa declarou que novos países devem entrar no início de 2027, sem detalhar quais.
 
 Em ambientes de execução, o agente cobre Android, iOS, navegador, macOS e Windows. Isso importa por um motivo simples: o trabalho não fica preso ao celular. Uma tarefa iniciada na conversa pelo navegador continua disponível no aplicativo do celular quando você precisa aprovar algo de fora.
 
@@ -93,15 +93,15 @@ Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ga
 
 ## O lado de quem vende: texto é vitrine
 
-Quem chega pelo agente lê texto. Não folheia catálogo, não rola a página atrás de uma imagem de promoção, não decifra arte de cardápio. Se o preço, o estoque e o prazo de entrega existem apenas dentro de uma imagem, eles ficam invisíveis nessa visita.
+O agente pode não captar bem o que está só em imagem. Na sua página, isso vale para catálogo, banner de promoção e arte de cardápio. Se o preço, o estoque e o prazo de entrega existem apenas numa imagem, eles podem passar despercebidos nessa visita.
 
-A razão é estrutural. Um agente trabalha extraindo informação para comparar e agir. Ele precisa de strings — cadeias de caracteres que possam ser lidas e interpretadas — para responder a uma pergunta como "quanto custa" ou "tem disponível". Informação dentro de uma imagem não chega a esse processamento da mesma forma que chega a um olho humano que está olhando o anúncio.
+A razão é estrutural. Um agente trabalha extraindo informação para comparar e agir. Ele precisa de strings — cadeias de caracteres que possam ser lidas e interpretadas — para responder a uma pergunta como "quanto custa" ou "tem disponível". Informação que só existe numa imagem pode não chegar a esse processamento com a mesma segurança de um olho humano que olha o anúncio.
 
-Imagine que um cliente pede ao agente para encontrar um produto disponível em até dois dias na sua região. Se esses três dados estão num banner de imagem, a sua loja não entra, e o agente resolve a tarefa com o concorrente que escreveu.
+Imagine que um cliente pede ao agente um produto disponível em até dois dias na sua região. Se esses três dados estão só num banner de imagem, a sua loja pode não entrar, e o agente tende a resolver com o concorrente que escreveu.
 
 O trabalho de conserto é de redação, não de tecnologia. Não é preciso instalar nada nem mudar a plataforma: é preciso escrever em texto aquilo que hoje está desenhado. Preço, estoque e prazo nas três primeiras linhas de conteúdo legível, e não só na arte.
 
-Para quem vende por cardápio ou catálogo, a mesma lógica se aplica ao material de consulta. Uma lista de itens com valores em texto responde a uma pergunta; uma foto da mesma lista, não. O conteúdo é idêntico para o cliente que olha e completamente diferente para o cliente que chega por agente.
+Para quem vende por cardápio ou catálogo, a mesma lógica se aplica ao material de consulta. Uma lista de itens com valores em texto responde a uma pergunta; uma foto da mesma lista pode não responder. O conteúdo é igual para o cliente que olha e pode ser diferente para quem chega por agente.
 
 Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho/>
 
@@ -114,7 +114,7 @@ Cada número abaixo vem do anúncio. O que importa é o que ele diz e o que ele 
 - 5 ambientes de execução: Android, iOS, navegador, macOS e Windows. Significa que o uso não depende de um único aparelho; não garante que todos os recursos estejam presentes em todas as superfícies.
 - Gratuito para usuários elegíveis, com limite de uso. Significa que existe um teto na conta gratuita e que a elegibilidade não é automática para toda a base; o anúncio não informa o valor do limite.
 - Versão paga prevista para quem usa a ferramenta com mais intensidade. Anúncio de intenção, sem preço divulgado.
-- Novos países no início do próximo ano, sem detalhar quais. É o horizonte mais próximo mencionado pela empresa; não é compromisso de data para nenhum país específico.
+- Novos países no início de 2027, sem detalhar quais. É o horizonte mais próximo mencionado pela empresa; não é compromisso de data para nenhum país específico.
 
 Fonte: <https://olhardigital.com.br/2026-12-14/inteligencia-artificial/gemini-ganha-agente-que-faz-compras-e-organiza-tarefas-sozinho/>
 
@@ -175,7 +175,7 @@ Fonte: <https://gemini.google.com>
 - Abra gemini.google.com e verifique se a aba Agent já aparece para a sua conta; se aparecer, comece pelas tarefas de e-mail e agenda, que são as mais fáceis de conferir.
 - Repita o teste dos três pontos em todas as páginas suas onde uma decisão de compra acontece, e não só na página principal.
 - Depois de escrever preço, estoque e prazo em texto, refaça o teste pedindo a uma IA que encontre a informação; a segunda rodada mostra se o conserto funcionou.
-- Acompanhe o anúncio de novos países no início do próximo ano para saber quando a aba chega ao seu mercado.
+- Acompanhe o anúncio de novos países, previstos para o início de 2027, para saber quando a aba chega ao seu mercado.
 - Antes de delegar qualquer tarefa que mova dinheiro ou envie mensagem, defina em voz alta o que você vai conferir antes de aprovar.
 
 Fonte: <https://gemini.google.com>
