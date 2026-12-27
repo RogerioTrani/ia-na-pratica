@@ -20,7 +20,7 @@ Em uma sessão típica com o Claude Code, quem decide o que fazer é a pessoa, e
 
 Quando o pedido é vago, faltam informações como a data, o destinatário, o tom e o que conta como pronto. O Claude não tem como adivinhar essas coisas e costuma parar no meio do caminho, porque para quando acha que terminou. Por isso, o problema costuma estar no que ficou de fora do pedido, e não na capacidade do modelo.
 
-O estudo também mostra que a experiência na tarefa pesa mais que a experiência em programação. Pessoas com mais experiência no assunto dão instruções mais precisas, pedem verificações e corrigem o Claude com mais frequência, e por isso o resultado sai melhor. Segundo o estudo, no grupo de iniciantes a sessão foi abandonada em 19% dos casos, contra 5% a 7% entre os mais experientes. Quem consegue conduzir o Claude depois de um erro chega ao resultado com mais facilidade.
+O estudo também mostra que a experiência na tarefa pesa mais que a experiência em programação. Dar instruções precisas, pedir verificações e corrigir o Claude são os critérios que definem esse nível. Segundo o estudo, quando um comando falhava, iniciantes abandonavam a sessão em 19% dos casos, contra 5% a 7% dos experientes. Quem consegue conduzir o Claude depois de um erro chega ao resultado com mais facilidade.
 
 Fonte: <https://www.anthropic.com/research/claude-code-expertise>
 
@@ -102,7 +102,7 @@ Fonte: <https://www.anthropic.com/research/claude-code-expertise>
 
 Quando uma resposta sai pouco clara, a correção mais útil é perguntar a si mesmo o que faltou no pedido. Se o resultado ainda não chegou ao ponto, peça três opções de uma vez. Fica mais fácil apontar a que chegou mais perto do que você queria e ajustar a partir dela.
 
-O formato da resposta também pode ser pedido. O Claude Code tem um estilo de saída pronto, o modo conciso, que faz a resposta começar pelo resultado e evita o texto longo. Para cada tipo de projeto, vale criar um estilo próprio, com uma ordem fixa de itens, como o que você precisa de volta, se ele cumpriu, um resumo curto e o que deu errado. Com o formato sempre igual, você sabe onde olhar em cada resposta.
+O formato da resposta também pode ser pedido. O Claude Code tem um estilo de saída pronto, o modo conciso, que faz a resposta começar pelo resultado e evita o texto longo. Para cada tipo de projeto, vale criar um estilo próprio, com uma ordem fixa de itens, como o que ele precisa de você, se ele cumpriu, um resumo curto e o que deu errado. Com o formato sempre igual, você sabe onde olhar em cada resposta.
 
 Guarde o feedback no lugar que faz sentido. Feedback que vale para tudo, como escrever a data sempre com o dia da semana, vai para o CLAUDE.md, que o Claude lê no começo de cada sessão. Feedback que vale só para uma tarefa vai para a skill dessa tarefa.
 
