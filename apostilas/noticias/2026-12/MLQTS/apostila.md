@@ -1,4 +1,4 @@
-# Por que 300 tokens por segundo só vale na RTX 5090
+# Por que 300 tokens por segundo valem na RTX 5090
 
 _2026-12-23 · noticia_
 
@@ -10,7 +10,7 @@ A Unsloth anunciou em uma discussão fixada na página do modelo Muse-Glimmer-1.
 
 O modelo é o Muse Glimmer 1.5, um modelo de 30 bilhões de parâmetros da Meta Superintelligence Labs, com licença Apache 2.0. A página do Hugging Face que a Unsloth mantém traz as versões do modelo em formato GGUF, o formato de arquivo usado para rodar modelos no próprio computador. Ou seja: quem baixa esse arquivo recebe uma versão já adaptada para machine local, e não o arquivo original em precisão cheia.
 
-Esse número de 200 a 300 tokens por segundo vem com um recorte explícito: uma placa RTX 5090 e o programa Unsloth Desktop. Nos comentários da mesma discussão aparecem outras placas, uma 7900 XTX, duas RTX 3060 de 12 GB, uma RTX 3090 usada e duas V100, com resultados bem diferentes. Ler o número sem o hardware ao lado é o erro mais fácil de cometer aqui.
+Esse número de 200 a 300 tokens por segundo vem com um recorte explícito: uma placa RTX 5090 e o programa Unsloth Desktop. Nos comentários da mesma discussão aparecem outras placas, uma 7900 XTX, duas RTX 3060 de 12 GB e uma RTX 3090 usada, com resultados bem diferentes. Ler o número sem o hardware ao lado é o erro mais fácil de cometer aqui.
 
 Fonte: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/discussions/17>
 
@@ -20,7 +20,7 @@ Um modelo de linguagem escreve a resposta em pedaços chamados tokens. Um token 
 
 Essa medida é o que a pessoa sente na tela. Um modelo que escreve devagar obriga você a esperar enquanto lê uma frase só; um modelo rápido entrega a resposta quase inteira antes de você terminar de ler o pedido. Por isso a velocidade aparece como o principal argumento quando alguém quer rodar um modelo grande fora da nuvem: o tamanho do modelo é o que define a qualidade e a memória que ele ocupa, e a velocidade é o que define se o uso no dia a dia é confortável.
 
-Rodar local muda também quem controla a máquina. Não é um serviço remoto decidindo por você: o modelo roda no seu hardware, e é o seu hardware que determina a velocidade. A consequência direta é que o mesmo arquivo, o mesmo modelo e o mesmo programa produzem números muito diferentes em máquinas diferentes, exatamente o que os comentários dessa discussão mostram.
+Rodar local muda também quem controla a máquina. Não é um serviço remoto decidindo por você: o modelo roda no seu hardware, e é o seu hardware que determina a velocidade. A consequência direta é que a velocidade varia com a máquina, o programa e a versão do arquivo, e os comentários dessa discussão combinam configurações diferentes.
 
 Fonte: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/discussions/17>
 
@@ -42,7 +42,7 @@ A própria documentação avisa que essas estimativas são baseadas no Muse Glim
 
 Quanto ao contexto, a orientação é começar com 8192 tokens para uma conversa curta e aumentar conforme a necessidade: o contexto completo de 1,048,576 tokens exige bem mais memória. Velocidade alta e contexto enorme são pedidos que competem entre si pela mesma memória.
 
-- 2-bit: 12 a 14 GB de RAM mais VRAM estimados; arquivos UD-IQ2_XXS com 10,7 GB, UD-IQ2_XS com 11,5 GB, UD-IQ2_M com 12,3 GB e UD-Q2_K_XS com 12,4 GB.
+- 2-bit: 12 a 14 GB de RAM mais VRAM estimados; arquivos UD-IQ2_XXS com 10,7 GB, UD-IQ2_XS com 11,5 GB, UD-IQ2_M com 12,3 GB e UD-Q2_K_XL com 12,4 GB.
 - 3-bit: 14 a 15 GB estimados; UD-IQ3_XXS com 13,1 GB, UD-IQ3_M com 13,4 GB e UD-Q3_K_XL com 14,1 GB.
 - 4-bit: 17 GB estimados; UD-IQ4_XS com 15,7 GB, NVFP4 com 16,4 GB e UD-Q4_K_XL com 15,7 GB, esta é a versão do anúncio.
 - 6-bit e 8-bit: 20 a 22 GB e 34 GB estimados; UD-Q5_K_M com 19,2 GB, UD-Q6_K_XL com 26,2 GB e Q8_0 com 29,6 GB.
@@ -54,7 +54,7 @@ Fonte: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF>
 
 O '30B' do nome é 30 bilhões de parâmetros: os valores internos que o modelo ajusta enquanto aprende. A documentação da página do Hugging Face registra o total em cerca de 29,6 bilhões de parâmetros, já incluindo o encoder de visão, que tem cerca de 1,8 bilhão de parâmetros. A arquitetura é um transformer causal denso com 52 camadas, dimensão oculta de 6656 e vocabulário de 202.048 tokens.
 
-'Denso' aqui significa que todos os parâmetros participam de cada resposta. Isso é o que torna o modelo previsível em custo de memória: não há como usar só uma fração dos pesos, então o tamanho do arquivo é o que precisa caber na máquina. Em compensação, é o que dá ao modelo capacidade de raciocínio em tarefas longas.
+'Denso' aqui significa que todos os parâmetros participam de cada resposta. Isso é o que torna o modelo previsível em custo de memória: não há como usar só uma fração dos pesos, então o tamanho do arquivo é o que precisa caber na máquina.
 
 Os parâmetros são só metade da história. A outra metade é a compactação, chamada de quantização: trocar números de alta precisão por números mais curtos, com arquivos bem menores e alguma perda de qualidade. O nome UD-Q4_K_XL é justamente o rótulo de uma dessas compactações de 4 bits, feita pela Unsloth a partir dos modelos INT4 e NVFP4 com treinamento consciente de quantização da Meta, descritos na página como conversões de perda quase nula.
 
@@ -76,7 +76,7 @@ Cada número abaixo tem o seu recorte. Misturá-los é o que transforma uma boa 
 
 - 200 a 300 tokens por segundo: a faixa anunciada pela Unsloth para o Muse Glimmer 1.5 UD-Q4_K_XL em GGUF, numa RTX 5090, rodando no Unsloth Desktop. É o único número do anúncio, e vale só naquele conjunto de placa e programa.
 - 40 tokens por segundo: o que um usuário mediu numa 7900 XTX, placa da AMD. Ele escreveu que o resultado é exatamente o mesmo do llama.cpp obtido do git no dia anterior, ou seja, nesse hardware não houve ganho medido.
-- 255,8 tokens por segundo de saída, com média acima de 255 e pico de 530: números publicados por outro usuário numa RTX 3090 de segunda mão que custou US$ 1.000, medidos no benchmark próprio dele com o llama.cpp, para um modelo denso de 30B.
+- 255,8 tokens por segundo de saída na tarefa de código, com média acima de 255 e pico de 530: números publicados por outro usuário numa RTX 3090 de segunda mão, de US$ 1.000, medidos no llm-bench.io com o llama.cpp, num modelo denso de 30B.
 - 197,3, 148,8 e 206,3 tokens por segundo de saída: os mesmos benchmarks do usuário nas tarefas Agent, Role Play e Research, respectivamente, com 27,5s, 18,3s e 46,2s de duração. Cada linha também traz um segundo número em tokens por segundo, rotulado como PP, medido pelo mesmo benchmark.
 - 93,3% no LiveCodeBench: porcentagem de acerto citada por esse mesmo usuário na suíte completa de 1055 testes de código. É resultado de qualidade, não de velocidade, e vem do relato dele, não do anúncio.
 - 67 tokens por segundo com 576 mil de contexto: o que outro usuário obteve com o llama.cpp usando layer split em duas RTX 3060 de 12 GB. Ele também aponta um setup em vLLM com o arquivo NVFP4 e o DFlash2 a 512 mil de contexto nas mesmas duas placas.
@@ -93,7 +93,7 @@ Outro usuário descreveu um setup de duas RTX 3060 de 12 GB: 67 tokens por segun
 
 Um terceiro comentário traz a comparação mais favorável ao hardware barato: uma RTX 3090 de segunda mão, de US$ 1.000, com média acima de 255 tokens por segundo e pico de 530 em tarefas de código, medidos no benchmark que o próprio usuário publicou, além de 93,3% no LiveCodeBench na suíte completa de 1055 testes. Ele compara esse resultado com o do qwen3.8 flash next sem trazer os números do concorrente, então essa parte é comparação de relato, não de medição lado a lado.
 
-Um quarto comentário mostra o outro lado da moeda: alguém sem RTX 5090, com duas V100, diz que essas placas já rodam o qwen 4 a 70 tokens por segundo e que por isso não testou o modelo. Ou seja, para quem já tem uma máquina rodando bem outro modelo, o número novo pode não representar nenhuma mudança prática.
+Um quarto comentário mostra o outro lado da moeda: alguém sem RTX 5090, com duas V100, diz que essas placas já rodam o qwen 4 a 70 tokens por segundo. Ou seja, para quem já tem uma máquina rodando bem outro modelo, o número novo pode não representar nenhuma mudança prática.
 
 Fonte: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/discussions/17>
 
@@ -163,9 +163,9 @@ Fonte: <https://github.com/ggml-org/llama.cpp>
 
 Três níveis de informação aparecem nesse assunto e não devem ser misturados. O anúncio da Unsloth traz um número para um hardware específico. Os comentários trazem relatos de usuários sobre outras placas. A documentação da página traz benchmarks publicados pela Meta sobre o modelo original. Cada um responde a uma pergunta diferente.
 
-Os números de 255,8 tokens por segundo, pico de 530 e 93,3% no LiveCodeBench são autodeclarados: vieram de um usuário em comentário, com link para o benchmark que ele mesmo publicou. Não vêm do anúncio da Unsloth e não foram reproduzidos por terceiros na página. A comparação dele com o qwen3.8 flash next também é de relato, sem os números do concorrente. Use esses dados como indicação de que o hardware mais barato pode funcionar, não como meta medida.
+Os números de 255,8 tokens por segundo, pico de 530 e 93,3% no LiveCodeBench são autodeclarados: vieram de um usuário em comentário, com link no llm-bench.io só para o resultado de velocidade; os 93,3% vieram sem link. Não vêm do anúncio da Unsloth e não foram reproduzidos por terceiros na página. A comparação dele com o qwen3.8 flash next também é de relato, sem os números do concorrente. Use esses dados como indicação de que o hardware mais barato pode funcionar, não como meta medida.
 
-Na própria documentação, alguns limites vale ler antes de confiar num resultado: as estimativas de memória são baseadas no Muse Glimmer 1.0 para conversas curtas; se os pesos ultrapassarem a memória disponível, o offloading deixa a geração lenta; a quantização pode afetar a qualidade da saída, especialmente em casos extremos; e no setup de duas RTX 3060 com llama.cpp existe um bug conhecido na divisão de tensores entre as placas.
+Alguns limites vale ler antes de confiar num resultado: o usuário udero avisa, num comentário, que no setup dele com llama.cpp e duas RTX 3060 em divisão de camadas há, por ora, um bug na divisão de tensores entre as placas.
 
 - Recorte do número: 200 a 300 tokens por segundo só se aplica à UD-Q4_K_XL, na RTX 5090, no Unsloth Desktop. Repetir esse número para outra placa ou outro programa é extrapolar o anúncio.
 - Memória antes de tudo: Some RAM e VRAM, confira o tamanho do arquivo GGUF e deixe margem para o cache de KV e o projetor de visão. Sem isso, o número de tokens por segundo não se sustenta.
@@ -225,4 +225,4 @@ Fonte: <https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF>
 - Os artefatos extras publicados junto com o modelo: pesos originais em BF16, os formatos INT4 e NVFP4 da Meta, o drafter DFlash-2 e o encoder de visão ViT-G/14.
 - O uso do llama.cpp para baixar e servir modelos direto do Hugging Face, com os exemplos do repositório para o Qwen3.5-0.8B-GGUF.
 - A licença Apache 2.0 do modelo e a autorização de uso comercial e de pesquisa registrada na página.
-- O histórico do projeto: Discussões totais na página do modelo e a coleção de 172 quantizações para o modelo de 30B.
+- O histórico do projeto: 18 discussões na página do modelo e 16 versões principais do 30B nos arquivos GGUF.

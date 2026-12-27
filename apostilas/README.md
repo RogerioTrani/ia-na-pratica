@@ -76,7 +76,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-23: Troque o Gemini CLI por quem assume a tarefa | noticias | [md](noticias/2026-12/MU9LJ/apostila.md) · [pdf](noticias/2026-12/MU9LJ/apostila.pdf) |
 | 2026-12-23: Troque raio-X, laudo e diretriz por uma pergunta só | noticias | [md](noticias/2026-12/MS2YD/apostila.md) · [pdf](noticias/2026-12/MS2YD/apostila.pdf) |
 | 2026-12-23: Você descreve, o Claude monta as engrenagens sem motor | noticias | [md](noticias/2026-12/MRHHZ/apostila.md) · [pdf](noticias/2026-12/MRHHZ/apostila.pdf) |
-| 2026-12-23: Por que 300 tokens por segundo só vale na RTX 5090 | noticias | [md](noticias/2026-12/MLQTS/apostila.md) · [pdf](noticias/2026-12/MLQTS/apostila.pdf) |
+| 2026-12-23: Por que 300 tokens por segundo valem na RTX 5090 | noticias | [md](noticias/2026-12/MLQTS/apostila.md) · [pdf](noticias/2026-12/MLQTS/apostila.pdf) |
 | 2026-12-23: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-23: Seu PDF virou programa de áudio com até dez vozes | noticias | [md](noticias/2026-12/M7ZQ6/apostila.md) · [pdf](noticias/2026-12/M7ZQ6/apostila.pdf) |
 | 2026-12-23: GLM-5.4 passa duas vezes pelas mesmas camadas antes de escrever | noticias | [md](noticias/2026-12/M5NHQ/apostila.md) · [pdf](noticias/2026-12/M5NHQ/apostila.pdf) |
