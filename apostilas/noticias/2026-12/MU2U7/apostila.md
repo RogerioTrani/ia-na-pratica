@@ -10,7 +10,7 @@ A AWS passou a oferecer o Claude Managed Agents for Amazon Bedrock, em preview, 
 
 _Antes, quem construía o agente mantinha três camadas; agora a AWS gerencia essa camada._
 
-Em 1º de dezembro, a Anthropic anunciou o preview do Claude Managed Agents for Amazon Bedrock. Segundo a AWS, clientes do Amazon Bedrock já podem criar e executar agentes autônomos de longa duração, e a própria AWS opera o serviço e processa os dados.
+Em 1º de dezembro, a AWS anunciou o preview do Claude Managed Agents for Amazon Bedrock. Segundo a AWS, clientes do Amazon Bedrock já podem criar e executar agentes autônomos de longa duração, e a própria AWS opera o serviço e processa os dados.
 
 Antes, quem construía um agente precisava escrever e manter três coisas: o loop que chama o modelo e executa as ferramentas, o ambiente seguro onde essas ferramentas rodam e o controle do estado da conversa entre as etapas. Com o serviço, essa camada passa a ser gerenciada na AWS. As ferramentas continuam rodando em um ambiente que você controla, e os controles da AWS que você já usa continuam valendo.
 
@@ -24,7 +24,7 @@ Um agente é um modelo de IA que trabalha em etapas, usando ferramentas como exe
 
 O modelo não guarda memória entre as chamadas. Por isso, a cada etapa, a conversa inteira vai de novo: a tarefa, cada pedido de ferramenta e cada resultado. Gerenciar essa conversa é uma das partes do trabalho de quem constrói o agente.
 
-Um protótipo costuma funcionar bem na máquina de quem o escreveu. Para rodar de forma confiável em produção, a equipe precisa escrever código para chamar o modelo, executar as ferramentas em um ambiente isolado, guardar a conversa entre as etapas e mostrar o progresso ao usuário. Quase todo time escreve esse mesmo código, que não é específico do negócio e precisa de manutenção sempre que o modelo ou as ferramentas mudam. É esse trabalho repetido que o serviço assume.
+Um protótipo costuma funcionar bem. Para rodar de forma confiável em produção, a equipe precisa escrever código para chamar o modelo, executar as ferramentas em um ambiente isolado, guardar a conversa entre as etapas e mostrar o progresso ao usuário. Quase todo time escreve esse mesmo código, que não é específico do negócio e precisa de manutenção sempre que o modelo ou as ferramentas mudam. É esse trabalho repetido que o serviço assume.
 
 ## Agent: a definição do agente
 
@@ -105,7 +105,7 @@ Estes são os números que aparecem na configuração e nos limites do serviço.
 
 Com o serviço, o seu código deixa de montar o loop. Ele envia mensagens para a sessão e lê os eventos que mostram o andamento. Você ainda pode orientar o agente enquanto ele trabalha ou interrompê-lo. O cache de prompt, que reaproveita trechos repetidos da conversa, já vem embutido, e você não precisa implementá-lo.
 
-O que continua sendo seu é a definição do que o agente deve fazer, quais ferramentas ele recebe e qual é o critério de um bom resultado. Também continuam sendo seus o controle de acesso de cada ferramenta e as permissões dos arquivos, da rede e das credenciais que o tool runner alcança.
+O que continua sendo seu é a definição do que o agente deve fazer, quais ferramentas ele recebe e qual é o critério de um bom resultado. Também continuam sendo seus o controle de acesso das ferramentas built-in e MCP e as permissões dos arquivos, da rede e das credenciais que o tool runner alcança.
 
 Exemplo: sua equipe quer um agente que lê um repositório e escreve notas de versão a partir do histórico do git. Antes, seriam semanas de código de loop e de execução. Agora, a equipe escreve as instruções, dá ao agente acesso só ao repositório e deixa a ferramenta de escrita em Always ask, para revisar cada alteração antes de ela ser feita.
 
@@ -189,7 +189,7 @@ Antes de confiar em um agente, confira estes pontos. Eles separam o que o servi�
 - Auto não é uma barreira absoluta: um modelo Claude revisa a chamada antes de ela rodar, mas o comando, depois de liberado, faz o que o usuário do executor permitir. O executor não limita o que um comando faz. Dê só os arquivos, a rede e as credenciais que a tarefa precisa.
 - Compute próprio exige um tool runner por sessão, iniciado antes da primeira mensagem. Esse tool runner usa um papel IAM cuja única permissão é bedrock:CreateAnthropicSessionConnection.
 - O papel de uma sessão não pode ser trocado depois que a sessão é criada. Um papel diferente só pode ser usado se quem chama tiver iam:PassRole sobre ele.
-- Histórico, eventos e memory stores persistem até você apagá-los. Defina a política de retenção antes do primeiro agente.
+- Histórico, eventos e memory stores persistem até você apagá-los. Chave KMS própria? Defina antes do primeiro agente.
 - O agente de memória grava o que decide. Se ele guardar informação sensível, ela ficará no store até a exclusão.
 - A AWS cobra a imagem do tool runner no Amazon ECR e os logs no Amazon CloudWatch Logs mesmo sem sessão rodando, até você apagá-los.
 - No modelo, use um ID de inference profile da sua região: us. (exemplo: us.anthropic.claude-sonnet-5-5) nas regiões dos EUA, eu. (exemplo: eu.anthropic.claude-sonnet-5-5) nas regiões da UE, ou global. (exemplo: global.anthropic.claude-sonnet-5-5).
