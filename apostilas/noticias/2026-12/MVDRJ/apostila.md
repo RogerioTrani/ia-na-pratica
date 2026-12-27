@@ -80,7 +80,7 @@ _Dos 219 cenários: 108 de computação constante, 108 crescente e 3 de progress
 
 O estudo mostra três grupos de possíveis resultados, todos compatíveis com os dados do passado. O primeiro, de elasticidade de computação constante, tem 108 cenários em que a computação mantém uma parcela estável dos gastos com pesquisa em IA. O segundo, de elasticidade de computação crescente, tem outros 108 cenários em que a computação ganha importância com o tempo.
 
-O terceiro grupo, de progresso desigual, tem 3 cenários em que a pesquisa em IA fica presa nas tarefas mais difíceis de melhorar. Somados, são os 219 cenários do gráfico. Os 3 cenários de progresso desigual são o caso em que o avanço desacelera, e por isso devem ser lidos como minoria dentro da simulação.
+O terceiro grupo, de progresso desigual, tem 3 cenários em que a pesquisa em IA fica presa nas tarefas mais difíceis de melhorar. Somados, são os 219 cenários do gráfico. Mesmo os 3 cenários de progresso desigual avançam mais rápido que em 2026, e devem ser lidos como minoria dentro da simulação.
 
 Fonte: <https://anthropic.com/research/acceleration-in-ai-capabilities>
 
