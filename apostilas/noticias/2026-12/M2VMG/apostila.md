@@ -1,4 +1,4 @@
-# Sem digitar nada, a IA acertou 71% das letras
+# Só pelo cérebro, a IA acertou 71% das letras
 
 _2026-12-21 · noticia_
 
@@ -65,7 +65,7 @@ Fonte: <https://github.com/facebookresearch/universal-brain/>
 
 ## O NeuralBench: 74 tarefas e 60 concorrentes
 
-Adivinhar bem dentro de casa não prova nada, então a prova veio de fora e é pública. O NeuralBench é um banco de 74 tarefas sobre gravações novas, que vai de reconhecer imagens e palavras até marcar fase de sono e detectar doença. Contra 60 modelos já existentes, modelos de fundação e o melhor modelo específico de cada aparelho e área —, o Universal Brain Model ficou em primeiro nos cinco aparelhos.
+Adivinhar bem em casa não prova nada, então os autores montaram uma prova pública. O NeuralBench é um banco de 74 tarefas sobre gravações novas, que vai de reconhecer imagens e palavras até marcar fase de sono e detectar doença. Contra 60 modelos já existentes, modelos de fundação e o melhor modelo específico de cada aparelho e área —, o Universal Brain Model ficou em primeiro nos cinco aparelhos.
 
 O critério do ranking merece atenção, porque é ele que dá o sentido de "primeiro". A métrica do benchmark é a média, sobre as tarefas de cada aparelho, do escore de cada modelo relativo ao melhor modelo daquela tarefa, e o resultado é apresentado também como posição. É uma régua feita para comparar modelos muito diferentes na mesma amostra, e não um placar de acerto bruto.
 
@@ -192,7 +192,7 @@ Fonte: <https://github.com/facebookresearch/universal-brain/>
 
 ## Rodar o NeuralBench e o pré-treino no terminal
 
-O benchmark é instalável à parte e roda por linha de comando. O primeiro par de linhas instala o neuralbench e roda a configuração lite de EEG com o adaptador do Universal Brain Model, testando duas formas de usar o encoder congelado: atenção sem agregação, ajustada ou não por fine-tuning linear. É o caminho para checar números na sua máquina antes de confiar em qualquer tabela.
+O NeuralBench, benchmark de 74 tarefas, é aberto a todos, assim como o modelo e o código. É o caminho para conferir números por conta própria antes de confiar em qualquer tabela.
 
 A documentação do repositório mostra que a avaliação aceita outro tamanho publicado no lugar do padrão, apontando para o checkpoint correspondente no Hub, troque apenas o argumento de checkpoint e mantenha o resto do comando igual para comparar sem mover outras variáveis.
 
@@ -264,10 +264,10 @@ Os checkpoints publicados são a versão v0.1 e foram treinados num subconjunto 
 - Confira se o número que você está citando é do modelo de fundação ou do melhor modelo específico da tarefa: os dois convivem na mesma tabela, e passar o resultado de um para o outro é o erro mais comum nesta história.
 - Respeite o recorte de cada teste: 71% é letra a letra na mediana das frases, só no MEG, em frases de teste digitadas em espanhol; 15,9% é primeira escolha entre 100 imagens, com uma resposta cerebral por imagem, sobre todos os participantes de teste; 82% de crises vale à condição de um alarme falso por hora.
 - Em sono e epilepsia, a página apresenta exemplos em que o modelo acerta e remete ao artigo para as médias; o conjunto completo da testagem de crises tem 34 pacientes, contra os 9 mostrados.
-- Verifique a separação treino e teste antes de tratar qualquer resultado como geral: os dados de teste do NeuralBench ficam fora do pré-treino, as avaliações de legibilidade usam participantes novos para a maioria das tarefas, e, quando não, sessões, estímulos ou janelas de gravação novas, e nenhum paciente das testagens clínicas apareceu no treino.
+- Verifique a separação treino e teste antes de tratar um resultado como geral: os dados de teste do NeuralBench ficam fora do pré-treino, as avaliações de legibilidade usam participantes novos na maioria das tarefas, e, quando não, sessões, estímulos ou janelas de gravação novas; nos exemplos de sono e crises, as pessoas não estavam no treino.
 - O NeuralBench foi construído pela mesma equipe que publicou o modelo, e o ranking usa a média do escore relativo ao melhor modelo de cada tarefa. Antes de comparar seu método com esses números, baixe o benchmark e rode a mesma configuração, em vez de copiar a posição da tabela.
 - Confira a exigência de pré-processamento do seu aparelho antes de culpar o modelo: taxa de amostragem, banda passante, notch, tipo de escala e tamanho de janela são fixos por dispositivo, e entrada fora desse padrão não produz o resultado publicado.
-- Requisitos de ambiente: Python 3.12 ou mais novo, PyTorch, e os pacotes neuroai 0.5.0 instalados pelo pacote. Para pré-treino, os configs correm em Slurm, e um estudo cuja classe não esteja instalada é pulado silenciosamente, confira a lista de conjuntos carregados no print da configuração.
+- Requisitos de ambiente e de pré-treino: confira a documentação do repositório antes de instalar.
 
 Fonte: <https://github.com/facebookresearch/universal-brain/>
 
