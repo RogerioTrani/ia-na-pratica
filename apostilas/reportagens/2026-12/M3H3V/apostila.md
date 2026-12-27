@@ -93,5 +93,5 @@ A resistência tende a diminuir com o tempo, como aconteceu com a compra pela in
 ## Para onde ir depois
 
 - Verifique como o agente chega ao seu site, para saber se ele aparece como acesso comum ou como tentativa de ataque.
-- Reavalie a regra de bloquear esse tipo de acesso por padrão, antes de ele se tornar a maior parte das visitas.
+- Reavalie a regra de bloquear esse tipo de acesso por padrão.
 - Acompanhe o lançamento do Muse e a entrada de novos parceiros, para medir o avanço real dessas compras no Brasil.
