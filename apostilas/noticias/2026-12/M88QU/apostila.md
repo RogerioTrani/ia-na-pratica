@@ -2,7 +2,7 @@
 
 _2026-12-17 · noticia_
 
-O Google anunciou em 16 de dezembro de 2026 o Gemini Titanium, um modelo de fronteira feito para ciberdefesa: ele lê código grande, procura falhas e testa se elas são exploráveis de verdade. Nesta apostila você entende o que o modelo faz nas sete capacidades que a empresa descreve, o que cada número de benchmark significa e onde ele foi medido. Você vê o que aconteceu no Chromium, na Wiz e na Mandiant, com os recortes de cada teste. E você aprende o mais útil de tudo: o desenho do teste — superfície fechada, objetivo único, prazo curto e conferência humana — que qualquer pessoa pode aplicar ao próprio trabalho sem ter acesso ao modelo. Fecha com os cuidados de leitura (benchmarks internos, ambiente isolado, divulgação responsável), o glossário e o próximo passo.
+O Google anunciou em 16 de dezembro de 2026 o Gemini Titanium, um modelo de fronteira feito para ciberdefesa: ele lê código grande, procura falhas e testa se elas são exploráveis de verdade. Nesta apostila você entende o que o modelo faz nas sete capacidades que a empresa descreve, o que cada número de benchmark significa e onde ele foi medido. Você vê o que aconteceu no Chromium, com o recorte daquela medição. E você aprende o mais útil de tudo: um método que sugerimos — superfície controlada, objetivo único, prazo curto e conferência humana — que qualquer pessoa pode aplicar ao próprio trabalho sem ter acesso ao modelo. Fecha com os cuidados de leitura (benchmarks internos, divulgação responsável), o glossário e o próximo passo.
 
 ## O fato
 
@@ -80,7 +80,7 @@ O teste de navegador é o mais concreto do anúncio, porque envolve código real
 
 O resultado anunciado: o Titanium descobriu 140 vulnerabilidades antes desconhecidas e encontrou 5x mais vulnerabilidades verificadas que modelos concorrentes da sua classe nesse teste. Além da quantidade, o Google destacou raciocínio de causa raiz mais profundo na arquitetura multi-processo do Chromium, incluindo falhas entre componentes que modelos anteriores não detectavam.
 
-Na parte de correção, o Titanium gerou patches de qualidade superior aos dos outros modelos líderes testados em mais de 97% dos casos. Como referência de escala, o pipeline do time do Chrome para identificar e corrigir vulnerabilidades publicou mais de 2.000 correções de segurança em 2026. Nas próximas semanas, o Titanium entra no CodeMender para que parceiros Fairwind Beacon encontrem e corrijam falhas complexas em escala.
+Na parte de correção, o Titanium gerou patches de qualidade superior aos dos outros modelos líderes testados em mais de 97% dos casos. Como referência de escala, o pipeline do time do Chrome para identificar e corrigir vulnerabilidades publicou mais de 2.000 correções de segurança em 2026. O anúncio de 16 de dezembro de 2026 previa para as semanas seguintes a entrada do Titanium no CodeMender, para que parceiros Fairwind Beacon encontrem e corrijam falhas complexas em escala.
 
 Fonte: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>
 
@@ -116,17 +116,17 @@ O preço anunciado é de US$ 6 por milhão de tokens de entrada e US$ 30 por mil
 
 A assimetria importa na hora de estimar custo. Como a saída custa cinco vezes mais que a entrada, um fluxo que devolve muito texto — relatórios longos, patches, explicações de causa raiz — pesa mais na conta do que um fluxo que só lê código e aponta linhas. Para análise de um repositório grande, a conta de entrada pode crescer rápido, porque cada milhão de tokens de código enviado é cobrado.
 
-Esse valor vale para quem entra na fila depois: para parceiros adicionais, agências de governo e provedores de infraestrutura crítica, o acesso virá via API no Gemini for business conforme o rollout avança. Ou seja, o preço é o anunciado para a expansão, não uma oferta aberta ao público hoje.
+O preço de API é de US$ 6 por milhão de tokens de entrada e US$ 30 por milhão de saída, mas o acesso é restrito a organizações aprovadas.
 
 Fonte: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>
 
 ## O método por trás dos achados
 
-O que fica do anúncio para quem não vai ter acesso ao modelo é o desenho do teste, e ele é explicável. No caso do Chromium, a superfície era fechada: código que a Google controla e conhece inteiro. O objetivo era único — achar falha verdadeira naquele lugar —, sem pedido genérico de melhoria. E nada virou achado sem gente conferindo. É por isso que a empresa fala em falha verificada, e não em lista de sugestões.
+O que fica do anúncio para quem não vai ter acesso ao modelo é o desenho do teste, e ele é explicável. No caso do Chromium, projeto de código aberto, o teste foi interno, com o agente CodeMender, e revelou 140 falhas até então desconhecidas. A empresa fala em falhas verificadas, sem detalhar como foi a verificação.
 
 Esse trio — superfície controlada, objetivo estreito, conferência humana — é o que separa um achado de uma opinião. Um modelo que recebe 'melhore a segurança deste projeto' produz uma lista que ninguém consegue priorizar. Um modelo que recebe 'ache falhas exploráveis neste módulo até sexta' produz itens que você pode abrir, testar e fechar.
 
-Os números grandes só fazem sentido com a conferência no fim. Em 48 horas, cinco pesquisadores acharam mais de cem falhas críticas em software que muita empresa usa; o que torna esse número possível é a revisão humana ao final, e é ela que entra no relatório.
+Os números grandes só fazem sentido com o recorte em que foram medidos. Em 48 horas, cinco pesquisadores descobriram e reportaram mais de cem falhas em software que muita empresa usa.
 
 Fonte: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>
 
@@ -203,14 +203,14 @@ Fonte: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/
 - Escolha uma superfície sua e rode o teste de uma tarde ainda nesta semana: superfície controlada, um objetivo, conferência item por item.
 - Se você trabalha com AppSec, SOC ou segurança defensiva, verifique se sua organização se enquadra no tier Fairwind principal, que atende empresas validadas com fluxos defensivos amplos, e leia os critérios na página do Fairwind Program.
 - Se sua organização é operador de infraestrutura crítica, governo aliado ou provedor autorizado de red team e pesquisa de segurança, use a página do Fairwind Program ou o account team do Google Cloud para se candidatar ao Fairwind Beacon.
-- Se você quer acompanhar se o Titanium chega a fluxos de correção em escala, acompanhe a entrada dele no CodeMender nas próximas semanas, para parceiros Fairwind Beacon.
+- Para saber se o Titanium chega a fluxos de correção em escala, siga a entrada no CodeMender, prevista no anúncio de 16 de dezembro de 2026 para as semanas seguintes.
 - Ao ler qualquer número de benchmark daqui para frente, pergunte três coisas antes de repetir: qual benchmark, quem rodou e em qual ambiente.
 
 Fonte: <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>
 
 ## Além do vídeo
 
-- A tabela comparativa completa publicada com os resultados de benchmark, incluindo os valores de CWE-Bench v2, SRE-Bench e PostExploitBench para Gemini 4 Neon, GPT Astra e Claude Mythos/Fable.
+- A tabela comparativa completa publicada com os resultados de benchmark, incluindo o Titanium em CWE-Bench v2 (Neon, Astra e Claude), SRE-Bench (Neon e Astra) e PostExploitBench (só Neon).
 - O nível Fairwind principal em detalhe: quais fluxos defensivos ele cobre (descoberta e triagem de vulnerabilidades, detecção de ameaça, auditoria de código e patching) e o suporte básico a pentesting e red teaming de duplo uso.
 - As travas de segurança além dos controles de cyber-misuse configuráveis: proteções contra CBRN e anti-distillation permanecem ativas em toda a stack.
 - O argumento de fundo do anúncio sobre o mundo ter visto uma onda de ciberataques assistidos por IA que reconfigura como organizações devem defender sistemas críticos.
