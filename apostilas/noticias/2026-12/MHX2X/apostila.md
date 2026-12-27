@@ -2,7 +2,7 @@
 
 _2026-12-18 · noticia_
 
-A OpenAI publicou em 15 de dezembro de 2026 os números de uso empresarial de IA medidos dentro das empresas que pagam ChatGPT Enterprise, e o dado central tem nome: gap de fronteira. Em novembro de 2026, as empresas do top 10% geraram 8,1 vezes mais token de saída por usuário ativo do que as típicas, contra 4,9 vezes em maio, num movimento que a própria OpenAI atribui à virada do pedido de pergunta para delegação. Esta apostila explica como a medição é feita, o que cada número quer dizer, o que ele não mede e por que a distância não é sobre acesso a ferramenta. Você vai saber situar sua organização na curva, escolher o fluxo certo para virar agente, entender as capacidades que já existem no plano empresarial e montar governança antes de dar trabalho real a um agente persistente.
+A OpenAI publicou em 15 de dezembro de 2026 os números de uso empresarial de IA medidos dentro das empresas que pagam ChatGPT Enterprise, e o dado central tem nome: gap de fronteira. Em novembro de 2026, as empresas do top 10% geraram 8,1 vezes mais token de saída por usuário ativo do que as típicas, contra 4,9 vezes em maio, num período em que o produto agêntico foi de 38% a 76% dos tokens de saída das empresas. Esta apostila explica como a medição é feita, o que cada número quer dizer, o que ele não mede e por que a distância não é sobre acesso a ferramenta. Você vai saber situar sua organização na curva, escolher o fluxo certo para virar agente, entender as capacidades que já existem e montar governança antes de dar trabalho real a um agente persistente.
 
 ## Como usar esta lista
 
@@ -34,7 +34,7 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
 ## O que a OpenAI mediu, e com que régua
 
-O que saiu é um relatório do time de Economic Research da OpenAI sobre o comportamento de quem paga ChatGPT Enterprise. A cada mês, as empresas elegíveis dessa base são ordenadas pelo volume de token de saída gerado por usuário ativo. A OpenAI toma como unidade a média diária de tokens de saída por usuário ativo nas empresas típicas, o que significa que tudo na curva é comparação de volume de trabalho entregue por pessoa, não de resultado de negócio.
+O que saiu é um relatório do time de Economic Research da OpenAI sobre o comportamento de quem paga ChatGPT Enterprise. A cada mês, as empresas elegíveis dessa base são ordenadas pelo volume de token de saída gerado por usuário ativo. Na curva, a unidade 1× é o token de saída por usuário ativo das empresas típicas em setembro de 2025, o que significa que tudo nela é comparação de volume de tokens por pessoa, não de resultado de negócio.
 
 A curva é cortada em duas pontas. Empresa típica é a que está entre o 45º e o 55º percentil de token de saída mensal por usuário ativo, a faixa da mediana. Empresa de fronteira é o top 10%, quem mais gerou no mês. Isso importa porque te coloca numa curva medida, com posição relativa verificável, em vez de numa promessa de mercado.
 
@@ -51,11 +51,11 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
 Isolado, nenhum desses números diz nada. Eles só fazem sentido contra a base que a OpenAI escolheu: a empresa típica de setembro de 2025, que vale 1. Leia cada valor como distância em relação a esse ponto de partida.
 
-Tenha duas perguntas em mente ao ler a lista: quem andou e quem saiu da curva. As típicas mais que dobraram o próprio uso no último ano e, ainda assim, o buraco entre os dois grupos abriu quase dois terços em seis meses. Crescimento geral não explica o movimento. Quem acelerou, acelerou mais rápido do que todo mundo ao redor, e o padrão se mantém entre setores, geografias e tamanhos diferentes de empresa.
+Tenha duas perguntas em mente ao ler a lista: quem andou e quem saiu da curva. As típicas mais que dobraram o próprio uso em 2026 e, ainda assim, o buraco entre os dois grupos abriu quase dois terços entre maio e novembro de 2026. Crescimento geral não explica o movimento. Quem acelerou, acelerou mais rápido que todos ao redor, e o padrão se mantém entre setores, geografias e tamanhos de empresa.
 
 - 1×: a empresa típica em setembro de 2025, a base de tudo. É referência de comparação, não uma quantidade absoluta de tokens.
 - 2,4×: já no ponto de partida da série, em setembro de 2025, a fronteira aparece a 2,4 vezes a típica. A distância não nasceu em 2026.
-- 4,9×: o gap entre típicas e fronteira em maio de 2026. É o número do meio do ano, calculado com o método anterior à revisão da OpenAI.
+- 4,9×: o gap entre típicas e fronteira em maio de 2026. Saiu com o de novembro, na publicação em que a OpenAI revisou o cálculo do gap.
 - 8,1×: o gap em novembro de 2026, ou seja, a fronteira gerando 8,1 vezes mais token de saída por usuário ativo que a típica. Corresponde à abertura de quase dois terços em seis meses.
 - 2,5×: as típicas em novembro de 2026 contra a própria base de setembro de 2025. Significa que a mediana andou, mas andou muito menos que a ponta.
 - 19,9×: a fronteira em novembro de 2026 contra a típica de setembro de 2025. No texto corrido a OpenAI arredonda para 20 vezes; o gráfico traz 19,9.
@@ -73,7 +73,7 @@ O que mudou a conta foi a fatia de token de saída vindo de produto agêntico. A
 
 A trajetória dessa fatia é o dado mais informativo do relatório: um ano antes de novembro de 2026 ela era de 3%, toda do Codex; seis meses antes, 38%; no fim de novembro de 2026, chegou a 76% do token de saída empresarial. Foram seis meses para dobrar, partindo de uma base que já era relevante.
 
-Interprete a curva pelo tipo de pedido que ela revela. Saiu pergunta, entrou delegação. Se hoje praticamente todo o uso de IA da sua empresa acontece numa janela de pergunta e resposta, você está do lado típico por definição de medição, independentemente de quantas licenças comprou.
+Interprete a curva pelo tipo de pedido que ela revela. Saiu pergunta, entrou delegação. Se praticamente todo o uso de IA da sua empresa hoje acontece numa janela de pergunta e resposta, isso não a classifica: empresa típica é a entre o 45º e o 55º percentil de token de saída por usuário ativo.
 
 - 3%: a fatia de token agêntico um ano antes de novembro de 2026, toda vinda do Codex.
 - 38%: a fatia seis meses antes, quando o agente já era parte do uso mas ainda minoritário.
@@ -102,9 +102,9 @@ Imagine que a mesma pessoa trabalha num banco e numa fábrica: pelo setor, ela e
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
-## As capacidades que já existem no plano empresarial
+## As capacidades que já existem e são pouco usadas
 
-Existe um degrau que quase ninguém nomeia: recursos que já estão disponíveis no plano empresarial e que a maioria das organizações não usa. Eles não dependem de modelo novo nem de contrato novo; dependem de configuração e de alguém que decida ligar. A OpenAI usa os próprios números internos para mostrar o tamanho dessa folga, lembrando que opera sob restrições diferentes das da maioria das empresas, então o percentual interno é referência do possível, não meta obrigatória.
+Existe um degrau que quase ninguém nomeia: recursos que já existem e que, mesmo nas empresas de fronteira, ainda têm bastante espaço para adoção. A OpenAI usa os próprios números internos para mostrar o tamanho dessa folga, lembrando que opera sob restrições diferentes das da maioria das empresas, então o percentual interno é referência do possível, não meta obrigatória.
 
 Ferramenta de navegador e computador é o que deixa o agente clicar, navegar e operar software, inclusive sistema legado sem integração dedicada. É apontada como força particular dos modelos mais recentes. Mais de 75% do pessoal da OpenAI usa com regularidade, contra 15% nas empresas de fronteira e 2% nas típicas. Nessa modalidade de uso, agente operando site e software é 7 vezes mais comum na fronteira do que nas típicas.
 
@@ -122,11 +122,11 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
 ## Asana, BNY e Amplitude na prática
 
-Os três casos publicados pela OpenAI não tratam do mesmo tipo de trabalho, e é isso que os torna didáticos: um é de engenharia, um é jurídico e um é de produto. Os três têm a mesma estrutura interna, uma tarefa que já existia, dividida em partes, entregue a agentes que trabalham ao mesmo tempo ou de forma contínua. Em todos, os números foram contados pelas próprias empresas.
+Os três casos publicados pela OpenAI não tratam do mesmo tipo de trabalho, e é isso que os torna didáticos: um é de engenharia, um é jurídico e um é de produto. Os três aplicam agentes a trabalho real: em paralelo na Asana, na conferência de contratos no BNY e em análise contínua na Amplitude.
 
 Repare no mecanismo, porque ele se repete: não foi um agente mais rápido, foi paralelismo e responsabilidade fixa. Dividir a tarefa e tocar várias frentes ao mesmo tempo só aparece quando alguém delega de fato. E manter um agente cuidando de um tema para sempre, sem esperar pedido, só funciona quando o processo está documentado e o objetivo é claro.
 
-- Asana, engenharia: um sistema de teste desatualizado tornava o código mais difícil de fazer subir. A estimativa interna, no ritmo anterior, era de cerca de cinco anos; a migração saiu em cerca de duas semanas, com até 4 agentes do Codex em paralelo, cada um num pedaço do trabalho. O número de cinco anos era a expectativa da própria Asana antes da migração.
+- Asana, engenharia: um sistema de teste desatualizado tornava o código mais difícil de atualizar. A estimativa interna, no ritmo anterior, era de cerca de cinco anos; a migração saiu em cerca de duas semanas, com até 4 agentes do Codex em paralelo, cada um num pedaço do trabalho. O número de cinco anos era a expectativa da própria Asana antes da migração.
 - BNY, jurídico: um agente confere cláusula de contrato contra as políticas do banco e as exigências regulatórias que mudam o tempo todo. São mais de 3.000 acordos de fornecedor por ano e o tempo de revisão caiu 75%. O contrato não some da mesa: sai a triagem, e o advogado entra onde há julgamento, não onde há leitura repetida.
 - Amplitude, produto: roda um agente que não espera pedido. Ele analisa continuamente como o cliente usa o produto, encontra oportunidade de melhoria e já propõe solução. Pela estimativa da própria empresa, uma melhoria que levava um mês sai em um ou dois dias.
 - O ganho de cada caso vem de uma alavanca diferente: paralelismo na Asana, triagem automatizada no BNY, responsabilidade contínua na Amplitude. Ao olhar o seu fluxo, identifique qual das três alavancas você tem à mão.
@@ -139,7 +139,7 @@ A OpenAI descreve a evolução da IA como um caminho em boa parte previsível, e
 
 Numa empresa agêntica, as pessoas definem a direção e os agentes persistentes perseguem objetivos ao longo do tempo, identificando problemas e oportunidades sem pedido explícito. A consequência para quem decide é direta: agente persistente deixa de ser experimento de equipe de inovação e vira operação padrão, com dono, orçamento e revisão de resultado.
 
-Cada degrau da escada durou cerca de um ano, o que ajuda a dimensionar o próximo. A preparação que rende em 2027 é o processo que você documenta e o acesso que você organiza agora, porque agente sem processo é exatamente o que falta nos degraus anteriores.
+Os degraus vieram em 2022, 2024, 2025 e 2026, e a OpenAI aposta no próximo para 2027. A preparação que rende em 2027 é o processo que você documenta e o acesso que você organiza agora, porque agente sem processo é o que falta nos degraus anteriores.
 
 - 2022: o lançamento do ChatGPT abre a era dos chatbots.
 - 2024: chegam os modelos de raciocínio, capazes de resolver problemas complexos.
@@ -165,7 +165,7 @@ Segundo passo. A OpenAI sugere olhar onde agentes sempre ligados, como o Dots, p
 
 O desenho é em degraus. Você dá um objetivo claro e estreito, observa o resultado e amplia a responsabilidade conforme o agente prova que funciona. Isso protege você de dois modos: evita entregar escopo largo demais para algo que ainda não demonstrou confiabilidade, e cria o histórico de acertos que justifica a ampliação diante de quem aprova.
 
-O caso da Amplitude mostra o formato acabado, um agente que investiga problema de cliente, desenvolve soluções possíveis e avalia resultado de experimento enquanto ninguém está olhando. Antes de copiar esse padrão, defina em uma frase o objetivo do agente e o que contaria como falha dele.
+No caso da Amplitude, um agente de IA analisa continuamente como os clientes usam os produtos, identifica oportunidades de melhoria e propõe soluções. Antes de copiar esse padrão, defina em uma frase o objetivo e o que contaria como falha.
 
 - Escolha uma atividade recorrente e escreva o objetivo do agente numa frase única e verificável.
 - Comece com escopo pequeno e um resultado esperado por rodada, por exemplo um relatório por semana com fonte dos dados.
@@ -220,7 +220,7 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
 ## Medir o seu gap: Sign in with ChatGPT
 
-Para sair do achismo existe uma porta aberta agora pela primeira vez. Com a conta do ChatGPT Enterprise, o recurso Sign in with ChatGPT compara a sua organização com as empresas de fronteira em vários benchmarks de uso, na mesma régua que aparece nos números do relatório.
+Para sair do achismo existe uma porta aberta pela primeira vez, em 15/12/2026. No ChatGPT Enterprise, o Sign in with ChatGPT compara sua organização às de fronteira em benchmarks de uso, na mesma régua do relatório — só a usuários selecionados, com aval do administrador.
 
 O acesso tem condicionante: entram clientes empresariais selecionados, e o administrador precisa aprovar o acesso ao Enterprise Signals, o painel onde esses indicadores ficam. Antes de montar agente novo, vale puxar esse número para saber em que andar do gráfico você está, porque a decisão muda conforme a distância.
 
@@ -242,7 +242,7 @@ Esse conjunto de números tem moldura, e conhecê-la é o que separa usar o dado
 - Token de saída por usuário ativo mede volume de trabalho entregue pela IA por pessoa. Não é receita, não é lucro e não é qualidade do trabalho.
 - Os resultados de Asana, BNY e Amplitude são contados pelas próprias empresas. No caso da Asana, os cerca de cinco anos eram a expectativa anterior à migração, e no da Amplitude o prazo é estimativa da empresa.
 - A OpenAI reconhece que opera sob restrições diferentes das da maioria das empresas, então seus percentuais internos de uso de navegador, plugin e skill são referência de até onde dá para ir, não benchmark obrigatório.
-- Os cinco passos publicados são recomendação de líderes de empresa para a transição a empresas agênticas, não resultado medido de implantação.
+- Os cinco passos da OpenAI são recomendação a líderes de empresa para a transição a empresas agênticas, não resultado medido de implantação.
 - Governança não é etapa opcional do fim da lista: sem identidade própria, acesso mínimo, aprovação humana e monitoramento com possibilidade de intervenção, o agente opera sem dono e sem freio.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
@@ -266,7 +266,7 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 - Sign in with ChatGPT: porta de entrada que compara a sua organização com as empresas de fronteira em benchmarks de uso.
 - Modelo de raciocínio: classe de modelo apresentada pela OpenAI em 2024, voltada a resolver problemas complexos.
 - Proxy: variável usada como substituta observável de um comportamento que não dá para medir diretamente; aqui, o tipo de produto substitui a intenção de uso.
-- Percentil: posição de um valor numa curva ordenada; a mediana fica entre o 45º e o 55º percentil.
+- Percentil: posição numa curva ordenada; a mediana é o 50º; empresa típica, entre 45º e 55º.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
@@ -290,9 +290,9 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 - O relatório cita o lançamento Skydive como reforço recente da capacidade de uso de computador pelos modelos.
 - A nota de rodapé que define 1× como a média diária de tokens de saída por usuário ativo nas empresas típicas em novembro de 2026.
 - A publicação The judgement bubble, de 15 de dezembro de 2026, listada na seção Intelligence Age.
-- A publicação Dynamic Weird Machine, de 15 de dezembro de 2026, na seção Programming Research.
+- A publicação Dynamic Weird Machine Programming, de 15 de dezembro de 2026, na seção Research.
 - A publicação Is insurance the answer?, de 14 de dezembro de 2026, e Preserving human understanding in the age of superintelligence, de 14 de dezembro de 2026.
 - Introducing GPT-6.3 Astra e a respectiva System Card, ambos de 11 de dezembro de 2026, além de Reconstructing molecular structures with AI, de 10 de dezembro de 2026.
 - How much water and electricity does AI use?, de 9 de dezembro de 2026, e Millennium expands access to OpenAI models and expertise, de 8 de dezembro de 2026.
-- No newsroom, aparecem Introducing Images 2.6 e GPT-6 and Intelligent UI for everyone, de 7 de outubro de 2026.
-- Parcerias listadas no newsroom: OpenAI e Salesforce ampliando a parceria em 2 de dezembro de 2026 e OpenAI e AWS em 1 de dezembro de 2026, além de Le Groupe Figaro em 18 de novembro de 2026 e Astra for Law em 17 de novembro de 2026.
+- No newsroom, aparecem GPT-6 and Intelligent UI for everyone, de 7 de outubro de 2026, e Introducing Images 2.6.
+- Parcerias listadas no newsroom: OpenAI e Salesforce ampliando a parceria em 2 de dezembro de 2026 e OpenAI e AWS em 1 de dezembro de 2026, além de Le Groupe Figaro em 18 de novembro de 2026.
