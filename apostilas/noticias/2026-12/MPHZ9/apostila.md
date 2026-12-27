@@ -2,7 +2,7 @@
 
 _2026-12-17 · noticia_
 
-A Meta abriu no seu blog de engenharia como usa um pipeline de IA em cinco etapas para caçar falha de privacidade no próprio código — e publicou os prompts das três primeiras para você montar a sua versão. Esta apostila percorre o pipeline etapa por etapa: o que cada uma recebe, o que entrega, por que existe e onde ela quebra. Você vai entender por que a parte difícil não é ler o código, e sim transformar a promessa escrita em requisito testável, e vai poder copiar os três prompts, trocar os campos entre < > pelos dados do seu produto e rodar a primeira checagem ainda hoje. Sai da leitura com um mapa de controles, uma biblioteca inicial de modos de falha e a lista do que você ainda não consegue provar quando alguém pergunta como trata um pedido de exclusão.
+A Meta abriu no seu blog de engenharia como usa um pipeline de IA em cinco etapas para caçar falha de privacidade no próprio código — e publicou os prompts das três primeiras para você montar a sua versão. Esta apostila percorre o pipeline etapa por etapa: o que cada uma recebe, o que entrega, por que existe e onde ela quebra. Você vai entender por que a parte difícil não é ler o código, e sim transformar a promessa escrita em requisito testável, e vai poder copiar os quatro prompts (um na etapa 1, um na 2, dois na 3), trocar os campos entre < > pelos dados do seu produto e rodar a primeira checagem ainda hoje. Sai da leitura com um mapa de controles, uma biblioteca inicial de modos de falha e a lista do que você ainda não consegue provar quando alguém pergunta como trata um pedido de exclusão.
 
 ## O que a Meta abriu
 
@@ -12,7 +12,7 @@ _Da biblioteca interna de exigências até a checagem contra a base de código r
 
 A Meta publicou no Engineering at Meta, o blog de engenharia da empresa, como está usando um pipeline de IA para procurar vulnerabilidades de privacidade no próprio código. O texto descreve uma esteira de etapas encadeadas que entra com a biblioteca interna de exigências de privacidade, torna cada uma específica o bastante para ser testada e roda essa checagem contra a base de código real. Não é vazamento nem anúncio de produto: é a empresa contando a abordagem dela e liberando prompts de amostra para que outra pessoa construa a própria versão.
 
-São cinco etapas encadeadas, e os três prompts publicados cobrem as três primeiras. As duas primeiras definem como o código deveria funcionar; as três últimas examinam como ele funciona de verdade e testam onde pode falhar em entregar o prometido. A Meta afirma que essa parte final é território conhecido — o mesmo trabalho de busca, checagem e triagem que a análise de código assistida por IA já faz bem na área de segurança.
+São cinco etapas encadeadas, e os quatro prompts publicados cobrem as três primeiras. As duas primeiras definem como o código deveria funcionar; as três últimas examinam como ele funciona de verdade e testam onde pode falhar em entregar o prometido. A Meta afirma que essa parte final é território conhecido — o mesmo trabalho de busca, checagem e triagem que a análise de código assistida por IA já faz bem na área de segurança.
 
 A empresa apresenta o trabalho como experimental e como um acréscimo às camadas de proteção que já usa: expertise humana, sistemas automáticos de detecção e processos de revisão estabelecidos ao longo do ciclo de desenvolvimento. E diz com todas as letras que nenhuma abordagem isolada pega toda falha potencial de privacidade — motivo pelo qual continua investigando novas formas de complementar as proteções existentes. O objetivo declarado é identificar risco de privacidade mais cedo no ciclo de desenvolvimento do produto.
 
@@ -65,9 +65,9 @@ A primeira etapa produz um conjunto de exigências de privacidade específico o 
 
 No caso da exclusão, a etapa exige escrever quatro pontos: o que conta como dado da pessoa e em quais sistemas ele fica; o que significa apagar, ou seja, se desvincular basta ou se anonimizar serve; como tratar backups e cópias derivadas; com que rapidez e com que confiabilidade a exclusão tem de acontecer. Juntos, esses quatro pontos é que fazem uma exigência virar requisito.
 
-O prompt publicado faz três operações sobre o que você já tem: junta itens repetidos, liga cada requisito à exigência que ele sustenta e destaca perguntas abertas e termos ambíguos que precisam de esclarecimento de especialista antes de servirem para avaliar a implementação. A Meta afirma que chegar a requisitos específicos e testáveis é boa parte do trabalho e pede pensamento cuidadoso e nuances entre legal, compliance e engenharia — e que esse esforço inicial é o que torna a ferramenta de teste significativamente mais eficaz.
+O prompt publicado consolida itens sobrepostos, propõe requisitos testáveis e específicos do produto, liga cada um à exigência que ele sustenta e destaca perguntas abertas e termos ambíguos que precisam de esclarecimento de especialista antes de servirem para avaliar a implementação. A Meta afirma que chegar a requisitos específicos e testáveis é boa parte do trabalho e pede pensamento cuidadoso e nuances entre legal, compliance e engenharia — e que esse esforço inicial é o que torna a ferramenta de teste significativamente mais eficaz.
 
-O resultado esperado de uma rodada bem-feita não é relatório pronto. É sair com a lista do que ainda não dá para testar.
+O resultado esperado desta etapa não é um relatório pronto. É um conjunto de requisitos de privacidade específicos o bastante para serem testados.
 
 - Entrada: as exigências de privacidade aplicáveis ao produto, a base de código e os tipos de dado que ele trata.
 - Saída: requisitos testáveis e específicos do produto, cada um vinculado à exigência que sustenta, mais perguntas abertas e termos ambíguos marcados.
@@ -162,7 +162,7 @@ Fonte: <https://engineering.fb.com>
 
 Depois do crivo vem a passada de severidade. A Meta diz com todas as letras que achar problema potencial é fácil, e que o valor está em aparar a lista até sobrar um conjunto pequeno, de alta confiança e alto sinal, antes de chamar alguém. Um achado válido não tem o mesmo peso de outro, e alguns pedem atenção humana antes.
 
-A ordem da fila é decisão de produto, não de ferramenta. O revisor humano usa contexto de produto e evidência técnica para dizer se cada achado representa um problema confirmado — a IA entrega a fila organizada, não a decisão tomada.
+A ferramenta ordena a fila por severidade; a confirmação é humana. O revisor humano usa contexto de produto e evidência técnica para dizer se cada achado representa um problema confirmado — a IA entrega a fila organizada, não a decisão tomada.
 
 É nessa última peça que o pipeline fecha o ciclo: ela devolve para gente o que só gente pode julgar, e é o que sustenta a promessa de encontrar risco mais cedo no ciclo de desenvolvimento.
 
@@ -182,7 +182,7 @@ Números ajudam a dimensionar o trabalho, mas cada um vale dentro do recorte em 
 
 - 76% de achados verdadeiros: a taxa de achados que se confirmaram, alcançada pela Meta ao longo de meses de teste e iteração, na base de código dela. Não é a taxa que outra empresa vai ter no próprio produto, e o número não diz quantas falhas o pipeline deixa de fora.
 - Cinco etapas encadeadas: as duas primeiras definem como o código deveria funcionar e as três últimas testam como ele funciona de verdade. A assimetria é o retrato do esforço: a parte conceitual vem antes da parte técnica.
-- Três prompts de amostra publicados, um para cada uma das três primeiras etapas; a checagem e a priorização por severidade ficam por conta do processo interno de quem usar a abordagem.
+- Quatro prompts de amostra publicados, cobrindo das exigências à busca no código; a checagem e a priorização por severidade ficam por conta do processo interno de quem usar a abordagem.
 - Quatro pontos para transformar a exclusão em requisito testável: definição de dado da pessoa e onde fica, definição de apagar, tratamento de backups e cópias derivadas, rapidez e confiabilidade. São o que separa uma promessa de um teste.
 - Dois tipos de controle coletados na etapa 2: os provados no repositório e os que a exigência pede mas não aparecem. O segundo grupo costuma ser onde mora o problema.
 - Quatro modos de falha hipotéticos listados para a exclusão. São exemplos de hipótese, não catálogo completo: a biblioteca de cada empresa cresce com o histórico dela.
@@ -192,13 +192,13 @@ Fonte: <https://engineering.fb.com>
 
 ## A parte cara é o começo
 
-A Meta conta que transformar exigência de privacidade em algo testável foi o trecho mais difícil de todo o pipeline. Requisito precisa de detalhe específico do produto antes de conseguir guiar análise de código, e termo ambíguo ou pergunta aberta pedem esclarecimento de especialista primeiro. É esforço de gente, reunindo legal, compliance e engenharia na mesma mesa, e não esforço de modelo.
+A Meta conta que transformar exigência de privacidade em algo testável foi o trecho mais difícil de todo o pipeline. Requisito precisa de detalhe específico do produto antes de conseguir guiar análise de código, e termo ambíguo ou pergunta aberta pedem esclarecimento de especialista primeiro. A IA ajuda a propor requisitos testáveis, mas o trabalho pede análise cuidadosa de legal, compliance e engenharia.
 
 Outra franqueza da publicação: a etapa de modos de falha é onde a própria Meta vê a maior oportunidade de melhoria. Uma biblioteca mais rica e melhor organizada puxa para cima a qualidade de tudo o que vem depois dela, porque cada etapa seguinte usa esse repertório como lente. Cobrir mais exigências e mais produtos e encurtar o tempo de cada rodada são as prioridades de curto prazo declaradas.
 
 O pipeline foi desenhado para rodar de novo, com regularidade, porque exigência e código mudam e novos problemas vão sendo abertos. Uma rodada isolada documenta o estado de um dia; a proteção vem do ciclo repetido.
 
-E nem todo achado é bug. Parte dos achados não era falha de código, e sim ambiguidade na própria exigência — e a empresa afirma que esses tiveram utilidade igual, porque obrigaram o time a escrever o que até então estava na cabeça das pessoas.
+E nem todo achado é bug. Parte dos achados não era falha de código, e sim ambiguidade na própria exigência — e a empresa afirma que esses tiveram utilidade igual.
 
 Fonte: <https://engineering.fb.com>
 
@@ -208,7 +208,7 @@ Imagine que você mantém o backend de um app que guarda currículo e foto de us
 
 Comece pela etapa 1. Troque <product> pelo nome do serviço, <source code> pela base que trata aquele dado e <types of data> por currículo, foto e telefone de contato. O ganho da primeira rodada não é um relatório: é descobrir que apagar nunca foi definido. Desvincular o currículo da conta basta, ou o arquivo precisa sumir do armazenamento de objetos? E os backups e as cópias derivadas entram na promessa?
 
-A etapa 2 tende a mostrar o buraco mais comum: o ponto do código onde um produto novo começou a guardar dado pessoal e nunca foi ligado à rotina de exclusão. Não é uma falha de segurança, ninguém invade nada, e por isso mesmo nenhum teste de segurança estava procurando por aquilo. O inventário de dados pessoais é o que faz a exclusão chegar em todos os lugares onde o dado mora.
+A etapa 2 pode mostrar um buraco deste tipo: o ponto do código onde um produto novo começou a guardar dado pessoal e nunca foi ligado à rotina de exclusão. Não é uma falha de segurança, ninguém invade nada, e não há o que um atacante explorar ali. O inventário de dados pessoais é o que faz a exclusão chegar em todos os lugares onde o dado mora.
 
 Na etapa 3, a suspeita vira achado com caminho de código e commit. A etapa 4 é onde o seu contexto interno entra: sem histórico de problemas registrados e sem discussão de escalada arquivada, a checagem fica mais fraca, e é aí que disparar com um usuário de teste e ler o log vale mais que qualquer prompt bem escrito.
 
