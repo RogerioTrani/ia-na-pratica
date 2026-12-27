@@ -106,7 +106,7 @@ Fonte: <https://artificialanalysis.ai/models/glm-5-4/providers>
 
 ## Onde o modelo está no ranking
 
-Antes de escolher o provedor, vale saber a posição do modelo. Na página inicial da Artificial Analysis, o GLM-5.4 (Max) fica sempre entre a 14ª e a 15ª posição nas colunas de capacidade, entre os modelos listados na tabela de índices por capacidade. No mesmo quadro, o Claude Fable 5.2 (Max) aparece em primeiro ou segundo lugar nas mesmas colunas.
+Antes de escolher o provedor, vale decidir o modelo. Na comparação de modelos da Artificial Analysis, entre os de maior inteligência estão o Claude Fable 5.2 (max) e o GPT-6.3 Astra (max).
 
 Essa posição não diz nada sobre a sua tarefa específica, mas mostra que, na comparação de capacidade, o modelo não está no topo. Por isso, a escolha do provedor serve para quem já decidiu usar este modelo. Quem ainda está escolhendo entre modelos deve comparar capacidade antes de comparar provedores.
 
