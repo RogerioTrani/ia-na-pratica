@@ -1,4 +1,4 @@
-# Um prompt só no Suno pode tirar a receita da faixa no YouTube
+# Faixa 100% IA do Suno pode perder a receita no YouTube
 
 _2026-12-08 · noticia_
 
@@ -48,26 +48,26 @@ Fonte: <https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-
 
 Outras plataformas também endureceram. Bandcamp e iHeartRadio já baniram música de IA. A Deezer planeja um botão para o ouvinte filtrar essas faixas. Assim, mesmo que uma plataforma aceite a sua faixa, outra pode escondê-la do público.
 
-A Tidal, serviço de streaming do grupo Block, anunciou no mês passado que vai remover música de IA. Antes disso, já tinha desmonetizado essas faixas no começo do ano. Segundo a TechCrunch, 94% dessas faixas removidas vieram do Suno. Quem usa a ferramenta está, portanto, no centro dessa limpeza.
+A Tidal, serviço de streaming do grupo Block, anunciou em novembro que vai remover música de IA. Antes disso, já tinha desmonetizado essas faixas no começo do ano. Segundo a TechCrunch, 94% dessas faixas vieram do Suno. Quem usa a ferramenta está, portanto, no centro dessa limpeza.
 
 Fonte: <https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/>
 
 ## Os números
 
-![Contador mostra 94%, a fatia das faixas removidas pela Tidal que vieram do Suno.](figuras/07-os-numeros.png)
+![Contador mostra 94%, a fatia das faixas de IA na mira da Tidal que vieram do Suno.](figuras/07-os-numeros.png)
 
-_Contador mostra 94%, a fatia das faixas removidas pela Tidal que vieram do Suno._
+_Contador mostra 94%, a fatia das faixas de IA na mira da Tidal que vieram do Suno._
 
 Os dois números desta notícia têm recortes diferentes. Leia cada um com o que ele mede e o que não mede.
 
-- Mais de 80%: é a fatia das faixas do Suno feitas no modo personalizado, com letra, estilo e título em campos separados. Mostra que a maioria dos usuários já trabalha em campos que a regra proposta considera envolvimento humano. Não diz quanto de intervenção humana cada faixa teve.
-- 94%: é a fatia das faixas que a Tidal removeu e que vieram do Suno, segundo a TechCrunch. Mostra o peso do Suno nessa remoção específica. Não diz quantas faixas a Tidal removeu no total, nem o que acontece com faixas de outras ferramentas.
+- Mais de 80%: é a fatia das faixas do Suno feitas no modo personalizado, com letra, estilo e título em campos separados. Não diz quanto de intervenção humana cada faixa teve.
+- 94%: é a fatia das faixas de IA na mira da Tidal que vieram do Suno, segundo a TechCrunch. Mostra o peso do Suno nessa remoção específica. Não diz quantas faixas a Tidal vai remover no total, nem o que acontece com faixas de outras ferramentas.
 
 Fonte: <https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/>
 
 ## O que muda para você
 
-Exemplo: você escreve um único prompt longo, que descreve tudo de uma vez, e gera a faixa inteira. Pela proposta, esse caso é o que o rótulo avisa como um único prompt de baixo esforço. Mas a regra não diz se um prompt longo conta como baixo esforço, então o resultado ainda não está fechado.
+Exemplo: você escreve um único prompt longo, que descreve tudo de uma vez, e gera a faixa inteira. A proposta prevê um aviso no rótulo para um único prompt de baixo esforço. Mas não está claro se um prompt longo conta como baixo esforço, então o resultado ainda não está fechado.
 
 Exemplo: você separa a letra no campo próprio, gera uma versão, ajusta o estilo em outra etapa e refina o título depois. Pela proposta, isso são vários prompts, e cada um conta como envolvimento humano, mesmo que a IA tenha gerado a música. O seu processo fica mais fácil de explicar a quem precisa aprovar a faixa.
 
