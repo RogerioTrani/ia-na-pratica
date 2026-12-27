@@ -1,4 +1,4 @@
-# Anthropic e OpenAI na mira de hackers da China nesta sexta
+# Anthropic e OpenAI vulneráveis a hackers chineses em 4/12
 
 _2026-12-05 · noticia_
 
@@ -6,7 +6,7 @@ Esta apostila explica o alerta publicado pelo Financial Times de que os modelos 
 
 ## O fato
 
-Na sexta-feira, o Financial Times publicou uma reportagem dizendo que os sofisticados modelos de inteligência artificial da Anthropic e da OpenAI continuam altamente vulneráveis a hackers chineses e de outros países.
+Na sexta-feira, 4 de dezembro de 2026, o Financial Times publicou uma reportagem dizendo que os sofisticados modelos de inteligência artificial da Anthropic e da OpenAI continuam altamente vulneráveis a hackers chineses e de outros países.
 
 A reportagem cita análises de segurança que identificaram a potencial exposição desses sistemas a usos indevidos. O alerta trata de exposição potencial, ou seja, de uma vulnerabilidade apontada pelas análises, e não de um ataque específico a um produto.
 
