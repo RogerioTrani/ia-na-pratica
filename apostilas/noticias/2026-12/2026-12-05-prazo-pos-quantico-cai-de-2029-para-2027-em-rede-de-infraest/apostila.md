@@ -113,7 +113,7 @@ Exemplo: imagine um site cujo tráfego passa pela Cloudflare, mas cujo servidor 
 ## Para onde ir depois
 
 - Veja no painel da Cloudflare quanto do seu tráfego já é criptografado de forma pós-quântica e acompanhe essa parcela ao longo do tempo.
-- Acompanhe o primeiro marco do cronograma, previsto para o fim de 2026, com os componentes-chave da autoridade certificadora interna.
+- Acompanhe o primeiro marco do cronograma, previsto para o fim de 2026, com todos os componentes-chave dos sistemas já pós-quânticos.
 - Leia o anúncio original no blog da Cloudflare, que detalha os Merkle Tree Certificates e a autoridade certificadora pós-quântica.
 
 ## Além do vídeo
