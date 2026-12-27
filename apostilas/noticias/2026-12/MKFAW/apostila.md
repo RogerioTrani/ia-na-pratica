@@ -1,4 +1,4 @@
-# Seu agente sempre pede a GPU mais cara
+# Neste teste, o agente pediu GPUs caras
 
 _2026-12-19 · noticia_
 
@@ -46,7 +46,7 @@ O exemplo usa o conjunto de dados público Banking77, composto por consultas de 
 
 O trabalho do modelo é devolver exatamente uma das 77 etiquetas predefinidas para cada consulta. Um modelo que coloca cada mensagem na categoria certa ajuda o time de suporte a rotear pedidos mais rápido e a trazer a resposta correta mais cedo. É um problema relativamente estruturado: o espaço de saída é fechado e conhecido, o que muda completamente o cálculo de custo e o tipo de técnica que faz sentido.
 
-O conjunto já vem dividido em treino e teste, com cerca de 10.000 linhas no treino e 3.000 no teste. O conjunto de teste é reservado justamente para medir como o modelo se comporta em consultas que ele nunca viu. O agente aceita conjuntos de dados em formato JSONL,上传 direto ou importados do Amazon SageMaker Catalog ou do Amazon Simple Storage Service (Amazon S3); no caso demonstrado, o dado já estava no S3 e o agente foi apontado para essa localização para adicioná-lo ao projeto.
+O conjunto já vem dividido em treino e teste, com cerca de 10.000 linhas no treino e 3.000 no teste. O conjunto de teste é reservado justamente para medir como o modelo se comporta em consultas que ele nunca viu. O agente aceita conjuntos de dados em formato JSONL, enviados direto ou importados do Amazon SageMaker Catalog ou do Amazon Simple Storage Service (Amazon S3); no caso demonstrado, o dado já estava no S3 e o agente foi apontado para essa localização para adicioná-lo ao projeto.
 
 Fonte: <https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/>
 
@@ -91,7 +91,7 @@ Fonte: <https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-mode
 
 A equipe recusou o primeiro rascunho e pediu, de propósito, modelos menores e mais baratos, porque classificação de intenção é um problema relativamente estruturado. O anúncio registra essa troca como prática recomendada: o agente initially propôs modelos base maiores e mais caros, e foi pedido a ele que tentasse modelos menores e de menor custo primeiro. O agente então escolheu quatro do SageMaker JumpStart para avaliar como base: Qwen 3.1-7B, Gemma 4 E4B, GPT-OSS 20B e Qwen 3.8-27B.
 
-Nenhum dos quatro passou nos critérios de acerto e rótulo válido do caso de uso. O modelo Qwen atingiu 0,549351 de acerto de intenção e 0,944156 de taxa de rótulo válido. O Gemma foi melhor, com 0,677273 de acerto de intenção, e atendeu o limiar de rótulo válido com 0,991883. Lendo assim: os dois modelos devolviam etiquetas válidas quase sempre, mas acertavam a intenção em menos de metade ou dois terços das consultas. Era exatamente a distância que a equipe queria medir.
+Nenhum dos quatro passou nos critérios de acerto e rótulo válido do caso de uso. O modelo Qwen atingiu 0,549351 de acerto de intenção e 0,944156 de taxa de rótulo válido. O Gemma foi melhor, com 0,677273 de acerto de intenção, e atendeu o limiar de rótulo válido com 0,991883. Lendo assim: os dois modelos devolviam etiquetas válidas quase sempre, mas acertavam a intenção em só cerca de 55% (Qwen) e 68% (Gemma) das consultas. Era exatamente a distância que a equipe queria medir.
 
 A equipe também escolheu fazer a base com modelos do Amazon Bedrock, motivada pela latência e por não precisar gerenciar infraestrutura. Com base no caso de uso e nas métricas alvo, o agente propôs avaliar os modelos Anthropic Claude Haiku 4.5 e Amazon Nova Micro 1.0. O Anthropic Claude Haiku 4.5 atingiu 0,75 de acerto, à frente do Gemma em 0,67. Em seguida, o time experimentou prompts para ver se uma formulação melhor fecharia essa distância.
 
@@ -147,7 +147,7 @@ Ao implantar o endpoint diretamente, o agente escolhe o tipo de instância padr�
 
 Essa medição responde perguntas de projeto: o processamento e a memória extras compram velocidade para o seu workload específico? Qual é a opção de custo mais baixo com desempenho igual às outras? Há capacidade suficiente do tipo de instância que você escolheu? O SageMaker AI sobe o modelo — aqui, o Gemma 4 E4B com o adaptador LoRA — em cada tipo de instância candidata, envia uma carga de trabalho com o formato da sua e mede métricas como tempo até o primeiro token, latência e vazão.
 
-No caso demonstrado, o padrão ml.g6e.xlarge deu o melhor equilíbrio entre custo e desempenho, e o endpoint foi deixado como estava. O que importa de entender é o método: a escolha da máquina deixa de ser opinião e passa a ser resultado de uma carga parecida com a sua rodando em cada candidata. Lembre que a otimização de inferência, por enquanto, aparece nas duas mesmas regiões do restante da experiência: Virgínia do Norte e Oregon.
+No caso demonstrado, o padrão ml.g6e.xlarge deu o melhor equilíbrio entre custo e desempenho, e o endpoint foi deixado como estava. O que importa de entender é o método: a escolha da máquina deixa de ser opinião e passa a ser resultado de uma carga parecida com a sua rodando em cada candidata. Lembre que, na publicação, a experiência do SageMaker AI optimizer estava em duas regiões: Virgínia do Norte (us-east-1) e Oregon (us-west-2).
 
 Fonte: <https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/>
 
@@ -168,7 +168,7 @@ Fonte: <https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-mode
 3. Descreva o caso de uso e a meta de qualidade ao agente e responda às perguntas de esclarecimento. Resultado esperado: um plano passo a passo para revisão e um projeto criado, com leaderboard e repositório Git.
 4. Entregue o conjunto de dados antes de fechar as métricas. Aceita-se JSONL, enviado direto ou importado do Amazon SageMaker Catalog ou do Amazon S3. Resultado esperado: o agente analisa os dados e propõe métricas mais ricas, porque consegue ver a distribuição e as categorias explicitamente.
 5. Rode o trabalho de perfil de rótulos quando houver muitos rótulos. Resultado esperado: a contagem de exemplos por rótulo e a identificação de etiquetas irregulares, como rótulo com maiúscula inicial ou com pontuação no fim, que quebrariam a comparação exata.
-6. Escolha o método de pontuação e os limiares. Verificações de código só servem quando a saída é um rótulo fechado; para texto livre, o juiz LLM ajuda. Resultado esperado: avaliadores criados — o verificador personalizado neste caso foi construído como uma função AWS Lambda — com limiares que você revise antes de aceitar.
+6. Escolha o método de pontuação e os limiares. Quando a saída é um rótulo fechado, como aqui, verificações de código podem bastar; para texto livre, o juiz LLM ajuda. Resultado esperado: avaliadores criados — o verificador personalizado neste caso foi construído como uma função AWS Lambda — com limiares que você revise antes de aceitar.
 7. Trate o primeiro plano de modelos como rascunho. Confira o custo estimado de cada opção, as quotas de serviço dos tipos de instância na sua região e os EULAs exigidos. Resultado esperado: uma lista de candidatos que cabe no orçamento e não trava por falta de capacidade.
 8. Se nenhum modelo base passar, aceite a otimização de prompt e compare dois números: o ganho nas linhas de prática e o ganho no teste reservado. Resultado esperado: você distingue prompt que aprendeu a regra de prompt que decorou exemplos.
 9. Se o prompt não bastar, faça o ajuste fino com a técnica que o agente recomenda para o seu caso — SFT quando há dados rotulados e a tarefa é estruturada — e confira o resultado na leaderboard contra os limiares. Resultado esperado: um modelo ajustado que passa ou não passa, com a comparação explicitada pelo próprio agente.
