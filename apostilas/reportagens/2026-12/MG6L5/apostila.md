@@ -2,11 +2,11 @@
 
 _2026-12-19 · reportagem_
 
-Esta apostila ensina cinco skills do Claude que transformam texto em peça visual interativa — Teardown, Anatomy, Factory, Tiny Charts e C-Code — e explica o que é uma skill, como ela muda a forma como o modelo responde e por que isso importa quando você precisa explicar um produto técnico para quem não vai esperar a sua fala.
+Esta apostila ensina cinco skills do Claude que transformam texto em peça visual, interativa no caso da Teardown: Teardown, Anatomy, Factory, Tiny Charts e C-Code. Explica o que é uma skill, como ela muda a resposta do modelo e por que importa quando você precisa explicar um produto técnico para quem não espera a sua fala.
 
 ## Como usar esta lista
 
-Esta lista cobre cinco skills do Claude que transformam texto em peça visual: Teardown, Anatomy, Factory, Tiny Charts e C-Code. As cinco têm a mesma lógica de trabalho: você entrega uma frase ou a descrição de um produto e recebe algo que a outra pessoa consegue olhar, girar e entender sozinha, sem narração sua por trás. Elas aparecem dentro do claude-melhores-skills, uma curadoria em português das melhores skills para o Claude, organizada em 23 frentes de trabalho, em que cada entrada diz o que instalar, para que serve e quando usar.
+Esta lista cobre cinco skills do Claude que transformam texto em peça visual: Teardown, Anatomy, Factory, Tiny Charts e C-Code. As cinco têm a mesma lógica de trabalho: você entrega uma frase ou a descrição de um produto e recebe algo que a outra pessoa consegue olhar e entender sozinha, sem narração sua por trás. À parte, o claude-melhores-skills é uma curadoria em português das melhores skills para o Claude, organizada em 23 frentes de trabalho, em que cada entrada diz o que instalar, para que serve e quando usar.
 
 A lista serve para quem precisa explicar coisa técnica: quem vende produto físico e mostra o miolo na chamada, quem apresenta arquitetura ou processo, quem publica dado difícil e precisa de um visual que segure quem está rolando o feed. Para cada skill você vai ler o que ela faz, para que serve, quando escolher ela em vez da vizinha, com que tecnologia ela trabalha e como dar o primeiro passo.
 
@@ -20,7 +20,7 @@ Existe diferença prática entre skill e plugin. A maioria das skills vem do eco
 
 O repositório de curadoria é catálogo, não espelho: cada skill aponta para o repositório original de quem criou, e crédito, código e licença continuam sendo do autor. O instalador do catálogo não copia nada para dentro dele — ele chama o comando de instalação para cada fonte, o que mantém a versão sempre atual e a licença íntegra. Na prática, você instala da mão de quem fez, e a curadoria só diz o que vale a pena e por quê.
 
-O pacote funciona em três lugares: o Claude Code, o Claude.ai, que é o Claude no navegador e nos aplicativos, e o Cowork. Não existe Claude Design como produto: os ambientes são esses três mais a API. E um ponto de atenção: não há nada instalado do lado de quem assiste quando a cena é entregue no navegador, o que é justamente o que torna essas skills úteis numa conversa com cliente.
+O pacote funciona em três lugares: o Claude Code, o Claude.ai, que é o Claude no navegador e nos aplicativos, e o Cowork. E um ponto de atenção: não há nada instalado do lado de quem assiste quando a cena é entregue no navegador, o que é justamente o que torna essas skills úteis numa conversa com cliente.
 
 Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 
@@ -30,8 +30,8 @@ O caminho mais curto até a primeira peça não é instalar tudo: é escolher um
 
 1. Escolha um objeto real que você explica toda semana numa chamada de venda: o produto montado, a embalagem, o aparelho que você usa todo dia. Resultado esperado: um objeto só, não uma lista de desejos.
 2. Escreva uma frase descrevendo esse objeto como você falaria em voz alta. Resultado esperado: uma frase sua, que é a entrada única da Teardown.
-3. Abra o catálogo e leia a entrada da skill escolhida, que diz o que instalar, para que serve e quando usar. Resultado esperado: você tem o comando de instalação exato antes de prometer qualquer coisa.
-4. Confira na matriz de compatibilidade em qual dos três ambientes essa skill entra de fato. Resultado esperado: você sabe se a demonstração roda no navegador da reunião ou se precisa do Claude Code aberto na sua máquina.
+3. Procure a skill escolhida no catálogo; se ela estiver lá, veja o que instalar, para que serve e quando usar. Resultado esperado: você sabe o que instalar antes de prometer qualquer coisa.
+4. Confira na matriz do catálogo em quais ambientes a skill roda de fato. Resultado esperado: você sabe se a demonstração roda no navegador da reunião ou se precisa do Claude Code aberto na sua máquina.
 5. Instale a skill, rode a cena e teste os três gestos: girar, abrir a carcaça, aproximar. Resultado esperado: você decide se a peça ensina mais que o seu slide antes de levá-la ao cliente.
 6. Meça o efeito na próxima reunião: comece por um objeto só e veja quanto sobra de explicação. Resultado esperado: você sabe se a cena substituiu a sua fala ou só enfeitou.
 
@@ -63,14 +63,14 @@ Escolha a Anatomy quando o objeto da conversa é o funcionamento, não a aparên
 - Tecnologia: animação de planta técnica, com o mecanismo funcionando peça por peça.
 - Entrada: um produto concreto ou uma ideia abstrata.
 - Quando escolher: o interlocutor precisa entender o interior antes de discutir preço, escopo ou viabilidade.
-- Ponto de atenção de ambiente: na matriz do catálogo, a linha de diagramas, onde aparece a anatomy, marca ✅ no Claude Code, ❌ no Claude.ai e.
+- Ponto de atenção de ambiente: na matriz do catálogo, a linha de diagramas, onde aparece a anatomy, marca ✅ no Claude Code e ❌ no Claude.ai, ou seja, é skill que pede ambiente.
 - Como começar: descreva o produto em uma frase e peça a planta técnica animada, conferindo antes a entrada do catálogo.
 
 Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 
 ## Factory
 
-A Factory é especialista em linhas de montagem 3D em miniatura. Ela mostra os gargalos reais do processo, e a escala vai de uma padaria de croissant até uma giga fábrica. A cena é pequena o suficiente para caber numa página de produto ou num post, mas carrega a informação de fluxo que um diagrama estático não carrega.
+A Factory é especialista em linhas de montagem 3D em miniatura. Ela mostra os gargalos reais do processo, e a escala vai de uma padaria de croissant até uma giga fábrica. A cena carrega a informação de fluxo que um diagrama estático não carrega.
 
 O argumento de venda dela é didático: se você precisa explicar por que a produção trava, a esteira entupindo no ponto exato ensina mais que um slide com setinha. O gargalo deixa de ser uma palavra num relatório e vira um lugar na tela, onde a peça para e acumula.
 
@@ -78,7 +78,7 @@ Escolha a Factory quando o assunto é processo, não objeto: throughput, fila, e
 
 - Tecnologia: linha de montagem 3D em miniatura, com gargalos visíveis no ponto do processo.
 - Escala coberta: de uma padaria de croissant até uma giga fábrica.
-- Formato de saída pensado para caber em página de produto ou post.
+- Linhas de montagem 3D em miniatura, do croissant à giga fábrica
 - Quando escolher: explicar por que a produção trava, onde está o gargalo e qual etapa merece investimento.
 - Como começar: descreva o processo em uma frase, com a etapa que você suspeita ser o gargalo, e peça a linha em miniatura.
 
@@ -162,25 +162,25 @@ Rodar em todo lugar não é a mesma coisa que funcionar em todo lugar. O mesmo a
 
 Nos ambientes que não são o Claude Code, o movimento é ligar Code Execution + Skills e subir a pasta da skill, ou apontar o repositório Git dela, em Settings → Capabilities → Skills. No Claude Code a skill é nativa. A legenda da matriz do catálogo é assim: ✅ funciona, ❌ não roda,.
 
-Leia a sua linha na tabela abaixo antes de marcar uma demonstração. As skills de visual que pedem geração de animação, diagrama ou vídeo são justamente as que mais frequentemente ficam fora do Claude.ai e aparecem como.
+Leia a sua linha na tabela abaixo antes de marcar uma demonstração. As skills de visual que pedem geração de animação, diagrama ou vídeo são justamente as que mais frequentemente ficam fora do Claude.ai.
 
-- Skills de processo, como o pacote superpowers: ✅ Claude Code, ✅ Claude.ai, ✅ Cowork.
-- Marketing e Produto & PM: ✅ nos três ambientes.
-- Dev de conhecimento, como react-expert, typescript-pro, supabase, secure-code-guardian e capacitor: ✅ nos três.
-- Design de geração, como frontend-design, canvas-design e ui-ux-pro-max: ✅ nos três.
-- Prompt e GSAP: ✅ nos três.
-- Design com hook ou dependência, como impeccable, huashu-design e logo-generator: ✅ Code, ❌ Claude.ai,.
-- Vídeo, nos conjuntos Remotion e HyperFrames: ✅ Code, ❌ Claude.ai,.
-- Browser e testes, como webapp-testing: ✅ Code, ❌ Claude.ai,.
-- Research local, como last30days: ✅ Code, ❌ Claude.ai,.
-- Diagramas, na linha que traz diagram-design e anatomy: ✅ Code, ❌ Claude.ai,.
-- Entender codebase, nas skills understand-: ✅ Code, ❌ Claude.ai,.
-- Forecast com modelo local, como timesfm-forecasting: ✅ Code, ❌ Claude.ai,.
-- Estatística em Python, como statsmodels: ✅ Code,.ai, ✅ Cowork.
-- Economia de token de instrução pura, como caveman, help, commit e review: ✅ nos três.
-- Economia de token com hook, script ou subagente, como compress, cavecrew, stats e TokenEconomizer: ✅ Code, ❌ Claude.ai,.
-- MCP-backed, como skill-builder, sentry-fix, Notion e Canva: ✅ no Claude Code com a ressalva ¹,.ai com ¹, ✅ no Cowork com ¹, porque dependem do MCP ou do conector ligado.
-- Resumo por símbolo na coluna Onde das tabelas do catálogo: 🟢 funciona em qualquer Claude, entre Code, Web e Cowork; 🔧 precisa de ambiente, ou seja, Code ou Cowork.
+- Skills de processo, como o pacote superpowers: ✅ Claude Code, ✅ Claude.ai.
+- Marketing e Produto & PM: ✅ no Claude Code e no Claude.ai.
+- Dev de conhecimento, como react-expert, typescript-pro, supabase, secure-code-guardian e capacitor: ✅ no Claude Code e no Claude.ai.
+- Design de geração, como frontend-design, canvas-design e ui-ux-pro-max: ✅ no Claude Code e no Claude.ai.
+- Prompt e GSAP: ✅ no Claude Code e no Claude.ai.
+- Design com hook ou dependência, como impeccable, huashu-design e logo-generator: ✅ Code, ❌ Claude.ai.
+- Vídeo, nos conjuntos Remotion e HyperFrames: ✅ Code, ❌ Claude.ai.
+- Browser e testes, como webapp-testing: ✅ Code, ❌ Claude.ai.
+- Research local, como last30days: ✅ Code, ❌ Claude.ai.
+- Diagramas, na linha que traz diagram-design e anatomy: ✅ Code, ❌ Claude.ai.
+- Entender codebase, nas skills understand-: ✅ Code, ❌ Claude.ai.
+- Forecast com modelo local, como timesfm-forecasting: ✅ Code, ❌ Claude.ai.
+- Estatística em Python, como statsmodels: ✅ Code,.ai.
+- Economia de token de instrução pura, como caveman, help, commit e review: ✅ no Claude Code e no Claude.ai.
+- Economia de token com hook, script ou subagente, como compress, cavecrew, stats e TokenEconomizer: ✅ Code, ❌ Claude.ai.
+- MCP-backed, como skill-builder, sentry-fix, Notion e Canva: ✅ no Claude Code com a ressalva ¹,.ai com ¹, porque dependem do MCP ou do conector ligado.
+- Resumo por símbolo na coluna Onde das tabelas do catálogo: 🟢 funciona em qualquer Claude (app, web e Claude Code); 🔧 precisa de ambiente, ou seja, do Claude Code.
 
 Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 
@@ -196,7 +196,7 @@ Os números ajudam a calibrar expectativa, desde que cada um seja lido com o rec
 - 23 é o número de frentes de trabalho em que essas skills estão organizadas. Serve para navegação: você entra pela frente do seu problema e não pela lista inteira.
 - 28 é a quantidade de estilos desenhados à mão disponíveis na Tiny Charts. É volume de opção visual dentro de uma única ferramenta, não garantia de que um estilo específico combine com o seu dado.
 - 3 é o número de ambientes onde o pacote funciona: Claude Code, Claude.ai e Cowork. Fora desses três, a referência do catálogo é a API, e isso não significa que cada skill funcione nos três.
-- 5 é o número de skills desta lista que transformam frase em peça visual, dentro de um catálogo muito maior: a sua busca não para aqui.
+- 7 é o número de skills anunciado no vídeo que transformam uma frase em peça visual; a curadoria do GitHub tem cerca de 274, então a sua busca não para aqui.
 
 Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 
@@ -251,8 +251,8 @@ Antes de instalar qualquer uma dessas skills, três checagens evitam a maior par
 - ¹ na matriz significa que a skill precisa do MCP ou do conector ligado. Sem ele, o comportamento esperado não aparece.
 - Catálogo é curadoria, não repositório do código: licença, crédito e manutenção são do autor original, e a instalação é feita direto da fonte. Para uso comercial, leia a licença no repositório do autor.
 - Cerca de 274 skills é a contagem declarada pelo catálogo, número aproximado, que muda com o tempo. Não é nota de qualidade nem resultado de teste.
-- O mesmo arquivo roda em Claude Code, Claude.ai e Cowork, mas em qualquer um deles você precisa ligar Code Execution + Skills e subir a pasta ou apontar o repositório Git da skill em Settings → Capabilities → Skills. No Claude Code é nativo.
-- Não existe Claude Design como produto. Os ambientes são Claude Code, Claude.ai, Cowork e a API: se alguém prometer algo nesse nome, confirme o que está sendo vendido.
+- O mesmo arquivo roda no Claude (app e web) e no Claude Code. No Claude, você liga Code Execution + Skills e sobe a pasta, ou aponta o repositório Git da skill, em Settings → Capabilities → Skills. No Claude Code é nativo.
+- Antes de prometer uma demonstração, confirme em qual ambiente a skill roda: Claude Code, Claude.ai ou Cowork.
 - No plugin do Xcode, o aceite é humano: o comando local de instalação só é aceito quando uma pessoa o executa num terminal, e recusado de dentro de uma sessão, mesmo com --accept-command.
 - Licença do Xcode pendente quebra mais do que o próprio Xcode: /usr/bin/python3 e git passam pelo xcrun, então um hook que chame python3 pode travar o fluxo inteiro de comandos.
 - Fato e hipótese: as descrições das cinco skills dizem o que cada uma entrega e em que formato. Nada aqui é medição de desempenho, custo ou tempo de renderização, e isso não deve ser apresentado como garantia em proposta.
@@ -281,7 +281,7 @@ Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 
 O objetivo depois da leitura é sair com uma peça sua funcionando e com a certeza de onde ela roda, não com uma lista de ferramentas instaladas.
 
-- Abra o catálogo e leia as entradas das cinco skills, comparando o que instalar, para que serve e quando usar de cada uma.
+- Abra o catálogo, procure as skills citadas e compare, nas que estiverem lá, o que instalar, para que serve e quando usar.
 - Pegue o objeto que você mais explica numa chamada de venda e faça a primeira cena na Teardown com uma frase só.
 - Teste a mesma frase nas duas que mostram o miolo, Teardown e Anatomy, e decida qual formato o seu público entende melhor.
 - Suba um processo travado na Factory e um dado difícil na Tiny Charts, para ter uma peça de operação e uma de comunicação prontas.
@@ -305,4 +305,4 @@ Fonte: <https://github.com/aliborhothamud/claude-melhores-skills>
 - A frente Engenharia reversa de software explica como um aplicativo ou binário faz o que faz.
 - A frente Economia de tokens corta custo de saída e faz o contexto durar mais; a frente Código enxuto trata de o agente escrever o mínimo que resolve e dizer o que pulou.
 - A frente Taste e direções de estilo injeta uma estética antes de construir, em vez de auditar depois.
-- A coluna Dev de conhecimento inclui react-expert, typescript-pro, supabase, secure-code-guardian e capacitor, todas marcadas como funcionando nos três ambientes.
+- A coluna Dev de conhecimento inclui react-expert, typescript-pro, supabase, secure-code-guardian e capacitor, todas marcadas como funcionando no Claude Code e no Claude.ai.
