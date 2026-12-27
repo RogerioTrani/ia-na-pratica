@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-27: 3 programas gratuitos cortam a conta do Office | tutoriais | [md](tutoriais/2026-12/MXCAP/apostila.md) · [pdf](tutoriais/2026-12/MXCAP/apostila.pdf) |
 | 2026-12-27: Sua IA te entrega a escolha mais média primeiro | tutoriais | [md](tutoriais/2026-12/MQH6T/apostila.md) · [pdf](tutoriais/2026-12/MQH6T/apostila.pdf) |
 | 2026-12-27: O erro de quem troca de nível durante a execução | tutoriais | [md](tutoriais/2026-12/MNZ72/apostila.md) · [pdf](tutoriais/2026-12/MNZ72/apostila.pdf) |
 | 2026-12-27: Muse cria app de gastos sem código, até onde vai? | reportagens | [md](reportagens/2026-12/MQ86A/apostila.md) · [pdf](reportagens/2026-12/MQ86A/apostila.pdf) |
