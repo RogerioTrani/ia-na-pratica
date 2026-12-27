@@ -1,4 +1,4 @@
-# Google libera opt-out de treino de IA sem desligar o histórico
+# Google vai permitir sair do treino de IA sem desligar o histórico
 
 _2026-12-05 · noticia_
 
@@ -6,9 +6,9 @@ Esta apostila explica a nova opção do Google que permite recusar o uso das sua
 
 ## O fato
 
-O Google anunciou uma nova configuração que permite bloquear o treino dos seus modelos de IA com a sua atividade nos serviços de busca, sem precisar desligar o Search Services History. A notícia foi publicada em 1º de dezembro de 2026 e é uma reversão de uma mudança de política feita no início de 2026.
+O Google anunciou uma nova configuração que permite bloquear o treino dos seus modelos de IA com a sua atividade nos serviços de busca, sem precisar desligar o Search Services History. A notícia foi publicada em 1º de dezembro de 2026 e reverte uma mudança de política feita antes, em 2026.
 
-Até essa mudança, a regra exigia que você desligasse a opção Search Services History para impedir o treino de IA em todos os serviços do Google. Com a nova configuração, você pode manter o histórico ligado e, ao mesmo tempo, impedir que as suas atividades futuras nos serviços de busca sejam usadas para treinar modelos generativos.
+Até essa mudança, a regra exigia que você desligasse a opção Search Services History para impedir o treino de IA nos serviços do Google. Com a nova configuração, você pode manter o histórico ligado e, ao mesmo tempo, impedir que as suas atividades futuras nos serviços de busca sejam usadas para treinar modelos generativos.
 
 Segundo a própria empresa, a explicação oficial da mudança diz: 'Estamos introduzindo uma nova configuração que oferece mais controle granular sobre os seus dados'.
 
