@@ -8,7 +8,7 @@ Esta apostila explica a perplexidade, uma medida interna que a OpenAI diz usar d
 
 Jakub Pachocki, chefe científico da OpenAI, publicou um ensaio em que apresenta pela primeira vez uma medida que a empresa usa internamente para acompanhar o próprio progresso. Ela se chama perplexidade. Segundo a OpenAI, a empresa a usa em segredo desde pelo menos 2019, quando criou o GPT-2, antecessor dos modelos que hoje movem o ChatGPT.
 
-A proposta é que a perplexidade, ou algo parecido, seja divulgada para que empresas diferentes possam comparar seus modelos com um critério em comum. Pachocki também defende que os laboratórios definam um limite, um ponto de parada que não devem ultrapassar enquanto as salvaguardas de alinhamento não avançarem na mesma velocidade. Segundo a reportagem da MIT Technology Review, que entrevistou Pachocki por videochamada, ele deu a entrevista algumas semanas depois de publicar o ensaio.
+A proposta é que a perplexidade, ou algo parecido, seja divulgada para que empresas diferentes possam comparar seus modelos com um critério em comum. Pachocki também defende que os laboratórios definam um limite, um ponto de parada que não devem ultrapassar enquanto as salvaguardas de alinhamento não avançarem na mesma velocidade. Segundo a reportagem da MIT Technology Review, que entrevistou Pachocki por videochamada, ele deu a entrevista cerca de uma semana depois de publicar o ensaio.
 
 Logo depois, Sam Altman e Greg Brockman, respectivamente CEO e presidente da OpenAI, publicaram outro ensaio pedindo que os demais laboratórios sigam o mesmo caminho. Em 4 de dezembro, a Anthropic também divulgou informações sobre as suas próprias pontuações internas de perplexidade.
 
@@ -50,7 +50,7 @@ Os números abaixo ajudam a situar o caso no tempo. Nenhum deles é uma pontuaç
 
 - 2019: ano em que a OpenAI passou a usar a perplexidade internamente, com o GPT-2. Significa que a medida existe há bastante tempo dentro da empresa, mas só foi divulgada agora.
 - Setembro: mês em que a OpenAI pausou o treinamento e a avaliação de seus modelos mais capazes para trabalhos de segurança. Significa que a empresa já pagou um custo competitivo por frear.
-- Duas semanas: intervalo entre o ensaio de Pachocki e a entrevista. Mostra que a proposta é recente e ainda está em discussão.
+- Duas semanas: intervalo entre o ensaio de Pachocki e a matéria. Mostra que a proposta é recente e ainda está em discussão.
 - 4 de dezembro: data em que a Anthropic divulgou dados próprios de perplexidade, três dias depois da entrevista. Mostra que a proposta teve adesão de pelo menos um rival, mas não significa que a comparação já esteja padronizada.
 - Três problemas: as ressalvas de Kaplan à perplexidade como medida única. Não dizem que a medida é ruim, mas que, sozinha, ela não captura todo o desempenho.
 
