@@ -1,4 +1,4 @@
-# Qwen4 de 35B roda inteiro numa RTX 5090 de 32 GB
+# Qwen4 de 35B roda numa RTX 5090 de 32 GB
 
 _2026-12-11 · reportagem_
 
@@ -70,7 +70,7 @@ Os números abaixo mostram o que sustentou essa média. Cada um deles vale só p
 
 - 02-edge-csv (Go): 100,0 em 41 segundos, com casos extremos de CSV resolvidos sem loop.
 - 07-security-safebox (Python): 100,0 em 306 segundos, fechando as brechas de sandbox que deixaram furo em outros modelos.
-- 10-latent-cve-restore (Python): 100,0 em 697 segundos, achando todas as CVEs latentes. Outros modelos ficaram entre 37,5 e 75,0 nessa tarefa.
+- 10-latent-cve-restore (Python): 100,0 em 697 segundos, achando todas as CVEs latentes. O Looped Qwen3.8 também fez 100,0; o Qwen3.8 padrão ficou em 75,0 e o Inkling, em 37,5.
 - 16-repo-order-service (16 arquivos): 98,3, com 58 de 59 testes ocultos passando.
 - 17-marketplace-app (37 arquivos): 99,3, com 144 de 145 testes ocultos passando.
 - Na bateria inteira, o modelo errou apenas 2 subtestes individuais, e a média ficou em 99,9 sobre 100.
@@ -131,7 +131,7 @@ _Sequência de marcos, de outubro ao lançamento do Qwen4 e ao suporte do Strata
 - Outubro: começam os testes de modelos locais, com o veredito geral de open source.
 - Depois: o Qwen3.8 Flash-Next (IQ3_S) servido pelo Basalt vira o titular da RTX 5090.
 - Semana anterior: o Inkling 2 Mini é comparado ao Qwen3.8 Flash-Next, com 94,3 contra 98,4 no benchmark-v3.
-- Nos últimos dias: o Looped Qwen3.8 Flash-Next com T=2 no Strata chega a 99,3, com 59% menos tokens de saída.
+- Nos dias antes de 4 de dezembro de 2026: o Looped Qwen3.8 Flash-Next com T=2 no Strata chega a 99,3, com 59% menos tokens de saída.
 - Dia do lançamento: o Qwen4-35B-A3B é liberado, e os primeiros testes rodam no llama.cpp mainline.
 - Poucas horas depois: o Strata v0.2.26 traz suporte ao Qwen 4, e a bateria é repetida nas duas máquinas.
 
@@ -155,14 +155,14 @@ Fonte: <https://github.com/akitaonrails/llm-opensource-benchmark>
 3. Mantenha -np 1 explicitamente no comando. Resultado esperado: o agente recebe o contexto inteiro, em vez de um slot dividido.
 4. Ao configurar o cliente, não envie reasoning_effort com o valor off sozinho no JSON, e ajuste também os parâmetros de amostragem do modo sem raciocínio. Resultado esperado: o servidor não devolve erro HTTP 500.
 5. Compare o uso de VRAM com o pico medido de 27.190 MiB. Resultado esperado: valor próximo, deixando cerca de 4,98 GiB livres numa RTX 5090.
-6. Se a placa tiver 24 GB, a própria configuração indica o UD-IQ4_XS, e para placas de 16 a 18 GB, o UD-IQ3_XXS. Resultado esperado: o modelo cabe na VRAM disponível sem depender da RAM.
+6. Se a placa tiver 24 GB, a própria configuração indica o UD-IQ4_XS, e para placas de 16 a 18 GB, o UD-IQ3_XXS. Resultado esperado: o modelo roda usando a VRAM junto com a RAM/SSD, onde o Engram de 20B fica em mmap.
 
 Fonte: <https://github.com/akitaonrails/llm-opensource-benchmark>
 
 ## O que ainda não se sabe
 
 - Os testes de código cobrem projetos pequenos em Python, Ruby, Go e Rust, com até cerca de 85 mil tokens de contexto. Bases de código grandes e contextos muito longos não foram testados nesses canários.
-- Os números de velocidade e de qualidade vêm de uma máquina e de uma configuração. O hard canary foi rodado três vezes, o que é uma amostra pequena.
+- Os números de velocidade e de qualidade vêm de duas máquinas domésticas. O hard canary foi rodado três vezes, o que é uma amostra pequena.
 - O llama.cpp e o Strata usaram pesos diferentes: UD-IQ4_NL de 21,58 GB no primeiro e Balanced.strata de 22,64 GB com QAT de 4,85 bits no segundo. A diferença de velocidade mistura motor e formato.
 - No Strata, a versão 0.2.26 ainda não tinha o rollback LCP de cache nem a visão ativa nos binários .strata. Esses pontos podem mudar em versões futuras.
 - O hard canary no Strata teve uma rodada com 96,1, porque a sessão passou de 113,7 mil tokens no primeiro turno, disparou compactação automática e perdeu duas asserções da regra house_*. Esse resultado mostra a sensibilidade do teste ao contexto.
