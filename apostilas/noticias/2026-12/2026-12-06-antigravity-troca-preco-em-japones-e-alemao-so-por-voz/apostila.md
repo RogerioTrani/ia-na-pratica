@@ -114,7 +114,7 @@ Fonte: <https://antigravity.google/blog/antigravity-voice-mode/>
 1. Abra o modo de voz do Antigravity, em antigravity.google. Resultado esperado: o agente se apresenta com uma voz e pergunta o que você tem em mente.
 2. Escolha a voz quando o sistema pedir. Resultado esperado: a voz escolhida passa a responder você, e você pode trocá-la depois.
 3. Peça a localização em voz alta, usando o pedido da seção O pedido falado. Resultado esperado: o agente diz que vai gerar os arquivos de localização e começa o trabalho.
-4. Peça exemplos de layout e diga em voz alta qual quer ver. Resultado esperado: o agente mostra as opções e alterna os idiomas na tela.
+4. Peça exemplos de layout, diga em voz alta qual quer ver. Resultado esperado: o agente mostra as opções e você alterna os idiomas na tela.
 5. Diga qual opção aplicar. Resultado esperado: o agente aplica a escolha no componente de preço e informa o que foi feito.
 6. Aprove a checagem de localização falando. Resultado esperado: o agente roda o teste nos 17 idiomas e relata o andamento.
 7. Com o modo de voz ligado, envie o PDF de marca. Resultado esperado: o agente revisa o arquivo e ajusta o componente para seguir os padrões.
@@ -163,6 +163,6 @@ Fonte: <https://antigravity.google/blog/antigravity-voice-mode/>
 - Vozes para desenvolvedores: mais de 2.000 vozes predefinidas no Google AI Studio e na Gemini Live API, além de replicação de voz personalizada para projetos de nível 3 na Gemini API.
 - Vídeo proativo: o Gemini 4 Live analisa a câmera ou a tela e avisa quando a cena muda, com botão no Google AI Studio e em prévia na Gemini Live API.
 - Aira: a Aira Explorer testa um protótipo de vídeo proativo que descreve o ambiente e avisa sobre novos objetos que entram no quadro, segundo o anúncio.
-- Search Live: respostas visuais em tempo real junto com o áudio, com lançamento global nas próximas semanas, segundo o anúncio.
+- Search Live: respostas visuais em tempo real junto com o áudio, com lançamento global em etapas, segundo o anúncio.
 - Gemini 4 Live no Gemini app, com vozes com sotaques locais dos Estados Unidos, do Reino Unido, da Índia, da Indonésia, da Coreia do Sul e do Brasil.
 - Óculos inteligentes com Gemini integrado, com lançamento marcado para 10 de dezembro, segundo o anúncio.
