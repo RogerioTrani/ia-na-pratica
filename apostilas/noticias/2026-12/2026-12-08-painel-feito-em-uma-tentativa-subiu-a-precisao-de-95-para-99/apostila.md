@@ -85,7 +85,7 @@ Exemplo: você precisa de uma apresentação para amanhã. Em vez de começar pe
 1. Escreva em uma frase o resultado que você quer. Onde: num documento simples ou na própria ferramenta. Resultado esperado: uma descrição clara do que deve existir no fim, com os campos e o objetivo.
 2. Peça à ferramenta que construa essa saída, sem montar nada antes. Onde: no Perplexity Computer. Resultado esperado: uma primeira versão funcional do que você descreveu.
 3. Confira a primeira versão contra a sua descrição, item por item. Resultado esperado: uma lista do que está certo e do que falta ou está errado.
-4. Peça ajustes específicos, uma rodada por vez, e acompanhe a medida que importa para você. Resultado esperado: a precisão do que você acompanha sobe a cada rodada, como no caso relatado, de 95% para 99%.
+4. Peça ajustes específicos, uma rodada por vez, e acompanhe a medida que importa para você. Resultado esperado: a precisão do que você acompanha pode subir com o refinamento ao longo do tempo, como no caso relatado, de 95% para 99%.
 
 Fonte: <https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/>
 
@@ -116,7 +116,7 @@ Fonte: <https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-
 
 ## Além do vídeo
 
-- O executivo diz que os projetos em que se envolve são medidos em bilhões de dólares, não em milhões.
+- O executivo diz que a maioria dos projetos em que se envolve é medida em bilhões de dólares, não em milhões.
 - Ele afirma que, se souber de um anúncio de concorrente, o tempo para agir é agora, e não na sexta-feira daquela semana.
 - Segundo ele, a missão da empresa é criar uma empresa inteligente que transforma intenção em resultado, com segurança e na maior velocidade possível.
 - Ele diz que insiste para que todos usem IA, sem abrir mão da qualidade da resposta.
