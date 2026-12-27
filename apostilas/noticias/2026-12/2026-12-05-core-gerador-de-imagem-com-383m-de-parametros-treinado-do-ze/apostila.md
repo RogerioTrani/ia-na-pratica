@@ -14,7 +14,7 @@ Fonte: <https://arxiv.org/abs/2611.31397>
 
 ## Por que isso importa
 
-Quem gera imagem com IA costuma montar uma cadeia de peças. Há um modelo de linguagem que processa o texto, um codificador de texto que transforma as palavras em números, um VAE que comprime e descomprime a imagem para o gerador trabalhar num espaço menor, e o próprio gerador. Cada peça costuma vir treinada antes, em outro projeto, e quem монта o sistema só as conecta.
+Quem gera imagem com IA costuma montar uma cadeia de peças. Há um modelo de linguagem que processa o texto, um codificador de texto que transforma as palavras em números, um VAE que comprime e descomprime a imagem para o gerador trabalhar num espaço menor, e o próprio gerador. O VAE e os codificadores costumam vir treinados de outros projetos; o gerador é treinado por quem monta o sistema.
 
 Esse modelo de montagem tem um custo. Cada peça extra pesa na hora de gerar e na hora de ajustar o sistema para uma tarefa nova, que é o ajuste fino. Como o ajuste fica preso ao que as peças aprenderam antes, trocar uma delas mexe no resto da cadeia. O CoRe tenta cortar essa dependência ao treinar a compreensão e a geração juntas, do zero.
 
