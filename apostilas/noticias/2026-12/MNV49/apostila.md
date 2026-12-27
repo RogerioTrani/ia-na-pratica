@@ -8,7 +8,7 @@ O Google liberou os Team Minis, agentes de IA que recebem conta própria na empr
 
 Segundo o anúncio oficial do Google, a empresa liberou o Gemini Agent for Business e, junto com ele, os Team Minis. São mini agentes de IA que você cria conversando em português, sem código e sem montar fluxos complicados de automação. O rollout global começou em 9 de dezembro de 2026, e o acesso está sendo liberado aos poucos. Os Minis ainda estão em preview e devem chegar em etapas nas próximas semanas.
 
-A grande novidade não é só o agente em si. O Google anunciou que o Team Mini recebe uma identidade própria dentro da empresa, e os modelos de terceiros, como Claude e GPT, podem rodar dentro do Gemini Agent.
+A grande novidade não é só o agente em si. O Google anunciou que o Team Mini recebe uma identidade própria dentro da empresa, e modelos de terceiros, como o Claude, podem rodar dentro do Gemini Agent; o GPT entra em preview na semana de 14 de dezembro de 2026.
 
 ## Por que isso importa
 
@@ -50,7 +50,7 @@ Pense no MCP como uma tomada universal. Ele conecta agentes de IA a qualquer sof
 
 _O Gemini Agent foi otimizado para o Gemini 4 Neon e pode usar modelos Claude e GPT, se lib_
 
-O Gemini Agent foi otimizado para o Gemini 4 Neon, o modelo mais forte do Google. Mas o anúncio também prevê que, se o administrador da empresa liberar, os agentes podem usar o Claude Opus e o Claude Sonnet, da Anthropic. O suporte oficial aos modelos GPT, da OpenAI, entra em preview na semana seguinte ao anúncio.
+O Gemini Agent foi otimizado para o Gemini 4 Neon, o modelo mais forte do Google. Mas o anúncio também prevê que, se o administrador da empresa liberar, os agentes podem usar o Claude Opus e o Claude Sonnet, da Anthropic. O suporte oficial aos modelos GPT, da OpenAI, entra em preview na semana de 14 de dezembro de 2026.
 
 Existe ainda o modo automático. Nele, o próprio sistema analisa a tarefa e escolhe o modelo que considera mais adequado, seja do Google, da Anthropic ou da OpenAI. Você não precisa decidir qual modelo escreve melhor ou analisa dados mais rápido. Exemplo: se a tarefa é resumir uma planilha grande, o sistema decide qual modelo usar sem que você precise trocar de aba ou de assinatura.
 
@@ -72,7 +72,7 @@ Os números da notícia são simples, mas cada um tem um sentido diferente. Leia
 
 ## Quem ganha e quem fica de fora
 
-Para as empresas que já usam o Workspace, a liberação chega integrada ao que elas já pagam, o que simplifica a decisão de adoção. Para as equipes que não usam o pacote completo, existem dois planos separados, o Team Standard e o Team Premium.
+No Workspace Business Standard ou Plus, a liberação chega integrada ao que a empresa já paga, o que simplifica a adoção; no Starter, o agente é independente, na web e no celular; no Enterprise, chega aos poucos. Para equipes sem o pacote completo, há os planos Team Standard e Team Premium.
 
 Quem ficou de fora nesta primeira leva são os usuários do Google One pessoal e do Workspace Education. O Sundar Pichai, CEO do Google, confirmou uma versão pessoal do agente para o consumidor comum, mas não deu data.
 
@@ -111,7 +111,7 @@ Se você quer testar a ideia sem correr riscos, comece por uma tarefa pequena e 
 
 Antes de adotar um Team Mini, confira alguns pontos. A liberação ainda está em preview e acontece em etapas, então o acesso pode não aparecer para você no mesmo dia que aparece para outra empresa. Verifique em qual plano sua organização está e se ele já recebeu o recurso.
 
-Confira também o recorte de cada modelo. Claude Opus e Claude Sonnet só aparecem se o administrador liberar. O suporte a GPT, da OpenAI, está em preview. O modo automático escolhe o modelo, mas você continua responsável por conferir o resultado de tarefas importantes.
+Confira também o recorte de cada modelo. Claude Opus e Claude Sonnet só aparecem se o administrador liberar. O suporte a GPT, da OpenAI, entra em preview na semana de 14 de dezembro de 2026. O modo automático escolhe o modelo, mas você continua responsável por conferir o resultado de tarefas importantes.
 
 - Verifique seu plano: Business Starter, Business Standard, Plus, Enterprise, Team Standard, Team Premium e Google One ou Workspace Education têm regras diferentes.
 - Confirme com o administrador quais pastas o agente pode acessar antes de liberar qualquer coisa.
