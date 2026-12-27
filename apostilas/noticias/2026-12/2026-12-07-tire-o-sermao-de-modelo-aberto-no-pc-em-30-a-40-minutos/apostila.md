@@ -1,4 +1,4 @@
-# Tire o sermão de modelo aberto no PC em 30 a 40 minutos
+# Tire o sermão de modelo pequeno em 45 min na GPU gamer
 
 _2026-12-07 · noticia_
 
@@ -166,4 +166,4 @@ Fonte: <https://github.com/Timmyzzo/heretic-AI->
 
 ## Além do vídeo
 
-- Gráficos de geometria residual com --print-residual-geometry, que mostram, camada por camada, métricas dos vetores de prompts prejudiciais e inofensivos, com o modelo gemma-3-270m-it como exemplo.
+- Tabela de geometria residual com --print-residual-geometry, que mostra, camada por camada, métricas dos vetores de prompts prejudiciais e inofensivos, com o modelo gemma-3-270m-it como exemplo.
