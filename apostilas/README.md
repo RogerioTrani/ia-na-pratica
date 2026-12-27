@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-27: Essa skill do Claude não ensina nada novo para a IA | reportagens | [md](reportagens/2026-12/MFQ27/apostila.md) · [pdf](reportagens/2026-12/MFQ27/apostila.pdf) |
 | 2026-12-27: Troque o dado da pessoa pelo padrão da conversa | reportagens | [md](reportagens/2026-12/M9NEU/apostila.md) · [pdf](reportagens/2026-12/M9NEU/apostila.pdf) |
 | 2026-12-27: No Antigravity, os agentes coordenam o trabalho em um mural compartilhado | reportagens | [md](reportagens/2026-12/M393P/apostila.md) · [pdf](reportagens/2026-12/M393P/apostila.pdf) |
+| 2026-12-27: Você esconde o resultado e a IA acerta o desenho | noticias | [md](noticias/2026-12/MLDYN/apostila.md) · [pdf](noticias/2026-12/MLDYN/apostila.pdf) |
 | 2026-12-27: Três peças que o rosto do seu avatar de IA não tem | noticias | [md](noticias/2026-12/MGMTB/apostila.md) · [pdf](noticias/2026-12/MGMTB/apostila.pdf) |
 | 2026-12-26: Open WebUI responde no seu PC com a internet desligada | tutoriais | [md](tutoriais/2026-12/MU5J9/apostila.md) · [pdf](tutoriais/2026-12/MU5J9/apostila.pdf) |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
