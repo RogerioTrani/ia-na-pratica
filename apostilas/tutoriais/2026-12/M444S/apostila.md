@@ -28,11 +28,11 @@ Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pod
 
 ## Antes de começar
 
-Você precisa de três coisas para seguir esta apostila. Não há instalação: o Muse funciona pelo WhatsApp e pelo app do próprio assistente.
+Você precisa do convite ativo para seguir esta apostila. Não há instalação: o Muse funciona pelo WhatsApp.
 
 - Convite ativo para o Muse na sua conta.
-- WhatsApp logado na mesma conta.
-- E-mail e agenda já ligados ao Muse, para que ele consiga enviar e-mails e organizar compromissos por você.
+- Pode usar pelo WhatsApp.
+- Muse lê Gmail e agenda se você liberar, para enviar e-mails e organizar compromissos por você.
 
 Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml>
 
@@ -40,7 +40,7 @@ Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pod
 
 Siga a ordem abaixo. Os passos 1 a 3 mostram o que o assistente faz; os passos 4 e 5 mudam a configuração que protege seus dados.
 
-1. Passo 1, abrir a conversa com o Muse: no WhatsApp, procure o contato do assistente, como procuraria qualquer outro contato, e envie uma mensagem. Resultado esperado: ele responde na própria conversa, pronto para receber pedidos. Se o contato não aparecer na lista, o convite ainda não foi liberado para a sua conta; espere a liberação antes de seguir.
+1. Passo 1, abrir a conversa com o Muse: no WhatsApp, procure o contato do assistente, como procuraria qualquer outro contato, e envie uma mensagem. Resultado esperado: ele responde na própria conversa, pronto para receber pedidos.
 2. Passo 2, pedir a comparação de preço: no chat com o assistente, escreva um pedido para comparar o preço de uma geladeira entre a Magalu e a Shopee. Resultado esperado: os dois preços aparecem na mesma conversa, um ao lado do outro, sem que você precise abrir navegador.
 3. Passo 3, pedir uma reserva e parar na aprovação: no mesmo chat, peça a reserva de um carro de aluguel para a sua viagem. Resultado esperado: a reserva aparece montada e fica pendente, esperando a sua aprovação. Não confirme. Deixe a pendência parada até o fim da apostila.
 4. Passo 4, abrir as configurações da conta: saia do WhatsApp e abra o aplicativo do Muse. Toque em Configurações. Resultado esperado: as configurações da conta abrem, com as opções de dados visíveis.
@@ -58,7 +58,7 @@ Imagine que você recebeu o convite para o Muse e quer usá-lo para uma viagem. 
 
 Depois você pede um carro de aluguel para a viagem. O assistente monta a reserva na Movida, mas a deixa pendente, esperando o seu sim. Você não confirma. Esse é o ponto em que o assistente age sobre um serviço ligado à sua conta, e a aprovação obrigatória é o que impede que ele feche um compromisso sem você.
 
-Por fim, você abre o app do Muse, entra em Configurações e depois em Controles de dados. Desliga a opção "ajude a melhorar nossos modelos de IA" e confirma em Desativar. A partir daí, suas conversas param de alimentar o treino da Meta, mas o assistente segue comparando preços e organizando reservas para você.
+Por fim, você abre Configurações e entra em Controles de dados. Desliga a opção "ajude a melhorar nossos modelos de IA" e confirma em Desativar. A partir daí, suas conversas param de alimentar o treino da Meta, mas o assistente segue comparando preços e organizando reservas para você.
 
 Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml>
 
@@ -73,10 +73,10 @@ Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pod
 
 ## Erros comuns e cuidados
 
-- Procurar a chave dentro da conversa do WhatsApp é o erro mais comum. Ela não aparece ali, porque fica no cadastro da conta, no app do Muse.
+- Não procure a chave no meio da conversa: o caminho é Configurações > Controles de dados.
 - Desligar o treino não desliga o assistente. Ele continua pesquisando, comparando e reservando por você.
 - Confirmar uma reserva sem olhar é um risco. A aprovação existe para que nenhum compromisso seja fechado sem o seu sim.
-- Se o contato do Muse não aparece no WhatsApp, o convite ainda não foi liberado para a sua conta. Não adianta insistir no passo a passo antes disso.
+- O Muse funciona no WhatsApp e o teste é por convite: confira se você recebeu o seu antes de seguir o passo a passo.
 - Conversas antigas também saem dos próximos treinos quando a opção está desligada, mas o que já foi usado em treinos anteriores não é desfeito por esse ajuste.
 - Confira a chave de vez em quando. Uma conta nova pode vir com a opção ligada de fábrica, então vale ver o estado dela logo após o cadastro.
 
@@ -110,4 +110,4 @@ Fonte: <https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pod
 ## Além do vídeo
 
 - O Muse pesquisa, compara e reserva por você sem custo para o usuário, segundo a reportagem.
-- O Muse chegou ao Brasil na semana da reportagem, disponível no WhatsApp.
+- A Meta anunciou a chegada do Muse ao Brasil em 3/12/2026, no WhatsApp.
