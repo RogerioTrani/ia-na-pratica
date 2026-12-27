@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-27: Sua IA te entrega a escolha mais média primeiro | tutoriais | [md](tutoriais/2026-12/MQH6T/apostila.md) · [pdf](tutoriais/2026-12/MQH6T/apostila.pdf) |
 | 2026-12-27: O erro de quem troca de nível durante a execução | tutoriais | [md](tutoriais/2026-12/MNZ72/apostila.md) · [pdf](tutoriais/2026-12/MNZ72/apostila.pdf) |
 | 2026-12-27: Troque a linha do tempo de edição por um parágrafo seu | tutoriais | [md](tutoriais/2026-12/MM9XC/apostila.md) · [pdf](tutoriais/2026-12/MM9XC/apostila.pdf) |
+| 2026-12-27: Troque o chute por uma medição antes de dividir o modelo | tutoriais | [md](tutoriais/2026-12/MKJYW/apostila.md) · [pdf](tutoriais/2026-12/MKJYW/apostila.pdf) |
 | 2026-12-27: Muse cria app de gastos sem código, até onde vai? | reportagens | [md](reportagens/2026-12/MQ86A/apostila.md) · [pdf](reportagens/2026-12/MQ86A/apostila.pdf) |
 | 2026-12-27: Jules fica com a tarefa que você empurrou para amanhã | reportagens | [md](reportagens/2026-12/MMWGB/apostila.md) · [pdf](reportagens/2026-12/MMWGB/apostila.pdf) |
 | 2026-12-27: O Ultra agora entra em agente que não é do Google | reportagens | [md](reportagens/2026-12/MKHJE/apostila.md) · [pdf](reportagens/2026-12/MKHJE/apostila.pdf) |
