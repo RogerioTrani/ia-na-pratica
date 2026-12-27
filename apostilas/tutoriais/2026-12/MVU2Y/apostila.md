@@ -2,13 +2,13 @@
 
 _2026-12-14 · tutorial_
 
-Esta apostila ensina a instalar o Academic Research Skills (ARS), um conjunto de skills para o Claude Code que organiza pesquisa, escrita e revisão de artigos acadêmicos. Ao final, você registra e instala o pacote, abre o Claude Code na pasta do rascunho e entra no pipeline com um artigo já escrito. Também aprende a conferir cada referência pelo título e pelo primeiro autor, a checar se a fonte sustenta a afirmação e a converter as citações para o estilo da revista, incluindo LaTeX. Por fim, você sabe ativar a verificação com segundo modelo, escolher o escalonamento de modelos por agente e testar se a porta de bloqueio funciona. A decisão sobre cada afirmação continua com o autor.
+Esta apostila ensina a instalar o Academic Research Skills (ARS), um conjunto de skills para o Claude Code que organiza pesquisa, escrita e revisão de artigos acadêmicos. Ao final, você registra e instala o pacote, abre o Claude Code na pasta do rascunho e entra no pipeline com um artigo já escrito. Também aprende a conferir, no Tier 0, o título normalizado e o sobrenome do primeiro autor nas buscas por título ou DOI, a verificar se a fonte sustenta a afirmação, com checagens amostrais ou mediadas por modelo, e a converter as citações para o estilo da revista, incluindo LaTeX. Por fim, você sabe ativar a verificação com segundo modelo, escolher o escalonamento de modelos por agente e testar se a porta de bloqueio funciona. A decisão sobre cada afirmação continua com o autor.
 
 ## O que você terá no fim
 
 No fim deste guia, o ARS estará instalado no Claude Code e você terá passado um artigo pelo caminho de conferência. O pacote cobre três frentes: pesquisa, escrita e revisão. Para quem já tem rascunho, a parte que mais economiza tempo é a conferência de referências e a formatação.
 
-O resultado concreto é este: cada referência conferida no título e no primeiro autor, cada afirmação checada contra a fonte citada, o texto convertido para o estilo da revista e, se você quiser, o arquivo LaTeX. Em cada etapa o pipeline para e espera a sua confirmação antes de avançar.
+O resultado concreto é este: a conferência de título normalizado e sobrenome do primeiro autor nas correspondências do Tier 0, a checagem do apoio das fontes às afirmações, em parte por amostragem ou via modelo, o texto convertido para o estilo da revista e, se você quiser, o arquivo LaTeX. Em cada etapa o pipeline para e espera a sua confirmação antes de avançar.
 
 O guia parte do princípio de que o rascunho já está escrito. Se você ainda está começando, o plano guiado do passo 4 ajuda a montar a estrutura dos capítulos antes de qualquer conferência.
 
@@ -22,7 +22,7 @@ _Estimativa conservadora de citações inventadas só em 2025, segundo Zhao et a
 
 Conferir se cada referência existe, e se diz o que o texto afirma, consome horas de quem escreve. Um levantamento de Zhao et al., publicado em maio de 2026, auditou 111 milhões de referências em 2,5 milhões de artigos de arXiv, bioRxiv, SSRN e PMC. A estimativa conservadora foi de 146.932 citações inventadas só em 2025, com uma virada observada em meados de 2024. O ARS trata esse problema dentro da máquina de quem escreve, com verificações que você pode ligar e desligar.
 
-Uma skill é uma instrução que ensina o agente a fazer uma tarefa específica. O ARS reúne skills, agentes e comandos num plugin, que é o pacote que o Claude Code instala. O catálogo onde o plugin é encontrado se chama marketplace. A engrenagem tem quatro peças: o time de pesquisa, com 13 agentes e 8 modos, de revisão sistemática a checagem de fatos; o time de escrita; o painel de revisão; e o orquestrador, que conduz as dez etapas do pipeline e para em cada checkpoint esperando o seu aval.
+Uma skill é uma instrução que ensina o agente a fazer uma tarefa específica. O ARS reúne skills, agentes e comandos num plugin, que é o pacote que o Claude Code instala. O catálogo onde o plugin é encontrado se chama marketplace. A engrenagem tem cinco peças: o time de pesquisa, com 13 agentes e 8 modos, de revisão sistemática a checagem de fatos; o time de escrita; o painel de revisão; o orquestrador, que conduz as dez etapas do pipeline e para em cada checkpoint esperando o seu aval; e o SR-Screener, de triagem de estudos.
 
 Dois portões de integridade, nas etapas 2.5 e 4.5, são obrigatórios. Cada um roda um checklist de sete modos de falha. Não há atalho silencioso: todo desvio exige uma justificativa sua, registrada para o histórico do processo. Cada citação carrega uma âncora de localização, que indica o trecho da fonte onde a afirmação deveria estar. A auditoria de afirmações, ligada com a variável ARS_CLAIM_AUDIT, busca a fonte em cada âncora e julga se ela sustenta o que o texto diz.
 
@@ -34,7 +34,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 ## Antes de começar
 
-Você precisa de três coisas: o Claude Code na versão mais recente, porque o empacotamento como plugin exige versões recentes; a chave da Anthropic, exportada no ambiente ou informada na primeira execução do comando claude; e o rascunho do artigo numa pasta. No Windows, instale o Claude Code pelo PowerShell com o comando abaixo. A documentação do Claude Code traz outras formas de instalação.
+Você precisa do Claude Code em versão recente, porque o empacotamento como plugin exige versões recentes, e da chave da Anthropic, exportada no ambiente ou informada na primeira execução do comando claude. Dá para entrar no pipeline pela pesquisa ou fornecer um artigo existente para revisão. No Windows, instale o Claude Code pelo PowerShell com o comando abaixo. A documentação do Claude Code traz outras formas de instalação.
 
 Pandoc, para gerar DOCX, e tectonic, para compilar o PDF em APA 7.0, são opcionais. Sem eles, a saída em Markdown funciona. Python real também é opcional: ele é necessário ao guard de escrita por papel e a alguns comandos opcionais, porque o núcleo das skills é guiado por prompt. Se o artigo tiver texto em chinês ou japonês, o PDF exige uma fonte CJK instalada. O guia de instalação do projeto trata das notas para Windows, incluindo Git Bash e o stub do Python da Microsoft Store.
 
@@ -49,7 +49,7 @@ Fonte: <https://github.com/anthropics/claude-code>
 O marketplace é o catálogo que o Claude Code consulta para encontrar plugins. Registrar o repositório do ARS é o que torna o pacote visível para instalação.
 
 1. Ação: rode o comando dentro do Claude Code, com a sessão aberta. Onde: na sessão do Claude Code. Resultado esperado: o Claude Code passa a consultar o repositório Imbad0202/academic-research-skills como catálogo de plugins.
-2. Se aparecer um aviso de marketplace, use uma versão do pacote em que o registro já foi consolidado. As notas de release dizem que, depois do merge, os avisos de marketplace desapareceram.
+2. Se aparecer um aviso de marketplace, consulte as notas de release: elas relatam que, depois de um merge, os avisos de marketplace desapareceram.
 
 ```
 /plugin marketplace add Imbad0202/academic-research-skills
@@ -71,9 +71,9 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 ## Passo 3: abrir o Claude Code na pasta do artigo
 
-O ARS só trabalha com os arquivos que a sessão enxerga. Abrir na pasta errada significa conferir um texto que não é o seu.
+Abra o Claude Code na pasta do projeto para trabalhar com os arquivos do artigo.
 
-1. Ação: entre na pasta do rascunho no terminal e digite o comando. Onde: no terminal, dentro da pasta do projeto. Resultado esperado: a sessão interativa abre e, na primeira execução, a chave da Anthropic é pedida.
+1. Ação: entre na pasta do rascunho no terminal e digite o comando. Onde: no terminal, dentro da pasta do projeto. Resultado esperado: a sessão abre; a chave da Anthropic pode vir do ambiente ou do primeiro login.
 2. O guard de escrita por papel usa Python real para impedir que um agente altere o arquivo reservado a outro. Sem Python, as skills principais continuam funcionando, mas esse guard não.
 
 ```
@@ -84,7 +84,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 ## Passo 4: validar a instalação com o plano guiado
 
-O modo de plano conduz um diálogo socrático: a ferramenta faz perguntas em vez de escrever o texto. A conversa monta com você a estrutura dos capítulos, e o escopo que sai daí orienta o que o ARS despacha depois.
+O modo de plano conduz um diálogo socrático: a ferramenta faz perguntas em vez de escrever o texto. A conversa ajuda você a estruturar os capítulos do artigo.
 
 1. Ação: rode o comando e descreva o artigo que você escreve ou pretende escrever. Onde: na sessão aberta no passo 3. Resultado esperado: o ARS abre o diálogo e pergunta sobre o público-alvo e a contribuição do trabalho.
 2. Se a habilidade não responder no seu idioma, a documentação indica acrescentar os seus termos ao bloco de gatilhos. O passo 14 mostra como fazer isso.
@@ -109,13 +109,9 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills/blob/main/docs/SET
 
 ## Passo 6: entrar no pipeline com o artigo pronto
 
-![Com o rascunho pronto, a checagem começa no estágio 2.5, pela bibliografia, antes dos come](figuras/09-passo-6-entrar-no-pipeline-com-o-artigo-.png)
-
-_Com o rascunho pronto, a checagem começa no estágio 2.5, pela bibliografia, antes dos come_
-
 Quando o rascunho já existe, o caminho certo é entrar pelo portão de integridade. Com a frase abaixo, o orquestrador começa no estágio 2.5 e pula a escrita. A entrada pelo estágio 4 serve a quem já recebeu comentários de revisores, e não a quem tem só o rascunho.
 
-1. Ação: diga a frase na sessão e aponte o arquivo do rascunho. Onde: na sessão, com o artigo dentro da pasta. Resultado esperado: a verificação de integridade começa pela bibliografia, antes de qualquer comentário de revisão.
+1. Ação: diga a frase na sessão e aponte o arquivo do rascunho. Onde: na sessão, com o artigo dentro da pasta. Resultado esperado: a verificação de integridade começa no estágio 2.5, antes da revisão.
 2. A verificação de integridade é obrigatória e não tem atalho silencioso. Cada desvio registrado pede a sua justificativa, que entra no histórico do processo no estágio 6.
 
 ```
@@ -126,7 +122,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 ## Passo 7: declarar se você rodou experimentos
 
-O ARS pergunta se o artigo reporta experimentos ou análises de dados feitos por você. A resposta é registrada com as suas palavras. O sistema não deduz a resposta do texto, porque a declaração é obrigatória em todo passaporte de material, inclusive nos trabalhos só de literatura. Sem ela, o portão de integridade não presume nada e marca a procedência como insuficiente.
+O ARS pergunta se o artigo reporta experimentos ou análises de dados feitos por você. A resposta é registrada com as suas palavras. O sistema não deduz a resposta do texto, porque a declaração é obrigatória em todo passaporte de material, inclusive nos trabalhos só de literatura. Sem ela, o portão não presume nada: a declaração é obrigatória em todo passaporte sujeito a essa regra.
 
 Os experimentos que você rodou fora do ARS são declarados um a um, com identificador, planejado versus executado, resultados negativos e limitações. O ARS não roda experimentos.
 
@@ -136,9 +132,9 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 ## Passo 8: checar cada citação
 
-O modo de checagem percorre o texto referência por referência e procura cada entrada em bases externas de resolução bibliográfica, entre elas Semantic Scholar, OpenAlex, Crossref e arXiv. Um resultado só vale com dois critérios cumpridos: o título precisa ser igual depois de normalizado, e o sobrenome do primeiro autor precisa bater. Título parecido com autor diferente é recusado, e título que normaliza para vazio é descartado na hora.
+O modo de checagem percorre o texto referência por referência e pode procurar cada entrada em bases externas de resolução bibliográfica, entre elas Semantic Scholar, OpenAlex, Crossref e arXiv, conforme os dados. No prompt Tier 0, uma correspondência por título ou DOI só vale com dois critérios: o título igual depois de normalizado e o sobrenome do primeiro autor batendo. Ali, título parecido com autor diferente é recusado, e título que normaliza para vazio é descartado na hora.
 
-1. Ação: diga a frase na sessão. Onde: no artigo com as referências no texto. Resultado esperado: cada referência recebe um resultado de conferência. Uma referência com aviso de retratação aparece como disputed.
+1. Ação: diga a frase na sessão. Onde: no artigo com as referências no texto. Resultado esperado: cada referência recebe um resultado de conferência. Retratação e reintegração sem ordem possível viram disputed.
 2. Se uma referência legítima for recusada, confira se o título no seu artigo tem grafia idêntica à da base, antes de concluir que a referência está errada.
 
 ```
@@ -166,10 +162,10 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 Cada revista tem a sua regra de marcação no texto. O ARS cobre APA 7.0 como padrão, além de Chicago, MLA, IEEE e Vancouver. Em Vancouver, o número da citação vai entre parênteses, e em IEEE, entre colchetes.
 
-Se uma rodada de revisão mexer numa citação, a checagem roda de novo antes da formatação, e o formatador trabalha sobre essa nova conferência, e não sobre o rascunho antigo.
+No academic-paper em modo completo, mexer numa citação na Fase 6 faz a checagem rodar de novo antes da formatação, e o formatador usa essa conferência, não o rascunho antigo.
 
 1. Ação: diga a frase trocando o nome do estilo pelo da sua revista. Onde: na sessão. Resultado esperado: o texto sai com as marcações no estilo escolhido.
-2. Fora do APA, o agente de conformidade relata achados, mas ainda não corrige tudo sozinho, e alguns achados podem estar errados. Confira cada um antes de aceitar.
+2. Fora do APA, o agente de conformidade relata achados, mas não corrige nada automaticamente; alguns achados podem estar errados. Confira cada um antes de aceitar.
 
 ```
 Convert citations to IEEE
@@ -179,7 +175,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills/blob/main/CHANGELO
 
 ## Passo 11: gerar o LaTeX e o PDF do artigo
 
-O texto do artigo sai em Markdown. A partir dele, o ARS gera DOCX com Pandoc, quando o Pandoc está instalado, e monta o LaTeX em APA 7.0, com alternativas para IEEE e Chicago. O PDF sai compilando esse LaTeX com o tectonic. Os formatos saem do mesmo trabalho, por isso uma correção feita no Markdown se reflete nos outros.
+O texto do artigo sai em Markdown. A partir dele, o ARS gera DOCX com Pandoc, quando o Pandoc está instalado, e monta o LaTeX em APA 7.0, com alternativas para IEEE e Chicago. O PDF sai compilando esse LaTeX com o tectonic. As saídas possíveis são Markdown, DOCX e LaTeX, com o PDF vindo do LaTeX.
 
 1. Ação: diga a frase na sessão. Onde: na sessão, depois da checagem de citações. Resultado esperado: o arquivo LaTeX com as seções mapeadas e as referências prontas para compilar.
 2. Sem Pandoc não há DOCX, e sem tectonic não há PDF. O Markdown funciona sem nenhum dos dois. Texto em chinês ou japonês exige uma fonte CJK instalada para o PDF.
@@ -221,9 +217,9 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills/blob/main/shared/m
 
 Cada habilidade tem um bloco de palavras de gatilho, que decide se a skill é acionada. O pacote já traz gatilhos em inglês e em chinês tradicional. Se uma habilidade não dispara quando você pede em português, acrescente os termos que você realmente usa, escritos como você escreveria num chat.
 
-O modo socrático (deep-research) e o modo de plano (academic-paper) são ativados por intenção, não por palavra exata, então não precisam dessa edição.
+O modo socrático (deep-research) e o modo de plano (academic-paper) são por intenção, mas os gatilhos gerais ainda podem pedir termos em português.
 
-1. Ação: acrescente os termos em português ao bloco Trigger Keywords do arquivo SKILL.md de cada habilidade. Onde: no arquivo da habilidade. Resultado esperado: a habilidade passa a responder ao seu pedido em português, sem que você troque a frase.
+1. Ação: acrescente os termos em português ao bloco Trigger Keywords do arquivo SKILL.md de cada habilidade. Onde: no arquivo da habilidade. Resultado esperado: adicionar os termos pode melhorar a chance de ativação.
 
 Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
@@ -231,7 +227,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 Rodar o pipeline completo num artigo de 15 mil palavras sai por US$ 3 a 7, em preços de lista de setembro de 2026, antes de qualquer desconto de cache. O desconto de cache entra por fora desse número, e a faixa vale para o artigo inteiro, não para uma etapa isolada.
 
-O número mede o processamento, não o tempo que você gasta decidindo nos checkpoints. A conferência de referências e de afirmações roda enquanto você faz outras coisas, e o pipeline para em cada checkpoint esperando o seu aval. É essa parada que mantém a decisão com você.
+O número mede o processamento, não o tempo que você gasta decidindo nos checkpoints. O pipeline inclui a conferência de referências e de afirmações, e para em cada checkpoint esperando o seu aval. É essa parada que mantém a decisão com você.
 
 Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
@@ -245,7 +241,7 @@ Imagine que você tem um rascunho de artigo de 15 mil palavras numa pasta e prec
 
 Na sessão, a ordem prática é esta: diga a frase de entrada com o artigo pronto, declare a situação dos experimentos no checkpoint, peça a checagem de citações com a frase Check citations e, depois, troque o estilo para IEEE. Por último, peça a conversão para LaTeX. Se a auditoria marcar uma referência como fabricada, a saída não passa pela porta do formatador, e a correção começa por reanalisar a citação antes de formatar de novo.
 
-Ao longo do processo, o comando status mostra o andamento do pipeline e o checkpoint que espera o seu aval.
+Ao longo do processo, o comando status permite consultar o andamento do pipeline.
 
 Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
@@ -253,9 +249,9 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills>
 
 - [ ] Rode o comando status na sessão e confira que a resposta mostra o andamento do pipeline.
 - [ ] Rode o comando do plano guiado e confirme que o ARS faz perguntas sobre o artigo, em vez de escrever o texto.
-- [ ] Depois da checagem de citações, cada referência do seu artigo tem um resultado registrado, e as que têm aviso de retratação aparecem como disputed.
-- [ ] Com ARS_CLAIM_AUDIT definido, a auditoria passa a julgar cada âncora contra a fonte citada.
-- [ ] Se houver uma referência fabricada, a saída é recusada pela porta do formatador e não sai do pipeline.
+- [ ] Depois da checagem de citações, cada referência do seu artigo tem um resultado registrado, e retratação e reintegração sem ordem viram disputed.
+- [ ] Com ARS_CLAIM_AUDIT=1, a auditoria julga cada afirmação contra a fonte apontada pela âncora.
+- [ ] Com a auditoria opcional ligada, referência fabricada bloqueia a saída no portão final do formatador.
 
 ```
 status
@@ -272,7 +268,7 @@ Confira estes pontos antes de confiar no resultado. O ARS aponta onde a citaçã
 - Auditoria de afirmações: a calibração embutida roda com um juiz sintético sobre um conjunto de teste, e ainda não há resultado de juiz ao vivo registrado no projeto. Trate o veredito como apoio, não como prova.
 - Verificação cruzada: ela envia trechos a outro modelo. Ative só depois de ler o mapa de dados e com o seu consentimento. O verificador recomendado é provisório e não deve ser tratado como definitivo.
 - Gatilho que não dispara: confira se o termo em português está no bloco Trigger Keywords da habilidade. Nos modos de plano e socrático, a ativação é por intenção.
-- Formatação fora do APA: o agente de conformidade relata achados e não corrige tudo sozinho. Confira o que ele apontou.
+- Em Chicago, MLA, IEEE e Vancouver, o agente de conformidade só relata achados. Confira o que ele apontou.
 - PDF e DOCX: sem tectonic não há PDF, e sem Pandoc não há DOCX. O Markdown funciona sem os dois.
 - Escalonamento de modelos: economy não desce abaixo da classe Opus, e sem a variável nada muda no comportamento.
 - Custo: o valor de US$ 3 a 7 é de preços de lista de setembro de 2026, antes do desconto de cache.
@@ -292,7 +288,7 @@ Fonte: <https://github.com/Imbad0202/academic-research-skills/blob/main/CHANGELO
 - Âncora de localização: marcação em cada citação que indica o trecho da fonte onde a afirmação deveria estar.
 - Verificação cruzada: conferência feita por outro modelo, de outra empresa, com o seu consentimento.
 - Escalonamento de modelos: uso de modelos de porte diferente conforme a tarefa de cada agente.
-- Passaporte de material (Material Passport): registro da origem, da configuração e das limitações de cada insumo do trabalho.
+- Passaporte de material (Material Passport): registro que pode trazer configuração e limitações de experimentos externos.
 - Pandoc: conversor de formatos de texto, usado para gerar DOCX.
 - tectonic: compilador de LaTeX que gera o PDF.
 - Gatilho: palavra ou intenção que faz uma habilidade ser acionada.
