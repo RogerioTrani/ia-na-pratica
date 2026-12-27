@@ -167,4 +167,4 @@ Fonte: <https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-dat
 - A referência ao desempenho do Claude em problemas de nove laços e o artigo de arXiv citado como inspiração para empilhamento de dados de arquivo.
 - A nota sobre a animação de três exposições do Pan-STARRS1 feitas em 3 de dezembro de 2014.
 - A lista de contagens de candidatos feita por Mike Brown em novembro de 2026, usada como base dos números sobre candidatos.
-- A comparação do tamanho do Subaru com o Isaac Newton Telescope nas cinco observações que Koblischke acrescentou ao estudo do MIT.
+- A entrada de Koblischke como coautor do estudo do MIT.
