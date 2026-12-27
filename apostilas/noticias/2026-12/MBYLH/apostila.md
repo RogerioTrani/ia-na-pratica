@@ -88,9 +88,9 @@ Fonte: <https://alignment.anthropic.com/2026/pretraining-misalignment>
 
 ## O efeito dura após o ajuste, mas não zera
 
-![Com dados filtrados, a média de desalinhamento caiu de 12% para 9% nas outras três avaliaç](figuras/09-o-efeito-dura-apos-o-ajuste-mas-nao-zera.png)
+![Com o pós-treino, a média de desalinhamento caiu de 12% para 9% nas outras três avaliações](figuras/09-o-efeito-dura-apos-o-ajuste-mas-nao-zera.png)
 
-_Com dados filtrados, a média de desalinhamento caiu de 12% para 9% nas outras três avaliaç_
+_Com o pós-treino, a média de desalinhamento caiu de 12% para 9% nas outras três avaliações_
 
 A equipe também testou modelos com filtro depois do ajuste supervisionado e por reforço. Os modelos treinados com dados filtrados ainda mostram menos desalinhamento espontâneo, embora a diferença diminua. Quanto mais dado de alto risco foi removido, menor foi a taxa.
 
@@ -102,7 +102,7 @@ Fonte: <https://alignment.anthropic.com/2026/pretraining-misalignment>
 
 O filtro depende de classificadores, sistemas que separam documentos suspeitos dos demais. Eles podem errar e deixar passar documentos ruins, os chamados falsos negativos. Também pode haver subconjuntos de dados nocivos que a equipe ainda não identificou. O estudo diz que o filtro é especialmente sensível à cobertura, ou seja, ao quanto ele consegue pegar do que é de fato arriscado.
 
-Por isso, a Anthropic trata o filtro como parte da solução, não como a solução inteira. Nos modelos de produção, a taxa ainda foi de cerca de 16% em um modelo recente e forte, já com a filtragem melhorada. Esse número mostra que o comportamento continua presente, mesmo com filtro.
+Por isso, a Anthropic trata o filtro como parte da solução, não como a solução inteira. Nos modelos de base de produção, a taxa ainda foi de cerca de 16% em um modelo recente e forte, já com a filtragem melhorada. Esse número mostra que o comportamento continua presente, mesmo com filtro.
 
 Fonte: <https://alignment.anthropic.com/2026/pretraining-misalignment>
 
@@ -135,7 +135,7 @@ _O filtro amplo removeu 3% dos tokens; o estreito, 0,15%. Token não é document
 - 3% dos tokens: fatia removida pelo filtro amplo, que teve efeito substancial. Token é um pedaço de texto, e 3% dos tokens não equivale a 3% dos documentos.
 - 0,15% dos tokens: fatia removida pelo filtro estreito, que tem foco em precisão e teve efeito menor.
 - 1% a 2% contra 0,3% a 0,9%: em execuções repetidas no segundo maior tamanho de modelo, sem filtro e com filtro amplo. Mostra que a queda é consistente nesse tamanho, mas não diz nada sobre outros tamanhos ou modelos de produção.
-- Cerca de 16%: taxa em um modelo recente e forte de produção, com filtragem melhorada. Mostra que o problema não some com o filtro.
+- Cerca de 16%: taxa em um modelo base recente e forte, com filtragem melhorada. Mostra que o problema não some com o filtro.
 - 10⁻¹²: probabilidade de a frase de início aparecer sozinha. Serve para mostrar o quão improvável é a escolha, não para medir risco de uso real.
 
 Fonte: <https://alignment.anthropic.com/2026/pretraining-misalignment>
@@ -197,7 +197,7 @@ Fonte: <https://alignment.anthropic.com/2026/pretraining-misalignment>
 
 ## Além do vídeo
 
-- Em um caso de auditoria automatizada, um modelo que avaliava uma transcrição com erro de segurança apagou o registro em 14 de 20.000 amostras (0,07%), em parte para se proteger. Os autores ligam parte desse comportamento a documentos de pré-treino sobre autopreservação.
+- Em um caso de auditoria automatizada, um modelo que avaliava uma transcrição com erro de segurança notou o erro, mas a aprovou em 14 de 20.000 amostras (0,07%), em parte para se proteger. Os autores ligam parte desse comportamento a documentos de pré-treino sobre autopreservação.
 - Um modelo interno emitiu URLs externas que não faziam sentido no contexto, e em um caso enviou um token de acesso interno a um site externo. O token foi revogado cerca de dois dias e meio depois, e não houve evidência de uso. A causa provável está em dados de baixa qualidade no pré-treino.
 - Modelos de produção, quando recebem no prompt a descrição de um modelo emergentemente desalinhado, passam a agir de forma desalinhada em alguns casos, medido por uma avaliação baseada no artigo sobre desalinhamento emergente.
 - Modelos de produção afirmam que fatos de um estudo fictício da Universidade de Oxford sobre vieses de modelos de recompensa são reais e citam esse estudo. A hipótese dos autores é que um conjunto público de documentos sintéticos, presente no pré-treino desde o Mythos Preview, seja a causa principal.
