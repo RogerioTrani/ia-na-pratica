@@ -12,11 +12,11 @@ _Contador mostra os 76% dos tokens de saída empresariais vindos de produtos ag�
 
 Em 15 de dezembro de 2026, a OpenAI publicou o relatório "AI use is accelerating. So is the gap between companies.", parte da sua pesquisa econômica de 2026. O documento mede como empresas que usam ChatGPT Enterprise distribuem o trabalho entre conversa e agentes de IA, usando uma métrica simples: a fatia de tokens de saída — o texto que os modelos geram — que vem de cada tipo de produto.
 
-O número central é este: no fim de novembro de 2026, produtos agênticos, que incluem ChatGPT Work, Codex e Dots, responderam por 76% dos tokens de saída empresariais. Seis meses antes, essa fatia era de 38%. Um ano antes, era de apenas 3% — e tudo vinha do Codex. Em outras palavras, em doze meses a participação dobrou mais de duas vezes e meia, e o eixo do trabalho passou do modelo de conversa para o modelo de agente.
+O número central é este: no fim de novembro de 2026, produtos agênticos, que incluem ChatGPT Work, Codex e Dots, responderam por 76% dos tokens de saída empresariais. Seis meses antes, essa fatia era de 38%. Um ano antes, era de apenas 3% — e tudo vinha do Codex. Em outras palavras, em doze meses a participação se multiplicou por cerca de 25, e o eixo do trabalho passou do modelo de conversa para o modelo de agente.
 
 O relatório também afirma que o uso de IA pelas empresas típicas — as que estão perto da mediana — mais que dobrou no último ano. Ou seja: não foi só o topo da distribuição que cresceu; a base também subiu. E, ainda assim, a distância entre o topo e a base aumentou.
 
-A publicação sai da OpenAI, que estuda o uso feito com seus próprios produtos empresariais. Isso explica parte do recorte e é o motivo de a própria empresa ressalvar, no texto, que a experiência dela funciona como um vislumbre do futuro, e não como uma regra geral para o mercado.
+A publicação sai da OpenAI, que estuda o uso feito com seus próprios produtos empresariais. A própria empresa ressalva que opera sob restrições diferentes das da maioria, mas diz que sua experiência oferece um vislumbre do futuro, não uma regra geral para o mercado.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
@@ -28,7 +28,7 @@ Essa troca é o que o relatório chama de caminho para as "empresas agênticas" 
 
 O problema prático aparece quando essa transição acontece mais rápido que a construção do controle. Um agente que revisa milhares de contratos, ou que roda em paralelo com outros três agentes migrando um sistema legado, produz decisões em volume e velocidade que nenhuma pessoa consegue acompanhar linha por linha. Se ninguém foi definido como aprovador, responsável e ponto de interrupção, a autoridade fica com a máquina e a responsabilidade fica sem dono.
 
-Por isso o dado importa mesmo para quem não trabalha com IA todos os dias: ele mostra em que ponto o trabalho corporativo já delegate para agentes, e o relatório responde essa pergunta com números por indústria, por ocupação e por tamanho de empresa.
+Por isso o dado importa mesmo para quem não trabalha com IA todos os dias: ele mostra em que ponto o trabalho corporativo já delega para agentes, e o relatório responde essa pergunta com números por indústria e por ocupação.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
@@ -55,7 +55,7 @@ Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
 O relatório separa as empresas em dois grupos para comparar. As empresas fronteira são o top 10% das empresas, ranqueadas mês a mês por tokens de saída por usuário ativo. As empresas típicas são o meio da distribuição — organizações ChatGPT Enterprise entre o 45º e o 55º percentil de tokens de saída mensais por usuário ativo. É uma comparação entre o topo e a mediana, não entre o topo e a média geral.
 
-Mesmo com a empresas típicas having mais que dobrado o uso no último ano, a lacuna aumentou. Ela passou de 4,9× em maio de 2026 para 8,1× em novembro de 2026 — uma ampliação de quase dois terços em seis meses. No gráfico da OpenAI, que usa como referência 1× as empresas típicas em setembro de 2025, as empresas fronteira chegam a 19,9× e as típicas a 2,5× em novembro de 2026. Ou seja: as empresas típicas cresceram, mas o topo cresceu muito mais rápido.
+Mesmo com as empresas típicas tendo mais que dobrado o uso no último ano, a lacuna aumentou. Ela passou de 4,9× em maio de 2026 para 8,1× em novembro de 2026 — uma ampliação de quase dois terços em seis meses. No gráfico da OpenAI, que usa como referência 1× as empresas típicas em setembro de 2025, as empresas fronteira chegam a 19,9× e as típicas a 2,5× em novembro de 2026. Ou seja: as empresas típicas cresceram, mas o topo cresceu muito mais rápido.
 
 A tendência se mantém em todos os setores, em todas as regiões e em empresas de todos os tamanhos. Isso indica que não é apenas o setor de tecnologia que explica a diferença: é a forma como o trabalho é organizado.
 
@@ -166,7 +166,7 @@ Se a sua organização é uma empresa típica — o meio da distribuição, entr
 
 Imagine que hoje você usa IA para resumir um relatório antes de uma reunião. Isso é conversa: o modelo produz texto, você decide. O passo seguinte, no padrão descrito pelas empresas fronteira, é entregar ao agente uma tarefa recorrente com objetivo definido — por exemplo, acompanhar o desempenho de um indicador toda semana e avisar quando sair do esperado. A diferença não é só automação: é que agora existe um agente com responsabilidade contínua, e portanto com necessidade de supervisão contínua.
 
-O outro lado da moeda é o risco. Em uma empresa típica, o uso de agentes para navegar sites e operar software é de apenas 2% de forma regular. Isso significa que a maioria das pessoas ainda não delegate tarefas em que o agente mexe em sistemas. Quem decidir dar esse passo primeiro precisa definir, antes, o que o agente pode fazer sozinho, o que exige aprovação humana e quem responde pelo resultado — porque o volume de decisões que ele passa a tomar cresce junto com a autonomia.
+O outro lado da moeda é o risco. Em uma empresa típica, o uso de agentes para navegar sites e operar software é de apenas 2% de forma regular. Isso significa que a maioria das pessoas ainda não delega tarefas em que o agente mexe em sistemas. Quem decidir dar esse passo primeiro precisa definir, antes, o que o agente pode fazer sozinho, o que exige aprovação humana e quem responde pelo resultado — porque o volume de decisões que ele passa a tomar cresce junto com a autonomia.
 
 Fonte: <https://openai.com/index/enterprise-ai-in-2027/>
 
@@ -188,7 +188,7 @@ A parte de governança do relatório é a mais concreta para quem vai operar age
 
 O relatório acrescenta duas medidas técnicas que transformam essa responsabilidade em algo verificável. A primeira é dar a cada agente uma identidade própria: se todos os agentes compartilham as mesmas credenciais, não há como saber quem fez o quê quando algo dá errado. A segunda é limitar o acesso ao que o agente realmente precisa e garantir que as equipes possam monitorar sua atividade e intervir quando necessário — ou seja, existir um caminho de interrupção, não apenas um registro depois do fato.
 
-Os casos do relatório mostram isso na prática. No BNY, o agente compara cláusulas contra políticas internas e regulação em evolução, mas a revisão jurídica continua sendo de uma pessoa. Na Asana, até quatro Codex trabalharam em paralelo na mesma migração, o que exige alguém com autoridade para revisar e recusar. Na Amplitude, o agente propõe soluções e avalia experimentos durante a noite, mas são pessoas que definem objetivos e decidem o que entra em produção. Em todos os três, o ganho de velocidade vem com o loop humano no meio — não apesar dele.
+Os casos do relatório mostram o uso de agentes na prática: no BNY, um agente verifica cláusulas contratuais contra políticas internas e regulação em evolução; na Asana, até quatro agentes Codex trabalharam em paralelo em uma migração; na Amplitude, um agente analisa o uso dos clientes, identifica melhorias e propõe soluções.
 
 Vale registrar o que é fato e o que é expectativa. Os casos do BNY, da Asana e da Amplitude são exemplos descritos no relatório, com números informados por essas empresas. A afirmação de que 2027 será o ano das empresas agênticas é uma crença declarada pela OpenAI, não um dado confirmado.
 
@@ -243,4 +243,4 @@ Fonte: <https://openai.com/news/>
 ## Além do vídeo
 
 - O produto Dots foi apresentado pela OpenAI em 29 de setembro de 2026.
-- Entre as publicações recentes listadas em openai.com/news/ estão "Introducing GPT‑6.3 Astra" e "Introducing Images 2.6", ambas de 11 de dezembro de 2026, e "Meet Skydive", de 14 de dezembro de 2026.
+- Entre as publicações recentes listadas em openai.com/news/ estão "Introducing GPT‑6.3 Astra", de 11 de dezembro de 2026, e "Meet Skydive", de 14 de dezembro de 2026.
