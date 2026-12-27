@@ -95,7 +95,7 @@ Fonte: <https://developer.nvidia.com/blog/running-frontier-class-ai-models-acros
 
 No benchmark de uso de ferramentas com 92 casos, incluindo os difíceis, a configuração roteada fez 91 de 100 pontos, o mesmo resultado da configuração só com o Qwen. Ou seja, a qualidade se manteve enquanto parte do tráfego foi para o modelo menor.
 
-A vazão é o número de pedidos que o cluster atende ao mesmo tempo. Como o MiniCPM atende, por réplica, uma ordem de grandeza mais pedidos por segundo que o Qwen, desviar parte do tráfego para ele eleva o teto de vazão do cluster. Os ganhos dependem da divisão do tráfego: com metade dos pedidos indo ao Qwen, a NVIDIA mede cerca de 1,5x sobre a linha de base só com Qwen; com um quarto indo ao Qwen e o restante ao MiniCPM, cerca de 3,0x.
+A vazão é o número de pedidos que o cluster atende por segundo. Como o MiniCPM atende, por réplica, uma ordem de grandeza mais pedidos por segundo que o Qwen, desviar parte do tráfego para ele eleva o teto de vazão do cluster. Os ganhos dependem da divisão do tráfego: com metade dos pedidos indo ao Qwen, a NVIDIA mede cerca de 1,5x sobre a linha de base só com Qwen; com um quarto indo ao Qwen e o restante ao MiniCPM, cerca de 3,0x.
 
 - Alocação do teste: três réplicas do Qwen com dois nós cada e duas réplicas do MiniCPM com um nó cada, nos oito nós.
 
@@ -192,7 +192,7 @@ Fonte: <https://developer.nvidia.com/blog/running-frontier-class-ai-models-acros
 ## Além do vídeo
 
 - Tabela de desempenho do GLM 5.3 completo em cluster de oito nós: prefill de 1.600 TPS total e decode de 31, 51 e 67 TPS total em concorrência 1, 4 e 8.
-- Suporte a clusters de oito nós no NVIDIA Sync, com o Cluster Assistant, previsto para o fim do ano.
+- Suporte a clusters de oito nós no NVIDIA Sync, com o Cluster Assistant, previsto até o fim de 2026.
 - Ganho de decode de 2 nós com conexão direta: 21,71 TPS, escala de 1,838x.
 - Número de cerca de 470 GB do GLM 5.3 em NVFP4 já citado, mas sem a comparação direta com a capacidade de quatro nós.
 - Código de treino do nanochat disponível no GitHub da NVIDIA, para reproduzir o experimento.
