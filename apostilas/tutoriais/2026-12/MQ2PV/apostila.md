@@ -30,13 +30,13 @@ Fonte: <https://github.com/karpathy/nanoGPT/blob/master/README.md?plain=1>
 
 ## Caractere ou token: a unidade do texto
 
-A primeira decisão de qualquer treino é em que unidade o texto é cortado, e o nanoGPT oferece as duas pontas do espectro para você sentir a diferença na prática. No treino de caracteres, cada letra vira um inteiro. Não existe vocabulário: o modelo aprende a grafia, a pontuação e o espaçamento direto do fluxo de letras. O arquivo inteiro da obra de Shakespeare tem 1 megabyte, e é isso que o modelo lê.
+A primeira decisão de qualquer treino é em que unidade o texto é cortado, e o nanoGPT oferece as duas pontas do espectro para você sentir a diferença na prática. No treino de caracteres, cada letra vira um inteiro. O vocabulário é só o conjunto de caracteres do texto: o modelo aprende a grafia, a pontuação e o espaçamento direto do fluxo de letras. O arquivo inteiro da obra de Shakespeare tem 1 megabyte, e é isso que o modelo lê.
 
 No treino com tokens, o texto é cortado pelas unidades do tokenizer BPE do GPT-2, a mesma que o modelo pré-treinado usa. O vocabulário é muito maior que o alfabeto, então cada posição da sequência carrega pedaços de palavra prontos. Consequência prática: para a mesma quantidade de texto, o modelo vê muito mais sentido por linha, e é essa troca que abre espaço para o ajuste fino, porque só faz sentido continuar o treino de um GPT-2 na linguagem que ele já fala.
 
 Nos dois casos o resultado é o mesmo par de arquivos: `train.bin` e `val.bin`, a sequência de treino e a de validação. No caminho de tokens, os ids BPE são guardados como bytes uint16 crus, dois bytes por posição. Como o script de preparação faz a conversão uma vez e grava em disco, o treino fica repetível: você pode reiniciar a corrida quantas vezes quiser sem baixar e converter o texto de novo.
 
-Imagine que o texto é uma fita métrica. No modo caractere, a fita tem marca a cada centímetro: o modelo aprende a emendar letras. No modo token, a fita tem marca a cada palavra e meia: o modelo já acorda sabendo o que é palavra e gasta a capacidade com frase, ritmo e ideia. A escolha não é cosmética, ela define o tamanho mínimo da rede que faz sentido e o ponto de partida que você pode usar.
+Imagine que o texto é uma fita métrica. No modo caractere, a fita tem marca a cada centímetro: o modelo aprende a emendar letras. No modo token, a fita tem marca a cada palavra ou pedaço de palavra: o modelo já acorda sabendo o que é palavra e gasta a capacidade com frase, ritmo e ideia. A escolha não é cosmética, ela define o tamanho mínimo da rede que faz sentido e o ponto de partida que você pode usar.
 
 Fonte: <https://github.com/karpathy/nanoGPT/blob/master/README.md?plain=1>
 
@@ -62,7 +62,7 @@ A sequência abaixo pressupõe o ambiente pronto, com o repositório clonado e a
 
 1. Clonar o repositório nanoGPT, entrar na pasta criada e instalar as dependências: o resultado é uma pasta `nanoGPT` contendo `train.py`, `sample.py`, `model.py` e as pastas `config` e `data`, com as bibliotecas Python disponíveis no seu ambiente.
 2. Rodar o script de preparação dos caracteres dentro de `data/shakespeare_char`: o script baixa a obra de Shakespeare num arquivo de 1 megabyte e converte cada letra num inteiro; o resultado esperado são os arquivos `train.bin` e `val.bin` criados na pasta de dados.
-3. Treinar com a configuração pronta de caracteres, de dentro da raiz do repositório: o terminal mostra perda de treino e perda de validação caindo a cada bloco de iterações, e o resultado final é a pasta `out-shakespeare-char` cheia de checkpoints, com o melhor deles marcado pela menor perda de validação.
+3. Treinar com a configuração pronta de caracteres, de dentro da raiz do repositório: o terminal mostra perda de treino e perda de validação caindo a cada bloco de iterações, e o resultado final é a pasta `out-shakespeare-char`, onde os checkpoints do modelo são gravados.
 4. Se não houver placa de vídeo, repetir o mesmo treino somando a flag de dispositivo CPU, desligando a compilação e encolhendo a rede: o resultado é a mesma corrida rodando no processador, com avaliação mais barata e perda final pior.
 5. Amostrar o modelo apontando o script de amostragem para a pasta de saída: o resultado são blocos de texto em verso, com nomes de personagens e fala encenada, com grafia torta.
 6. Preparar o texto em tokens: entrar na pasta `data/shakespeare` e rodar o `prepare.py` que está nela. A descida leva segundos e o resultado é o mesmo par de arquivos, `train.bin` e `val.bin`, agora com ids de token BPE do GPT-2, prontos para o ajuste fino.
@@ -91,7 +91,7 @@ Com uma GPU disponível, a rota curta é chamar o script de treino com a configu
 
 O que existe dentro da configuração: um Transformer de 6 camadas, com 6 cabeças de atenção em cada camada, contexto de até 256 caracteres e 384 canais de característica. É um modelo desenhado para caber numa GPU só. Numa A100, a corrida fecha em cerca de 3 minutos e a melhor perda de validação chega a 1,4697.
 
-Enquanto roda, o terminal imprime perda de treino e perda de validação em blocos de iterações, e os checkpoints vão sendo escritos na pasta `out-shakespeare-char`. O sinal de que tudo está saudável é a curva de validação caindo junto com a de treino. Valiação caindo e validação parada ou subindo é memorização, não aprendizado, e o checkpoint salvo como melhor já reflete essa escolha.
+Enquanto roda, o terminal imprime perda de treino e perda de validação em blocos de iterações, e os checkpoints vão sendo escritos na pasta `out-shakespeare-char`. O sinal de que tudo está saudável é a curva de validação caindo junto com a de treino. Perda de treino caindo com a de validação parada ou subindo é memorização, não aprendizado, e o checkpoint salvo como melhor já reflete essa escolha.
 
 Para reproduzir esse resultado exatamente, não mexa nos hiperparâmetros: os números de contexto, camadas e canais são os da configuração e o tempo de 3 minutos vale para a A100, não para qualquer placa. Em hardware menor, a corrida existe, só demora mais.
 
@@ -246,14 +246,14 @@ A terceira é o arquivo de saída errado. Cada corrida grava na sua pasta: `out-
 - Fato conferido na documentação: os tempos de cerca de 3 minutos valem para uma A100 (GPU) e para o conjunto reduzido de flags de CPU. O seu hardware muda o tempo, não o procedimento.
 - Hipótese, não garantia: a perda de 1,4697 e a de 1,88 são as corridas de referência do README, não o resultado esperado na sua máquina em qualquer versão de biblioteca.
 - Cuidado com a leitura da perda: `--eval_iters=20` dá estimativa mais rápida e mais barulhenta, então a curva sobe e desce entre blocos. Compare o melhor checkpoint, não a última linha impressa.
-- Cuidado com o comparativo entre corridas: o critério documentado para escolher a melhor saída é o texto gerado, colocado lado a lado, não a perda isolada de um treino de caracteres contra um treino de tokens.
+- Cuidado com o comparativo entre corridas: o critério documentado para o melhor checkpoint é a menor perda de validação; colocar os textos gerados lado a lado é um complemento, e não a perda isolada de um treino de caracteres contra um treino de tokens.
 - Requisito de hardware em Mac: `--device=mps` exige uma versão recente do PyTorch para funcionar. Sem ela, o ganho de 2 a 3 vezes não aparece.
 - Limite do projeto: ele é uma reescrita do minGPT que coloca a parte prática na frente da didática, então o código é direto, mas não foi feito para ensinar passo a passo quem nunca viu um laço de treino.
 - Idade do repositório: em novembro de 2025 o nanoGPT foi marcado como antigo e ganhou um sucessor, o nanochat. O nanoGPT continua publicado como referência de simplicidade, e é nesse papel que ele é usado aqui.
 - Estado de desenvolvimento: a documentação lista itens em aberto no projeto, inclusive ressalva de que os hiperparâmetros do script de ajuste fino não foram muito trabalhados, o que significa que o resultado do ajuste fino pode melhorar com a sua regulagem.
 - Licença: o repositório é distribuído sob licença MIT, que autoriza uso, modificação e redistribuição.
 - Custo real: os valores de hardware documentados para o treino sério são um nó de 8 GPUs A100 de 40 GB por cerca de 4 dias para reproduzir o GPT-2 de 124M, o que é outro mundo em relação aos 3 minutos do treino de caracteres.
-- O que o treino de caracteres não entrega: ortografia correta e gramática. A rede vê letras soltas, sem vocabulário, e isso aparece na saída.
+- O que o treino rápido de caracteres do exemplo não entrega: ortografia correta e gramática. A rede vê letras soltas, e isso aparece na saída.
 
 Fonte: <https://github.com/karpathy/nanoGPT/blob/master/README.md?plain=1>
 
@@ -305,7 +305,7 @@ Você tem o mecanismo entendido e rodando. O passo seguinte é escolher um texto
 
 - Substituir o corpus: a preparação de dados do projeto é um script por conjunto, então o caminho natural é apontar o seu texto para o mesmo formato de `train.bin` e `val.bin`, escolhendo entre a unidade de caractere e a de token.
 - Ler o código antes de hackear: `train.py` e `model.py` têm cerca de 300 linhas cada e foram escritos para serem lidos e modificados; é ali que estão as alavancas de tamanho de rede, contexto e otimização.
-- Explorar os arquivos auxiliares: `bench.py` mede o núcleo do laço de treino sem o resto da complexidade, e o `train.py` sozinho serve um modelo em GPU única com todos os argumentos expostos.
+- Explorar os arquivos auxiliares: `bench.py` mede o núcleo do laço de treino sem o resto da complexidade, e o `train.py` sozinho treina um modelo em GPU única com todos os argumentos expostos.
 - Subir de escala quando fizer sentido: a documentação traz a preparação do OpenWebText e o treino distribuído em 8 GPUs de um nó para reproduzir o GPT-2 de 124M, com as ressalvas de rede e de custo do caminho multinode.
 - Conhecer o sucessor: o repositório aponta o nanochat como o projeto que veio depois do nanoGPT, e o README oficial do nanoGPT continua sendo a referência para os passos desta apostila.
 - Acompanhar a biblioteca de base: o projeto usa PyTorch, e a página oficial de instalação é onde está a versão mais recente recomendada para máquina modesta.
