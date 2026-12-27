@@ -78,7 +78,7 @@ Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 
 ## A nova composição do quadro
 
-A participação dos departamentos técnicos no quadro total da Anthropic caiu de 61% para 56% no último ano. A explicação do relatório é dupla, e as duas partes importam. Uma é a expansão natural de funções de negócio conforme a empresa escala: contratação intensiva em vendas, finanças e recrutamento superou o ritmo da contratação técnica. Outra parte pode refletir ferramentas de código permitindo que funcionários não técnicos construam software por conta própria.
+A participação dos departamentos técnicos no quadro total da Anthropic caiu de 61% para 56% em um ano, segundo o relatório. A explicação do relatório é dupla, e as duas partes importam. Uma é a expansão natural de funções de negócio conforme a empresa escala: contratação intensiva em vendas, finanças e recrutamento superou o ritmo da contratação técnica. Outra parte pode refletir ferramentas de código permitindo que funcionários não técnicos construam software por conta própria.
 
 Há também um dado de eficiência de mão de obra no conjunto: aos cinco anos de empresa, a Anthropic tira entre 2 e 4 vezes mais receita por funcionário do que Meta e Google tiravam quando atravessaram seus próprios picos de crescimento rápido. A empresa também contratou menos por dólar de receita que uma geração anterior de grandes empresas de tecnologia.
 
@@ -134,7 +134,7 @@ Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 
 ## Produtividade: o que subiu e como o estudo tenta separar o efeito do Claude
 
-O relatório mede output ao longo do tempo para várias funções com resultado mensurável, e o crescimento aparece em todas as que acompanham a difusão da ferramenta. Os commits de código por engenheiro cresceram mais rápido que qualquer outra métrica, chegando a 5 vezes a velocidade de seis meses atrás. Cientistas de dados passaram a consultar mais a massa crescente de dados da empresa, pedindo a agentes métricas em tempo real para dashboards e decisores. Entre não técnicos, advogados processaram mais contratos, o contas a pagar despachou mais faturas e vendedores fecharam mais negócios.
+Funções com resultado mensurável vêm sendo medidas ao longo do tempo, e o crescimento aparece nas que acompanham a difusão da ferramenta.
 
 Para testar se isso é efeito da IA e não do momento da empresa, o estudo compara funcionários que adotaram ferramentas de código com agentes a funcionários que ainda não adotaram, trabalhando no mesmo mês e, portanto, expostos a um contexto de negócio parecido. A amostra acompanhou 192 engenheiros ao longo do tempo na adoção de agentes de código, contra 74 engenheiros que não adotaram agentes no período estudado. Nos meses seguintes à adoção, a quantidade de código que os engenheiros adicionam sobe de forma acentuada, e, seguindo a mesma pessoa, a produção cresceu no momento em que ela adotou novas ferramentas.
 
@@ -148,7 +148,7 @@ Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 
 ## A percepção de quem está lá dentro
 
-Os números de opinião são de uma pesquisa interna de abril de 2026. Na amostra, 27% dos funcionários descreveram ganhos de produtividade com as ferramentas Claude e 20% descreveram a mudança do papel de fazer o trabalho para o de gerenciar Claudes, que é o nome que a equipe dá aos seus agentes. Os dois vêm juntos e contam a mesma história: a maioria não relatou ganho, e uma em cada cinco pessoas contou ter trocado de função dentro do próprio dia.
+Os números de opinião são de uma pesquisa interna de abril de 2026. Na amostra, 27% dos funcionários descreveram ganhos de produtividade com as ferramentas Claude e 20% descreveram a mudança do papel de fazer o trabalho para o de gerenciar Claudes, como o relatório chama os agentes da casa. Os dois vêm juntos e contam a mesma história: parte da equipe sente o ganho, e uma em cada cinco pessoas conta que hoje gerencia agentes em vez de executar.
 
 Outra pergunta acompanha a sensação de estar num processo desenhado para extrair o máximo de produtividade. A concordância com a afirmação sobre processos que tornam a pessoa o mais produtiva possível foi de 44% no fim de 2024 para 58% em novembro de 2025. Em abril de 2026, 75% responderam sim — mas a pergunta havia sido enfraquecida com a remoção da expressão "as possible", o que impede comparar 75% com 44% e 58% como se fosse a mesma régua.
 
@@ -167,11 +167,11 @@ Cada número abaixo vem com o que ele mede e com o limite de leitura. O valor is
 - 6 para 1: horas de agentes acionados por funcionários contra horas humanas em agosto. Do lado humano, headcount vezes 40 horas por semana assumidas; do lado do agente, runtime de inferência e uso ativo de ferramenta, sem esperas acima de 30 minutos.
 - Março de 2026: mês em que a soma das horas de agentes autônomos e interativos ultrapassou as horas de trabalho humano pela primeira vez.
 - Mais de 90%: fatia das mudanças que entram no repositório principal da Anthropic escrita por agentes, e não por mão humana.
-- 5 vezes: a velocidade atual dos commits de código por engenheiro em relação à de seis meses atrás. É volume por pessoa, não qualidade nem impacto comercial.
+- 195 vezes mais trabalho concluído: é a estimativa da Anthropic para os seus agentes. É volume, não qualidade nem impacto comercial.
 - 27% para 9%: fatia das contratações técnicas que foi para posições júnior, a queda mais rápida que a do quadro.
 - 21% para 14%: participação de funcionários júnior nos departamentos técnicos desde o início de 2025.
 - Dezembro de 2025: marco a partir do qual os anúncios de vaga para júnior caíram de forma particularmente acentuada.
-- 61% para 56%: participação dos departamentos técnicos no quadro total no último ano. Parte da queda é expansão natural de funções de negócio, não só IA.
+- 61% para 56%: participação dos departamentos técnicos no quadro total em um ano, segundo o relatório. Parte da queda é expansão natural de funções de negócio, não só IA.
 - 17 para 1: razão entre engenheiros e gerentes de produto, com aumento desde 2025.
 - Quase pela metade: quanto caiu, no ano até abril de 2026, a fatia de funcionários técnicos que não programa ativamente, medida por ausência de commit nos 30 dias anteriores.
 - Dobrou: o número de commits feitos por gestores dentro dos departamentos técnicos.
@@ -200,7 +200,7 @@ Para quem não programa, a porta abriu de verdade: a curva de sessões de códig
 
 Imagine que você trabalha num time que hoje entrega um relatório semanal feito à mão, com três pessoas gastando metade do dia nele. Esse movimento se aplica em três passos: alguém escreve uma instrução fixa que o agente reutiliza toda semana, o volume entregue aumenta sem aumentar gente, e o tempo das três pessoas se desloca para conferir número e decidir o que fazer com ele. Se ninguém reclama explicitamente a parte da conferência, o relatório cresce e o erro cresce junto.
 
-Para quem já é engenheiro, o deslocamento de papel vem com número: 20% dos funcionários contaram ter saído de executar para gerenciar Claudes, os commits de gestores dobrou e a fatia de quem não programa dentro do time técnico caiu quase pela metade no ano até abril de 2026. As duas coisas acontecem ao mesmo tempo: supervisionar agente virou função formal e, ainda assim, quem supervisiona escreve mais código por pessoa do que escrevia antes.
+Para quem já é engenheiro, o deslocamento de papel vem com número: 20% dos funcionários contaram ter saído de executar para gerenciar Claudes, os commits de gestores dobraram e a fatia de quem não programa dentro do time técnico caiu quase pela metade no ano até abril de 2026. As duas coisas acontecem ao mesmo tempo: supervisionar agente virou função formal e, ainda assim, os gestores entregam mais código do que antes.
 
 Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 
@@ -232,7 +232,7 @@ A ressalva mais importante está no próprio relatório, e ela vem da empresa: s
 - A queda da participação técnica no quadro tem componente de expansão natural das funções de negócio quando a empresa escala. Não atribua tudo à IA.
 - Números de pesquisa interna dependem do texto da pergunta. A alta de 44% para 58% não é comparável aos 75% de abril de 2026 porque a pergunta perdeu a expressão "as possible".
 - Apesar do aumento da confiabilidade dos agentes e do investimento em ferramentas de supervisão, o relatório mantém a confiança e a responsabilização humanas como críticas. Fato medido é produção; hipótese é que a ausência de retrabalho visível signifique qualidade.
-- A rotação do time de redação para prompting e evals "escalou o time por fora" e deixou no ar a pergunta sobre o que sobra para os redatores humanos. Escalar por fora não responde o que se perde de competência.
+- Escalar por fora não responde o que se perde de competência.
 - O caso da Anthropic é avançado demais para ser sua linha de base. Use-o como sinal adiantado do que pode vir, e não como meta de proporção entre agentes e pessoas.
 
 Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
@@ -268,7 +268,7 @@ Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 - Repita o inventário de agentes daqui a três meses, com o mesmo critério de contagem, e compare as duas razões. Uma série de dois pontos já diz mais que uma foto.
 - Meça suas horas de agente pela régua do relatório: runtime de inferência e uso ativo de ferramenta, descartando esperas acima de 30 minutos, contra 40 horas por semana por pessoa.
 - Pilotize o deslocamento de papel numa pessoa antes de estender a equipe inteira: escolha alguém disposto a passar uma parte da semana definindo tarefa, revisando entrega e dando o próximo input, e veja onde o tempo sobra e onde ele some.
-- Escreva a política de revisão da sua área enquanto o volume ainda é administrável: o que exige conferência humana, quem confere e o que pode entrar sozinho, sabendo que erro de IA tende a ser mais difícil de achar que erro humano.
+- Escreva a política de revisão da sua área enquanto o volume ainda é administrável: o que exige conferência humana, quem confere e o que pode entrar sozinho.
 - Reveja a descrição das vagas de entrada da sua área e registre, tarefa por tarefa, o que já é delegável a agente e o que exige julgamento, antes de qualquer corte de banda.
 - Acompanhe o que acontece no seu time com as três medidas que o relatório usa como eixo: horas de agente, composição do quadro e fatia de meta-work no tempo das pessoas.
 - Pratique a leitura de números de adoção: para cada métrica que circular no seu trabalho, anote de imediato o recorte, a janela e o que ficou de fora.
@@ -278,7 +278,7 @@ Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 ## Além do vídeo
 
 - O relatório descreve agentes corrigindo bugs de forma autônoma e atuando em conjunto para atacar grandes projetos de engenharia.
-- Representantes de vendas da Anthropic começaram a adotar agentes de IA de forma constante a partir de setembro do ano anterior.
+- Agentes de IA entraram de vez na rotina da Anthropic e trabalham de forma constante.
 - Um gerente financeiro construiu um agente de revisão de pedidos de compra, para localizar as tarefas que consomem muitas horas e liberar a equipe para o resto.
 - Uma assistente executiva montou um agente pessoal de agenda e triagem de e-mail e reposicionou o próprio trabalho em tarefas de apoio à liderança.
 - O relatório afirma que as medidas da empresa levantam perguntas difíceis sobre exatamente quais devem ser seus compromissos com o impacto da IA no emprego.
