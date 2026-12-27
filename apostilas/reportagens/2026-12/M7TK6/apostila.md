@@ -18,7 +18,7 @@ Fonte: <https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-
 
 Se você trabalha com dados, com automação ou com resposta de IA, este caso é sobre um erro de desenho que quase todo sistema de conferência comete: tratar a ausência de diferença como prova de correção. Duas listas vazias são idênticas. Um painel que só sabe dizer "sim" e "não" vai, em algum dia, aprovar o nada com a certeza mais limpa do mundo — e um pipeline quebrado segue em frente.
 
-A Meta teve isso acontecendo em pipelines que decidem, a cada segundo, o que aparece na tela de bilhões de pessoas. O risco principal ali não era o serviço cair: era o dado sair sutilmente errado, sem ninguém perceber. Por isso todo julgamento veio do que cada pipeline realmente produziu, não do status do serviço.
+A Meta se preveniu contra esse risco nos pipelines que calculam os sinais usados no ranking de anúncios. O risco principal ali não era o serviço cair: era o dado sair sutilmente errado, sem ninguém perceber. Por isso todo julgamento veio do que cada pipeline realmente produziu, não do status do serviço.
 
 A regra que fica é curta e serve para qualquer conferência: todo veredito precisa de um piso de dados antes de poder dizer "certo", e "sem dado suficiente" precisa ser uma saída escrita no resultado, nunca um silêncio que vira ok. Ao longo desta apostila você vê como a Meta construiu esse piso na prática — e quais números ela mediu antes de confiarem nele.
 
@@ -78,7 +78,7 @@ _As três fases que cada trabalho passou: sombra, sombra reversa e limpeza._
 
 Cada trabalho passou por três fases: sombra, sombra reversa e limpeza. A ideia veio da migração anterior e foi mantida inteira; o que mudou foi como cada fase funciona, porque streaming se comporta diferente de lote. O padrão que atravessa as três é este: nada muda sem prova, e sempre dá para voltar.
 
-Na sombra, uma cópia do pipeline roda no sistema novo lendo os mesmos dados ao vivo, enquanto o original continua servindo todo mundo. Os dois são comparados, e a cópia só avança depois de dias seguidos com as checagens limpas, sem lentidão e sem uso de recurso extra. Na sombra reversa, os papéis se trocam no corte: a cópia assume e o original continua rodando ao lado, o que permite comparar de novo e voltar sem reconstruir nada. Na limpeza, o original é aposentado — e esta é a única etapa que não pode ser desfeita.
+Na sombra, uma cópia do pipeline roda no sistema novo lendo os mesmos dados ao vivo, enquanto o original continua servindo todo mundo. Os dois são comparados, e a cópia só avança depois de dias seguidos com as checagens limpas. Na sombra reversa, os papéis se trocam no corte: a cópia assume e o original continua rodando ao lado, o que permite comparar de novo e voltar sem reconstruir nada. Na limpeza, o original é aposentado — e esta é a única etapa que não pode ser desfeita.
 
 A limpeza só chega depois que o novo pipeline serviu tráfego real sozinho, com sucesso, por uma semana. A propriedade que dá segurança ao processo todo é que o original continua rodando até o fim: antes da última etapa, desfazer uma migração não exige reconstruir nada.
 
@@ -122,7 +122,7 @@ Pense em dois carteiros dividindo uma rota pelo carimbo da carta. Um entrega tod
 
 No exemplo do post, o corte é marcado ao meio-dia, medido pelo momento dos eventos. O original escreve todos os resultados até ali e o novo escreve todos depois, então nenhum resultado é pulado. Um resultado carimbado exatamente ao meio-dia é escrito pelos dois, de propósito.
 
-Imagine agora o carteiro atrasado. Se o original está um minuto atrás, ele entrega as cartas de segunda de manhã mais cedo — e a divisão da rota não muda, porque quem é dono de cada carta é o carimbo, não o horário da entrega. Trocando de analogia: se o seu pipeline antigo está processando com atraso, ele vai escrever resultados antigos depois de o novo já ter escrito resultados novos; o valor que sobra no store é defasado, mas não errado, e a próxima atualização daquele usuário reconstrói a janela completa.
+Imagine agora o carteiro atrasado. Se o original está um minuto atrás, ele entrega depois as cartas carimbadas antes de segunda — e a divisão da rota não muda, porque quem é dono de cada carta é o carimbo, não o horário da entrega. Trocando de analogia: se o seu pipeline antigo está processando com atraso, ele pode escrever resultados antigos depois de o novo já ter escrito resultados novos; o valor que sobra no store fica defasado, mas não errado, e o carimbo continua dizendo quem mandou o quê.
 
 Fonte: <https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/>
 
@@ -147,7 +147,7 @@ Cada número abaixo tem uma origem e um limite. Leia o que ele significa e o que
 - 2%: o máximo de usuários comparados com valor diferente em cada checagem de hora. Veio de medição, não de opinião; um pico isolado acima disso pode ser ruído de horário e cai sozinho nas checagens seguintes, mas ficar acima é problema.
 - Número mínimo de comparações: condição para a hora entrar no julgamento. Sem esse piso, uma hora quase vazia poderia ser aprovada.
 - 98,5%: das checagens de hora em pipelines saudáveis nos 30 dias medidos, essa parcela ficou abaixo do limite de 2%. Não é uma garantia de que todos os dias passam; é a taxa de aprovação observada.
-- 99,7%: dos usuários tinham valores iguais na medição de 30 dias. É o resíduo que um pipeline correto gera quando os dois lados escrevem em instantes diferentes.
+- 99,7%: dos usuários tinham valores iguais na medição de 30 dias. O resto, 0,3%, é o que um pipeline correto gera quando os lados escrevem em tempos diferentes.
 - 0%: o pipeline com defeito real não passou em nenhuma checagem de hora do período. É este número que valida a régua — ela separa o saudável do quebrado.
 - 99,8% a 100%: dos milhares de usuários de um pipeline típico que recebem comparação exata de valor toda semana, essa faixa bate nos pipelines saudáveis.
 - Mais de 99,7%: dos demais usuários que o original escreve, essa parcela foi conferida por presença e também aparece no novo pipeline.
