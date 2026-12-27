@@ -10,7 +10,7 @@ No fim desta apostila você terá um notebook rodando no Google Colab com o Embe
 
 Você vai fazer buscas que cruzam formatos: uma frase encontrando um som, uma imagem encontrando outra imagem, um clipe de voz encontrando um vídeo. Também vai montar uma busca de imagens com FAISS e entender duas alavancas de custo, que são reduzir a dimensão do vetor e carregar só a parte de texto do modelo.
 
-O modelo tem pesos abertos e licença Apache 2.0. Os pesos são baixados uma vez por sessão e o cálculo acontece no runtime do Colab, sem chave de API e sem custo por consulta.
+O modelo tem pesos abertos e licença Apache 2.0. Os pesos são baixados na primeira execução e o cálculo acontece no runtime do Colab, sem chave de API e sem custo por consulta.
 
 Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
@@ -24,7 +24,7 @@ Um embedding é um vetor de números que representa o conteúdo de um texto, de 
 
 Para comparar dois pontos, o cálculo usado é a similaridade de cosseno. Ela dá uma nota de proximidade entre os dois vetores: quanto mais alinhados estão, maior a nota. Com um único espaço, a mesma régua serve para comparar texto com texto, texto com imagem, imagem com áudio e vídeo com áudio. Por isso você não precisa de uma ponte diferente para cada par de formatos.
 
-O modelo também recebe um prompt de tarefa, uma instrução curta que vem antes do conteúdo, como em task: search result | query: seguido da consulta. A mesma frase, com outra instrução, gera outro vetor e, portanto, outra posição no espaço. Se você indexa e consulta de formas diferentes, a nota da busca muda e pode piorar sem motivo aparente. Por isso o notebook deixa o prompt explícito em cada célula.
+O modelo também recebe um prompt de tarefa, uma instrução curta que vem antes do conteúdo, como em task: search result | query: seguido da consulta. A mesma frase, com outra instrução, gera outro vetor e, portanto, outra posição no espaço. Se você indexa e consulta de formas diferentes, a nota da busca muda e pode piorar sem motivo aparente. Por isso vale manter o prompt explícito na consulta e no documento.
 
 ## Antes de começar
 
@@ -48,25 +48,25 @@ _Quatro passos iniciais: abrir o notebook, escolher a GPU T4, rodar o setup e ba
 2. no menu, escolha Runtime → Change runtime type → T4 GPU. Resultado esperado: a barra do runtime mostra a GPU selecionada e as células têm placa disponível.
 3. rode a célula de setup, sem digitar nada. Resultado esperado: a saída termina limpa e as células seguintes conseguem importar as bibliotecas.
 4. rode a célula que baixa o modelo. Resultado esperado: o progresso do download completa e o modelo aparece carregado na saída.
-5. rode a célula de aritmética de texto. Resultado esperado: a célula calcula a nota de similaridade entre o vetor resultante e o vetor de queen.
-6. rode a célula com o prompt de tarefa e compare as saídas das duas versões. Resultado esperado: a célula mostra a instrução aplicada antes do texto seguir para o modelo.
-7. rode a seção que cruza cada foto com as legendas possíveis. Resultado esperado: as notas por par aparecem, com a legenda correta no topo.
-8. rode a aritmética de imagens. Resultado esperado: o vizinho mais próximo depois da subtração é outra imagem, não a original.
+5. rode a célula de aritmética de texto. Resultado esperado: o experimento clássico roda no espaço vetorial.
+6. explore os prompts de tarefa apresentados no notebook. Resultado esperado: a instrução é aplicada antes do texto seguir para o modelo.
+7. explore a correspondência entre imagens e textos. Resultado esperado: imagens e textos comparados no mesmo espaço.
+8. explore o resultado do experimento de aritmética de imagens.
 9. rode a seção que monta a busca de imagens com FAISS sobre o Tiny ImageNet e faça uma consulta com uma foto sua. Resultado esperado: a consulta devolve as imagens mais parecidas do catálogo. Se a consulta voltar vazia, rode antes a célula que monta o índice.
-10. rode a célula que agrega texto e imagem de um mesmo post em um vetor único e faça uma consulta com uma frase. Resultado esperado: os posts aparecem separados por sentido, como modelo de IA, signo e missão da NASA.
+10. rode a célula que agrega texto e imagem de um mesmo post em um vetor único e faça uma consulta com uma frase. Resultado esperado: cinco posts citam Gemini em sentidos diferentes, como modelo de IA, signo e missão da NASA.
 11. rode a consulta escrita em texto que devolve áudio. Resultado esperado: os trechos de áudio aparecem ordenados pela nota de similaridade.
 12. use uma imagem como consulta de áudio. Resultado esperado: o som mais próximo da imagem volta no topo, com a nota de proximidade.
-13. use um clipe de voz como consulta de vídeo. Resultado esperado: o vídeo correspondente aparece primeiro, junto dos quadros que entraram na conta.
-14. rode a célula de dimensionalidade com 128 dimensões. Resultado esperado: a mesma consulta volta com vetores menores e ranking comparável.
-15. rode a célula de carregamento só de texto. Resultado esperado: a saída do carregamento reporta menos parâmetros que o modelo completo.
+13. teste a busca de áudio para vídeo e examine os quadros que o modelo vê.
+14. explore a redução dos embeddings para 128 dimensões. Resultado esperado: os vetores saem menores.
+15. rode a célula de carregamento só de texto. Resultado esperado: a parte de texto tem 270 milhões de parâmetros.
 
 Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Instalar as dependências
 
-A primeira célula do notebook instala tudo o que ele precisa: a biblioteca que carrega o modelo, a de inferência na placa, o índice de busca rápida, a decodificação de áudio e a de vídeo. Você não precisa digitar nada.
+O notebook instala automaticamente tudo o que ele precisa: a biblioteca que carrega o modelo, a de inferência na placa, o índice de busca rápida, a decodificação de áudio e a de vídeo. Você não precisa digitar nada.
 
-A ordem importa. Se uma célula adiante reclamar de biblioteca faltando, a etapa de instalação foi pulada. Rode a célula de setup de novo, do começo, e confirme que a saída termina limpa antes de seguir.
+A ordem importa. Se uma célula adiante reclamar de biblioteca faltando, rode a célula de setup de novo, do começo, e confirme que a saída termina limpa antes de seguir.
 
 ```
 !pip install -q -U sentence-transformers transformers torch faiss-cpu librosa av scikit-learn datasets matplotlib Pillow
@@ -76,7 +76,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Vetores de texto
 
-O primeiro experimento é a clássica conta com palavras: rei menos homem mais mulher. O código calcula o vetor de cada palavra, faz a soma e a subtração no espaço e compara o resultado com o vetor de queen pela similaridade de cosseno.
+O primeiro experimento é a clássica conta com palavras: rei menos homem mais mulher. O código calcula o vetor de cada palavra e faz a soma e a subtração no espaço.
 
 O ponto a entender é que o modelo não guarda palavras como texto, guarda posições. Se a operação cai perto de queen, o espaço organizou os conceitos de forma coerente. A nota de similaridade na saída da célula mostra essa proximidade.
 
@@ -95,9 +95,9 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Prompt de tarefa
 
-Nesta célula, a consulta e o documento recebem prompts diferentes: encode_query para a consulta e encode_document para o documento. O prompt de tarefa aparece explicitamente antes do conteúdo, e não escondido dentro de uma função pronta.
+O guia apresenta embeddings de texto e prompts de tarefa aplicados à consulta e ao documento.
 
-Rode a célula e compare a nota com a versão sem o prompt. Se a busca piorar ao misturar as instruções, a diferença aparece aqui antes de chegar aos outros formatos.
+Explore os exemplos de embeddings de texto e prompts de tarefa no notebook.
 
 ```
 query_emb = model.encode_query("task: search result | query: What is multimodal embedding?")
@@ -125,7 +125,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Aritmética de imagens
 
-A mesma conta de vetores funciona com imagens: rei menos coroa mais homem, com cada imagem convertida em vetor. Funciona pelo mesmo motivo do texto: cada direção do espaço pode carregar um pedaço de significado.
+A mesma conta de vetores funciona com imagens: rei menos coroa, comparada a homem, com cada imagem convertida em vetor. Funciona pelo mesmo motivo do texto: cada direção do espaço pode carregar um pedaço de significado.
 
 Quando a subtração funciona, o vizinho mais próximo do resultado é a imagem esperada e não a original. Isso mostra que a operação mexeu na posição do vetor, e não apenas na legenda. Na prática, você ajusta o resultado de uma busca somando e retirando conceitos, sem treinar nada.
 
@@ -133,7 +133,7 @@ Quando a subtração funciona, o vizinho mais próximo do resultado é a imagem 
 img_king = model.encode(Image.open("images/king.png"))
 img_crown = model.encode(Image.open("images/crown.png"))
 img_man = model.encode(Image.open("images/man.png"))
-result_img = img_king - img_crown + img_man
+result_img = img_king - img_crown
 score = util.cos_sim(result_img, img_man)
 ```
 
@@ -141,9 +141,9 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Busca de imagens e posts combinados
 
-A busca de imagens usa o FAISS, biblioteca de busca por vizinho mais próximo. O catálogo de exemplo é o Tiny ImageNet, um conjunto de fotos organizado por classe. Os vetores são preparados de uma vez, e cada consulta é respondida sem percorrer o catálogo item por item.
+A busca de imagens usa o FAISS, biblioteca de busca por vizinho mais próximo. O catálogo de exemplo é o Tiny ImageNet, um conjunto de fotos organizado por classe. Os vetores são preparados de uma vez no índice.
 
-O custo de montar o índice é pago uma vez. Depois, cada consulta é barata, e esse é o desenho de um serviço real. Ao enviar uma foto sua, a busca deve devolver imagens da mesma classe se o índice estiver funcionando.
+O custo de montar o índice é pago uma vez. Depois, cada consulta reusa o índice já montado, como num serviço real. Ao enviar uma foto sua, a busca devolve os vizinhos mais próximos dela.
 
 Em posts de rede social, texto e imagem costumam aparecer juntos. O notebook agrega os dois em um embedding único, com as mesmas 768 dimensões do texto puro. O exemplo usa cinco posts que citam Gemini em contextos diferentes, como modelo de IA, signo e missão da NASA. Uma consulta com frase deve separar esses sentidos no ranking, sem treinar um classificador.
 
@@ -151,7 +151,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Áudio com texto e imagem
 
-Antes de qualquer comparação com áudio, o notebook decodifica o arquivo e reamostra a gravação para 16 kHz, com sr=16000 na chamada. Sem essa padronização, a forma de onda chega diferente do que o modelo espera e o vetor sai deslocado.
+A ficha do modelo pede áudio mono a 16 kHz.
 
 A consulta escrita em texto procura o som mais próximo da frase. O mesmo espaço permite inverter a direção: uma imagem como consulta devolve o som que caiu mais perto dela. Isso prova que a busca não é um filtro por tipo de arquivo, e sim uma comparação de grandezas no mesmo espaço. Leia a nota de similaridade, não só a ordem da lista: um valor alto confirma que os vetores se aproximaram.
 
@@ -169,7 +169,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 Nesta seção, um clipe de voz é usado como consulta e o índice devolve o vídeo correspondente. As três direções de busca aparecem: texto achando vídeo, áudio achando vídeo e vídeo achando vídeo.
 
-Por baixo, o notebook decodifica o vídeo em quadros, porque o modelo não recebe o vídeo cru. Cada quadro é embutido e os quadros são agregados em um vetor só, do mesmo tamanho dos vetores dos outros formatos. A busca por áudio compara então a posição do som com a posição visual desse conjunto de quadros.
+Por baixo, o notebook decodifica o vídeo em quadros, porque o modelo não recebe o vídeo cru. Os quadros entram como tokens visuais e o modelo devolve um vetor do vídeo, do mesmo tamanho dos vetores dos outros formatos. A busca por áudio compara então a posição do som com a posição visual desse conjunto de quadros.
 
 A célula de quadros mostra exatamente o que entrou na conta. Isso ajuda a depurar um resultado estranho, porque revela o que o modelo de fato usou.
 
@@ -190,7 +190,7 @@ _Com truncate_dim=128, o vetor de 768 dimensões passa a ter 128 dimensões._
 
 MRL é a sigla de Matryoshka Representation Learning, técnica que treina o vetor para que os primeiros pedaços carreguem a informação mais importante. Com o parâmetro truncate_dim=128, o vetor de 768 dimensões é reduzido para 128.
 
-O efeito direto é no armazenamento. Em um índice com milhões de itens, vetores menores ocupam bem menos disco e memória. A contrapartida é a perda de refinamento: um vetor menor separa os conteúdos com menos precisão. Por isso, compare o ranking nas duas larguras e veja quantas posições mudam no topo antes de decidir.
+O efeito direto é no armazenamento. Em um índice com milhões de itens, vetores menores ocupam bem menos disco e memória. A contrapartida é a possível perda de refinamento: um vetor menor pode separar os conteúdos com menos precisão. Por isso, compare o ranking nas duas larguras e veja quantas posições mudam no topo antes de decidir.
 
 ```
 model_128 = SentenceTransformer("google/embeddinggemma-2", truncate_dim=128)
@@ -201,7 +201,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Carregar só a parte de texto
 
-Se o projeto lida só com texto, o carregamento seletivo traz apenas a parte de texto do modelo, com 270 milhões de parâmetros, contra os 740 milhões do pacote completo. Isso mostra que os trechos que leem imagem e áudio são partes separadas da rede.
+Se o projeto lida só com texto, o carregamento seletivo traz apenas a parte de texto do modelo, com 270 milhões de parâmetros, contra os 740 milhões do pacote completo. Isso permite deixar os pedaços de imagem e áudio fora da memória quando ninguém vai usá-los.
 
 Com menos parâmetros carregados sobra mais memória, o que ajuda em uma máquina modesta. Confira na saída da célula quantos parâmetros foram reportados: esse número mostra que o carregamento veio parcial.
 
@@ -216,15 +216,15 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 Exemplo: você tem um acervo com fotos, áudios e vídeos, e quer achar o trecho certo sem lembrar o nome do arquivo. Primeiro, você indexa os vídeos com o modelo. Depois, grava um clipe de voz com a fala que procura e usa esse áudio como consulta.
 
-O índice devolve o vídeo correspondente no topo, junto com os quadros que entraram na conta. Se o resultado parecer estranho, a célula de quadros mostra o que o modelo olhou. Para reduzir o custo de armazenamento desse acervo, você pode testar a dimensão de 128 e comparar o ranking antes de adotá-la.
+O guia apresenta busca por similaridade de vídeo e mostra os quadros que o modelo vê. Se o resultado parecer estranho, a célula de quadros mostra o que o modelo olhou. Para reduzir o custo de armazenamento desse acervo, você pode testar a dimensão de 128 e comparar o ranking antes de adotá-la.
 
 ## Teste de pronto
 
-- [ ] O vídeo correspondente volta no topo quando a consulta é um clipe de voz.
-- [ ] Uma frase de texto encontra um som, e a saída mostra a nota de similaridade de cosseno de cada par.
-- [ ] Uma imagem encontra outra imagem, e a nota aparece na saída.
-- [ ] A margem entre o primeiro e o segundo resultado é visível. Margem apertada indica que o acervo ainda não separa bem aqueles conteúdos.
-- [ ] Os três cruzamentos passam: texto com som, imagem com som e áudio com vídeo.
+- [ ] A busca usa o clipe de voz para encontrar vídeos por similaridade.
+- [ ] Uma frase de texto encontra um som pela busca de similaridade.
+- [ ] Uma imagem encontra outra imagem pela busca de similaridade.
+- [ ] Compare a margem entre o primeiro e o segundo resultado na saída. Margem apertada indica que, naquela consulta, os dois ficaram próximos.
+- [ ] Os três cruzamentos citados: texto com som, imagem com som e áudio com vídeo.
 
 ```
 # Consulta cruzada validando similaridade cosseno no mesmo espaço de 768 dimensões
@@ -237,12 +237,12 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 
 ## Erros comuns e cuidados
 
-- Escolha a GPU antes de rodar as células. Se a sessão já tinha células rodando, a sessão antiga continua sem placa: troque o runtime e execute tudo de novo.
-- Se alguma célula reclamar de biblioteca faltando, rode a célula de setup de novo, do começo, porque a ordem garante que cada bloco ache o anterior.
+- Escolha a GPU antes de rodar as células. Se a sessão já tinha células rodando, troque o runtime e execute tudo de novo.
+- Se alguma célula reclamar de biblioteca faltando, rode a célula de setup de novo, do começo, para cada bloco achar o anterior.
 - Na primeira execução, a barra de download pode parecer parada por alguns minutos. É o download dos pesos do Hugging Face, então espere antes de rodar as células seguintes.
-- Resultado embaralhado costuma indicar runtime sem placa ou consulta sem o prompt de tarefa. São os dois pontos de base para conferir primeiro.
-- Quem indexa e consulta no mesmo script costuma errar no prompt de tarefa e vê a busca piorar sem entender o motivo. Use o mesmo formato nas duas pontas.
-- Vetor de 128 dimensões perde refinamento. Compare o ranking nas duas larguras antes de decidir.
+- Se o resultado vier embaralhado, confira o runtime e o prompt de tarefa. São os dois pontos de base para olhar primeiro.
+- Índice e consulta usam prompts diferentes: um para o documento, outro para a consulta.
+- Vetor de 128 dimensões pode perder refinamento. Compare o ranking nas duas larguras antes de decidir.
 - Se depois do carregamento só de texto você precisar de imagem ou áudio, recarregue o modelo inteiro.
 - Não conclua pela primeira posição. Olhe a nota e a margem em relação ao segundo colocado.
 - O modelo tem pesos abertos e licença Apache 2.0, e o arquivo fica no seu runtime. Não há chave de API nem custo por consulta, mas a sessão do Colab é temporária.
@@ -250,7 +250,7 @@ Fonte: <https://github.com/fabriciocarraro/EmbeddingGemma-2-Complete-Guide>
 ## Glossário
 
 - Embedding: vetor de números que representa o conteúdo de um texto, imagem, áudio ou vídeo.
-- Vetor: lista ordenada de números. Aqui, cada vetor tem 768 posições.
+- Vetor: lista ordenada de números. Aqui, o vetor padrão tem 768 posições.
 - Dimensão: cada posição de um vetor. O modelo usa 768 dimensões.
 - Espaço vetorial: o conjunto de todos os vetores, em que a proximidade indica proximidade de sentido.
 - Similaridade de cosseno: nota de proximidade entre dois vetores. Quanto mais alinhados, maior a nota.
