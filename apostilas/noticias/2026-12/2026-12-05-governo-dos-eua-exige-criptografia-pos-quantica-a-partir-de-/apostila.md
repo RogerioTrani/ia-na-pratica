@@ -1,4 +1,4 @@
-# Governo dos EUA exige criptografia pós-quântica a partir de 2027
+# EUA: cripto pós-quântica em novos sistemas de segurança nacional
 
 _2026-12-05 · noticia_
 
@@ -6,7 +6,7 @@ Esta apostila explica o alerta da NSA, agência de segurança dos Estados Unidos
 
 ## O fato
 
-Em 2 de dezembro de 2026, a NSA (National Security Agency, agência de segurança de sinais dos Estados Unidos) publicou um aviso a donos, operadores e fornecedores de sistemas de segurança nacional. O pedido é acelerar a migração para criptografia resistente a computadores quânticos. A agência afirma que adversários já coletam informações criptografadas, na esperança de um dia conseguir lê-las.
+Em 2 de dezembro de 2026, a NSA (National Security Agency, agência de segurança nacional dos Estados Unidos) publicou um aviso a donos, operadores e fornecedores de sistemas de segurança nacional. O pedido é acelerar a migração para criptografia resistente a computadores quânticos. A agência afirma que adversários já coletam informações criptografadas, na esperança de um dia conseguir lê-las.
 
 O aviso também diz que alguns equipamentos comprados hoje podem se tornar impossíveis de proteger depois. Por isso, a NSA pede que compradores federais verifiquem, antes da compra, se o novo equipamento suporta proteções resistentes a computadores quânticos.
 
@@ -79,7 +79,7 @@ _Quatro passos: listar os itens, confirmar o suporte, exigir no contrato e pedir
 
 ## Glossário
 
-- NSA: agência de segurança de sinais dos Estados Unidos, que ajuda a proteger os sistemas de segurança nacional do governo.
+- NSA: agência de inteligência de sinais dos Estados Unidos, que ajuda a proteger os sistemas de segurança nacional do governo.
 - Criptografia pós-quântica: algoritmos desenhados para resistir a ataques de computadores quânticos. Também chamada de resistente a computadores quânticos.
 - Computador quântico: máquina que usa princípios da física quântica para fazer certos cálculos de forma diferente dos computadores comuns.
 - Algoritmo criptográfico: regra matemática que embaralha e desembaralha dados.
