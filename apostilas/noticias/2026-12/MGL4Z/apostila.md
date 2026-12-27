@@ -1,8 +1,8 @@
-# A IA que erra molécula quase de graça
+# O mapa da fiação interna da célula
 
 _2026-12-19 · noticia_
 
-O Google DeepMind lançou o AlphaFold Kinome, um modelo construído sobre o AlphaFold 3 que prevê como as quinases — as enzimas que ligam e desligam as ordens da célula — modificam proteínas, e mapeia a fiação interna de seis espécies. Nesta apostila você entende o que é uma quinase, por que mais de 95% dos sítios conhecidos de fosforilação ainda não tinham dono, como o modelo ranqueia candidatos e o que significam as duas notas de confiança que vêm com cada previsão. Você também vê os números do teste em células humanas e no organismo que o modelo nunca viu, onde as previsões foram confirmadas em levedura viva. No fim, sabe onde acessar as previsões sem custo para pesquisa não comercial, como usá-las no seu próprio trabalho — inclusive no caminho das enzimas que comem plástico — e o que ainda não dá para concluir delas.
+O Google DeepMind lançou o AlphaFold Kinome, um modelo construído sobre o AlphaFold 3 que prevê como as quinases — as enzimas que ligam e desligam as ordens da célula — modificam proteínas, e mapeia a fiação interna de seis espécies. Nesta apostila você entende o que é uma quinase, por que mais de 95% dos sítios conhecidos de fosforilação ainda não tinham dono, como o modelo ranqueia candidatos e o que significam as duas notas de confiança que vêm com cada previsão. Você também vê os números do teste em sítios humanos que o modelo não tinha visto e a confirmação das previsões em levedura viva. No fim, sabe onde acessar as previsões sem custo para pesquisa não comercial, como usá-las no seu próprio trabalho e o que ainda não dá para concluir delas.
 
 ## O fato
 
@@ -26,7 +26,7 @@ Fonte: <https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wirin
 
 ## Como a ciência media isso antes
 
-Confirmar de forma definitiva qual quinase modifica determinada proteína exige um ensaio de bancada complexo e que consome tempo. Existe um caminho mais rápido e aproximado: examinar as quinases uma a uma e testá-las contra fragmentos curtos de proteína, chamados peptídeos, a partir dos quais as interações quinase-proteína podem ser previstas. Mesmo essa pantelha de peptídeos é intensiva em tempo e cara, e não captura por completo como proteínas de tamanho inteiro se dobram e se encontram no espaço 3D.
+Confirmar de forma definitiva qual quinase modifica determinada proteína exige um ensaio de bancada complexo e que consome tempo. Existe um caminho mais rápido e aproximado: examinar as quinases uma a uma e testá-las contra fragmentos curtos de proteína, chamados peptídeos, a partir dos quais as interações quinase-proteína podem ser previstas. Mesmo essa triagem de peptídeos é intensiva em tempo e cara, e não captura por completo como proteínas de tamanho inteiro se dobram e se encontram no espaço 3D.
 
 Há ainda um viés de histórico. Pantelhas de peptídeos cobrindo o kinome inteiro consomem muitos recursos, então elas foram historicamente concentradas em quinases de humano e de camundongo. O resultado é que mapas de sinalização quase não existem para outros organismos: não é que eles não sinalizem, é que ninguém tinha um método barato o bastante para mapeá-los.
 
@@ -46,7 +46,7 @@ Fonte: <https://deepmind.google/science/alphafold/>
 
 ## Como o AlphaFold Kinome funciona
 
-O modelo aproveita o AlphaFold 3 e modela três peças juntas no espaço 3D: a quinase, a proteína-alvo de tamanho inteiro e os coatores químicos essenciais. Um coator é a molécula química que acompanha a reação. Por olhar para vários componentes como uma única unidade em interação, o modelo captura efeitos físicos que a pantelha de peptídeos perde, incluindo interações de ancoragem distante entre a quinase e o substrato proteína — situações em que a quinase se encaixa em um ponto afastado da cadeia.
+O modelo aproveita o AlphaFold 3 e modela três peças juntas no espaço 3D: a quinase, a proteína-alvo de tamanho inteiro e os cofatores químicos essenciais. Um cofator é a molécula química que acompanha a reação. Por olhar para vários componentes como uma única unidade em interação, o modelo captura efeitos físicos que a triagem de peptídeos perde, incluindo interações de ancoragem distante entre a quinase e o substrato proteína — situações em que a quinase se encaixa em um ponto afastado da cadeia.
 
 Na prática, a saída é uma lista ordenada. Um único sítio de alvo pode ser regulado por uma ou mais quinases, e para cada sítio o AlphaFold Kinome ranqueia todas as quinases candidatas da mais provável para a menos provável. Como o teste foi feito onde os dados experimentais são mais ricos, o modelo foi avaliado em sítios humanos não vistos contra as 372 quinases humanas ativas de serina e treonina — as enzimas que adicionam mais de 90% das etiquetas de fosfato da célula.
 
@@ -68,7 +68,7 @@ Fonte: <https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wirin
 
 O AlphaFold Kinome foi treinado apenas com dados de humano e de camundongo. Ainda assim ele aprende a física 3D compartilhada de como as quinases reconhecem seus alvos, o que permite prever sinalização em espécies que nunca viu. Para demonstrar essa generalização, a equipe usou o modelo na levedura de fissão Schizosaccharomyces pombe, um organismo que se separou dos mamíferos há mais de 1 bilhão de anos e com o qual a equipe compartilha pouca semelhança de sequência de proteína.
 
-Com zero exemplos de treino em levedura, o AlphaFold Kinome superou as previsões de pantelha de peptídeos, colocando a quinase verdadeira em posição mediana de 4 entre todas as 109 quinases ativas da levedura, com desempenho se aproximando do valor real nos sítios confiáveis. A precisão é suficiente para recuperar vias de sinalização canônicas da levedura do zero e para apontar elos faltantes em uma via conservada e essencial de divisão celular.
+Com zero exemplos de treino em levedura, o AlphaFold Kinome superou as previsões de triagem de peptídeos, colocando a quinase verdadeira em posição mediana de 4 entre todas as 109 quinases ativas da levedura, com desempenho se aproximando do valor real nos sítios confiáveis. A precisão é suficiente para recuperar vias de sinalização canônicas da levedura do zero e para apontar elos faltantes em uma via conservada e essencial de divisão celular.
 
 A validação mais forte veio de dentro de célula viva. Em colaboração com o laboratório de Sir Paul Nurse, no Francis Crick Institute, a equipe modificou levedura de fissão viva para que Ark1, uma quinase essencial da divisão celular, pudesse ser desligada rapidamente sob demanda. Minutos depois de desligar a Ark1, os alvos recém-previstos perderam suas etiquetas de fosfato. Os experimentos em célula viva confirmaram a perda rápida de etiquetas de fosfato em alvos antes não ligados, envolvidos na separação de cromossomos e no processamento de RNA nuclear, o que aponta um papel mais amplo da Ark1 durante a divisão celular e mostra que o modelo ajuda a descobrir biologia nova, não só a organizar a que já se conhece.
 
@@ -91,7 +91,7 @@ Fonte: <https://deepmind.google/science/alphafold/>
 
 Além da base de dados, há um skill do AlphaFold Kinome no Google Antigravity, no plugin de Structural Biology. A ideia é combinar escalas: agentes de IA interpretáveis usam as previsões 3D junto com dados de expressão e localização celular e com modelos complementares, como o AlphaGenome. Isso responde a uma limitação do método: a química 3D diz se uma quinase consegue modificar um alvo, mas dentro de uma célula viva as duas proteínas também precisam se encontrar no tecido certo, no compartimento certo e no momento certo.
 
-O announcement traz um exemplo concreto desse fluxo. Um agente Gemini dentro do Antigravity foi encarregado de combinar o AlphaFold Kinome com dados públicos de câncer, rastreando como mutações em um gene supressor de tumor se conectam, por meio da sinalização de quinases, a um regulador metabólico. O agente recuperou uma via biologicamente estabelecida cujo elo de quinase é facilmente perdido por modelos de pantelha de peptídeos — mostrando como um pesquisador pode ir rápido de uma mutação de câncer para uma hipótese concreta e testável de sinalização.
+O announcement traz um exemplo concreto desse fluxo. Um agente Gemini dentro do Antigravity foi encarregado de combinar o AlphaFold Kinome com dados públicos de câncer, rastreando como mutações em um gene supressor de tumor se conectam, por meio da sinalização de quinases, a um regulador metabólico. O agente recuperou uma via biologicamente estabelecida cujo elo de quinase é facilmente perdido por modelos de triagem de peptídeos — mostrando como um pesquisador pode ir rápido de uma mutação de câncer para uma hipótese concreta e testável de sinalização.
 
 A diferença em relação a usar só a base é de pergunta: em vez de só receber uma lista de candidatos, você passa a montar uma hipótese que liga genoma, estrutura e sinalização, e leva isso para o laboratório já como teste dirigido.
 
@@ -108,8 +108,8 @@ Cada número abaixo vem com o que ele significa e o que não dá para concluir d
 - Mais de 90% das etiquetas de fosfato da célula são adicionadas por essas enzimas de serina e treonina: é por isso que o teste foi feito sobre elas.
 - Top 12 contra top 33: posição típica da quinase conhecida no ranking do modelo, comparada ao resultado de pantelhas de peptídeos de bancada. Corta em quase dois terços a lista curta de candidatos a testar.
 - Cerca de 80% dos sítios de proteínas humanos catalogados: proporção contida nos quatro níveis de confiança mais altos do modelo.
-- Posição mediana 5 no nível Very High humano: metade dos sítios desse nível tem a quinase verdadeira na quinta posição ou melhor,接近 da precisão do valor real.
-- 109 quinases ativas da levedura de fissão e posição mediana 4: resultado sem nenhum exemplo de levedura no treino, superando previsões de pantelha de peptídeos.
+- Posição mediana 5 no nível Very High humano: metade dos sítios desse nível tem a quinase verdadeira na quinta posição ou melhor, perto da precisão do valor real.
+- 109 quinases ativas da levedura de fissão e posição mediana 4: resultado sem nenhum exemplo de levedura no treino, superando previsões de triagem de peptídeos.
 - Mais de 1 bilhão de anos: o tempo de separação evolutiva entre a levedura de fissão e os mamíferos, com pouca semelhança de sequência de proteína.
 - Minutos: o tempo após desligar a quinase Ark1 em levedura viva para os alvos recém-previstos perderem as etiquetas de fosfato.
 - 91% de todo plástico já produzido no mundo nunca passou por reciclagem: o número que dá contexto ao uso do AlphaFold em enzimas que degradam plástico.
@@ -123,7 +123,7 @@ Aqui é preciso separar duas coisas, porque elas se encontram no mesmo lugar. O 
 
 Pesquisadores ao redor do mundo estão usando o AlphaFold para acelerar a pesquisa de engenharia e identificação de enzimas que comem plástico. Paula Blázquez-Sánchez, da Universidade de Leipzig, na Alemanha, e César A. Ramírez-Sarmiento, da Pontificia Universidad Católica em Santiago, no Chile, são dois deles citados nesse contexto. Para esses pesquisadores, o AlphaFold foi decisivo porque permite gastar menos tempo prevendo estruturas de enzima e mais tempo trabalhando na crise da poluição por plástico.
 
-O recorte é honesto sobre o estágio: um dia esse trabalho pode reduzir significativamente o lixo plástico no mundo, mas a pesquisa ainda está em andamento. A página oficial do AlphaFold lista, entre seus casos de estudo, a criação de enzimas que comem plástico, publicada em julho de 2022 na Science. O ganho imediato não é uma enzima pronta no dia de hoje: é a remoção da etapa lenta que ficava na frente de qualquer teste.
+O recorte é honesto sobre o estágio: um dia esse trabalho pode reduzir significativamente o lixo plástico no mundo, mas a pesquisa ainda está em andamento. As enzimas que comem plástico aparecem como um dos caminhos ligados ao AlphaFold. O ganho imediato não é uma enzima pronta no dia de hoje: é a remoção da etapa lenta que ficava na frente de qualquer teste.
 
 Fonte: <https://deepmind.google/science/alphafold/>
 
@@ -143,7 +143,7 @@ O mesmo raciocínio vale para quem trabalha com software e processos. Se a sua t
 4. Se o seu caso é prever interação entre proteínas e outras moléculas e você não precisa dos dados do kinome, usar o AlphaFold Server. Resultado esperado: previsões de estrutura e interação sem montar nada do zero, dentro do acesso gratuito para pesquisa não comercial.
 5. Se o seu trabalho é acadêmico e você precisa do modelo por conta própria, baixar o código e os pesos do AlphaFold 3. Resultado esperado: o modelo disponível para uso acadêmico, sem depender de servidor externo.
 6. Se você quer cruzar as previsões com dados celulares, usar o skill do AlphaFold Kinome no Google Antigravity, no plugin de Structural Biology. Resultado esperado: um agente que combina as previsões 3D com expressão e localização celular e com modelos complementares como o AlphaGenome, saindo de uma lista para uma hipótese testável.
-7. Se quiser a base científica do método, ler o artigo e o preprint do AlphaFold Kinome. Resultado esperado: você entende como o modelo trata quinase, proteína-alvo de tamanho inteiro e coatores juntos no espaço 3D.
+7. Se quiser a base científica do método, ler o artigo e o preprint do AlphaFold Kinome. Resultado esperado: você entende como o modelo trata quinase, proteína-alvo de tamanho inteiro e cofatores juntos no espaço 3D.
 
 Fonte: <https://deepmind.google/science/alphafold/>
 
@@ -171,9 +171,9 @@ Fonte: <https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wirin
 - Kinome: o conjunto de todas as quinases de uma célula, considerado em conjunto.
 - Sítio de fosforilação: o ponto específico da proteína onde a etiqueta de fosfato é colocada pela quinase.
 - Etiqueta de fosfato (phosphate tag): o grupo químico adicionado pela quinase que funciona como interruptor na proteína-alvo.
-- Coator químico: molécula química essencial que acompanha a reação e que o AlphaFold Kinome inclui na modelagem 3D junto com quinase e proteína-alvo.
+- Cofator químico: molécula química essencial que acompanha a reação.
 - Peptídeo: fragmento curto de proteína usado em testes rápidos de interação com quinases.
-- Pantelha de peptídeos (peptide screening): método de examinar quinases uma a uma contra peptídeos para prever interações; mais barato que ensaio de bancada, mas intensivo em tempo e custo.
+- Triagem de peptídeos (peptide screening): teste de quinases contra fragmentos de proteína, intensivo em tempo e custo.
 - Ensaio de bancada (wet-lab assay): experimento no laboratório, feito com material biológico real, usado para confirmar qual quinase modifica uma proteína.
 - Espectrometria de massa: técnica de medição laboratorial usada aqui para comparar as notas de confiança do modelo com detecções experimentais.
 - AlphaFold: ferramenta do Google DeepMind que prevê a estrutura 3D de proteínas em minutos, com alta precisão.
@@ -198,7 +198,7 @@ Fonte: <https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wirin
 - Depois repita o exercício no AlphaFold Server para um caso seu de interação entre proteínas e outras moléculas, e compare o que o modelo propõe com o que você já sabe do seu sistema.
 - Marque no seu próprio processo a etapa que espera um especialista desenhar ou prever algo antes do teste. É nessa etapa que uma previsão como essa entrega mais, porque errar um desenho virtual custa quase nada.
 - Copie o caminho de quem procura enzima: a IA rascunha em escala, a pessoa usa as notas de confiança para escolher o que vai para o teste real, e o teste confirma ou derruba a previsão.
-- Se o seu caso é acadêmico, baixe o código e os pesos do AlphaFold 3 e leia o artigo do AlphaFold Kinome para entender como quinase, proteína-alvo de tamanho inteiro e coatores são modelados juntos no espaço 3D.
+- Se o seu caso é acadêmico, baixe o código e os pesos do AlphaFold 3 e leia o artigo do AlphaFold Kinome para entender como quinase, proteína-alvo de tamanho inteiro e cofatores são modelados juntos no espaço 3D.
 
 ## Além do vídeo
 

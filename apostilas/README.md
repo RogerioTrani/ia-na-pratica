@@ -126,7 +126,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-19: O veto da Nvidia não obriga o seu fornecedor | noticias | [md](noticias/2026-12/MMDR9/apostila.md) · [pdf](noticias/2026-12/MMDR9/apostila.pdf) |
 | 2026-12-19: Neste teste, o agente pediu GPUs caras | noticias | [md](noticias/2026-12/MKFAW/apostila.md) · [pdf](noticias/2026-12/MKFAW/apostila.pdf) |
 | 2026-12-19: A IA melhora a nota, não o código | noticias | [md](noticias/2026-12/MKAD6/apostila.md) · [pdf](noticias/2026-12/MKAD6/apostila.pdf) |
-| 2026-12-19: A IA que erra molécula quase de graça | noticias | [md](noticias/2026-12/MGL4Z/apostila.md) · [pdf](noticias/2026-12/MGL4Z/apostila.pdf) |
+| 2026-12-19: O mapa da fiação interna da célula | noticias | [md](noticias/2026-12/MGL4Z/apostila.md) · [pdf](noticias/2026-12/MGL4Z/apostila.pdf) |
 | 2026-12-19: Direitos para a IA? A Anthropic avisa que isso pode elevar custos | noticias | [md](noticias/2026-12/ME3GC/apostila.md) · [pdf](noticias/2026-12/ME3GC/apostila.pdf) |
 | 2026-12-19: Sua fatura de IA pode cair 71% no fim do mês | noticias | [md](noticias/2026-12/M37TG/apostila.md) · [pdf](noticias/2026-12/M37TG/apostila.pdf) |
 | 2026-12-19: Não automatize sua pilha de salvos antes do primeiro Reel | filmes | [md](filmes/2026-12/MZD9Q/apostila.md) · [pdf](filmes/2026-12/MZD9Q/apostila.pdf) |
