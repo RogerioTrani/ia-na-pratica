@@ -44,7 +44,7 @@ Fonte: <https://bughunt.productcompass.pm>
 
 ## Os números
 
-- DeepSeek V4.1 Flash 1017 (max): 42,7 por US$ 1,84. É a maior pontuação da tabela e o modo com mais esforço desse modelo. Pontuação e custo andam juntos: pontuar mais aqui custou mais.
+- DeepSeek V4.1 Flash 1017 (max): 42,7 por US$ 1,84. É a maior pontuação da tabela e o modo com mais esforço desse modelo. No DeepSeek, pontuar mais custou mais; na tabela toda, não.
 - Amazon Ergo 1.0 (default): 41 por US$ 9,63. É o modelo de pesos abertos dos Estados Unidos citado no teste. Ficou em segundo lugar com custo bem acima do DeepSeek.
 - DeepSeek V4.1 Flash 1017 (high): 39,2 por US$ 1,27. Fica entre o low e o max, em custo e em pontuação.
 - Kimi K3.1 Pro (max): 36 por US$ 13,76. É o custo mais alto da tabela e fica abaixo de dois modelos mais baratos. Preço alto, nesse teste, não garantiu liderança.
