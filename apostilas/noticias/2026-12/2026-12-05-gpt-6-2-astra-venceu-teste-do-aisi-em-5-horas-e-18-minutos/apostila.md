@@ -20,11 +20,11 @@ Testes de segurança como esse servem para medir até onde um modelo de IA conse
 
 Foi isso que chamou a atenção. O AISI esperava usar esse desafio por vários meses. O diretor executivo do instituto, Henry de Zoete, disse: “Os modelos passaram por eles na primeira vez que os testamos. Esperávamos que essa faixa durasse muito mais.” Em outras palavras, a capacidade dos modelos avançou mais rápido do que a capacidade de medi-la.
 
-O contexto também pesa. Na semana anterior, um grande ataque com apoio de IA ao Departamento de Trabalho e Pensões (DWP), órgão britânico de benefícios, deixou milhões de beneficiários sem acesso a vários sistemas online por dias seguidos. Por isso, o anúncio do teste chegou em um momento de atenção alta ao risco de ataques com IA.
+O contexto também pesa. Na semana de 23 a 29 de novembro de 2026, um grande ataque com apoio de IA ao Departamento de Trabalho e Pensões (DWP), órgão britânico de benefícios, deixou milhões de beneficiários sem acesso a vários sistemas online por dias seguidos. Por isso, o anúncio do teste chegou em um momento de atenção alta ao risco de ataques com IA.
 
 ## Um teste que caiu em horas
 
-O desafio do AISI foi construído por especialistas humanos ao longo de cinco meses. Ele era, segundo o próprio instituto, o mais difícil já criado pelo órgão. O modelo da OpenAI o resolveu em 5 horas e 18 minutos, uma diferença de escala que chama a atenção: o tempo de construção do teste foi cerca de trinta vezes maior do que o tempo de resolução.
+O desafio do AISI foi construído por especialistas humanos ao longo de cinco meses. Ele era, segundo o próprio instituto, o mais difícil já criado pelo órgão. O modelo da OpenAI o resolveu em 5 horas e 18 minutos, uma diferença de escala que chama a atenção: o tempo de construção do teste foi muito maior do que o tempo de resolução.
 
 Essa comparação mostra a velocidade, mas não mede tudo. Ela não diz que o modelo supera especialistas em todas as tarefas de segurança. Diz apenas que, neste desafio, a solução veio muito antes do que o instituto esperava.
 
@@ -70,11 +70,7 @@ Se você trabalha com redes, sistemas ou segurança, a principal mudança é o p
 
 Exemplo: imagine uma pequena empresa com um sistema antigo ligado à internet só porque “sempre esteve assim”. Pela recomendação do NCSC, a primeira pergunta é se esse sistema precisa mesmo estar conectado. Se não precisa, a pergunta seguinte é se ele pode sair do ar. Com as duas respostas, a empresa reduz a superfície que um atacante consegue alcançar.
 
-## O que fazer hoje
-
-![Quatro ações para fazer hoje, em sequência.](figuras/09-o-que-fazer-hoje.png)
-
-_Quatro ações para fazer hoje, em sequência._
+## O que fazer
 
 1. Reavalie a análise de risco cibernético feita em 2025 ou antes. Resultado esperado: você sabe quais ameaças e quais sistemas a análise deixou de cobrir.
 2. Desconecte da internet os sistemas que não precisam estar conectados. Resultado esperado: esses sistemas deixam de ficar acessíveis a partir da rede pública.
@@ -103,7 +99,7 @@ _Quatro ações para fazer hoje, em sequência._
 
 ## Para onde ir depois
 
-- Esta semana, liste quais sistemas da sua rede estão acessíveis pela internet e pergunte, para cada um, se ele precisa estar.
+- Agora, liste quais sistemas da sua rede estão acessíveis pela internet e pergunte, para cada um, se ele precisa estar.
 - Compare a sua análise de risco com a data em que foi feita. Se ela é de 2025 ou anterior, marque a revisão como prioridade.
 - Monte um exercício simples de resposta a incidentes, com papéis definidos e uma sequência de ações, e repita-o periodicamente.
 - Acompanhe os lançamentos e as notas de segurança da OpenAI na página de pesquisa oficial, para ver como as salvaguardas evoluem.
@@ -113,8 +109,8 @@ Fonte: <https://openai.com/research/>
 ## Além do vídeo
 
 - Os resultados do teste foram compartilhados com o primeiro-ministro antes de ele afirmar que era hora de “traçar uma linha na areia” para manter humanos no controle da IA.
-- Uma cúpula de segurança em IA convocada pelo rei Charles, prevista para acontecer no Palácio de Buckingham na sexta-feira seguinte à publicação.
-- Milhões de beneficiários britânicos enfrentaram o quinto dia sem acesso a vários sistemas online do DWP após o ataque da semana anterior.
+- Uma cúpula de segurança em IA convocada pelo rei Charles, prevista para acontecer no Palácio de Buckingham na sexta, 4 de dezembro de 2026.
+- Milhões de beneficiários britânicos enfrentaram o quinto dia sem acesso a sistemas online do DWP após o ataque de novembro de 2026.
 - O DWP afirmou que está trabalhando para restaurar os serviços o mais rápido e com segurança possível, protegendo clientes e suas informações.
 - A OpenAI disse que o modelo testado era uma versão pré-lançamento e que exige verificação adicional para acesso mais amplo, medida que reduz o risco de uso indevido.
-- A página de pesquisa da OpenAI lista o GPT-6 Astra com lançamento em 3 de setembro de 2026, antes do GPT-6.2 Astra e Sol.
+- Segundo o Guardian de 1º de dezembro de 2026, o GPT-6.2 Astra tinha sido lançado cerca de duas semanas antes.
