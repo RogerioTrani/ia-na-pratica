@@ -8,7 +8,7 @@ Esta apostila explica por que Nova York passou a ter mais profissionais de tecno
 
 Durante muito tempo, a imagem da tecnologia nos Estados Unidos foi a de startups no Vale do Silício e na região da Bay Area, em San Francisco. Essa imagem ainda é verdadeira em parte, mas deixou de ser a história toda. Segundo a CBRE, Nova York é hoje a maior região metropolitana do país em número de profissionais de tecnologia, à frente até da Bay Area.
 
-Profissional de tech, nesse contexto, não é só quem programa. Entram engenheiros de software, web designers, gerentes de marketing e representantes de vendas que trabalham em empresas de tecnologia. Entram também pessoas com funções técnicas em bancos, empresas de mídia e outros setores. Quando o levantamento conta profissionais de tech, ele conta todos esses grupos.
+Profissional de tech, nesse contexto, não é só quem programa. Entram engenheiros de software e web designers que trabalham em empresas de tecnologia. Entram também pessoas com funções técnicas em bancos, empresas de mídia e outros setores. Quando o levantamento conta profissionais de tech, ele conta todos esses grupos.
 
 Por que isso importa para quem procura emprego? Porque o mapa muda. Quem olha só para startups da Bay Area pode estar deixando de lado a cidade que mais cresce em vagas técnicas e os setores que mais contratam.
 
