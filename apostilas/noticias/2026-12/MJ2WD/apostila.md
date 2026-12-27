@@ -58,7 +58,7 @@ Fonte: <https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-gri
 
 ## CANOS-PST: controle fino dos transformadores defasadores
 
-O CANOS-PST cuida do controle do fluxo de potência. Ele sugere ajustes nos transformadores defasadores, que decidem quanta energia passa por cada linha. A ideia é usar um equipamento que já existe na rede, em vez de redirecionar a energia por outro caminho ou cortar a produção de uma usina.
+A ideia é usar um equipamento que já existe na rede para redirecionar a energia por linhas com folga, em vez de cortar ou ajustar a produção de uma usina.
 
 O teste publicado foi feito em uma rede sintética com mais de mil subestações, milhares de linhas e 29 PSTs. Nessa rede, o modelo cortou 31% das sobrecargas totais das linhas. A DeepMind afirma que esse resultado se iguala ao de um otimizador tradicional, mas entre 2 e 3 ordens de grandeza mais rápido.
 
