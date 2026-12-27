@@ -50,7 +50,7 @@ Globalmente, adultos jovens de 18 a 34 anos adotam IA na taxa de duas vezes a do
 
 O relatório faz uma leitura em duas partes sobre isso. Primeiro, constata a diferença por idade. Depois, acrescenta que os países de adoção mais baixa tendem a ter populações mais jovens em média — e que, se esse padrão entre os jovens continuar junto com o avanço da conectividade à internet, pode haver oportunidade de estreitar as diferenças globais de adoção com o tempo.
 
-Para quem trabalha com treinamento interno ou com adoção de ferramentas, o dado tem应用 prática: a resistência não está distribuída por igual entre gerações. Em equipes mais velhas, o ponto de partida costuma ser mais baixo do que em equipes jovens, e o relatório não oferece causa para isso — apenas o número.
+Para quem trabalha com treinamento interno ou com adoção de ferramentas, o dado tem aplicação prática: a adoção não é igual entre gerações. Adultos de 18 a 34 anos adotam IA ao dobro da taxa dos de 45 a 64, segundo o relatório, que mede a população adulta e não equipes.
 
 Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>
 
@@ -100,7 +100,7 @@ Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-dec
 
 ## Trabalho físico e manual também usa IA
 
-O relatório estima que ocupações físicas e manuais — incluindo ofícios qualificados como eletricistas e mecânicos — geram quase 10% do uso global de IA relacionado ao trabalho. Descreve três papéis nessas funções:助手 de diagnóstico, verificador técnico e assistente de planejamento e de relatórios.
+O relatório estima que ocupações físicas e manuais — incluindo ofícios qualificados como eletricistas e mecânicos — geram quase 10% do uso global de IA relacionado ao trabalho. Descreve três papéis nessas funções:assistente de diagnóstico, verificador técnico e assistente de planejamento e de relatórios.
 
 Isso é coerente com o dado sobre prompts multimodais e upload de câmera fora da OCDE: em ambiente físico, a conversa acontece no local, com foto e descrição, e o uso serve menos para produzir texto e mais para conferir, diagnosticar e registrar.
 
@@ -196,7 +196,7 @@ _Liste as tarefas da semana, marque as que estão no 12% e conte quantas estão 
 2. Marque quais dessas atividades são escrever documentos, criar materiais visuais ou analisar dados. São os três exemplos que o relatório usa para as tarefas que compõem os 12% e que aparecem em 4 de cada 5 ocupações. O resultado esperado é uma contagem simples: quantas das suas atividades estão aí e quantas não estão.
 3. Se a maior parte estiver no subconjunto, priorize automatizar essas tarefas primeiro. A base para essa priorização é que 12% das mais de 2.000 atividades respondem por quase três quartos do uso de IA no trabalho. O resultado esperado é uma lista curta derotinas para começar.
 4. Se a maior parte não estiver no subconjunto, direcione o esforço para contexto e checagem, e não para trocar de ferramenta. O relatório afirma que a vasta maioria dos cargos é composta de tarefas fora desse subconjunto e que habilidades humanas seguem decisivas. O resultado esperado é clareza de que o gargalo é informação e verificação, não a escolha do modelo.
-5. Se o seu trabalho é físico ou manual, use a IA nos três papéis que o relatório descreve para essas ocupações:助手 de diagnóstico, verificador técnico e assistente de planejamento e de relatórios. O resultado esperado é aplicar a ferramenta onde ela já aparece em quase 10% do uso global de IA no trabalho.
+5. Se o seu trabalho é físico ou manual, use a IA nos três papéis que o relatório descreve para essas ocupações:assistente de diagnóstico, verificador técnico e assistente de planejamento e de relatórios. O resultado esperado é aplicar a ferramenta onde ela já aparece em quase 10% do uso global de IA no trabalho.
 6. Se você trabalha em ambiente físico e sem acesso fácil a computador, teste o padrão que o relatório descreve fora da OCDE: enviar foto e descrever o problema por cima. O resultado esperado é confirmar se upload de câmera e prompt multimodal funcionam no seu caso, já que esses recursos são 1,2 e 1,3 vez mais usados por usuários de celular fora da OCDE.
 7. Separe o teste em trabalho e vida pessoal e faça nos dois. Nove em cada dez conversas não são de trabalho, e tarefas domésticas produtivas já representam 24% delas. O resultado esperado é um plano que cubra as duas metades, e não só a profissional.
 
