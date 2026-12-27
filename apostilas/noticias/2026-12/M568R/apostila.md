@@ -100,7 +100,7 @@ Exemplo: Imagine que você é a pessoa que sustenta um sistema interno de uma em
 ## O que fazer hoje
 
 1. Liste o que você leva no bolso. Pegue um documento e escreva o que sai com você em relação ao trabalho atual: o que você construiu, o que sabe fazer de forma rara, o que é seu por direito. Resultado esperado: uma lista curta de ativos pessoais que existem independentemente do crachá.
-2. Liste o que continua valendo fora da empresa. Ao lado de cada item anterior, escreva o acesso que permanece útil e que não precisa da empresa para existir: conhecimento técnico, rede de contatos, reputação, capacidade de executar. Resultado esperado: você consegue ver quais partes da sua价值 sobrevivem à saída.
+2. Liste o que continua valendo fora da empresa. Ao lado de cada item anterior, escreva o acesso que permanece útil e que não precisa da empresa para existir: conhecimento técnico, rede de contatos, reputação, capacidade de executar. Resultado esperado: você consegue ver quais partes do seu valor sobrevivem à saída.
 3. Escreva onde vocês dois voltam a trabalhar juntos. Defina uma forma concreta de colaboração futura com quem decide na sua empresa, um projeto, uma consultoria, uma parceria técnica, uma participação. No caso do anúncio, essa linha virou investimento fundador, parceria de nuvem e um framework de pesquisa em comum. Resultado esperado: uma frase objetiva que você possa apresentar como proposta, não como pedido.
 4. Apresente as três linhas antes de qualquer pedido de demissão. Marque uma conversa com quem decide e leve as três escritas. O objetivo é transformar a saída em acordo, com a aprovação para sair em segundo plano. Resultado esperado: uma conversa em que a empresa enxerga interesse em manter o vínculo, como fez com Dean e Ghemawat.
 5. Depois de acordado, confirme por escrito cada camada. Se ficou definido investimento, acesso a recursos ou colaboração técnica, registre cada uma separadamente. Resultado esperado: o vínculo vira documento, e não memória.
@@ -120,7 +120,7 @@ Fonte: <https://blog.google/company-news/inside-google/message-ceo/next-chapter-
 ## Glossário
 
 - Corporation de benefício público (public benefit corporation): tipo de empresa que declara formalmente, no seu registro, que seu propósito inclui gerar um benefício além do lucro dos sócios.
-- Investidor fundador: Quem compra participação no момент de criação de uma empresa, normalmente no estágio de maior risco, em troca de posição no capital.
+- Investidor fundador: Quem compra participação no momento de criação de uma empresa, normalmente no estágio de maior risco, em troca de posição no capital.
 - Parceiro de nuvem: Acordo que dá acesso à infraestrutura de computação em nuvem onde sistemas rodam, necessária para treinar e testar modelos de aprendizado de máquina em escala.
 - Framework de pesquisa: Ambiente compartilhado de código, dados e experimentos que permite reproduzir e comparar resultados entre grupos.
 - Aprendizado de máquina (machine learning, ML): área da IA em que sistemas aprendem padrões a partir de dados, em vez de receber regras escritas à mão.
