@@ -1,4 +1,4 @@
-# Seu agente de código cabe no seu desktop
+# Seu agente de código cabe num DGX Spark
 
 _2026-12-17 · noticia_
 
@@ -174,7 +174,7 @@ Fonte: <https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>
 
 ## Onde o ZAYA1.5-8B-Diffusion fica para trás
 
-Existem provas em que ele perde feio, e a Zyphra as mostra. No SWE-bench Pro v2, a versão mais dura do teste de correção de bugs, marca 58,3% contra 77,4% do Laguna XS 2.1. É uma diferença de nineteen pontos para um modelo com um décimo dos parâmetros totais, o que diz que a vantagem dos 1,3B ativos vale no conjunto filtrado, não no mais difícil.
+Há provas em que ele perde feio, e a Zyphra as mostra. No SWE-bench Pro v2, a versão mais dura do teste de bugs, marca 58,3% contra 77,4% do Laguna XS 2.1. São dezenove pontos para um modelo com cerca de um quarto dos parâmetros totais (8,8B contra 33B), o que diz que a vantagem dos 1,3B ativos vale no conjunto filtrado, não no mais difícil.
 
 No raciocínio de contexto longo, medido pelo AA-LCR, ficam 57,7%, atrás do Qwen3.5-4B com 64,0% e do Ling-3.0-Tiny com 60,5%, ambos menores no total de parâmetros. Janela de 131.072 tokens não se traduz em raciocínio longo melhor: as duas coisas estão na ficha técnica e não andam juntas nesse resultado.
 
@@ -218,7 +218,7 @@ O ganho de velocidade não é constante. Ele encolhe conforme o número de pedid
 
 Isso acontece porque a decodificação especulativa ganha tempo nas idas e voltas da geração de um texto só. Quando a placa já está cheia de trabalho, a largura de banda e o escalonamento viram o gargalo, e a economia de passadas pesa menos na conta final.
 
-A consequência prática é clara: o modelo serve muito bem ao agente solitário, aquele que roda um fluxo por vez no seu desktop ou num serviço pequeno. Para uma API lotada, com many conversas ao mesmo tempo, o cálculo de capacidade muda e a comparação precisa ser feita na sua carga, com a sua并发.
+A consequência prática é clara: o modelo serve muito bem ao agente solitário, aquele que roda um fluxo por vez no seu desktop ou num serviço pequeno. Para uma API lotada, com many conversas ao mesmo tempo, o cálculo de capacidade muda e a comparação precisa ser feita na sua carga, com a sua concorrência de pedidos.
 
 Os 25.468 tokens por segundo com 128 pedidos mostram que throughput agregado alto não é o mesmo que latência baixa por pedido. São duas métricas diferentes, e a sua decisão precisa escolher qual delas dói mais no seu produto.
 
