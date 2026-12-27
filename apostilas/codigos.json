@@ -4815,6 +4815,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-02-chip-desenhado-pela-openai-data-center-alugado-da-sb-energy",
   "titulo": "Chip desenhado pela OpenAI, data center alugado da SB Energy"
  },
+ "MQ86A": {
+  "data": "2026-12-27",
+  "formato": "reportagem",
+  "pdf": "2026-12-26-muse-cria-app-de-gastos-sem-codigo-ate-onde-vai-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MQ86A",
+  "titulo": "Muse cria app de gastos sem código, até onde vai?"
+ },
  "MQBGA": {
   "data": "2026-12-09",
   "formato": "noticia",
