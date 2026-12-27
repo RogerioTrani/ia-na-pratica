@@ -3709,6 +3709,13 @@
   "rel": "apostilas/noticias/2026-12/MFLPQ",
   "titulo": "Seu benchmark mostra o ritmo da IA tarde demais"
  },
+ "MFQ27": {
+  "data": "2026-12-27",
+  "formato": "reportagem",
+  "pdf": "2026-12-27-essa-skill-do-claude-nao-ensina-nada-novo-para-a-ia-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MFQ27",
+  "titulo": "Essa skill do Claude não ensina nada novo para a IA"
+ },
  "MFQJ4": {
   "data": "2026-12-07",
   "formato": "noticia",
