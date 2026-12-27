@@ -26,7 +26,7 @@ Ele comparou o momento com o início do ano: segundo ele, as big techs e as empr
 
 Segundo analistas de mercado, boa parte da infraestrutura da Anthropic vem de leasing, que é alugar chips e servidores em contratos longos. Parceiros como Broadcom e Google aparecem nesse arranjo, e alguns deles também investem na companhia.
 
-No prospecto de IPO arquivado na SEC, o órgão regulador do mercado de capitais dos Estados Unidos, os compromissos totais de computação e infraestrutura em nuvem somam cerca de US$ 587 bilhões. Entre US$ 430 e 450 bilhões desse total, cerca de 75% a 80%, estão em contratos não canceláveis, com Google, Amazon, Microsoft e Broadcom.
+As obrigações da Anthropic em contratos de leasing de computação e nuvem, citadas com Broadcom e Google, somam quase US$ 900 bilhões até 2045. Cerca de 75% delas não são canceláveis.
 
 Contrato não cancelável quer dizer que a empresa continua pagando mesmo que a demanda caia. Por isso, a conta já vem praticamente fechada, aconteça o que acontecer com o uso dos clientes.
 
@@ -34,14 +34,14 @@ Fonte: <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthr
 
 ## Os números
 
-![Total de US$ 587 bilhões em compromissos, não o valor já pago.](figuras/04-os-numeros.png)
+![Quase US$ 900 bilhões em obrigações, não o valor já pago.](figuras/04-os-numeros.png)
 
-_Total de US$ 587 bilhões em compromissos, não o valor já pago._
+_Quase US$ 900 bilhões em obrigações, não o valor já pago._
 
 Cada número abaixo tem um significado próprio. Leia junto com a unidade e com o que ele não mostra.
 
-- US$ 587 bilhões em compromissos de computação e infraestrutura em nuvem: é o total assumido, não o quanto já foi pago. Mostra o tamanho da obrigação, não a velocidade com que ela será consumida.
-- US$ 430 a 450 bilhões, cerca de 75% a 80% do total: é a parte travada em contratos não canceláveis. Quanto maior essa fatia, menos a empresa consegue ajustar a conta se a receita cair.
+- Quase US$ 900 bilhões em obrigações de leasing de computação e nuvem: é o total assumido, não o quanto já foi pago. Mostra o tamanho da obrigação, não a velocidade com que ela será consumida.
+- Cerca de 75% do total: é a parte travada em contratos não canceláveis. Quanto maior essa fatia, menos a empresa consegue ajustar a conta se a receita cair.
 - 8 vezes: o gasto por cliente de cloud comparado ao ano passado. Significa que quem já usava passou a gastar oito vezes mais. Não diz quantos clientes novos entraram.
 - 100% de crescimento de receita no próximo ano: é o consenso de mercado, uma expectativa, não um resultado garantido.
 - 40% no ano seguinte: a desaceleração prevista pelo mesmo consenso.
@@ -92,7 +92,7 @@ GPU é o processador que a Nvidia ajudou a tornar a base da IA. Ele se destaca p
 
 ASIC é um circuito projetado para uma tarefa específica, em vez de servir a qualquer uso. Um tipo de ASIC voltado à IA é a TPU, chip desenvolvido pelo Google. Segundo o especialista, a Broadcom já faz esse tipo de chip com o Google há bastante tempo, e a tendência de chips sob medida ganha força no setor.
 
-A AMD anunciou um computador de cerca de US$ 3.500 que, segundo o especialista, consegue processar modelos de 200 bilhões de parâmetros, que em tese exigiriam computação mais bruta. A Nvidia continua como principal competidora do setor, e o balanço recente, com receita e lucro mais do que dobrando segundo o especialista, aponta sua liderança. O chip mais recente citado é o Vera Rubin, e a pergunta que fica é se a capacidade de processamento bruto seguirá como o principal critério.
+A AMD anunciou um computador de cerca de US$ 3.500 que, segundo o especialista, consegue processar modelos de 200 bilhões de parâmetros, que em tese exigiriam computação mais bruta. A Nvidia continua como principal competidora do setor, e o balanço recente, com receita e lucro mais do que dobrando segundo o apresentador, aponta sua liderança. O chip mais recente citado é o Vera Rubin, e a pergunta que fica é se a capacidade de processamento bruto seguirá como o principal critério.
 
 ## O que muda para você
 
@@ -119,7 +119,7 @@ Hipótese: o consenso de crescimento e o cenário de risco são expectativas e l
 
 Atenção ao número de crescimento por cliente: na mesma fala aparecem 900% e a expressão oito vezes. Use o número como está apresentado na fonte e não arredonde por conta própria.
 
-Contrato não cancelável não é dívida já quitada: é compromisso de pagamento. A fatia de 75% a 80% refere-se ao total de compromissos citado no prospecto, não ao que já foi pago.
+Contrato não cancelável não é dívida já quitada: é compromisso de pagamento. A fatia de cerca de 75% refere-se ao total das obrigações de leasing, não ao que já foi pago.
 
 ## Glossário
 
