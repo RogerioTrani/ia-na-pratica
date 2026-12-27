@@ -64,7 +64,7 @@ Os números abaixo vêm de empresas ou de executivos. Cada um traz o que mede e 
 
 Rodar um agente custa caro, porque cada usuário tem uma máquina virtual dedicada, com seu computador e navegador na nuvem. Multiplique isso por milhões de pessoas e o custo de infraestrutura cresce depressa. Por isso a pergunta de quem paga é central: alguém precisa cobrir essa conta.
 
-A Meta consegue bancar o plano gratuito porque a maior parte da receita dela vem de anúncios. Com isso, o resto do negócio sustenta o agente. A OpenAI não tem uma operação de anúncios desse porte. Brockman descreveu o negócio da empresa em uma frase: a OpenAI compra e constrói computação e a revende com margem positiva, ou seja, cobrando mais do que custa.
+A Meta consegue bancar o plano gratuito porque a maior parte da receita dela vem de anúncios. Com isso, a receita de anúncios sustenta o agente. A OpenAI não tem uma operação de anúncios desse porte. Brockman descreveu o negócio da empresa em uma frase: a OpenAI compra e constrói computação e a revende com margem positiva, ou seja, cobrando mais do que custa.
 
 ## A OpenAI entra em anúncios
 
@@ -118,7 +118,7 @@ A projeção de 3 bilhões de dólares em anúncios vem de um dia de dados multi
 ## Além do vídeo
 
 - Lançamento inicial do Dots em setembro, nos planos mais caros, antes da extensão ao ChatGPT Plus.
-- Muse Wonder: a Meta afirma que ele entrega desempenho de ponta em tarefas de agentes pessoais e profissionais, mas não apresenta nenhum teste que comprove a afirmação.
+- Muse Wonder: a Meta afirma que ele entrega desempenho de ponta em tarefas de agentes pessoais e profissionais.
 - Brockman disse que é melhor usar um modelo capaz de resolver problemas do Milênio do que um da faixa de inteligência mais baixa, sem citar a Meta.
 - Zuckerberg afirmou em outubro que o Muse passou de 10 milhões de usuários, com compras entre as atividades mais usadas.
 - Segundo a Meta, não há publicidade dentro do Muse.
