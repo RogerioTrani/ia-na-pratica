@@ -2,7 +2,7 @@
 
 _2026-12-19 · noticia_
 
-O SoloSpec é o adapter que a NVIDIA publicou em 12 de dezembro de 2026 para o decoder de texto do DiffusionGemma: ele rascunha vários tokens de uma vez e o próprio decoder confere, com Apache License 2.0 e uso comercial liberado no mundo inteiro. Esta apostila desmonta o lançamento peça por peça, porque cada camada tem dono, contrato e requisito próprios: o adapter da NVIDIA, o alvo NVFP4 também da NVIDIA, a base multimodal da Google DeepMind e o scorer LiteTree que aparece nos números de velocidade. Você vai entender o mecanismo de duas passadas, ler os números com o recorte do teste que os gerou, abrir o pacote de quatro arquivos e saber qual deles manda em qual versão. No fim, você consegue subir o serviço no caminho oficial (SGLang num GB200 Linux arm64), travar commit, digest e revisões exatamente como na medição, rodar o teste que prova que rascunho, verificação e template conversam, e decidir com critério se essa peça serve ao seu caso ou se o ganho não se aplica ao que você roda.
+O SoloSpec é o adapter que a NVIDIA publicou em 12 de dezembro de 2026 para o decoder de texto do DiffusionGemma: ele rascunha vários tokens de uma vez e o próprio decoder confere, com Apache License 2.0 e uso comercial liberado no mundo inteiro. Esta apostila desmonta o lançamento peça por peça, porque cada camada tem dono, contrato e requisito próprios: o adapter da NVIDIA, o alvo NVFP4 também da NVIDIA, a base multimodal da Google DeepMind e o scorer LiteTree que aparece nos números de velocidade. Você vai entender o mecanismo de duas passadas, ler os números com o recorte do teste que os gerou, abrir o pacote de quatro arquivos e saber qual deles manda em qual versão. No fim, você consegue subir o serviço no caminho oficial (SGLang num GB200 Linux arm64), travar commit, digest e revisões como no guia de execução, rodar o teste que prova que rascunho, verificação e template conversam, e decidir com critério se essa peça serve ao seu caso ou se o ganho não se aplica ao que você roda.
 
 ## Como usar esta lista
 
@@ -18,13 +18,13 @@ Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
 
 ## Por onde começar
 
-A ordem abaixo não é didática, é operacional. Ela evita o erro mais caro deste lançamento: servir uma versão diferente da que foi medida e depois tentar explicar a diferença de velocidade.
+A ordem abaixo não é didática, é operacional. Ela evita o erro mais caro deste lançamento: servir uma versão diferente da fixada no guia.
 
 1. Abra a página do modelo e anote quem assina cada camada: a base é da Google DeepMind, o adapter é da NVIDIA e o alvo NVFP4 é baixado à parte. Resultado esperado: você sai com três nomes de contrato anotados, não com um.
 2. Abra o `manifest.json` antes de qualquer download de serviço. Resultado esperado: você sabe com qual revisão do alvo aquele adapter conversa, quais são as revisões da base e como as chaves do decoder são mapeadas.
 3. Confira o host: Linux arm64 com GPU, Git, Docker e NVIDIA Container Toolkit instalados, e 16 gigabytes de memória compartilhada para o container. Resultado esperado: o container sobe sem falha de plataforma ou de `--shm-size`.
 4. Baixe as três peças com a revisão travada: o alvo NVFP4, a configuração do Gemma-4 e o adapter. Resultado esperado: três pastas dentro de `weights/`, uma para cada peça, com os arquivos do cartão.
-5. Rode o setup e o lançamento apontando os três caminhos para o mesmo diretório de runtime e de saída. Resultado esperado: o servidor escutando na porta local 30000.
+5. Rode setup e lançamento apontando alvo, config e adapter para pastas próprias em weights/, com runtime e saída separados. Resultado: servidor na porta 30000.
 6. Dispare o teste de dentro do container. Resultado esperado: `4` em `choices[0].message.content`, com o thinking desligado.
 7. Só depois compare velocidade, e só no recorte medido: decodificação em requisição única, temperatura 1 e thinking desligado, contra o Gemma-4-26B-A4B autoregressivo bem ajustado. Resultado esperado: um número que você consegue reproduzir, em vez de um número de manchete.
 
@@ -38,11 +38,11 @@ _O adapter SoloSpec tem 367.656.960 parâmetros, todos nas projeções de atenç
 
 Adapter é um bloco leve de pesos que você encaixa por cima de um modelo pronto, sem treinar tudo de novo. O SoloSpec é isso aplicado ao decoder de texto do DiffusionGemma: ele dá ao modelo a capacidade de rascunhar vários tokens de uma vez, em vez de esperar um por vez. São 367.656.960 parâmetros, todos nas projeções de atenção, entregues como configuração PEFT.
 
-A razão de esse tamanho ser a notícia está na comparação com o que ele acelera. O decoder do DiffusionGemma é um mixture-of-experts de 25,2B de parâmetros no total, com 3,8B ativos por token. O adapter, inteiro, pesa menos de um décimo do que fica ligado em cada passagem. Você paga uma fatia pequena de memória e de compute para ganhar decodificação em cima de um modelo que não foi retreinado.
+A razão de esse tamanho ser a notícia está na comparação com o que ele acelera. O decoder do DiffusionGemma é um mixture-of-experts de 25,2B de parâmetros no total, com 3,8B ativos por token. O adapter, inteiro, pesa menos de um décimo do que fica ligado em cada passagem. A decodificação passa a ter rascunho e verificação, sem retreinar o modelo.
 
 Para que serve: decodificação de texto em latência baixa, com uso comercial e não comercial liberado no mundo inteiro sob a Apache License, Version 2.0. Quando escolher: quando o seu gargalo está na saída token a token do decoder causal, você tem servidor Linux com GPU e aceita servir você mesmo. Quando não escolher: se você usa o decoder nativo de blocos da difusão pura, ou se o seu caso depende de imagem e vídeo, porque o adapter lançado foi avaliado em texto.
 
-A peça nunca anda sozinha. Ela precisa do alvo NVFP4 compatível, do tokenizer e do template de chat do alvo e dos scripts de serving; fora desse conjunto, não há medição que a respalde.
+A peça nunca anda sozinha: precisa de um decoder compatível (NVFP4 no SGLang, BF16 na referência PyTorch), além do tokenizer e do template de chat do alvo.
 
 - Tecnologia: adapter LoRA/PEFT sobre as projeções de atenção do decoder MoE do DiffusionGemma, com regra de aceite que preserva a distribuição de amostragem do alvo causal nas mesmas configurações de decodificação.
 - Arquivos que o compõem: `adapter_model.safetensors` (pesos do rascunho) e `adapter_config.json` (configuração PEFT).
@@ -58,7 +58,7 @@ O chute de várias palavras acontece em duas passadas. Na primeira, o adapter pr
 
 No código de referência, o decoder rascunha um bloco de 32 posições. O verificador checa essas 32 causalmente, com o LoRA desligado, e já entrega as previsões do bloco seguinte: é um ciclo de rascunhar 32, conferir, emitir e repetir, em que o trabalho de verificação de um bloco financia o rascunho do próximo. O texto sai inteiro, palavra por palavra, mas com boa parte do caminho já verificada.
 
-O detalhe que faz isso ser aceitação e não troca de modelo é a regra de aceite: ela preserva a mesma distribuição de amostragem do modelo causal nas mesmas configurações de decodificação. Na prática, a resposta fica mais rápida sem virar outra resposta, e é isso que permite comparar throughput com o baseline autoregressivo sem discutir qualidade de amostragem no meio do caminho.
+O detalhe que faz isso ser aceitação e não troca de modelo é a regra de aceite: ela preserva a mesma distribuição de amostragem do modelo causal nas mesmas configurações de decodificação. Isso não garante a mesma resposta: ela pode variar conforme o runtime e as configurações de amostragem, e a comparação de throughput com o baseline autoregressivo carrega esse recorte.
 
 Existe um limite que precisa ficar claro antes de qualquer comparação: o DiffusionGemma tem um decoder nativo de blocos, da Google DeepMind, e esse caminho usa procedimento de amostragem diferente. A NVIDIA construiu a segunda via, adapter rascunhando e decoder causal conferindo, e entrega o alvo NVFP4 pronto para ela. Os ganhos publicados valem para o decoder causal, não para a difusão pura, e as duas famílias de resultado não se somam.
 
@@ -85,7 +85,7 @@ Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
 
 O alvo NVFP4 é o formato quantizado que a NVIDIA fornece para rodar junto com o adapter. Ele é download separado, com termos próprios, e não está coberto pela Apache License 2.0 do adapter. Isso significa que baixar o adapter não é baixar um pacote licenciado por inteiro: você puxa duas peças, de duas páginas, com dois contratos.
 
-Ele existe porque o caminho de aceleração é o decoder causal, e o alvo NVFP4 vem pronto exatamente para essa segunda via. É sobre esse alvo que o adapter rascunha e que o verificador confere. Servir o adapter contra outro checkpoint do DiffusionGemma não é o conjunto que foi medido.
+Ele existe porque o caminho de aceleração é o decoder causal, e o alvo NVFP4 vem pronto para essa segunda via. É sobre esse alvo que o adapter rascunha e que o verificador confere. No SGLang, o alvo servido é o NVFP4; a referência em PyTorch roda o decoder BF16 em um GB300.
 
 Na integração oficial, o alvo NVFP4 roda em um GB200 com SGLang, attention e KV cache em BF16. A referência em PyTorch faz o decoder BF16 andar em um GB300. Ou seja: o alvo quantizado é a peça que serve em produção no caminho documentado, enquanto a referência BF16 em PyTorch existe para o decoder em peso cheio.
 
@@ -121,16 +121,16 @@ Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
 
 Todos os números abaixo vêm dos testes de decodificação do paper do SoloSpec: requisição única, temperatura 1 e thinking desligado, comparados contra o Gemma-4-26B-A4B autoregressivo bem ajustado. Esse recorte é parte do número, não rodapé. Fora dele, um servidor com batch alto,thinking ligado ou temperatura diferente produz outro resultado.
 
-A conta que a NVIDIA coloca na frente é throughput de decodificação no mesmo servidor: mais texto por segundo sem trocar de modelo e sem pedir permissão para usar em produto. O que os números não dizem é precisão factual, viés por grupo e comportamento multimodal, e a própria documentação separa essas perguntas.
+A conta que a NVIDIA coloca na frente é throughput de decodificação no mesmo servidor: mais texto por segundo que o Gemma-4-26B-A4B autoregressivo, com uso comercial sem pedir permissão. Os números não dizem: precisão factual, viés por grupo e comportamento multimodal, e a própria documentação separa essas perguntas.
 
 - 2,52× é a média geométrica de velocidade de decodificação no GB300, sobre as cargas Qual, 16K, 32K e 128K, contra o Gemma-4-26B-A4B autoregressivo bem ajustado. Significa que o conjunto inteiro, adapter e scorer, decodifica cerca de duas vezes e meia mais rápido nesse servidor em requisição única; não diz nada sobre throughput com várias requisições simultâneas.
-- 1,86× é a média geométrica no DGX Spark, que roda no chip GB10, sobre as cargas 16K, 32K e 128K, contra o mesmo baseline. A comparação direta com os 2,52× do GB300 mostra o efeito do hardware: o ganho encolhe quando a máquina encolhe, e as duas médias nem usam o mesmo conjunto de cargas, então não são a mesma conta em duas máquinas.
+- 1,86× é a média geométrica no DGX Spark, que roda no chip GB10, sobre as cargas 16K, 32K e 128K, contra o mesmo baseline. Os 1,86× não se comparam diretamente aos 2,52× do GB300: as duas médias não usam o mesmo conjunto de cargas.
 - +8,6% no GB300 e +2,3% no DGX Spark são o acréscimo de velocidade de decodificação vindo do LiteTree, medidos à parte. Eles mostram que parte do salto não vem do adapter sozinho, e sim do scorer que monta a árvore em cima do rascunho.
 - 367.656.960 é o número de parâmetros adicionados pelo adapter, todos nas projeções de atenção, contra 3,8B ativos por token num decoder de 25,2B no total. A leitura correta é de custo marginal: a peça de velocidade é menos de um décimo do que já fica ligado a cada passagem.
 - 32 é o tamanho do bloco de posições que o decoder rascunha na implementação de referência. É o que o verificador confere de uma vez, causalmente, com o LoRA desligado.
 - 262.144 é o limite de tokens de contexto da base, não uma garantia do adapter, que foi avaliado em texto.
 - 1.088 tokens é o comprimento do prompt do teste de divergência: nele, a cadeia e a árvore em NVFP4 divergiram do autoregressivo comum já no nono token guloso.
-- 67 é o total de downloads no mês na página do modelo, e nenhum provedor de inferência serve esse modelo. É um dado de adoção, não de qualidade.
+- Na página do modelo em 13/12/2026: 67 downloads no último mês, nenhum provedor de inferência servindo. É um dado de adoção, não de qualidade.
 - 1.0 é a versão publicada do adapter.
 
 Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
@@ -170,10 +170,10 @@ Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
 
 Subir isso é trabalho de servidor Linux com GPU, não de notebook. O caminho oficial da NVIDIA serve o alvo NVFP4 com SGLang num GB200, com attention e KV cache em BF16, em um host Linux arm64 que precisa de Git, Docker e do NVIDIA Container Toolkit, com 16 gigabytes de memória compartilhada. A referência em PyTorch é outro caminho: ela faz o decoder BF16 andar num GB300.
 
-O script clona o repositório oficial, trava no commit da medição e sobe um container com a imagem pinada por digest, montando o diretório atual em `/work`. Dentro dele é que entram os três downloads e o lançamento, amarrando alvo, configuração e adapter no mesmo diretório de runtime.
+O script clona o repositório oficial, trava no commit do guia e sobe um container com a imagem pinada por digest, montando o diretório atual em `/work`. Dentro dele entram os três downloads e o lançamento, passando as quatro pastas ao lançador: alvo, configuração, adapter e runtime.
 
-1. Clone o repositório e trave no commit da medição. Resultado esperado: o working tree aponta para `a3fa9b388289f1c1917f702e632ae778c226799d`.
-2. Suba o container com a imagem pinada por digest, plataforma linux/arm64, GPU 0 e 16g de memória compartilhada, montando o diretório atual em `/work`. Resultado esperado: um shell bash dentro de `/work` no container `solospec-diffusiongemma`.
+1. Clone o repositório e trave no commit indicado no guia. Resultado: o working tree aponta para `a3fa9b388289f1c1917f702e632ae778c226799d`.
+2. Suba o container com a imagem pinada por digest, plataforma linux/arm64, GPU 0 e 16g de memória compartilhada, montando o diretório atual em `/work`. Resultado: o bash do container `solospec-diffusiongemma` executa o script do heredoc em `/work`.
 3. Baixe as três peças com a revisão travada, em `weights/diffusiongemma-nvfp4`, `weights/gemma4-config` e `weights/diffusiongemma-adapter`. Resultado esperado: os pesos do alvo, a configuração e o tokenizer do Gemma-4 e os dois arquivos do adapter no disco.
 4. Rode o setup do serving e depois o lançamento, apontando modelo, stock, adapter, runtime e saída. Resultado esperado: o servidor de decodificação causal escutando na porta local 30000.
 5. Prefira a cadeia, que é o padrão do lançamento, e teste a árvore à parte: adicione `--tree` ao launcher e use um diretório de saída novo. Resultado esperado: a árvore construída dos logits do rascunho, sem misturar os artefatos das duas execuções.
@@ -192,7 +192,7 @@ Fonte: <https://github.com/NVlabs/SoloSpec>
 
 ## Travamentos de versão e downloads
 
-Uma letra errada muda o resultado. Commit do repositório, digest da imagem e as três revisões de download existem porque a medição foi feita contra um conjunto exato de artefatos; sem essas travas, você serve uma versão diferente da que foi medida e o número de velocidade deixa de se aplicar ao seu servidor.
+Uma letra errada muda o resultado. Commit do repositório, digest da imagem e as três revisões de download fixam as versões do roteiro de serving em GB200; os números de velocidade vêm de outras configurações, como GB300 e DGX Spark com o scorer LiteTree.
 
 Copie as travas por extenso, na ordem do script: primeiro o repositório e a imagem, depois alvo, configuração e adapter. Os três downloads alimentam o mesmo serviço, e o `manifest.json` do pacote é o documento que diz com qual revisão do alvo aquele adapter conversa.
 
@@ -256,15 +256,15 @@ Fonte: <https://github.com/NVlabs/SoloSpec>
 
 ## Para quem serve, e o que ainda não existe
 
-A NVIDIA aponta o adapter para desenvolvedores e pesquisadores que precisam de latência baixa em geração de texto, com os casos listados de seguir instrução, escrever código, racionar e conversar. O uso comercial está liberado no mundo inteiro, o que remove a etapa de pedir permissão que costuma travar esse tipo de peça em produto.
+A NVIDIA aponta o adapter para desenvolvedores e pesquisadores que precisam de latência baixa em geração de texto, com os casos listados de seguir instrução, escrever código, raciocinar e conversar. O uso comercial está liberado no mundo inteiro, o que remove a etapa de pedir permissão que costuma travar peças assim em produto.
 
-O estado de adoção, porém, é de lançamento recém-saído: a versão publicada é a 1.0, são 67 downloads no mês e nenhum provedor de inferência serve esse modelo. Isso significa que, hoje, o ganho de latência chega junto do custo de operar o servidor você mesmo, e não como uma API pronta.
+Estado de adoção: lançamento de 12/12/2026, versão 1.0, 67 downloads no último mês e nenhum provedor de inferência na página em 13/12/2026. Isso significa que o ganho de latência chega junto do custo de operar o servidor você mesmo, e não como uma API pronta.
 
 Quando escolher agora: você já serve modelos em GPU própria, tem Linux arm64 com a stack de container pronta e o seu gargalo está na decodificação token a token do decoder causal. Quando esperar: você depende de um provedor gerenciado, precisa de resultado em difusão pura ou precisa de resposta multimodal acelerada, já que o adapter lançado foi avaliado em texto.
 
 - Público declarado: desenvolvedores e pesquisadores com necessidade de latência baixa em texto.
 - Casos listados: seguir instrução, escrever código, raciocinar e conversar.
-- Versão 1.0, 67 downloads no mês e nenhum provedor de inferência servindo o modelo: operação é por sua conta.
+- Versão 1.0, 67 downloads no último mês (13/12/2026), nenhum provedor de inferência: operação por sua conta.
 - O adapter aceita texto tokenizado; imagem e vídeo existem na base, não na avaliação publicada do adapter.
 
 Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
@@ -299,7 +299,7 @@ Fonte: <https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec>
 - Aceitação: regra que decide quais propostas do rascunho entram; ela preserva a distribuição de amostragem do alvo causal.
 - Comprimento de aceite: quantos tokens o modelo emite por rodada de verificação; é a grandeza que traduz rascunho em velocidade.
 - Atenção bidirecional: mecanismo que olha os dois lados de um trecho ao prever, permitindo chute paralelo de tokens mascarados.
-- Árvore de verificação: estrutura que testa várias候选 de rascunho ao mesmo tempo; o SGLang a monta a partir dos logits do rascunho ou com o scorer LiteTree.
+- Árvore de verificação: estrutura que testa vários candidatos de rascunho ao mesmo tempo; o SGLang a monta a partir dos logits do rascunho ou com o scorer LiteTree.
 - Cadeia (chain): verificação linear, token a token, que é o padrão do lançamento.
 - Prefill: etapa que processa o prompt de uma vez; mover tokens já gerados para o prefill mudou o resultado do autoregressivo no teste longo.
 - NVFP4: formato quantizado do alvo fornecido pela NVIDIA, baixado à parte e com termos próprios.
@@ -318,7 +318,7 @@ A peça é nova e o terreno é de quem sobe o próprio servidor, então o próxi
 Exemplo: pegue a mesma carga de prompt, rode primeiro com a cadeia padrão, depois com `--tree` em diretório de saída novo, e anote os dois tempos. É assim que você descobre quanto do ganho publicado aparece na sua máquina e na sua mistura de trabalho.
 
 - Leia o paper do SoloSpec, em especial as tabelas das cargas e a tabela que separa a contribuição do LiteTree, para entender o recorte de cada número.
-- Percorra os scripts de `serving/diffusiongemma` no repositório oficial antes de lançar, para saber o que o setup monta no diretório de runtime.
+- Percorra `serving/sglang_qwen38/setup.sh`, que monta o runtime, e os scripts de `serving/diffusiongemma` no repositório oficial antes de lançar.
 - Siga o guia de serving com SGLang e o guia da referência em PyTorch, que são os dois caminhos documentados.
 - Rode a rotina de licenças num modelo que você já usa: anote quem assina a base, quem assina a peça de velocidade e quem assina o formato baixado.
 - Se o seu objetivo é outro modelo, estude a receita offline de treino de adapter e a medição de comprimento de aceite, que é o caminho para produzir um adapter próprio.
