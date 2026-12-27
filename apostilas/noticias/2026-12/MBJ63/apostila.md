@@ -1,14 +1,14 @@
-# Seu app grátis da vitrine tem um preço escondido
+# Exibir app no perfil do Claude pode custar caro
 
 _2026-12-12 · noticia_
 
-Esta apostila explica a vitrine Explore do Claude, lançada em 10 de dezembro de 2026, onde há artefatos públicos que você copia e adapta pedindo mudanças em português, sem programar. Você vai entender o que é um artefato, como funciona o botão Make your own e por que a cópia fica privada. Também vai ver os custos, o que fica público quando você publica um artefato e quais dados não devem entrar nele. No fim, terá um passo a passo para testar com segurança.
+Esta apostila explica a vitrine Explore do Claude, onde há artefatos públicos que você copia e adapta pedindo mudanças em português, sem programar. Você vai entender o que é um artefato, como funciona o botão Make your own e por que a cópia fica privada. Também vai ver os custos, o que fica público quando você publica um artefato e quais dados não devem entrar nele. No fim, terá um passo a passo para testar com segurança.
 
 ## O fato
 
 Em 10 de dezembro de 2026, o Claude lançou o Explore, uma vitrine de artefatos. Artefato é um mini app criado pelo Claude a partir de uma descrição sua, como um painel de controle ou uma calculadora de preços. Os artefatos públicos da vitrine podem ser usados do jeito que estão ou transformados na sua própria versão.
 
-Para adaptar um artefato, você clica no botão Make your own. Ele cria uma cópia privada, que fica na sua conta. Depois disso, você explica ao Claude o que precisa mudar, e a alteração acontece na própria conversa. Segundo a Anthropic, a seleção dos artefatos públicos da vitrine é feita por ela.
+Para adaptar um artefato, você clica no botão Make your own. Ele cria uma cópia privada, que fica na sua conta. Depois disso, você explica ao Claude o que precisa mudar, e a alteração acontece na própria conversa. A seleção dos artefatos públicos da vitrine é feita pela Anthropic.
 
 Fonte: <https://claude.ai/explore>
 
@@ -39,7 +39,7 @@ Fonte: <https://claude.ai/explore>
 ## Os números
 
 - 200 dólares por mês: é o valor do plano Ultra, que é necessário para criar um perfil e adicionar artefatos. Isso significa que o custo mensal é alto para um uso pessoal rápido, e vale considerá-lo antes de testar.
-- 10 de dezembro de 2026: é a data em que a vitrine Explore foi lançada. Serve de referência para saber que o recurso é recente e que as regras podem mudar.
+- 10 de dezembro de 2026: nessa data, a vitrine Explore já estava lançada. Serve de referência para saber que o recurso é recente e que as regras podem mudar.
 
 Fonte: <https://claude.ai/explore>
 
@@ -92,7 +92,7 @@ Fonte: <https://claude.ai/explore>
 
 ## Além do vídeo
 
-- A seleção dos artefatos públicos da vitrine é feita pela Anthropic, com apoio de IA e revisão humana quando necessário.
+- A seleção dos artefatos públicos da vitrine é feita pela Anthropic.
 - Além da vitrine, o Claude oferece perfis acessíveis pelo endereço claude.ai/u/ seguido do nome escolhido, onde é possível expor até 100 artefatos.
 - Os perfis públicos podem servir para compartilhar uma calculadora de orçamentos, publicar a escala de voluntários de uma ONG ou mostrar protótipos de um desenvolvedor sem configurar hospedagem.
 - Um artefato adicionado ao perfil pode ser transformado em app instalável no Mac ou no Windows.

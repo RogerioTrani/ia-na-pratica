@@ -289,7 +289,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-12: Antes de ajustar o LFM3, leia o relatório | noticias | [md](noticias/2026-12/MGY2Y/apostila.md) · [pdf](noticias/2026-12/MGY2Y/apostila.pdf) |
 | 2026-12-12: Seu benchmark mostra o ritmo da IA tarde demais | noticias | [md](noticias/2026-12/MFLPQ/apostila.md) · [pdf](noticias/2026-12/MFLPQ/apostila.pdf) |
 | 2026-12-12: Seus agentes podem virar alvo de regra | noticias | [md](noticias/2026-12/ME7EW/apostila.md) · [pdf](noticias/2026-12/ME7EW/apostila.pdf) |
-| 2026-12-12: Seu app grátis da vitrine tem um preço escondido | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
+| 2026-12-12: Exibir app no perfil do Claude pode custar caro | noticias | [md](noticias/2026-12/MBJ63/apostila.md) · [pdf](noticias/2026-12/MBJ63/apostila.pdf) |
 | 2026-12-12: A conta da API sobe com o GPT-6.3 Astra? | noticias | [md](noticias/2026-12/MABZ8/apostila.md) · [pdf](noticias/2026-12/MABZ8/apostila.pdf) |
 | 2026-12-12: Torrent de música pode custar US$ 107,1 milhões | noticias | [md](noticias/2026-12/M9Z4Z/apostila.md) · [pdf](noticias/2026-12/M9Z4Z/apostila.pdf) |
 | 2026-12-12: Se você compra chip Nvidia, a regra pode não bastar | noticias | [md](noticias/2026-12/M9W7Z/apostila.md) · [pdf](noticias/2026-12/M9W7Z/apostila.pdf) |
