@@ -8,7 +8,7 @@ Esta apostila explica as diferenças entre o Claude Projects e o Gemini Notebook
 
 Quem trabalha com muitos documentos, como relatórios, capítulos ou artigos, costuma recorrer a uma ferramenta de IA para fazer perguntas sobre esse material. Duas opções aparecem com frequência nesse uso: o Claude Projects e o Gemini Notebook. O segundo tem um nome novo: antes se chamava NotebookLM e passou a ser conhecido como Gemini Notebook.
 
-A escolha entre as duas afeta o resultado quando a resposta precisa sair baseada nas suas próprias fontes. O NotebookLM era a preferida de quem trabalhava em projetos que exigem respostas fiéis às fontes, mas ficava devendo em pesquisa na web e em raciocínio independente. Foi essa limitação que levou um usuário a testar o Claude Projects antes de começar um projeto novo. Ele passou a usar a ferramenta para pesquisa web aprofundada, análise e argumentos fundamentados.
+A escolha entre as duas afeta o resultado quando a resposta precisa sair baseada nas suas próprias fontes. O NotebookLM segue sendo a preferida de um usuário para projetos que exigem respostas fiéis às fontes, mas ficava devendo em pesquisa na web e em raciocínio independente. Foi essa limitação que o levou a testar o Claude Projects antes de começar um projeto novo. Ele passou a usar a ferramenta para pesquisa web aprofundada, análise e argumentos fundamentados.
 
 O ponto central é que as duas ferramentas não diferem apenas em potência. Elas diferem em como usam os documentos e as instruções que você entrega.
 
@@ -104,7 +104,7 @@ Perde com o Gemini Notebook quem depende de análise e de argumentos construído
 
 - O teste tem o alcance de uma rodada de exemplos. Ele não mede a qualidade geral de cada ferramenta.
 - O desempenho depende do plano, do modelo, dos recursos e das instruções de sistema. Uma configuração diferente pode dar outro resultado.
-- A vantagem do Claude na pesquisa web aparece em alguns modelos premium e no melhor nível de inteligência. Fora desse recorte, a diferença é pequena.
+- A leve vantagem do Claude na pesquisa web aparece em alguns modelos premium e no melhor nível de inteligência.
 - As falhas do Gemini Notebook em análise foram relatadas como ocorrências em algumas tentativas, e não como regra para todos os casos.
 - Em tarefas de código e de arquivos, a revisão humana é obrigatória. Confira nomes, formatos e conteúdo antes de aplicar a mudança nos arquivos originais.
 - Em pesquisa web, confira os achados na fonte original antes de usá-los.
