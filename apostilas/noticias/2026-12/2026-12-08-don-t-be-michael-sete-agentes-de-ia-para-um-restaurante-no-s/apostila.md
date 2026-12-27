@@ -73,7 +73,7 @@ Fonte: <https://github.com/agentvivekkumar/dontbemichael>
 - 6 de dezembro de 2026: data em que o projeto foi apresentado. Serve para situar a novidade no tempo; não indica qual versão você vai baixar hoje.
 - Sete funções: tamanho do time inicial sugerido para um restaurante. É um ponto de partida, e você pode escolher quem entra e contratar mais depois.
 - Versão 0.5.1: versão em que a integração com WhatsApp Business apareceu. Indica quando o recurso entrou, não que ele esteja pronto para qualquer tipo de negócio.
-- Versão 0.5.4, publicada em 7 de dezembro: é a release mais recente no GitHub até a data desta apostila. Antes de baixar, confira na página de releases qual é a versão atual.
+- Antes de baixar, confira na página de releases do GitHub qual é a versão atual.
 - macOS e Windows 11: os dois sistemas com app disponível. Outros sistemas não são citados pelo projeto.
 
 Fonte: <https://github.com/agentvivekkumar/dontbemichael/releases>
