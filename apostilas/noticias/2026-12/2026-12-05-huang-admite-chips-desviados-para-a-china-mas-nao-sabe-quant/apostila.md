@@ -52,9 +52,9 @@ Fonte: <https://olhardigital.com.br/2026/12/02/pro/advogado-da-nvidia-contradiz-
 
 ## Os números
 
-![Três dias de depoimentos: Huang na terça, Teter na quarta e Huang no Senado na quinta.](figuras/06-os-numeros.png)
+![Três dias: Huang em 1/12, Teter em 2/12 e Huang no Senado (previsto) em 3/12.](figuras/06-os-numeros.png)
 
-_Três dias de depoimentos: Huang na terça, Teter na quarta e Huang no Senado na quinta._
+_Três dias: Huang em 1/12, Teter em 2/12 e Huang no Senado (previsto) em 3/12._
 
 - 11 horas: tempo de depoimento de Huang ao Congresso dos Estados Unidos, na terça-feira, dia 1º. Mostra a duração da sessão, mas não diz quantas perguntas ele respondeu de forma objetiva.
 - Quase nove horas: duração da sessão fechada de Tim Teter, na quarta-feira, dia 2, segundo a Reuters. É a sessão com o advogado, não com Huang.
@@ -93,8 +93,8 @@ Para quem compra ou opera chips de IA, o caso reforça que o controle de exporta
 
 ## Para onde ir depois
 
-- Acompanhe o depoimento público de Jensen Huang à Comissão Bancária do Senado americano, na quinta-feira, dia 3.
-- Observe se Huang apresenta números de chips vendidos, faturamento e procedimentos de verificação, ou se repete o “não sei”.
+- Procure a gravação do depoimento público de Jensen Huang à Comissão Bancária do Senado americano, marcado para 3 de dezembro de 2026.
+- Veja se há números de chips vendidos, de faturamento e procedimentos de verificação, ou se a resposta segue sendo “não sei”.
 - Acompanhe a divulgação das respostas específicas de Tim Teter que, segundo os deputados, contradizem as de Huang.
 - Leia a reportagem completa na fonte indicada nesta apostila para ter o contexto de cada declaração.
 
