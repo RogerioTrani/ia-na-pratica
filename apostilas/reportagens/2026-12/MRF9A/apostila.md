@@ -1,4 +1,4 @@
-# Seu resumo de IA chega em áudio antes das 8:30
+# Seu resumo de IA chega em áudio de manhã cedo
 
 _2026-12-14 · reportagem_
 
@@ -66,7 +66,7 @@ Estes são os conectores citados na demonstração ligados a dados, arquivos e r
 
 Alguns conectores fazem o Muse agir em marketplaces e serviços de reserva. Nesses casos, ele pode funcionar como um assistente de compras, que procura, compara e fecha a ação conforme os critérios que você definir.
 
-O marketplace do Facebook tem conexão direta. O Muse procura itens para você, posta anúncios e manda mensagens para os vendedores. Na demonstração, ele também negociou o preço e monitorou um item para avisar quando o valor caísse. Com o Booking ou o Airbnb conectados, você pede que ele procure um lugar numa data e numa região, seguindo os critérios que você passar, e faça a reserva. Ele também consegue reservar restaurante e hotel.
+O marketplace do Facebook tem conexão direta. O Muse procura itens para você, posta anúncios e manda mensagens para os vendedores. Ele também pode negociar o preço e monitorar um item para avisar quando o valor cair. Com o Booking ou o Airbnb conectados, você pede que ele procure um lugar numa data e numa região, seguindo os critérios que você passar, e faça a reserva. Ele também consegue reservar restaurante e hotel.
 
 ## Conector personalizado: quando a ferramenta não tem conexão pronta
 
@@ -165,7 +165,7 @@ Quero que alimente suas memórias com os fatos que encontrar sobre mim no segund
 - Aprovação: confirmação que o agente pede antes de seguir com uma ação. Fica registrada no histórico.
 - Briefing: resumo diário que o agente monta com tarefas e notícias.
 - Conector: ligação entre o agente e uma ferramenta, para que ele acesse dados e execute ações.
-- Conector nativo: conexão que o agente já tem pronta e aparece na lista de conectores.
+- Conector nativo: conexão que o agente já tem pronta, mesmo quando não aparece na lista de conectores.
 - Conector personalizado: conexão criada pelo próprio agente quando a ferramenta não tem conexão pronta.
 - GitHub: plataforma usada para conectar a pasta do segundo cérebro ao Muse.
 - Memórias: informações que o agente guarda sobre você e usa nas respostas. Elas crescem com o uso.
