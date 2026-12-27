@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-27: Muse cria app de gastos sem código, até onde vai? | reportagens | [md](reportagens/2026-12/MQ86A/apostila.md) · [pdf](reportagens/2026-12/MQ86A/apostila.pdf) |
+| 2026-12-27: Jules fica com a tarefa que você empurrou para amanhã | reportagens | [md](reportagens/2026-12/MMWGB/apostila.md) · [pdf](reportagens/2026-12/MMWGB/apostila.pdf) |
 | 2026-12-26: Open WebUI responde no seu PC com a internet desligada | tutoriais | [md](tutoriais/2026-12/MU5J9/apostila.md) · [pdf](tutoriais/2026-12/MU5J9/apostila.pdf) |
 | 2026-12-26: HyperFrames: escreva uma frase e o app edita o seu vídeo | tutoriais | [md](tutoriais/2026-12/M48ER/apostila.md) · [pdf](tutoriais/2026-12/M48ER/apostila.pdf) |
 | 2026-12-26: Troque recomeçar a imagem por três correções | reportagens | [md](reportagens/2026-12/M9TS8/apostila.md) · [pdf](reportagens/2026-12/M9TS8/apostila.pdf) |
