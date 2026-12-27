@@ -24,7 +24,7 @@ Por isso a história não é só sobre o texto da lei. Se a apuração de um cas
 
 O Bureau of Industry and Security (BIS) é uma área do Departamento de Comércio dos EUA. A função dele é impedir que tecnologia sensível chegue a adversários do país. Para isso, o BIS pode abrir processos administrativos, que são apurações conduzidas pela própria agência, e pode fazer encaminhamentos criminais, que levam o caso para a esfera penal.
 
-Isso explica o peso da etapa interna. Quando uma investigação para no BIS, ela pode não chegar a nenhuma dessas duas saídas. Na prática, o caso morre na fase de análise, sem que a empresa ou o público saibam que houve uma apuração.
+Isso explica o peso da etapa interna. Quando uma investigação para no BIS, ela pode não chegar a nenhuma dessas duas saídas. Na prática, o caso morre ainda na fase de análise.
 
 ## Casos que, segundo fontes, morriam dentro do departamento
 
