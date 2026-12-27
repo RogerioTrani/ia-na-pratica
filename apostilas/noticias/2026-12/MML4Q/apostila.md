@@ -1,4 +1,4 @@
-# Selo do NIST já não garante que sua criptografia é segura
+# MiniMax: IA comprometeu algoritmos enviados ao NIST
 
 _2026-12-12 · noticia_
 
@@ -48,8 +48,8 @@ Para quem acompanha IA, essa decisão mostra uma tensão recorrente: abrir um mo
 
 A reportagem traz números do mercado que não têm relação direta com a segurança do modelo. Eles mostram como os investidores reagiram ao caso, e é importante ler cada um com o seu significado.
 
-- Alta de 11,8% das ações na segunda-feira: é a variação em um único dia de negociação, o primeiro depois de a MiniMax entrar no Hang Seng China Enterprises Index, um índice de empresas chinesas listadas em Hong Kong. Esse número mede a reação do preço em um dia e não diz nada sobre a segurança do M4.
-- Fechamento a HK$ 173,80: é o preço das ações ao fim da sessão de segunda-feira, em dólares de Hong Kong. Sozinho, o preço não indica se a empresa está mais ou menos segura.
+- Alta de 11,8% das ações em 7/12/2026: é a variação em um único dia de negociação, o primeiro depois de a MiniMax entrar no Hang Seng China Enterprises Index, um índice de empresas chinesas listadas em Hong Kong. Esse número mede a reação do preço em um dia e não diz nada sobre a segurança do M4.
+- Fechamento a HK$ 173,80: é o preço das ações ao fim da sessão de 7/12/2026, em dólares de Hong Kong. Sozinho, o preço não indica se a empresa está mais ou menos segura.
 - Alta de 31,1% em duas sessões desde o lançamento do M4: é a soma das variações nas duas sessões que começaram com o lançamento do modelo. Ele mede o desempenho da ação nesse intervalo, não a qualidade técnica do modelo ou o alcance das suas capacidades.
 
 ## O que muda para você
@@ -83,6 +83,6 @@ Exemplo: imagine que um aplicativo use um algoritmo que foi avaliado pelo NIST h
 
 ## Além do vídeo
 
-- O preço de fechamento das ações foi de HK$ 173,80 na segunda-feira.
+- O preço de fechamento das ações foi de HK$ 173,80 em 7/12/2026.
 - A alta do papel é contada a partir do primeiro dia de negociação após a entrada da MiniMax no Hang Seng China Enterprises Index.
 - Os resultados em criptografia do M4 foram relatados pela empresa na semana anterior à reportagem.
