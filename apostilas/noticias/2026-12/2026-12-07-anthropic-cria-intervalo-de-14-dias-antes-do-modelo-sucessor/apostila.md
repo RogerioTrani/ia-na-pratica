@@ -56,7 +56,7 @@ Fonte: <https://x.com/DarioAmodei/status/2129780817027379486>
 
 - 14 dias: prazo de espera depois do treino de cada novo modelo de ponta, antes de usá-lo para ajudar a criar sucessores. Mede o intervalo entre o treino e o uso do modelo, não a duração da pausa geral da pesquisa.
 - 1 ou 2 anos: ganho de tempo que Amodei estima para pesquisas de segurança e alinhamento, em caso de pausa global. É uma estimativa dele, ligada a uma pausa coordenada com a China, e não um resultado já medido.
-- 07/12/2026: data da publicação de Amodei no X, segundo a Reuters. Indica quando a posição foi declarada publicamente, e não quando a pausa entra em vigor.
+- 06/12/2026: data da publicação de Amodei no X, segundo a Reuters. Indica quando a posição foi declarada publicamente, e não quando a pausa entra em vigor.
 - « Muito baixas »: a avaliação de Amodei sobre a chance de a China aderir a uma pausa global. É uma opinião dele, e não uma previsão confirmada.
 
 Fonte: <https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329>
@@ -72,7 +72,7 @@ Fonte: <https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-con
 ## O que fazer hoje
 
 1. Leia a matéria da Reuters completa. Resultado esperado: você encontra as três partes da notícia, a declaração de Amodei, o intervalo de 14 dias e o cenário de desaceleração global.
-2. Abra o post original de Dario Amodei no X, de 07/12/2026. Resultado esperado: você vê a frase « devemos tentar » no texto original e confirma que a pausa é tratada como iniciativa global.
+2. Abra o post original de Dario Amodei no X, de 06/12/2026. Resultado esperado: você encontra no texto original a proposta de pausa e confirma que ela é tratada como iniciativa global.
 3. Leia a cobertura da CNN sobre o anúncio dos 14 dias. Resultado esperado: você identifica a medida como decisão da própria Anthropic, separada da posição de Amodei sobre a pausa global.
 4. Anote as três afirmações que quer acompanhar: se o intervalo de 14 dias vira padrão no setor, se outras empresas adotam medidas parecidas e se a China entra em alguma negociação. Resultado esperado: você tem uma lista de sinais para comparar nas próximas semanas.
 
@@ -94,13 +94,13 @@ Atenção ao recorte do ganho de 1 ou 2 anos. Ele é uma estimativa de Amodei pa
 
 ## Para onde ir depois
 
-- Reler a declaração de Dario Amodei no X, de 07/12/2026, e comparar com a matéria da Reuters para ver o que foi citado diretamente.
+- Reler a declaração de Dario Amodei no X, de domingo, 06/12/2026, e comparar com a matéria da Reuters para ver o que foi citado diretamente.
 - Acompanhar a cobertura da CNN sobre o intervalo de 14 dias e anotar se novas empresas anunciam medidas parecidas.
-- Ler o ensaio « We Must Pace the Frontier, Part 2 », de Dario Amodei, em que ele defende a desaceleração do desenvolvimento da IA desde setembro.
+- Ler o ensaio de Dario Amodei sobre a desaceleração do desenvolvimento da IA, em que ele defende essa desaceleração desde setembro.
 - Guardar os três sinais de acompanhamento: adoção do intervalo de 14 dias no setor, participação da China em qualquer negociação e novas declarações sobre a pausa global.
 
 ## Além do vídeo
 
 - Dario Amodei vem defendendo a desaceleração desde setembro, em um ensaio que foi depois endossado pelo presidente-executivo da OpenAI, Sam Altman, e pelo fundador da SpaceX, Elon Musk.
-- O ensaio « We Must Pace the Frontier, Part 2 », de Dario Amodei, que trata do mesmo tema da desaceleração.
-- A Anthropic anunciou suas medidas de desaceleração na semana anterior à declaração de Amodei.
+- O ensaio de Dario Amodei sobre a desaceleração do desenvolvimento da IA, que trata do mesmo tema.
+- A Anthropic anunciou suas medidas de desaceleração na semana anterior a 7 de dezembro de 2026.
