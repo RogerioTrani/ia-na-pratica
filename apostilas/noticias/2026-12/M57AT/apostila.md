@@ -16,7 +16,7 @@ Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-dec
 
 ## Por que isso importa
 
-A maior parte das notícias sobre IA no trabalho recorta por profissão: programadores, redatores, designers. Esse relatório faz o contrário — ele recorta por tarefa. E é justamente a tarefa que决定 o retorno de automatizar. Se a sua rotina se concentra em escrever documentos, montar material visual ou analisar dados, você está dentro do punhado de atividades que já concentra quase todo o uso de IA no trabalho e que aparecem em 4 de cada 5 ocupações. Se não está, você está na maioria dos cargos, que o próprio relatório diz ser composta de tarefas fora desse subconjunto.
+A maior parte das notícias sobre IA no trabalho recorta por profissão: programadores, redatores, designers. Esse relatório faz o contrário — ele recorta por tarefa. E é justamente a tarefa que decide o retorno de automatizar. Se a sua rotina se concentra em escrever documentos, montar material visual ou analisar dados, você está dentro do punhado de atividades que já concentra quase três quartos do uso de IA no trabalho e que aparecem em 4 de cada 5 ocupações. Se não está, você está na maioria dos cargos, que o próprio relatório diz ser composta de tarefas fora desse subconjunto.
 
 Isso muda a pergunta. Em vez de 'minha profissão vai ser substituída?', a pergunta passa a ser 'quais tarefas do meu dia são essas tarefas?'. É uma pergunta mais curta, mais verificável e mais útil na hora de decidir para onde investir tempo e ferramenta.
 
@@ -56,13 +56,9 @@ Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-dec
 
 ## A distância entre países é de alcance, não de profundidade
 
-![A distância do quinto superior ao inferior cai de 26 para 7 vezes e fica em 1,3 vez.](figuras/06-a-distancia-entre-paises-e-de-alcance-na.png)
+Este é o achado mais revelador do relatório sobre desigualdade. Se você comparar a população adulta inteira, a adoção de IA no quinto superior de países é 26 vezes a do quinto inferior. Mas, quando a comparação fica restrita a quem já é usuário ativo de internet, a diferença cai para 7 vezes. E, entre as pessoas que já adotaram a IA, a profundidade semanal de conversa difere em apenas 1,3 vez entre os países do quinto superior e os do quinto inferior.
 
-_A distância do quinto superior ao inferior cai de 26 para 7 vezes e fica em 1,3 vez._
-
-Este é o achado mais revelador do relatório sobre desigualdade. Se você comparar a população adulta inteira, a adoção de IA no quinto superior de países é 26 vezes a do quinto inferior. Mas, quando a comparação fica restrita a quem já é usuário ativo de internet, a diferença cai para 7 vezes. E, entre as pessoas que já adotaram a IA, a profundidade semanal de conversa no país do topo differs em apenas 1,3 vez da do país da base.
-
-A sequência das três medidas conta uma história: quem chega online usa a IA; depois de usar, o uso é parecido em qualquer lugar. O gargalo, portanto, aparece antes da motivação. O relatório formula isso como uma sugestão de resultado — 'nossos achados sugerem' — e identifica o acesso à internet, e não a falta de demanda por parte dos usuários, como a maior barreira para a adoção global de IA.
+A sequência das três medidas conta uma história: quem está online tem mais chance de usar IA; entre quem adota, a profundidade semanal de conversa varia pouco entre os quintos de países. O gargalo, portanto, aparece antes da motivação. O relatório formula isso como uma sugestão de resultado — 'nossos achados sugerem' — e identifica o acesso à internet, e não a falta de demanda por parte dos usuários, como a maior barreira para a adoção global de IA.
 
 Exemplo: imagine dois vizinhos, um com internet em casa e outro sem. Se o segundo nunca acessou, ele não aparece na comparação de profundidade — ele desaparece da conta antes de qualquer julgamento sobre quanto as pessoas 'gostam' de IA. É por isso que ler só o número de conversas por pessoa pode ser enganoso.
 
@@ -88,9 +84,9 @@ No agregado, a IA já é usada em ocupações que representam mais de 90% do emp
 
 Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>
 
-## 12% das tarefas concentram quase três quartos do uso
+## 12% das tarefas: quase 3/4 do uso de IA no trabalho
 
-![12% das mais de 2.000 atividades concentram quase três quartos do uso de IA no trabalho.](figuras/09-12-das-tarefas-concentram-quase-tres-qua.png)
+![12% das mais de 2.000 atividades concentram quase três quartos do uso de IA no trabalho.](figuras/09-12-das-tarefas-quase-3-4-do-uso-de-ia-no.png)
 
 _12% das mais de 2.000 atividades concentram quase três quartos do uso de IA no trabalho._
 
@@ -154,18 +150,18 @@ Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-dec
 
 ## Os números
 
-- 60 milhões de interações: o volume de conversas de-identificadas analisadas na edição 2.0 do ATLAS. É a base de todas as proporções do relatório.
+- 60 milhões de interações: o volume de conversas de-identificadas analisadas na edição 2.0 do ATLAS.
 - 151 países e mais de 1.500 regiões subnacionais: a cobertura geográfica, que inclui estados, províncias e regiões — não só países.
 - Quatro vezes maior: o tamanho do dataset em relação ao ATLAS 1.0, lançado em julho.
 - Quase 100 países em 'maioria inicial': na definição do relatório, países com pelo menos 16% da população adulta usando IA conversacional.
 - 43%: a mediana de adoção entre os países da OCDE, todos acima do limite de 16%.
 - Duas vezes e três vezes: a taxa de adoção dos adultos de 18 a 34 anos em relação aos de 45 a 64 — duas vezes no mundo, até três vezes nos países de menor adoção.
 - 26 vezes e 7 vezes: a diferença de adoção entre o quinto superior e o quinto inferior de países, na população adulta inteira (26) e entre usuários ativos de internet (7).
-- 1,3 vez: a diferença de profundidade semanal de conversa entre quem já adotou IA, no país do topo e no da base. Indica que, depois de começar, o uso é parecido.
+- 1,3 vez: a diferença de profundidade semanal de conversa entre quem já adotou IA, do quinto superior de países ao inferior. Indica que, depois de começar, o uso é parecido.
 - 1,2 vez e 1,3 vez: quanto usuários de celular fora da OCDE dependem mais de upload de câmera e de prompts multimodais do que usuários da OCDE.
 - Mais de 90% do emprego global: a participação das ocupações em que a IA já é usada.
 - 10% da força de trabalho mundial: as ocupações com maior uso de IA por trabalhador, como desenvolvedores de software.
-- 69% para 63%: a fatia dessas ocupações dentro de todas as conversas de trabalho sobre IA, de abril para hoje. É participação, não volume absoluto.
+- 69% para 63%: a fatia dessas ocupações dentro de todas as conversas de trabalho sobre IA, de abril a setembro, em relatório de 15/12/2026. É participação, não volume absoluto.
 - 12% de mais de 2.000 atividades: o subconjunto de tarefas que responde por quase três quartos do uso de IA no trabalho, presente em 4 de cada 5 ocupações.
 - Quase 10% do uso global de IA no trabalho: a participação das ocupações físicas e manuais, incluindo eletricistas e mecânicos.
 - 19% para 24%: o crescimento das tarefas domésticas produtivas dentro das conversas sem relação com trabalho, entre abril e setembro.
@@ -184,9 +180,9 @@ O teste que o relatório permite fazer é sobre tarefas, não sobre cargo. Você
 
 Imagine que a sua semana é: escrever dois relatórios, montar uma apresentação de resultados e conferir três planilhas de vendas. Todas as atividades centrais estão dentro do subconjunto que concentra quase três quartos do uso de IA no trabalho e que aparece em 4 de cada 5 ocupações. Nesse caso, automatizar tende a render rápido, porque a tarefa é parecida com a que já domina o uso observado.
 
-Agora imagine a semana de quem coordena uma equipe de obra: resolver pendências de fornecedores, mediar conflito entre dois colegas, visitar canteiro e conferir execução. A maior parte disso está fora das tarefas exemplificadas — e o relatório diz que a maioria dos cargos é feita exatamente de tarefas fora desse subconjunto. Aqui o ganho declarado vem de contexto e checagem, e o uso de IA se encaixa como apoio de diagnóstico, verificação técnica e planejamento de relatórios, os três papéis descritos para ocupações físicas e manuais.
+Agora imagine a semana de quem coordena uma equipe de obra: resolver pendências de fornecedores, mediar conflito entre dois colegas, visitar canteiro e conferir execução. A maior parte disso está fora das tarefas exemplificadas — e o relatório diz que a maioria dos cargos é feita exatamente de tarefas fora desse subconjunto. Aqui, na nossa leitura, o ganho vem de contexto e checagem, e o uso de IA se encaixa como apoio de diagnóstico, verificação técnica e planejamento de relatórios, os três papéis descritos para ocupações físicas e manuais.
 
-A segunda metade da sua semana também conta: manutenção da casa, reparo de veículo e culinária subiram de 19% para 24% das conversas sem relação com trabalho entre abril e setembro, e perguntas de saúde, direito, finanças e cidadania acontecem em cerca de 60% dos casos fora do horário comercial. Uso pessoal e uso profissional seguem lógicas parecidas — pedir contexto, conferir a resposta.
+A segunda metade da sua semana também conta: tarefas domésticas produtivas, como manutenção da casa, reparo de veículo e culinária, subiram de 19% para 24% das conversas sem relação com trabalho entre abril e setembro, e perguntas de saúde, direito, finanças e cidadania acontecem em cerca de 60% dos casos fora do horário comercial. Uso pessoal e uso profissional seguem lógicas parecidas — pedir contexto, conferir a resposta.
 
 Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/>
 
@@ -212,7 +208,7 @@ Fonte: <https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-dec
 - A conclusão de que o acesso à internet é a maior barreira aparece no texto como sugestão de resultado, com a formulação 'nossos achados sugerem'. Não é prova definitiva, e vale ler como hipótese bem fundamentada.
 - O número de 63% ante 69% é participação dentro do total de conversas de trabalho sobre IA. Não permite concluir que as ocupações de maior uso estejam usando menos em termos absolutos; o relatório diz que os primeiros adotantes seguem usando com intensidade em seus papéis.
 - O índice de 16% marca o piso da fase 'maioria inicial', não uma adoção majoritária no sentido literal: um adulto de cada seis já basta para entrar nessa faixa.
-- O subconjunto de 12% cobre o uso de IA relacionado ao trabalho. A maior parte dos cargos tem tarefas fora dele, e o relatório diz explicitamente que habilidades humanas seguem decisivas — automatizar não equivale a substituir o trabalho.
+- O subconjunto de 12% das atividades responde por quase três quartos do uso de IA relacionado ao trabalho. A maior parte dos cargos tem tarefas fora dele, e o relatório diz explicitamente que habilidades humanas seguem decisivas — automatizar não equivale a substituir o trabalho.
 - As conversas são de-identificadas: você não sabe quem perguntou, em que contexto, nem se a resposta resolveu o problema. Volume de conversa não é medida de resultado.
 - A comparação de temas cívicos nos EUA usa como referência a pesquisa de uso do tempo do US Bureau of Labor Statistics de 2025. É uma razão entre duas proporções — conversas sobre o tema e tempo diário gasto nele —, e não uma medida de acerto ou deproveito da busca.
 - O relatório afirma que muitas questões abertas sobre IA e economia permanecem. Qualquer leitura que trate esses números como descrição fechada da economia vai além do que o texto sustenta.
