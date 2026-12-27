@@ -14,9 +14,9 @@ Fonte: <https://openrouter.ai>
 
 ## Agentes passaram a dominar o volume
 
-![Parcela dos tokens da OpenRouter respondida por agentes, de 19% em dezembro de 2025 para 7](figuras/02-agentes-passaram-a-dominar-o-volume.png)
+![Fatia dos tokens da OpenRouter respondida por agentes, de 19% em dezembro de 2025 para 79%](figuras/02-agentes-passaram-a-dominar-o-volume.png)
 
-_Parcela dos tokens da OpenRouter respondida por agentes, de 19% em dezembro de 2025 para 7_
+_Fatia dos tokens da OpenRouter respondida por agentes, de 19% em dezembro de 2025 para 79%_
 
 Um agente é um programa que chama o modelo várias vezes até terminar uma tarefa, usando ferramentas no caminho. Ele não faz uma pergunta e espera uma resposta. Ele lê arquivos, executa ações, recebe resultados e volta ao modelo com tudo isso. Por isso, o uso de agentes muda a forma como o volume cresce.
 
@@ -82,7 +82,7 @@ Fonte: <https://openrouter.ai>
 
 ## Modelos abertos ganham volume, fechados ainda ganham gasto
 
-Modelos de pesos abertos, ou open-weight, são aqueles cujos pesos foram publicados, e assim qualquer provedor pode servi-los. Em janeiro, eles tinham 31% dos tokens. Em fevereiro, passaram de 50% pela primeira vez, com Kimi K2.5 e MiniMax M2.5 no topo. Em março, caíram para 31%. A partir do fim de abril, voltaram à maioria e chegaram a 73% na semana de 9 de novembro e a 78% na semana de 23 de novembro.
+Modelos de pesos abertos, ou open-weight, são aqueles cujos pesos foram publicados, e assim qualquer provedor pode servi-los. Na semana de 1º de dezembro de 2025, eles tinham 31% dos tokens. Em fevereiro, passaram de 50% pela primeira vez, com Kimi K2.5 e MiniMax M2.5 no topo. Em março, caíram para 31%. A partir do fim de abril, voltaram à maioria e chegaram a 73% na semana de 9 de novembro e a 78% na semana de 23 de novembro.
 
 O gasto não acompanhou o volume. Os modelos abertos ficaram perto de 10% do gasto até março. Em julho, saltaram de 15% para 29% em duas semanas, com o Kimi K3, lançado em 16 de julho, que chegou a 8% de todo o gasto da plataforma na semana de 27 de julho. Ainda assim, os modelos fechados, ou closed-weight, levaram cerca de três quartos do dinheiro gasto na OpenRouter. Eles não encolheram: o gasto com fechados cresceu quase 6 vezes de janeiro a meados de novembro. Só perderam participação em um mercado que cresceu mais rápido.
 
@@ -133,7 +133,7 @@ Fonte: <https://openrouter.ai>
 ## O que ainda não se sabe
 
 - O rótulo de agente ou humano descreve o comportamento da chave. Uma pessoa pode supervisionar de perto um agente, e uma chave classificada como humana pode ser software fazendo tarefas mais simples. Se for o caso, a parcela dos agentes é ainda maior.
-- Os números são de uso pago na OpenRouter. Ficam de fora os modelos gratuitos, o tráfego com chave própria (BYOK), os revendedores e as contas internas.
+- Nos números de preço e gasto pago na OpenRouter, ficam de fora os modelos gratuitos, o tráfego com chave própria (BYOK), os revendedores e as contas internas.
 - O gasto desacelerou. Em 5 de outubro, o gasto semanal chegou a 8,2 vezes o de janeiro e depois ficou parado por seis semanas. Em 16 de novembro, estava em 7,6 vezes, enquanto os tokens iam de 31 a 44 vezes. O gasto só voltou ao nível de outubro na última semana de novembro. Pode ser que os desenvolvedores e as empresas tenham passado a controlar mais o orçamento de IA. Também é possível que modelos muito baratos, como o DeepSeek V4.1 Flash 1017, tenham absorvido uma demanda que iria para modelos mais caros. A OpenRouter trata as duas explicações como possibilidades, não como conclusão.
 - O paradoxo de Jevons diz que o consumo total pode superar a economia do preço menor, mas não diz em que prazo isso acontece. A OpenRouter lembra que, em 2024 e 2025, o gasto também estagnou por algumas semanas antes de quadruplicar nos quatro meses seguintes. Esse padrão não garante o que vem agora.
 - Preço médio por token é uma média ponderada pelo volume. Ele não é o preço de um modelo específico e muda com o mix de tráfego, com o peso de entrada e com o cache. Também não mede qualidade: o modelo mais usado nem sempre é o mais capaz em um teste de referência.
