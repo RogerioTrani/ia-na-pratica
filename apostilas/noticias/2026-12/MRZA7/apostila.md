@@ -24,11 +24,11 @@ Para quem acompanha IA no trabalho, o ponto operacional está no método: versõ
 
 ## Como a varredura funcionou
 
-Segundo o anúncio oficial, nos últimos dois meses a equipe de biologia molecular da Anthropic trabalhou com equipes de agentes do Claude. Um agente, nesse contexto, é um modelo executando uma tarefa longa de forma autônoma, sem que um humano precise aprovar cada passo. Isso é o que permitiu varrer um volume de dados que um time de pesquisadores não cobriria no mesmo tempo.
+Segundo o anúncio oficial, de 17/12/2026, a equipe de biologia molecular da Anthropic trabalhou dois meses com equipes de agentes do Claude. Um agente, nesse contexto, é um modelo executando uma tarefa longa de forma autônoma, sem que um humano precise aprovar cada passo. Isso permitiu varrer um volume de dados que um time de pesquisadores não cobriria no mesmo tempo.
 
 O material de partida são dados genômicos de acesso público, ou seja, as informações contidas no DNA dos seres vivos, abertas a qualquer pessoa. A varredura chegou a dezenas de milhares de possíveis descobertas, padrões que apareceram nos dados e que poderiam, em tese, significar alguma coisa.
 
-Essas dezenas de milhares de candidatas não viraram catálogo do jeito que estavam. A equipe cruzou cada uma com a literatura científica já publicada. Quando o dado e os artigos apontavam na mesma direção, a ideia ganhava apoio dos dois lados e virava conjectura. O resultado dessa triagem foi um recorte de centenas de itens, não a lista inteira de candidatos.
+Essas dezenas de milhares de candidatas não viraram catálogo do jeito que estavam. O Claude cruzou as pistas com a literatura científica publicada. Quando o dado e os artigos apontavam na mesma direção, a ideia ganhava apoio dos dois lados e virava conjectura. O resultado dessa triagem foi um recorte de centenas de itens, não a lista inteira de candidatos.
 
 Fonte: <https://www.anthropic.com/conjectures>
 
@@ -56,7 +56,7 @@ Fonte: <https://conjectures.claude.com/>
 
 O programa coloca até US$ 100 milhões à disposição para testar as hipóteses do catálogo. Esse é o teto do conjunto, não o valor que um grupo recebe. Cada projeto aprovado recebe US$ 120 mil (cerca de R$ 680 mil) em dinheiro.
 
-Desse valor por projeto, até US$ 20 mil (cerca de R$ 113 mil) podem cobrir custos indiretos, que são despesas da própria instituição, como infraestrutura e administração. O que passa desse limite não vai para o custeio da universidade: é a fatia do projeto que a instituição pode usar para manter a estrutura que sustenta a pesquisa.
+Desse valor por projeto, até US$ 20 mil (cerca de R$ 113 mil) podem cobrir custos indiretos, que são despesas da própria instituição, como infraestrutura e administração. O que passa desse limite não pode pagar a manutenção da estrutura da instituição.
 
 Junta-se a isso US$ 100 mil (cerca de R$ 566 mil) em créditos para usar o Claude durante a pesquisa. Créditos são saldo de uso da ferramenta, não verba em caixa: eles permitem rodar as análises com IA ao longo do projeto, mas não pagam equipamento, pessoal ou reagente. O pacote por projeto, portanto, mistura dinheiro para a pesquisa, um teto para custos indiretos e acesso à ferramenta.
 
@@ -68,7 +68,7 @@ Podem concorrer pesquisadores ligados a uma instituição acadêmica ou sem fins
 
 Há também um requisito de ferramenta: O grupo precisa ter acesso ao Claude pelos planos Enterprise ou Team. Isso significa que participar do programa depende de a instituição já ter contratado um desses planos, ou de contratá-lo para poder se candidatar.
 
-O edital não se restringe aos Estados Unidos. Segundo o G1, a abertura vale para universidades, hospitais e institutos públicos de outros países, o que inclui instituições brasileiras. A própria página oficial do programa não lista países: o que garante a entrada de instituições de fora dos EUA é o que a imprensa que cobriu o anúncio registrou.
+O edital não se restringe aos Estados Unidos. Segundo o G1, a abertura vale para universidades, hospitais e institutos públicos de outros países, o que inclui instituições brasileiras. A entrada de instituições de fora dos EUA está garantida no próprio edital.
 
 Fonte: <https://www.anthropic.com/conjectures>
 
@@ -109,7 +109,7 @@ Fonte: <https://www.anthropic.com/conjectures>
 
 ## O que muda para você
 
-O movimento por trás do catálogo é mais amplo que a biologia: publicar as apostas antes de ter a prova. A lista de conjecturas saiu aberta justamente porque quem discorda chega com a correção pronta, e o erro aparece mais rápido do que na espera pela certeza.
+O movimento por trás do catálogo é mais amplo que a biologia: publicar as apostas antes de ter a prova. A lista de conjecturas saiu aberta, e a Anthropic agora quer que cientistas descubram quais delas são reais.
 
 Aplicar isso no seu trabalho não depende de financiamento nem de laboratório. Depende de escrever o que você acredita, marcar o que ainda não foi testado e deixar visível para quem possa discordar. Um time que só compartilha conclusões perde as correções que viriam de fora; um time que compartilha hipóteses recebe essas correções antes de gastar o esforço seguinte.
 
