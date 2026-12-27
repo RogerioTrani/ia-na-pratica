@@ -8,7 +8,7 @@ Esta apostila ensina a instalar duas extensões do Claude Code que tornam visív
 
 Ao terminar, você terá duas extensões do Claude Code instaladas no terminal. A primeira é uma barra de custo, fixa acima do prompt, que mostra quanto o último turno gastou e quanto a sessão inteira já custou. A segunda é uma trava que intercepta a mensagem antes de ela sair quando o cache está frio, mostrando quantos tokens e quantos dólares ela vai custar.
 
-Com isso, você passa a ver o preço de cada resposta antes de pagar. Também aprende a abrir o painel de subagentes e a manter o cache quente por uma janela que você escolhe antes de sair da mesa.
+Com isso, você vê o gasto de turno e sessão e, antes de um cache frio, a estimativa de reescrita. Também aprende a abrir o painel de subagentes e a manter o cache quente por uma janela que você escolhe antes de sair da mesa.
 
 ## Como isso funciona
 
@@ -69,7 +69,7 @@ Cada subagente aparece como um bonequinho de caranguejo que anda enquanto trabal
 
 1. Em uma sessão com subagentes em uso, rode o comando abaixo. Resultado esperado: aparece um cartão para cada subagente.
 2. Se o painel não desenhar, alargue a janela do terminal e rode o comando de novo. Resultado esperado: o painel aparece em qualquer largura, porque este comando abre o painel em qualquer tamanho de janela.
-3. Deixe um subagente entrar em cena sem comando. Resultado esperado: o painel abre sozinho.
+3. Deixe um subagente entrar em cena sem comando. Resultado esperado: o painel abre sozinho em 144 colunas ou mais.
 4. Quando o último subagente terminar, o painel fecha cinco segundos depois. Se você abriu o painel com o comando com a sessão parada, ele fica aberto até você fechá-lo.
 
 ```
