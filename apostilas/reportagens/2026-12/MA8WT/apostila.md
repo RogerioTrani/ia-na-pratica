@@ -8,7 +8,7 @@ Esta apostila explica a afirmação de Mustafa Suleyman, diretor de IA da Micros
 
 Em entrevista, Mustafa Suleyman, diretor de IA da Microsoft, afirmou que o chip de IA próprio da empresa tem desempenho semelhante ao do GB300, um chip da Nvidia usado para treinar modelos de IA. Segundo ele, o custo do chip da Microsoft fica por volta de um terço abaixo do GB300.
 
-É uma afirmação do executivo sobre um produto da própria empresa. Ela compara dois chips em um trabalho específico, o treinamento de modelos, e traz um valor aproximado de preço. Para entender o alcance desse dado, vale separar o que é desempenho, o que é custo e o que é apenas declaração.
+É uma afirmação do executivo sobre um produto da própria empresa. Ela compara dois chips, sem especificar a tarefa, e traz um valor aproximado de preço. Para entender o alcance desse dado, vale separar o que é desempenho, o que é custo e o que é apenas declaração.
 
 ## Por que isso importa
 
