@@ -40,7 +40,7 @@ As duas publicações tratam do mesmo tipo de medida, mas cada uma mostra os mod
 
 A publicação da Anthropic deixa claro que o loss não é apresentado como resposta pronta. Kaplan trata tanto das vantagens quanto das desvantagens do loss como medida para acompanhar o ritmo da fronteira.
 
-A principal vantagem apontada pela publicação é que o sinal vem do próprio treino, e não de uma prova feita depois. A publicação também discute limites dessa medida. Quem quiser tirar conclusões deve ler essa parte com atenção, porque o loss sozinho não diz tudo sobre o desempenho de um modelo.
+A publicação discute as vantagens e desvantagens do loss como medida para ditar o ritmo da fronteira. Quem quiser tirar conclusões deve ler com atenção a parte das desvantagens, porque o loss sozinho não diz tudo sobre o desempenho de um modelo.
 
 Fonte: <https://anthropic.com/research/measu>
 
