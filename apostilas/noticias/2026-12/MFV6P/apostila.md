@@ -150,7 +150,7 @@ Fonte: <https://huggingface.co/litert-community/Qwen4-35B-A3B>
 2. Se você não usa uv, a alternativa documentada é instalar pelo pip. Resultado esperado: o mesmo comando litert-lm disponível no ambiente.
 3. No Mac, rode o arquivo que corresponde à memória da sua máquina, apontando para o repositório e escolhendo a GPU — inclusive para a parte de visão. Resultado esperado: uma conversa no terminal com o modelo carregado, sem nenhum ajuste manual de memória.
 4. Em Windows e Linux com GPU NVIDIA RTX, instale o runtime junto com o plugin TensorRT-RTX e rode com o backend da NVIDIA. Resultado esperado: o modelo roda no backend npu, no plugin da NVIDIA em vez do backend de GPU genérico.
-5. Para subir uma API local compatível com OpenAI, importе o arquivo com um nome curto e depois suba o servidor. Resultado esperado: um endpoint em http://127.0.0.1:9379/v1, com streaming, chamadas de ferramentas em paralelo, modo de raciocínio e reuso de cache KV entre turnos.
+5. Para subir uma API local compatível com OpenAI, importe o arquivo com um nome curto e depois suba o servidor. Resultado esperado: um endpoint em http://127.0.0.1:9379/v1, com streaming, chamadas de ferramentas em paralelo, modo de raciocínio e reuso de cache KV entre turnos.
 6. Confirme que o contexto está no padrão da sua variante e não limitado abaixo do necessário. Resultado esperado: a janela usa o padrão de 128K ou 256K da variante, e o máximo de 1 milhão continua disponível quando você pedir.
 
 ```
