@@ -2,7 +2,7 @@
 
 _2026-12-17 · noticia_
 
-O Google lançou em 14 de dezembro de 2026 um agente do Gemini que sinaliza e-mails urgentes, gerencia agendas e executa tarefas em segundo plano, numa aba nova do aplicativo chamada Agent. Esta apostila explica o que o agente faz, onde ele ainda exige a sua aprovação, como a novidade se encaixa na disputa entre Google, Meta e OpenAI e o que a arquitetura escolhida ensina a quem desenha ou escolhe produtos de IA. Depois de ler, você sabe dizer quais tarefas um agente desse tipo assume, quais ficam travadas no seu ok, por que o Brasil ficou fora da primeira leva e como transformar a notícia em critério prático para decidir o que automatizar no seu trabalho.
+O Google lançou em 14 de dezembro de 2026 um agente do Gemini que sinaliza e-mails urgentes, gerencia agendas e executa tarefas em segundo plano, numa aba nova do aplicativo chamada Agent. Esta apostila explica o que o agente faz, onde ele ainda exige a sua aprovação, como a novidade se encaixa na disputa entre Google, Meta e OpenAI e o que a arquitetura escolhida ensina a quem desenha ou escolhe produtos de IA. Depois de ler, você sabe dizer quais tarefas um agente desse tipo assume, quais ficam travadas no seu ok, a primeira leva de países, sem o Brasil, e como transformar a notícia em critério prático para decidir o que automatizar no seu trabalho.
 
 ## O fato
 
@@ -10,7 +10,7 @@ No dia 14 de dezembro de 2026, uma segunda-feira, o Google lançou um agente do 
 
 A informação do lançamento foi publicada pela Folha, no espaço C-Level, com origem na Reuters, e repercutiu na imprensa brasileira no mesmo dia. O ponto central da notícia não é a lista de funções: é a mudança de categoria. Deixa de ser um assistente que responde e passa a ser um serviço que continua trabalhando depois que você fecha a janela.
 
-Para quem está no Brasil, o lançamento ainda não vale. Isso faz da notícia uma vitrine de arquitetura: o interesse está em ver onde o agente foi colocado, o que ele faz sozinho e em que ponto ele para e espera o seu ok.
+Para quem está no Brasil, a aba Agent ainda não vale. Isso faz da notícia uma vitrine de arquitetura: o interesse está em ver onde o agente foi colocado, o que ele faz sozinho e em que ponto ele para e espera o seu ok.
 
 O desenho anunciado tem três partes que precisam ser lidas separadamente: a aba Agent dentro do app do Gemini, os recursos de agente adicionados ao Gemini Live e o agente Gemini lançado em outubro pelo Google Cloud para o ambiente de trabalho. Cada uma tem público, plataforma e condições próprios.
 
@@ -46,7 +46,7 @@ O movimento descrito no anúncio é compartilhar câmera ou tela, delegar a tare
 
 Isso inverte uma premissa que parecia natural na IA de conversa. Enquanto a sessão era o contêiner do trabalho, o usuário tinha de estar presente do começo ao fim, e o valor entregue era proporcional ao tempo que ele ficava ali. Ao separar a entrada — o que você diz — da execução — o que roda depois —, o fornecedor tira o tempo do usuário do caminho da tarefa e assume o ônus de reportar o resultado mais tarde.
 
-Cuidado com a leitura apressada do número. O anúncio trata as duas frentes em separado: a aba Agent, gratuita para usuários qualificados em quatro países, e os recursos de agente no Gemini Live, em mais de 70 idiomas para Android e iOS. Idioma disponível não é país habilitado, e função anunciada em uma frente não pertence à outra.
+Cuidado com a leitura apressada do número. O anúncio trata as duas frentes em separado: a aba Agent, gratuita para usuários qualificados em quatro países, e os recursos de agente no Gemini Live, em mais de 70 idiomas para Android e iOS. Idioma disponível não é país habilitado; função de uma frente pode não valer para a outra.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml>
 
@@ -66,11 +66,11 @@ Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-i
 
 As funções de maior consequência do pacote vêm amarradas a país. Nos Estados Unidos, usuários também podem concluir compras via Google Pay. Em mercados selecionados, o agente pode ligar para empresas em nome do usuário.
 
-Repare no que isso significa de desenho: pagar e ligar para terceiros são as duas ações mais difíceis de desfazer da lista. São também as duas primeiras limitadas por geografia. O rollout não separa apenas funcionalidades novas; separa justamente as que transferem dinheiro e reputação.
+Repare no que isso significa de desenho: pagar e ligar para terceiros são as duas ações mais difíceis de desfazer da lista. O agente inteiro já é limitado por geografia, a quatro países; pagamento e ligação, que mexem com dinheiro e reputação, têm restrição própria.
 
 O Google Pay é o serviço de pagamentos do Google, citado no anúncio como o caminho pelo qual a compra é concluída nos EUA. A ligação a empresas em nome do usuário aparece com a condição de mercado selecionado, sem lista publicada de países no anúncio.
 
-Para o leitor brasileiro, a conclusão correta é de postura: isto é vitrine de arquitetura, não ferramenta que você ativa amanhã. Serve para ver onde o agente encosta — e-mail, agenda, pagamento, telefone — e para entender que a fila de chegada começa pelo de menor risco de irreversibilidade.
+Para o leitor brasileiro, a conclusão correta é de postura: isto é vitrine de arquitetura, não ferramenta que você ativa amanhã. Serve para ver onde o agente encosta — e-mail, agenda, pagamento, telefone — e para entender que pagamento e telefone têm alcance mais restrito que o resto.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml>
 
@@ -98,7 +98,7 @@ Workspace é o conjunto de aplicativos de trabalho do Google. O dado relevante n
 
 A ordem das frentes também ensina. Primeiro veio o ambiente corporativo, com dados e contratos sob controle de um administrador; depois, o consumo geral, com acesso gratuito e limitado a países. É a sequência natural para quem precisa reduzir risco regulatório e reputacional antes de abrir a porta para todo mundo.
 
-Para quem constrói produto, essa é a lição mais direta do pacote: em vez de criar um destino para o usuário visitar, o agente entra onde o trabalho já acontece. Adoção, nesse desenho, deixa de depender de hábito novo e passa a depender de permissão.
+Para quem constrói produto, essa é a lição mais direta do pacote: o agente ganha aba própria no app Gemini e, de lá, age no Gmail, onde o trabalho já acontece. Adoção, nesse desenho, deixa de depender de hábito novo e passa a depender de permissão.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml>
 
@@ -118,18 +118,18 @@ Os números que aparecem no lançamento são de alcance e condição, não de de
 
 - 14 de dezembro de 2026, segunda-feira: data do lançamento do agente do Gemini. Marca a entrada do recurso nos países da primeira leva, não a chegada ao Brasil.
 - 4 países na primeira leva: Estados Unidos, Canadá, Austrália e Coreia do Sul, com acesso gratuito para os usuários que o Google considera qualificados. Não permite concluir nada sobre preço, elegibilidade ou disponibilidade no Brasil.
-- Início do próximo ano: janela anunciada para incluir mais países. É previsão de expansão, sem data comprometida no anúncio.
+- Início de 2027: janela anunciada para incluir mais países. É previsão de expansão, sem data comprometida no anúncio.
 - Mais de 70 idiomas: alcance anunciado dos recursos de agente adicionados ao Gemini Live. É contagem de idiomas, não de países habilitados nem de tarefas suportadas.
 - 2 plataformas: Android e iOS, os sistemas citados para o Gemini Live com recursos de agente.
-- 6 funções nomeadas: sinalizar e-mail urgente, gerenciar agenda e realizar tarefas em segundo plano, além de redigir respostas no Gmail, comparar preços e acompanhar ofertas. A lista não define grau de autonomia nem profundidade de cada função.
+- 8 funções nomeadas: sinalizar e-mail urgente, gerenciar agenda, rodar tarefa em segundo plano, redigir resposta no Gmail, comparar preço, acompanhar oferta, concluir compra via Google Pay (EUA) e ligar a empresas. A lista não define autonomia nem profundidade.
 - 2 ações explicitamente travadas por aprovação: envio de mensagens e realização de compras. O Google informou que ações como essas exigem aprovação do usuário, sem publicar a lista completa do que é automático.
-- 1 mês antes da notícia: em outubro, o Google Cloud lançou o agente Gemini separado para o ambiente de trabalho. É o marco que fixa a ordem das frentes, corporativa antes de consumo.
+- 2 meses antes da notícia: em outubro de 2026, o Google Cloud lançou o agente Gemini separado para empresas. É o marco que fixa a ordem das frentes, corporativa antes de consumo.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml>
 
 ## O que muda para você
 
-Para quem está no Brasil, nada muda amanhã: o pacote não vale aqui e a expansão está prevista, sem data precisa, para o início do ano seguinte. O que muda é a régua com que você passa a olhar qualquer agente que aparecer no seu trabalho.
+Para quem está no Brasil: o agente da aba Agent não vale aqui, e a expansão a mais países está prevista, sem data precisa, para o início de 2027. O que muda é a régua com que você passa a olhar qualquer agente que aparecer no seu trabalho.
 
 Exemplo: imagine que sua equipe recebe pedidos por e-mail e responde um a um. Aplique o desenho anunciado — destacar o urgente, escrever rascunho, manter a tarefa viva — e a pergunta útil deixa de ser se o texto ficou bom e passa a ser quantas respostas você ainda precisa carimbar por dia. Se a resposta for todas, o agente só mudou o lugar do clique.
 
@@ -158,10 +158,10 @@ Antes de confiar na leitura desta notícia, separe o que é fato anunciado do qu
 - Qualificação fica com o Google: o acesso é gratuito para usuários que o Google considera qualificados na primeira leva. Não conclua que o serviço é gratuito para todos, nem que continuará gratuito.
 - A lista de aprovação é aberta: o Google informou que ações como envio de mensagens e compras precisam de aprovação. Isso não autoriza concluir que toda outra ação é automática, nem que alguma ação sensível será liberada sem ok.
 - Segundo plano é também onde o erro acontece: uma tarefa que continua depois da conversa anda sem você olhando. Decida antes o que precisa ser reportado.
-- Não misture as frentes: aba Agent, Gemini Live e agente do Google Cloud têm países, plataformas e funções próprios. Um recurso anunciado em uma frente não pertence às outras.
+- Não misture as frentes: aba Agent, Gemini Live e agente do Google Cloud têm países, plataformas e funções próprios. Recurso de uma frente pode não valer para as outras.
 - Concorrência tem anúncio próprio: Muse, da Meta, e dots, da OpenAI, são produtos de outras empresas, com escopos descritos no contexto deste lançamento. Não há medição publicada que permita afirmar superioridade de qualquer um.
 - Número de idioma não é número de país: mais de 70 idiomas no Gemini Live não indica que o agente em português do Brasil esteja disponível, e 4 países na primeira leva não limita a frente de voz.
-- A janela de expansão é previsão: mais países no início do próximo ano é o que o anúncio informa, sem data comprometida. Não programe implantação com base nisso.
+- A janela de expansão é previsão: mais países no início de 2027 é o que o anúncio informa, sem data comprometida. Não programe implantação com base nisso.
 
 Fonte: <https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml>
 
@@ -181,15 +181,15 @@ Termos que aparecem no anúncio e que mudam de sentido conforme o produto. Voz a
 - Usuário qualificado: usuário que atende às condições definidas pelo Google para receber acesso gratuito na primeira leva de países.
 - Mercado selecionado: país ou região escolhida pelo fornecedor para liberar uma função específica, caso das ligações a empresas em nome do usuário.
 - Rascunho: resposta escrita pelo agente e mantida no Gmail sem envio, até a sua aprovação.
-- Muse: agente da Meta citado no anúncio, que pode fazer compras, reservar viagens, enviar e-mails e efetuar pagamentos.
-- dots: agentes da OpenAI citados no anúncio, que ficam sempre ativos e buscam atingir os objetivos do usuário em diversos aplicativos.
+- Muse: agente da Meta citado na reportagem da Reuters sobre o lançamento; compra, reserva, envia e-mails e paga.
+- dots: agentes da OpenAI citados na reportagem da Reuters, sempre ativos, que buscam os objetivos do usuário em vários aplicativos.
 
 ## Para onde ir depois
 
 Leia a fonte do lançamento com as perguntas desta apostila em mãos e depois faça um teste pequeno, na sua própria rotina, antes de qualquer decisão de automação.
 
 - Abra o anúncio do lançamento do agente do Gemini na Folha, em https://c-level.folha.uol.com.br/ia/2026/12/google-lanca-assistente-de-ia-do-gemini-para-lidar-com-emails-e-tarefas.shtml, e confira funções, países, idiomas e a regra de aprovação direto na fonte.
-- Leia a cobertura do lançamento no Brasil publicada pelo G1 no mesmo dia, em https://g1.globo.com/tecnologia/noticia/2026-12-14/google-ia-email.ghtml, para ver como a notícia foi recebida aqui.
+- Leia a cobertura do lançamento no Brasil publicada pelo G1 no mesmo dia, em https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml, para ver como a notícia foi recebida aqui.
 - Escolha uma frente para acompanhar: a aba Agent no app do Gemini, os recursos de agente no Gemini Live ou o agente do Google Cloud no Workspace — e releia a seção correspondente desta apostila com o seu caso em mente.
 - Pratique o ponto de aprovação: pegue uma tarefa real do seu e-mail e escreva em três linhas o que um agente faria sozinho, o que exigiria o seu ok e como o resultado seria reportado.
 - Quando o recurso chegar ao seu país, teste primeiro a tarefa de menor risco da sua lista e compare com a linha de base de tempo que você registrou. Se o número não cair, o agente mudou o lugar do clique, não devolveu tempo.
