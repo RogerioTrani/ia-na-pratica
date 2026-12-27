@@ -26,7 +26,7 @@ Fonte: <https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-
 
 ## O contexto: onde o anúncio nasce
 
-O ranking de anúncios é como a Meta decide quais anúncios mostrar para cada pessoa. Modelos de machine learning pontuam anúncios candidatos usando sinais sobre atividade recente — por exemplo, com quais anúncios那个人 interagiu na última hora ou na última semana. Para que esses sinais continuem frescos, eles são calculados continuamente por pipelines de streaming, que processam cada evento no momento em que ele chega.
+O ranking de anúncios é como a Meta decide quais anúncios mostrar para cada pessoa. Modelos de machine learning pontuam anúncios candidatos usando sinais sobre atividade recente — por exemplo, com quais anúncios aquela pessoa interagiu na última hora ou na última semana. Para que esses sinais continuem frescos, eles são calculados continuamente por pipelines de streaming, que processam cada evento no momento em que ele chega.
 
 Esses pipelines rodam no XStream, a plataforma de stream processing da Meta. E muitos deles são com estado: para calcular "quantas vezes esta pessoa interagiu com este tipo de anúncio na última semana", o pipeline precisa lembrar do que já viu. Essa memória é o estado do pipeline.
 
@@ -152,7 +152,7 @@ Cada número abaixo tem uma origem e um limite. Leia o que ele significa e o que
 - 99,8% a 100%: dos milhares de usuários de um pipeline típico que recebem comparação exata de valor toda semana, essa faixa bate nos pipelines saudáveis.
 - Mais de 99,7%: dos demais usuários que o original escreve, essa parcela foi conferida por presença e também aparece no novo pipeline.
 - Cerca de 90 minutos: por quanto tempo o log rápido guarda detalhe completo. É a lente fresca.
-- Dois dias: é quando chega a cópia completa. É a lente completa — e todo veredito é um取舍 entre frescor e completude.
+- Dois dias: é quando chega a cópia completa. É a lente completa — e todo veredito é um equilíbrio entre frescor e completude.
 - Uma semana a um mês: quanto de histórico um pipeline precisa carregar. Esse número decide o tempo de aquecimento da cópia, que começa vazia.
 - Pelo menos uma semana: tempo mínimo em que o original continua rodando em background depois do corte, mantendo todo o estado no banco antigo.
 - 100%: a igualdade exigida na migração anterior de ingestão — e também o resultado que duas caixas vazias devolvem quando ninguém compara nada.
@@ -236,7 +236,7 @@ Antes de confiar em qualquer painel, separe o que é fato medido do que é supos
 - O 2% não é uma constante universal: foi escolhido a partir da medição daquele sistema, em 30 dias. Copiar o número sem medir a sua variação normal transforma uma evidência em chute.
 - Pico isolado acima do limite pode ser ruído de horário e cair sozinho nas checagens seguintes; o que indica problema real é ficar acima.
 - A comparação de valor sozinha não vê tudo: o controle de volume de escrita existe porque uma cópia pode descartar parte da saída em silêncio.
-- Há um取舍 permanente entre frescor e completude: com o log rápido guardando detalhe por cerca de 90 minutos e a cópia completa chegando dois dias depois, nenhuma checagem é ao mesmo tempo instantânea e completa.
+- Há um equilíbrio permanente entre frescor e completude: com o log rápido guardando detalhe por cerca de 90 minutos e a cópia completa chegando dois dias depois, nenhuma checagem é ao mesmo tempo instantânea e completa.
 - Uma regra única de tempo não serve para todos os casos: pipelines que carimbam com o relógio da parede e pipelines que usam tempo lógico precisam de critérios diferentes.
 - Na borda do corte, o mesmo resultado é escrito pelos dois de propósito, e o store fica com a escrita que chega por último, não a mais nova. Um valor defasado não é um valor errado — e ele se corrige na próxima atualização do usuário.
 - Manter o original aquecido tem custo: cada dia de janela de segurança é um dia mantendo dois sistemas, com computação e armazenamento próprios para a cópia.
