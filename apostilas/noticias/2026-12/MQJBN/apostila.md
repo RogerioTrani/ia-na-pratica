@@ -102,7 +102,7 @@ O relatório traz o caso de um representante de vendas que projetou um painel e 
 
 O que isso muda na prática é o critério de quem produz ferramenta. Quando uma tarefa técnica dependia de saber a linguagem, a fila tinha uma porta só: quem estudou engenharia. Quando a execução passa por um agente que itera com o pedido da pessoa, a competência decisiva se desloca para descrever o problema com precisão e reconhecer quando o resultado está errado. É por isso que a porta que se abriu para não programadores é também a porta por onde entra gente de produto, vendas, jurídico e financeiro.
 
-Exemplo: imagine um analista de contratos que precisa juntar informação dispersa em planilhas e e-mails toda semana. Sem agente, a saída é pedir uma開発 feature ao time de engenharia e esperar na fila. Com agente, a mesma pessoa descreve o resultado, recebe a primeira versão, aponta o que está errado e refina em rodadas sucessivas, em horas e não em meses. O risco simétrico está na próxima seção: alguém precisa ler o que saiu dali.
+Exemplo: imagine um analista de contratos que precisa juntar informação dispersa em planilhas e e-mails toda semana. Sem agente, a saída é pedir uma funcionalidade nova ao time de engenharia e esperar na fila. Com agente, a mesma pessoa descreve o resultado, recebe a primeira versão, aponta o que está errado e refina em rodadas sucessivas, em horas e não em meses. O risco simétrico está na próxima seção: alguém precisa ler o que saiu dali.
 
 Fonte: <https://www.anthropic.com/research/employment-at-anthropic>
 
