@@ -10,7 +10,7 @@ Este texto explica o pedido do primeiro-ministro da Austrália, Anthony Albanese
 
 _Linha do tempo: a mesa-redonda em Miami em dezembro de 2026 e os padrões previstos para 20_
 
-O primeiro-ministro da Austrália, Anthony Albanese, pediu que as principais empresas de tecnologia colaborem para frear o aumento de ciberataques impulsionados por inteligência artificial. O pedido foi feito em Miami, à margem da cúpula do G20, em uma mesa-redonda empresarial realizada em 13 de dezembro de 2026, no Trump National Doral Miami, em Doral, na Flórida. Albanese se reuniu com Dario Amodei, presidente-executivo da Anthropic; Sam Altman, da OpenAI; e Sundar Pichai, do Google.
+O primeiro-ministro da Austrália, Anthony Albanese, pediu que as principais empresas de tecnologia colaborem para frear o aumento de ciberataques impulsionados por inteligência artificial. O pedido foi feito em 14 de dezembro de 2026, em Miami, à margem da cúpula do G20. Na véspera, houve uma mesa-redonda empresarial no Trump National Doral Miami, em Doral, na Flórida. Albanese se reuniu com Dario Amodei, presidente-executivo da Anthropic; Sam Altman, da OpenAI; e Sundar Pichai, do Google.
 
 Segundo Albanese, ele transmitiu aos executivos a necessidade de reforçar a segurança e a transparência dos modelos. Em comunicado, afirmou: 'Estamos vivendo um forte aumento global de ataques informáticos que utilizam IA. É inaceitável'. Ele também defendeu que o desenvolvimento da tecnologia permaneça sob controle humano e afirmou que 'os humanos devem manter o controle' da tecnologia.
 
@@ -22,13 +22,13 @@ Fonte: <https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chi
 
 Grandes empresas de IA, como Anthropic, OpenAI e Google, oferecem seus modelos como serviço. Você usa pelo navegador ou por um aplicativo, e a empresa roda o modelo em seus próprios servidores. Nesse formato, a empresa define regras de uso, aplica filtros e pode bloquear contas e usos indesejados. Quando o governo cobra segurança, ele fala com quem tem esse controle.
 
-A pressão da Austrália segue essa lógica. O pedido é para que as empresas que desenvolvem os modelos façam avaliação de riscos, aceitem auditorias externas e comuniquem incidentes. A segurança, nesse modelo, é uma responsabilidade de quem constrói e opera o sistema.
+A pressão da Austrália segue essa lógica. O pedido é por mais segurança e transparência nos modelos, e os padrões nacionais preveem gestão de riscos, avaliações independentes e notificação de incidentes. A segurança, nesse modelo, é uma responsabilidade de quem constrói e opera o sistema.
 
 Esse desenho deixa uma lacuna. Parte da discussão sobre IA trata de modelos que qualquer pessoa pode baixar e executar, e isso muda a conta, como o próximo bloco explica.
 
 ## Os ciberataques que motivaram o pedido
 
-Nas últimas semanas, uma onda de ciberataques atingiu empresas e instituições da Austrália. A ofensiva atingiu, entre outras, a rede de supermercados Woolworths, o serviço postal Australia Post e o National Australia Bank (NAB).
+Nas semanas antes de 14 de dezembro de 2026, uma onda de ciberataques atingiu empresas e instituições da Austrália. A ofensiva atingiu, entre outras, a rede de supermercados Woolworths, o serviço postal Australia Post e o National Australia Bank (NAB).
 
 A Wesfarmers, controladora da Bunnings, uma das principais lojas de materiais de construção do país, investiga um incidente que pode ter comprometido cerca de 70 mil registros de clientes e fornecedores. Note que a empresa investiga, e a extensão do dano ainda é uma possibilidade, não uma conclusão.
 
@@ -69,7 +69,7 @@ Esse contraste explica a frase central do tema: a cobrança recai sobre quem ofe
 
 _Fluxo: como a empresa mantém a alavanca de ajustar as regras de uso dos seus modelos._
 
-Na semana anterior à reportagem, a Anthropic ampliou as salvaguardas para impedir que os modelos dela sejam usados para violar sistemas criptográficos reais. Salvaguarda é uma regra aplicada pela empresa que limita certos usos do modelo.
+Entre 7 e 13 de dezembro de 2026, a Anthropic ampliou as salvaguardas para impedir que os modelos dela sejam usados para violar sistemas criptográficos reais. Salvaguarda é uma regra aplicada pela empresa que limita certos usos do modelo.
 
 Essa é a diferença: a alavanca existe porque o modelo continua com a empresa. Como a empresa controla o acesso, ela consegue ajustar essas regras a qualquer momento. Num modelo aberto, essa alavanca não existe, porque quem tem os pesos pode remover qualquer restrição.
 
@@ -108,7 +108,7 @@ Se você roda um modelo aberto, a segurança entra no seu projeto desde o começ
 
 ## Para onde ir depois
 
-- Acompanhe a aprovação dos padrões nacionais de segurança para IA da Austrália, prevista para o próximo ano.
+- Acompanhe a aprovação dos padrões nacionais de segurança para IA da Austrália, prevista para 2027.
 - Leia o marco de segurança e proteção que o governo australiano já publicou, para ver quais riscos ele classifica.
 - Se você roda modelos abertos, registre no projeto quem vai usar a ferramenta e quais dados ela acessa antes de escolher o modelo.
 - Releia as duas reportagens da Bloomberg citadas nesta apostila para comparar os relatos sobre os ataques e as reuniões.
