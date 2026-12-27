@@ -88,7 +88,7 @@ Fonte: <https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm>
 
 ## A velocidade no NVIDIA RTX, com a janela cheia
 
-Cada número de velocidade do artigo é medido no caso mais difícil: a janela de contexto completamente cheia. Para uma janela de N tokens, o teste faz o prefill de N − 1.024 tokens e depois decodifica 256 tokens. Prefill é a fase de ler tudo o que você mandou; decode é a fase de escrever a resposta, token por token. Com prompts curtos os números são maiores.
+Cada número de velocidade do artigo é medido no caso mais difícil: a janela de contexto quase cheia. Para uma janela de N tokens, o teste faz o prefill de N − 1.024 tokens e depois decodifica 1.024 tokens. Prefill é a fase de ler tudo o que você mandou; decode é a fase de escrever a resposta, token por token. Com prompts curtos os números são maiores.
 
 A decodificação é simples, um token por vez, sem speculative decoding e sem o multi-token prediction (MTP) que o Qwen4 já tem. Isso significa que os números abaixo são o piso, não o teto. Mesmo assim, um laptop com RTX 5080 de 16 GB mantém 125 tokens por segundo de geração com 256K de contexto cheio — velocidade de conversa, não de espera.
 
@@ -218,9 +218,9 @@ Os números são promissores, mas cada um tem um recorte, e é esse recorte que 
 - Os benchmarks de qualidade foram todos medidos na GPU do Apple M5 Max, enquanto os de velocidade vêm de outras máquinas. Comparar as duas tabelas linha a linha não é comparação de hardware.
 - Os números de 4K do Q4 e do Q3 no Apple Silicon vieram de um M5 Max sem cap de memória, enquanto os de 256K usaram caps de 32 GB e 24 GB. Os 16 GB vieram de um M6 Mac mini físico.
 - Todos os números de velocidade foram medidos com a janela de contexto cheia, o caso mais difícil, e com decodificação simples de um token — sem speculative decoding e sem o multi-token prediction do Qwen4. Com prompts curtos os números são maiores.
-- O texto do artigo e a tabela divergem para o Q4 (Day-0) no RTX 4090: o texto cita até 10.092 tok/s de prefill, enquanto a tabela traz 9.943 (4K cheio) e 7.330 (256K cheio). Isso não invalida o resto, mas é motivo para medir na sua própria máquina.
+- No RTX 4090 o Q3 fecha em 9.584 tok/s de prefill a 4K cheio e 7.127 de prefill com 169 de geração na janela de 256K cheia. Mesmo com esses números, vale medir na sua própria máquina.
 - Os resultados são reportados pela própria equipe que fez o empacotamento. Não é uma auditoria de terceiros; trate-os como base de partida.
-- A Q2 perde acurácia em tarefas de conhecimento e de visão, e o pior número dela na tabela é 22/24 no sandbox de agente. Se o seu caso de uso é esse, ela não é a variante.
+- A Q2 perde acurácia em tarefas de conhecimento e de visão, fica em 87,8% no HumanEval e em 22/24 no sandbox de agente. Se o seu caso de uso é um desses, ela não é a variante.
 - O campo model.context_length do agente precisa ficar sem valor ou no padrão de 128K/256K; limitar abaixo de 64K corta o recurso que justifica o modelo.
 - O hermes-agent no PyPI não suporta Python 3.14. Instale antes o 3.12 ou o 3.13, ou a instalação falha.
 - Antes de concluir que a sua máquina não aguenta, meça o pico de memória durante o uso com a janela cheia — o número que decide é o de VRAM, não o do arquivo em disco.
@@ -275,6 +275,6 @@ Fonte: <https://github.com/google-ai-edge/LiteRT-LM>
 - O LiteRT-LM usa ML Drift com --backend=gpu, que dá Metal nativo no Apple Silicon e WebGPU em Windows, Linux e web; em NVIDIA RTX, o caminho é o plugin TensorRT-RTX com --backend=npu.
 - A API local aceita clientes compatíveis com OpenAI como Hermes Agent, o Google Antigravity SDK, o Open WebUI e qualquer outro cliente compatível.
 - A licença dos arquivos convertidos e do runtime LiteRT-LM é Apache 2.0, sem dados de treino adicionados.
-- Em Linux, o backend npu do servidor é gravado em ~/.litert-lm/config.json; no Windows, em PowerShell, o mesmo conteúdo é escrito com '{"default": {"backend": "npu"}}' | Out-File -Encoding ascii.
+- No Windows, em PowerShell, o arquivo de configuração é gravado em ~/.litert-lm/config.json com Out-File -Encoding ascii.
 - Depois de importado, o modelo no RTX é executado direto pelo nome curto: litert-lm run qwen4-q2 --backend=npu.
 - Um requisito de versão do runtime aparece na ficha do modelo: litert-lm-nightly >= 0.21.0.dev20261213.
