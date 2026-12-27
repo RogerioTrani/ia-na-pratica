@@ -2834,6 +2834,13 @@
   "rel": "apostilas/noticias/2026-12/M7L5S",
   "titulo": "11/12 pode mexer com seu fundo de ações na Anthropic"
  },
+ "M7LCA": {
+  "data": "2026-12-27",
+  "formato": "reportagem",
+  "pdf": "2026-12-27-4-novidades-de-ia-kimi-muse-shell-e-suno-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M7LCA",
+  "titulo": "4 novidades de IA: Kimi, Muse, Shell e Suno"
+ },
  "M7LEC": {
   "data": "2026-12-24",
   "formato": "noticia",
