@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: DeepSeek afirma servir mais de 100 trilhões de tokens por dia | noticias | [md](noticias/2026-12/MW9MK/apostila.md) · [pdf](noticias/2026-12/MW9MK/apostila.pdf) |
 | 2026-12-28: Os 200 bilhões do DGX Spark vêm de 128 GB de memória | noticias | [md](noticias/2026-12/MVGL2/apostila.md) · [pdf](noticias/2026-12/MVGL2/apostila.pdf) |
 | 2026-12-28: A Apple estuda um agente de IA dentro dos apps do iPhone | noticias | [md](noticias/2026-12/MRW6T/apostila.md) · [pdf](noticias/2026-12/MRW6T/apostila.pdf) |
+| 2026-12-28: Firefox 150 corrige 271 vulnerabilidades com ajuda do Claude Mythos | noticias | [md](noticias/2026-12/MLMGS/apostila.md) · [pdf](noticias/2026-12/MLMGS/apostila.pdf) |
 | 2026-12-28: A IA pode ter achado um gene no seu cérebro | noticias | [md](noticias/2026-12/MBAPN/apostila.md) · [pdf](noticias/2026-12/MBAPN/apostila.pdf) |
 | 2026-12-28: Você fecha o notebook e o agente entrega o relatório | noticias | [md](noticias/2026-12/MAFR6/apostila.md) · [pdf](noticias/2026-12/MAFR6/apostila.pdf) |
 | 2026-12-28: A AWS lançou dois Claudes para trabalhar em dupla | noticias | [md](noticias/2026-12/M5W55/apostila.md) · [pdf](noticias/2026-12/M5W55/apostila.pdf) |

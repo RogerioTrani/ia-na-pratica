@@ -4493,6 +4493,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-07-ultra-de-graca-por-6-meses-para-quem-mantem-projeto-no-githu",
   "titulo": "Ultra de graça por 6 meses para quem mantém projeto no GitHub"
  },
+ "MLMGS": {
+  "data": "2026-12-28",
+  "formato": "noticia",
+  "pdf": "2026-12-28-firefox-150-corrige-271-vulnerabilidades-com-ajuda-do-claude-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MLMGS",
+  "titulo": "Firefox 150 corrige 271 vulnerabilidades com ajuda do Claude Mythos"
+ },
  "MLN2C": {
   "data": "2026-12-04",
   "formato": "noticia",
