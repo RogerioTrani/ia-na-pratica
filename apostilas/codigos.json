@@ -5858,6 +5858,13 @@
   "rel": "apostilas/noticias/2026-12/MX4B5",
   "titulo": "Troque a imagem parada por um arquivo que se mexe"
  },
+ "MX4J5": {
+  "data": "2026-12-28",
+  "formato": "noticia",
+  "pdf": "2026-12-28-a-deep-research-do-gemini-vence-90-de-100-as-cegas-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MX4J5",
+  "titulo": "A deep-research do Gemini vence 90 de 100 às cegas"
+ },
  "MX4KM": {
   "data": "2026-12-06",
   "formato": "tutorial",
