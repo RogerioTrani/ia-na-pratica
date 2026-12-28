@@ -3282,6 +3282,13 @@
   "rel": "apostilas/noticias/2026-12/MAF3M",
   "titulo": "Cohere Nano: 450 milhões de parâmetros rodam sem nuvem"
  },
+ "MAFR6": {
+  "data": "2026-12-28",
+  "formato": "noticia",
+  "pdf": "2026-12-28-voce-fecha-o-notebook-e-o-agente-entrega-o-relatorio-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MAFR6",
+  "titulo": "Você fecha o notebook e o agente entrega o relatório"
+ },
  "MANVN": {
   "data": "2026-12-17",
   "formato": "tutorial",
