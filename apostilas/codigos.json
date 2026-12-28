@@ -2652,6 +2652,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-03-ai-overviews-e-modo-ia-ganham-metricas-proprias-no-search-co",
   "titulo": "AI Overviews e Modo IA ganham métricas próprias no Search Console"
  },
+ "M5W55": {
+  "data": "2026-12-28",
+  "formato": "noticia",
+  "pdf": "2026-12-28-a-aws-lancou-dois-claudes-para-trabalhar-em-dupla-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M5W55",
+  "titulo": "A AWS lançou dois Claudes para trabalhar em dupla"
+ },
  "M5WYV": {
   "data": "2026-12-07",
   "formato": "noticia",
@@ -4298,9 +4305,9 @@
   "titulo": "Troque o chute por uma medição antes de dividir o modelo"
  },
  "MKL7E": {
-  "data": "2026-12-22",
+  "data": "2026-12-28",
   "formato": "tutorial",
-  "pdf": "2026-12-22-duas-pessoas-digitam-no-mesmo-claude-6075-material.pdf",
+  "pdf": "2026-12-27-duas-pessoas-digitam-no-mesmo-claude-material.pdf",
   "rel": "apostilas/tutoriais/2026-12/MKL7E",
   "titulo": "Duas pessoas digitam no mesmo Claude"
  },

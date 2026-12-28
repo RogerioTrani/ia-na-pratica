@@ -4,6 +4,8 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-28: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
+| 2026-12-28: A AWS lançou dois Claudes para trabalhar em dupla | noticias | [md](noticias/2026-12/M5W55/apostila.md) · [pdf](noticias/2026-12/M5W55/apostila.pdf) |
 | 2026-12-27: 3 programas gratuitos cortam a conta do Office | tutoriais | [md](tutoriais/2026-12/MXCAP/apostila.md) · [pdf](tutoriais/2026-12/MXCAP/apostila.pdf) |
 | 2026-12-27: Sua IA te entrega a escolha mais média primeiro | tutoriais | [md](tutoriais/2026-12/MQH6T/apostila.md) · [pdf](tutoriais/2026-12/MQH6T/apostila.pdf) |
 | 2026-12-27: O erro de quem troca de nível durante a execução | tutoriais | [md](tutoriais/2026-12/MNZ72/apostila.md) · [pdf](tutoriais/2026-12/MNZ72/apostila.pdf) |
@@ -91,7 +93,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-23: 20,5 GiB rodando num notebook de 16 GB | noticias | [md](noticias/2026-12/MFV6P/apostila.md) · [pdf](noticias/2026-12/MFV6P/apostila.pdf) |
 | 2026-12-23: Seu PDF virou programa de áudio com até dez vozes | noticias | [md](noticias/2026-12/M7ZQ6/apostila.md) · [pdf](noticias/2026-12/M7ZQ6/apostila.pdf) |
 | 2026-12-23: GLM-5.4 passa duas vezes pelas mesmas camadas antes de escrever | noticias | [md](noticias/2026-12/M5NHQ/apostila.md) · [pdf](noticias/2026-12/M5NHQ/apostila.pdf) |
-| 2026-12-22: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
 | 2026-12-22: A IA diz ter provado que e + pi não é fração | reportagens | [md](reportagens/2026-12/M7JP4/apostila.md) · [pdf](reportagens/2026-12/M7JP4/apostila.pdf) |
 | 2026-12-22: O Astra agora vê e ouve o que você gravou | reportagens | [md](reportagens/2026-12/M23K4/apostila.md) · [pdf](reportagens/2026-12/M23K4/apostila.pdf) |
 | 2026-12-22: Pegue 1 hora de vídeo e descubra onde a IA é surda | noticias | [md](noticias/2026-12/MVWL7/apostila.md) · [pdf](noticias/2026-12/MVWL7/apostila.pdf) |
