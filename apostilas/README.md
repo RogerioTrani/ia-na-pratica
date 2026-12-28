@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: A IA pode ter achado um gene no seu cérebro | noticias | [md](noticias/2026-12/MBAPN/apostila.md) · [pdf](noticias/2026-12/MBAPN/apostila.pdf) |
 | 2026-12-28: Você fecha o notebook e o agente entrega o relatório | noticias | [md](noticias/2026-12/MAFR6/apostila.md) · [pdf](noticias/2026-12/MAFR6/apostila.pdf) |
 | 2026-12-28: A AWS lançou dois Claudes para trabalhar em dupla | noticias | [md](noticias/2026-12/M5W55/apostila.md) · [pdf](noticias/2026-12/M5W55/apostila.pdf) |
+| 2026-12-28: O Puli 1.5 pensa antes de responder e ocupa 6,9 GB no teu Mac | noticias | [md](noticias/2026-12/M2CS5/apostila.md) · [pdf](noticias/2026-12/M2CS5/apostila.pdf) |
 | 2026-12-27: 3 programas gratuitos cortam a conta do Office | tutoriais | [md](tutoriais/2026-12/MXCAP/apostila.md) · [pdf](tutoriais/2026-12/MXCAP/apostila.pdf) |
 | 2026-12-27: Sua IA te entrega a escolha mais média primeiro | tutoriais | [md](tutoriais/2026-12/MQH6T/apostila.md) · [pdf](tutoriais/2026-12/MQH6T/apostila.pdf) |
 | 2026-12-27: O erro de quem troca de nível durante a execução | tutoriais | [md](tutoriais/2026-12/MNZ72/apostila.md) · [pdf](tutoriais/2026-12/MNZ72/apostila.pdf) |
