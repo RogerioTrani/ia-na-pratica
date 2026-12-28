@@ -1,6 +1,6 @@
 # Duas pessoas digitam no mesmo Claude
 
-_2026-12-22 · tutorial_
+_2026-12-28 · tutorial_
 
 Ao terminar de ler, você terá uma sessão do Claude Code aberta para duas pessoas ao mesmo tempo, em dois terminais diferentes, com a sessão rodando na sua máquina e o tráfego criptografado de ponta a ponta entre vocês. Você vai saber criar o convite, fechar a conexão direta, separar a conversa de corredor do pedido que vai para a IA e retomar a mesma conversa sozinho depois. A apostila traz os comandos do pacote claude-duet prontos para copiar, a arquitetura por trás do canal P2P, os controles que mantêm o host no comando e um teste de três sinais para confirmar que a dupla está de pé. No fim, há um plano de sete dias para transformar os passos em rotina.
 
@@ -8,7 +8,7 @@ Ao terminar de ler, você terá uma sessão do Claude Code aberta para duas pess
 
 No fim da leitura você terá uma sessão do Claude Code aberta para duas pessoas ao mesmo tempo, em dois terminais diferentes, apontados para um único Claude. A sessão roda na sua máquina, com a sua chave de API, e o tráfego entre vocês dois viaja criptografado de ponta a ponta, sem servidor no meio. Você saberá criar o convite, fechar a conexão direta, separar o que é conversa de corredor do que é pedido para a IA e derrubar o parceiro quando quiser.
 
-O pacote é o claude-duet, publicado no npm e distribuído com licença MIT. O repositório oficial traz 150 testes em 20 arquivos cobrindo o projeto, o que dá uma medida concreta do quanto a ferramenta é verificada a cada mudança. Como ela roda por npx, não é preciso instalar nada para montar a primeira dupla.
+O pacote é o claude-duet, publicado no npm com licença MIT. O repositório oficial traz 150 testes em 20 arquivos, o que dá uma medida concreta do quanto a ferramenta é verificada a cada mudança. Como roda por npx, não é preciso instalar o claude-duet; o host precisa de Node.js 18+ e do Claude Code.
 
 Você também sai sabendo o que a ferramenta não é: ela não faz espelhamento de tela e não grava um vídeo que ninguém assiste depois. Os dois escrevem, os dois veem a mesma resposta chegar, e a IA entra na conversa só quando alguém a chama explicitamente.
 
@@ -20,7 +20,7 @@ O claude-duet não cria um cérebro paralelo ao lado do Claude Code. Ele envolve
 
 O desenho tem três peças. O host roda o Claude Code na própria máquina e é dono da sessão, do contexto e dos limites. O convidado conecta um terminal diretamente ao host, por canal de dados WebRTC, com o atravessamento de NAT feito pelos dois lados e sem nenhum servidor no caminho do tráfego. Entre eles, o claude-duet cifra com NaCl secretbox e deriva a chave por scrypt. O Claude fica do lado do host, usando a chave de API do host.
 
-Na prática, cada tecla que você digita tem um de três destinos. Texto puro é conversa entre as duas pessoas, e o Claude não lê nada desse trecho. Uma linha começada por arroba vai para o Claude, e a resposta aparece em streaming nos dois terminais. Uma linha começada por barra é comando da própria sessão, como estado, ajuda ou expulsão do convidado. Saber separar esses três destinos é o que controla custo e privacidade ao mesmo tempo.
+Na prática, cada tecla que você digita tem um de três destinos. Texto puro é conversa entre as duas pessoas, e o Claude não lê nada desse trecho. Uma linha começada por @claude vai para o Claude, e a resposta aparece em streaming nos dois terminais. Uma linha começada por barra é comando da própria sessão, como estado, ajuda ou expulsão do convidado. Saber separar esses três destinos é o que controla custo e privacidade ao mesmo tempo.
 
 ```
 ┌──────────────────┐  WebRTC P2P (default)  ┌──────────────────┐
@@ -70,11 +70,11 @@ Fonte: <https://github.com/anthropics/claude-code>
 
 ## Passo a passo: abrir a dupla a partir do terminal
 
-Os sete primeiros passos levam do terminal ocupado pelo Claude Code até a conexão direta estabelecida. Rode tudo no terminal comum do seu sistema, nunca dentro de uma conversa ativa. O bloco de comandos abaixo é o conjunto completo da interface de linha de comando, copiado do repositório, para você consultar a flag exata antes de digitar.
+Os sete primeiros passos levam do terminal ocupado pelo Claude Code até a conexão direta estabelecida. Rode tudo no terminal comum do seu sistema, nunca dentro de uma conversa ativa. O bloco de comandos abaixo traz os principais comandos para iniciar a sessão, copiados do repositório, para você consultar a flag exata antes de digitar.
 
 1. Feche a sessão ativa do Claude Code digitando /exit na conversa ou pressionando Ctrl+C. Resultado esperado: a linha de comando do seu sistema volta ao prompt, limpa, sem o painel da conversa.
-2. No prompt livre, rode npx claude-duet. Resultado esperado: o assistente interativo abre e pergunta se você quer host, join ou configuração, sem precisar decorar nenhuma flag nessa hora.
-3. Escolha criar a sessão e suba o host com nome: npx claude-duet host --name Alice. Resultado esperado: o terminal imprime o convite com o código de oferta, pronto para copiar. O nome é o que vai aparecer do outro lado; sem ele, duas pessoas digitam no mesmo histórico e ninguém sabe quem escreveu o quê.
+2. No prompt livre, rode npx claude-duet. Resultado esperado: o assistente interativo abre, sem que você precise decorar nenhuma flag nessa hora.
+3. Escolha criar a sessão e suba o host com nome: npx claude-duet host --name Alice. Resultado esperado: o terminal imprime o convite com o código de oferta, pronto para copiar. O nome informado em --name é o seu nome na sessão.
 4. Se o trabalho já estava andado, suba a dupla com npx claude-duet host --continue em vez de criar do zero. Resultado esperado: a sessão abre com o histórico mais recente do Claude Code carregado para os dois.
 5. Envie a linha completa do convite pelo canal que vocês já usam, Slack ou Discord, sem recortar pedaço. Quem entra roda npx claude-duet join <offer-code> --password abc123 no terminal dele. Resultado esperado: o terminal do convidado devolve um código de resposta para ser enviado ao host.
 6. Cole o código de resposta no terminal do host e pressione Enter. Resultado esperado: os dois terminais mostram a mesma sessão aberta, ligados por WebRTC sem servidor no meio.
@@ -101,9 +101,9 @@ Conectados, os dois terminais viram uma linha de prompt compartilhada, e o contr
 2. Use o indicador de digitação que aparece na linha do prompt para saber que o outro lado está escrevendo, evitando que os dois escrevam a mesma coisa no mesmo segundo.
 3. Digite @ na linha do prompt: A sugestão fantasma oferece o resto do comando e o Tab aceita a sugestão e devolve o nome completo.
 4. Mande o pedido com @claude <prompt>. Resultado esperado: os dois terminais mostram a resposta do Claude chegando em streaming, no mesmo instante.
-5. Digite /h e pressione Tab. Resultado esperado: a abreviação vira /help e a lista de comandos aparece na tela; o mesmo vale para /s, que vira /status.
+5. Digite /h e pressione Tab. Resultado esperado: a abreviação vira /help; execute o comando para ver a lista de comandos. O mesmo vale para /s, que vira /status.
 6. Rode /status antes de entregar trabalho de verdade. Resultado esperado: a linha de estado mostra quem está dentro e há quanto tempo a sessão está de pé, porque muita gente acha que está conectada depois que caiu fora.
-7. Confira se a revisão continua sendo sua: Se aparecer um pedido de aprovação antes de o Claude responder, a revisão está ligada. Se a resposta vier direto, o modo de confiança entrou em ação.
+7. Confira se a revisão ainda é sua: um pedido de aprovação antes da resposta indica a revisão ligada. Se um pedido do convidado for respondido direto, é o modo de confiança; os seus, não.
 8. Use os três controles de host quando precisar: /trust libera os prompts do convidado sem passar por você, /approval volta a revisar cada pedido e /kick desconecta o convidado na mesma hora.
 9. Quando o trabalho acabar, saia da sessão com /leave.
 
@@ -213,7 +213,7 @@ Imagine que você está revisando um pull request e quer uma segunda opinião se
 
 A partir daí a conversa tem dois canais. O colega escreve uma pergunta sobre a abordagem, você responde, e nada disso entra no contexto do Claude: o histórico da sua máquina continua limpo e o plano não é consumido. Quando vocês chegam ao ponto que precisa da IA, uma linha com @claude manda o pedido, e a resposta chega em streaming nos dois lados ao mesmo tempo.
 
-Como a revisão está ligada, o pedido que veio do convidado aparece para você antes de rodar, e o Claude só responde depois do seu aval. A sessão dura quinze minutos: você roda /status para confirmar que os dois nomes estão lá e quanto tempo se passou, usa /kick se alguém entrou por engano, e encerra com /leave. Depois, claude --continue devolve a mesma conversa para você seguir sozinho, com tudo o que a dupla decidiu no meio.
+Como a revisão está ligada, o pedido que veio do convidado aparece para você antes de rodar, e o Claude só responde depois do seu aval. Durante a sessão, você roda /status para confirmar que os dois nomes estão lá e quanto tempo se passou, usa /kick se alguém entrou por engano, e encerra com /leave. Depois, claude --continue devolve a mesma conversa para você seguir sozinho, com o que a dupla pediu ao Claude por @claude no meio.
 
 Fonte: <https://github.com/EliranG/claude-duet>
 
@@ -221,7 +221,7 @@ Fonte: <https://github.com/EliranG/claude-duet>
 
 Na dupla, o prompt é qualquer linha começada por @claude. O prefixo é o que muda o destinatário: sem ele, a frase fica entre vocês dois; com ele, vira pedido para a IA e a resposta aparece nos dois terminais. Como o convidado também vai ler o pedido antes de a resposta chegar, vale escrever o escopo de forma explícita, com arquivo e objetivo no mesmo pedido.
 
-Depois de preencher os colchetes, a linha fica exatamente assim, no formato do exemplo do repositório. Se o pedido vier ambíguo, o convidado percebe antes de gastar tokens, que é justamente a vantagem de revisar junto antes de chamar a IA.
+Depois de preencher os colchetes, a linha fica exatamente assim, no formato do exemplo do repositório. Se o pedido do convidado vier ambíguo, o host percebe na aprovação, antes de o pedido rodar.
 
 - Escreva o arquivo ou o trecho em <arquivo ou trecho>, sem deixar o alvo subentendido.
 - Descreva a ação esperada em <o que fazer>, uma instrução por pedido.
@@ -236,7 +236,7 @@ Fonte: <https://github.com/EliranG/claude-duet>
 
 ## Teste de pronto: os três sinais
 
-Antes de entregar trabalho de verdade para a dupla, faça o teste dos três sinais. Ele já começa pela pegadinha mais comum: se o host foi aberto dentro de uma conversa ativa do Claude Code, saia com o comando de sair da própria sessão e suba a dupla de novo, do terminal normal. Se a dupla conectar daí, você desarmou o erro que derruba a maioria das tentativas.
+Antes de entregar trabalho de verdade para a dupla, faça o teste dos três sinais. Ele já começa por um cuidado importante: se o host foi aberto dentro de uma conversa ativa do Claude Code, saia com o comando de sair da própria sessão e suba a dupla de novo, do terminal normal. Se a dupla conectar daí, você evitou o erro de abrir o host dentro de uma sessão ativa.
 
 - [ ] Rode /status e confira se a linha de estado lista os dois nomes conectados, com o tempo decorrido da sessão.
 - [ ] Envie uma linha de texto puro e confira que ela aparece para o convidado e não gera nenhuma resposta do Claude: a IA não lê a conversa de vocês, e isso é proposital.
@@ -288,7 +288,7 @@ Fonte: <https://github.com/EliranG/claude-duet>
 - Sugestão fantasma (ghost text): O texto que aparece completando o comando enquanto você digita, aceito com a tecla Tab.
 - Indicador de digitação: O aviso na linha do prompt de que o outro lado está escrevendo.
 - Túnel (tunnel): Caminho de acesso remoto que faz o convite apontar para um endereço de entrada em vez da sua máquina.
-- Ofuscamento (obfuscation): Troca de um número exato, como a senha do convite, por um valor de exemplo que não revela o valor real.
+- Senha de exemplo: o abc123 do comando de entrada é apenas ilustrativo.
 
 Fonte: <https://github.com/EliranG/claude-duet>
 
@@ -296,7 +296,7 @@ Fonte: <https://github.com/EliranG/claude-duet>
 
 A semana reparte os mesmos passos da apostila, começando pela dupla sozinha e terminando com o controle nas mãos. Nada aqui acrescenta etapa nova: são os passos de antes, na ordem em que fazem sentido praticar.
 
-- Dia 1: Saia do Claude Code com /exit, rode npx claude-duet e percorra o assistente interativo até a pergunta do nome, sem subir sessão ainda.
+- Dia 1: Saia do Claude Code com /exit, rode npx claude-duet e conheça o assistente interativo, sem subir sessão ainda.
 - Dia 2: Suba o host com npx claude-duet host --name Alice, leia o convite com o código de oferta e guarde o bloco inteiro.
 - Dia 3: Envie o convite para uma pessoa de confiança, receba o código de resposta, cole no seu terminal e pressione Enter para fechar a conexão.
 - Dia 4: Rode o teste dos três sinais: /status com os dois nomes, uma linha de texto puro sem resposta da IA e um pedido com @claude chegando em streaming nos dois lados.
