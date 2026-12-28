@@ -5676,6 +5676,13 @@
   "rel": "apostilas/tutoriais/2026-12/MVG98",
   "titulo": "Desmonte um vídeo plano por plano e saia com a receita"
  },
+ "MVGL2": {
+  "data": "2026-12-28",
+  "formato": "noticia",
+  "pdf": "2026-12-28-os-200-bilhoes-do-dgx-spark-vem-de-128-gb-de-memoria-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MVGL2",
+  "titulo": "Os 200 bilhões do DGX Spark vêm de 128 GB de memória"
+ },
  "MVM3U": {
   "data": "2026-12-14",
   "formato": "noticia",
