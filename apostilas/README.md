@@ -19,6 +19,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-29: Seu agente para quando ouve um não | noticias | [md](noticias/2026-12/MNZKQ/apostila.md) · [pdf](noticias/2026-12/MNZKQ/apostila.pdf) |
 | 2026-12-29: Grave uma vez, teste mais versões do seu vídeo | noticias | [md](noticias/2026-12/MMK5V/apostila.md) · [pdf](noticias/2026-12/MMK5V/apostila.pdf) |
 | 2026-12-29: Suno Studio: escreva a trilha com o vídeo rodando na frente | noticias | [md](noticias/2026-12/MLFYL/apostila.md) · [pdf](noticias/2026-12/MLFYL/apostila.pdf) |
+| 2026-12-29: O que a prova de Riemann em Lean ainda não responde | noticias | [md](noticias/2026-12/MCKZ2/apostila.md) · [pdf](noticias/2026-12/MCKZ2/apostila.pdf) |
 | 2026-12-29: A IA do Google provou que o código do Signal cumpre as regras | noticias | [md](noticias/2026-12/M5F6W/apostila.md) · [pdf](noticias/2026-12/M5F6W/apostila.pdf) |
 | 2026-12-28: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
 | 2026-12-28: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |

@@ -3541,6 +3541,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-02-stanford-ensina-a-construir-agentes-de-ia-do-zero-em-2026",
   "titulo": "Stanford ensina a construir agentes de IA do zero em 2026"
  },
+ "MCKZ2": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-o-que-a-prova-de-riemann-em-lean-ainda-nao-responde-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MCKZ2",
+  "titulo": "O que a prova de Riemann em Lean ainda não responde"
+ },
  "MCLA5": {
   "data": "2026-12-06",
   "formato": "reportagem",
