@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-29: Troque o 'já testei' por uma gravação no pull request | noticias | [md](noticias/2026-12/MT3T2/apostila.md) · [pdf](noticias/2026-12/MT3T2/apostila.pdf) |
 | 2026-12-29: O Muse poderá pagar pelo Nubank, se você autorizar | noticias | [md](noticias/2026-12/MSZ7Z/apostila.md) · [pdf](noticias/2026-12/MSZ7Z/apostila.pdf) |
 | 2026-12-29: A OpenAI prevê queimar US$ 45 bilhões em 2026 | noticias | [md](noticias/2026-12/MSYZW/apostila.md) · [pdf](noticias/2026-12/MSYZW/apostila.pdf) |
+| 2026-12-29: De 28% a 96% em código sem trocar de modelo | noticias | [md](noticias/2026-12/MRUF3/apostila.md) · [pdf](noticias/2026-12/MRUF3/apostila.pdf) |
 | 2026-12-29: Seu agente para quando ouve um não | noticias | [md](noticias/2026-12/MNZKQ/apostila.md) · [pdf](noticias/2026-12/MNZKQ/apostila.pdf) |
 | 2026-12-29: Grave uma vez, teste mais versões do seu vídeo | noticias | [md](noticias/2026-12/MMK5V/apostila.md) · [pdf](noticias/2026-12/MMK5V/apostila.pdf) |
 | 2026-12-29: Suno Studio: escreva a trilha com o vídeo rodando na frente | noticias | [md](noticias/2026-12/MLFYL/apostila.md) · [pdf](noticias/2026-12/MLFYL/apostila.pdf) |
