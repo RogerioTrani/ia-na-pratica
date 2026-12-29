@@ -3170,6 +3170,13 @@
   "rel": "apostilas/reportagens/2026-12/M9ALS",
   "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
  },
+ "M9BBG": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-seu-deepseek-pode-rodar-inteiro-em-2-framework-desktop-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M9BBG",
+  "titulo": "Seu DeepSeek pode rodar inteiro em 2 Framework Desktop"
+ },
  "M9BZA": {
   "data": "2026-12-29",
   "formato": "noticia",

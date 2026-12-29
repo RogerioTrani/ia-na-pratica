@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-29: 120 fps no Mac sem escrever nada para a placa | noticias | [md](noticias/2026-12/MFFAM/apostila.md) · [pdf](noticias/2026-12/MFFAM/apostila.pdf) |
 | 2026-12-29: O que a prova de Riemann em Lean ainda não responde | noticias | [md](noticias/2026-12/MCKZ2/apostila.md) · [pdf](noticias/2026-12/MCKZ2/apostila.pdf) |
 | 2026-12-29: Possíveis ciberataques voltam a afetar freezers de supermercados europeus | noticias | [md](noticias/2026-12/M9BZA/apostila.md) · [pdf](noticias/2026-12/M9BZA/apostila.pdf) |
+| 2026-12-29: Seu DeepSeek pode rodar inteiro em 2 Framework Desktop | noticias | [md](noticias/2026-12/M9BBG/apostila.md) · [pdf](noticias/2026-12/M9BBG/apostila.pdf) |
 | 2026-12-29: A IA do Google provou que o código do Signal cumpre as regras | noticias | [md](noticias/2026-12/M5F6W/apostila.md) · [pdf](noticias/2026-12/M5F6W/apostila.pdf) |
 | 2026-12-29: Sua IA pode responder sem mandar imagem pra fora | noticias | [md](noticias/2026-12/M58RL/apostila.md) · [pdf](noticias/2026-12/M58RL/apostila.pdf) |
 | 2026-12-29: Opus 5.6 achou um provável teste nuclear em foto da Apollo 8 | noticias | [md](noticias/2026-12/M47W9/apostila.md) · [pdf](noticias/2026-12/M47W9/apostila.pdf) |
