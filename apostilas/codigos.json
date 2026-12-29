@@ -2421,6 +2421,13 @@
   "rel": "apostilas/tutoriais/2026-12/M47ES",
   "titulo": "Tarefas do Gemini: paga compras até o limite que você define"
  },
+ "M47W9": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-opus-5-6-achou-um-provavel-teste-nuclear-em-foto-da-apollo-8-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M47W9",
+  "titulo": "Opus 5.6 achou um provável teste nuclear em foto da Apollo 8"
+ },
  "M48ER": {
   "data": "2026-12-26",
   "formato": "tutorial",
