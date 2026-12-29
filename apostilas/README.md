@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-29: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
 | 2026-12-29: O Muse poderá pagar pelo Nubank, se você autorizar | noticias | [md](noticias/2026-12/MSZ7Z/apostila.md) · [pdf](noticias/2026-12/MSZ7Z/apostila.pdf) |
 | 2026-12-28: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
 | 2026-12-28: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |
@@ -14,7 +15,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: Descubra qual cliente atende ao chamado sem custo novo | reportagens | [md](reportagens/2026-12/MEA95/apostila.md) · [pdf](reportagens/2026-12/MEA95/apostila.pdf) |
 | 2026-12-28: O bug do milênio tinha data. Seu agente não | reportagens | [md](reportagens/2026-12/M75DH/apostila.md) · [pdf](reportagens/2026-12/M75DH/apostila.pdf) |
 | 2026-12-28: Baby Grok: por que a rapidez dele interessa à sua rotina | reportagens | [md](reportagens/2026-12/M22F8/apostila.md) · [pdf](reportagens/2026-12/M22F8/apostila.pdf) |
-| 2026-12-28: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
 | 2026-12-28: A deep-research do Gemini vence 90 de 100 às cegas | noticias | [md](noticias/2026-12/MX4J5/apostila.md) · [pdf](noticias/2026-12/MX4J5/apostila.pdf) |
 | 2026-12-28: Time fez 10 pipelines em 28 dias úteis | noticias | [md](noticias/2026-12/MX36W/apostila.md) · [pdf](noticias/2026-12/MX36W/apostila.pdf) |
 | 2026-12-28: DeepSeek afirma servir mais de 100 trilhões de tokens por dia | noticias | [md](noticias/2026-12/MW9MK/apostila.md) · [pdf](noticias/2026-12/MW9MK/apostila.pdf) |

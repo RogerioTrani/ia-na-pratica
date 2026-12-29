@@ -1,6 +1,6 @@
 # A China marcou 2027 para ensaiar o pouso e a decolagem na Lua
 
-_2026-12-28 · noticia_
+_2026-12-29 · noticia_
 
 A apostila explica como o Lanyue e o Mengzhou se dividem, o que significa a lista de oito missões anunciada pela agência chinesa de voos tripulados e por que testar primeiro a parte mais difícil é uma técnica útil em qualquer projeto de tecnologia. Depois entram os outros assuntos da semana: os apagões de Microsoft, Cloudflare, Google e AWS em 2026 e a dependência estrutural por trás deles, as travas que o Google começou a implementar no Gemini contra pedidos de quebra de criptografia, os ataques cibernéticos de Natal em seis países, a disputa de chips entre EUA e China, o primeiro mergulho do submarino Almirante Karam, a observação do Hubble sobre o exoplaneta DS Tucanae A b e os números de calor e de síndrome respiratória grave no Brasil. No fim você sabe separar fato de hipótese em cada anúncio, auditar dependências compartilhadas na sua infraestrutura e montar um teste único para o ponto que hoje trava o seu projeto.
 
