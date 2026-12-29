@@ -2218,6 +2218,13 @@
   "rel": "apostilas/noticias/2026-12/M2KT5",
   "titulo": "Claude Opus 5.6 guarda os dados da sua empresa por 30 dias"
  },
+ "M2LYD": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-openai-detalha-como-agentes-de-ia-organizaram-um-casamento-v-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M2LYD",
+  "titulo": "OpenAI detalha como agentes de IA organizaram um casamento virtual"
+ },
  "M2MVM": {
   "data": "2026-12-05",
   "formato": "noticia",
