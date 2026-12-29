@@ -1,8 +1,8 @@
-# A China marcou 2027 para ensaiar o pouso e a decolagem na Lua
+# Seu fluxo de IA roda sem o sistema inteiro pronto
 
 _2026-12-29 · noticia_
 
-A apostila explica como o Lanyue e o Mengzhou se dividem, o que significa a lista de oito missões anunciada pela agência chinesa de voos tripulados e por que testar primeiro a parte mais difícil é uma técnica útil em qualquer projeto de tecnologia. Depois entram os outros assuntos da semana: os apagões de Microsoft, Cloudflare, Google e AWS em 2026 e a dependência estrutural por trás deles, as travas que o Google começou a implementar no Gemini contra pedidos de quebra de criptografia, os ataques cibernéticos de Natal em seis países, a disputa de chips entre EUA e China, o primeiro mergulho do submarino Almirante Karam, a observação do Hubble sobre o exoplaneta DS Tucanae A b e os números de calor e de síndrome respiratória grave no Brasil. No fim você sabe separar fato de hipótese em cada anúncio, auditar dependências compartilhadas na sua infraestrutura e montar um teste único para o ponto que hoje trava o seu projeto.
+A apostila explica como o Lanyue e o Mengzhou se dividem e por que testar primeiro a parte mais difícil é uma técnica útil em qualquer projeto de tecnologia. Depois entram os outros assuntos do resumo: os apagões de Microsoft, Cloudflare, Google e AWS em 2026 e a dependência estrutural por trás deles, as travas que o Google começou a implementar no Gemini contra pedidos de quebra de criptografia, os ataques cibernéticos de Natal em seis países, a disputa de chips entre EUA e China, o primeiro mergulho do submarino Almirante Karam, a observação do Hubble sobre o exoplaneta DS Tucanae A b e os números de calor e de síndrome respiratória grave no Brasil. No fim você sabe separar fato de hipótese em cada anúncio, auditar dependências compartilhadas na sua infraestrutura e montar um teste único para o ponto que hoje trava o seu projeto.
 
 ## O fato: a China deu um ano ao ensaio de pousar e decolar da Lua
 
@@ -34,7 +34,7 @@ Fonte: <https://english.www.gov.cn/news/202612/25/content_WS6b2dbf5ac6d00ca5f9a0
 
 _O Lanyue e suas peças: módulo de pouso, propulsão, rover lunar e cargas científicas._
 
-O Lanyue é a peça que faz o vaivém entre a órbita lunar e o solo. São dois blocos: o módulo de pouso, que desce, e o módulo de propulsão, que devolve a nave à órbita. O nome significa algo como "abraçar a lua". A descrição oficial é clara sobre a capacidade: transportar dois astronautas entre a órbita lunar e a superfície, levando também um rover lunar e cargas científicas. Na prática, isso significa que o veículo já nasce com espaço reservado para experimentos, e não só para gente.
+O Lanyue é a peça que faz o vaivém entre a órbita lunar e o solo. O nome significa algo como "abraçar a lua". A descrição oficial é clara sobre a capacidade: transportar dois astronautas entre a órbita lunar e a superfície, levando também um rover lunar e cargas científicas. Na prática, isso significa que o veículo já nasce com espaço reservado para experimentos, e não só para gente.
 
 O voo de teste Lanyue-1 será lançado por um foguete Long March-10 e tem dois objetivos declarados: examinar a capacidade de pouso e decolagem na superfície lunar e verificar o estado de funcionamento do sistema completo, do lançador ao módulo de pouso. Repare que o teste não valida só o veículo que desce: ele também prova o foguete que o levou. Um único voo serve a duas aprovações.
 
@@ -180,7 +180,7 @@ Fonte: <https://english.www.gov.cn/news/202612/25/content_WS6b2dbf5ac6d00ca5f9a0
 
 ## O que fazer hoje
 
-Cinco ações curtas, na ordem, tiradas da lógica do anúncio chinês e das lições de infraestrutura e de IA da semana. Cada uma diz onde fazer e como você sabe que deu certo.
+Cinco ações curtas, na ordem, tiradas da lógica do anúncio chinês e das lições dos apagões de 2026 e das novidades de IA de 28/12/2026. Cada uma diz onde fazer e como você sabe que deu certo.
 
 1. Escreva em uma frase qual é a manobra mais difícil do seu projeto, aquela em que o erro não admite retrato: onde o sistema tem de fazer algo sozinho, sem você para corrigir no meio. Resultado esperado: uma frase com sujeito, ação e o que falha se der errado.
 2. Monte um teste exclusivo para essa parte, em ambiente onde a falha não atinge ninguém. Resultado esperado: um único resultado objetivo, do tipo passou ou não passou, sem depender de opinião.
@@ -208,8 +208,7 @@ Fonte: <https://english.www.gov.cn/news/202612/25/content_WS6b2dbf5ac6d00ca5f9a0
 
 ## Glossário
 
-- Módulo de pouso: A parte do Lanyue que desce da órbita lunar até a superfície.
-- Módulo de propulsão: A parte do Lanyue que empurra o conjunto de volta à órbita depois do pouso.
+- Lanyue: módulo projetado para levar dois astronautas à superfície lunar.
 - Acoplamento em órbita: Manobra de unir duas naves já em órbita, usada para validar cada encontro entre elas antes de depender dele com tripulação.
 - Veículo lançador: O foguete que coloca a carga em órbita. Aqui, o Long March-10, projetado para o pouso lunar tripulado, e o Long March-5, usado no Chang'e-7.
 - Sifonagem magnética: Processo em que a interação entre campos magnéticos de uma estrela e de um planeta canaliza gases que escapam da atmosfera planetária em direção à estrela.
@@ -226,7 +225,7 @@ Há três caminhos naturais depois desta leitura: acompanhar o calendário ofici
 
 - Acompanhe o anúncio da CMSA nas páginas oficiais do governo chinês, onde a lista das oito missões de 2027 foi publicada, e depois as confirmações de cada voo de teste.
 - Leia a Política de Uso Proibido de IA Generativa e as diretrizes de uso dos aplicativos Gemini para comparar o texto publicado com a mudança anunciada pelo Google.
-- Pratique o método escolhido pela CMSA no seu projeto: o teste único da manobra mais difícil, com data marcada, e repita o ciclo a cada bloqueio que você vem adiando.
+- Inspire-se no programa lunar chinês no seu projeto: teste as etapas críticas antes da missão principal, e repita o ciclo a cada bloqueio que você vem adiando.
 - Aprofunde a auditoria de dependências compartilhadas nos seus serviços críticos, usando os incidentes de 2026 como checklist de causas: software, automação, energia e refrigeração.
 - Siga os desdobramentos das investigações sobre os ataques de 25 a 27 de dezembro antes de assumir que houve uso de IA nas invasões.
 
