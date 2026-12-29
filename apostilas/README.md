@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |
 | 2026-12-28: A skill da AWS confere a nota do seu avaliador | tutoriais | [md](tutoriais/2026-12/MA39K/apostila.md) · [pdf](tutoriais/2026-12/MA39K/apostila.pdf) |
 | 2026-12-28: Você usa a IA pra vender ou pra encher formulário? | reportagens | [md](reportagens/2026-12/MSAX3/apostila.md) · [pdf](reportagens/2026-12/MSAX3/apostila.pdf) |
+| 2026-12-28: Prompt do Claude: 24 casos reais, e eu filtraria com 3 perguntas | reportagens | [md](reportagens/2026-12/MPR4F/apostila.md) · [pdf](reportagens/2026-12/MPR4F/apostila.pdf) |
 | 2026-12-28: Por que a sanção não segurou a Huawei? | reportagens | [md](reportagens/2026-12/MNV5L/apostila.md) · [pdf](reportagens/2026-12/MNV5L/apostila.pdf) |
 | 2026-12-28: Descubra qual cliente atende ao chamado sem custo novo | reportagens | [md](reportagens/2026-12/MEA95/apostila.md) · [pdf](reportagens/2026-12/MEA95/apostila.pdf) |
 | 2026-12-28: O bug do milênio tinha data. Seu agente não | reportagens | [md](reportagens/2026-12/M75DH/apostila.md) · [pdf](reportagens/2026-12/M75DH/apostila.pdf) |

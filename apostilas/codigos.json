@@ -4976,6 +4976,13 @@
   "rel": "apostilas/noticias/2026-12/MPMPS",
   "titulo": "Modelo de 1B supera o DiffusionGemma-26B em tokens por segundo"
  },
+ "MPR4F": {
+  "data": "2026-12-28",
+  "formato": "reportagem",
+  "pdf": "2026-12-28-prompt-do-claude-24-casos-reais-e-eu-filtraria-com-3-pergunt-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MPR4F",
+  "titulo": "Prompt do Claude: 24 casos reais, e eu filtraria com 3 perguntas"
+ },
  "MPTLB": {
   "data": "2026-12-25",
   "formato": "noticia",
