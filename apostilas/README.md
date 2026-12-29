@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-29: A regra do Math 55 para usar IA sem entregar a resposta | reportagens | [md](reportagens/2026-12/M4SNA/apostila.md) · [pdf](reportagens/2026-12/M4SNA/apostila.pdf) |
 | 2026-12-29: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
 | 2026-12-29: O Google começa a recusar pedido de quebrar criptografia no Gemini | noticias | [md](noticias/2026-12/MZNN5/apostila.md) · [pdf](noticias/2026-12/MZNN5/apostila.pdf) |
 | 2026-12-29: O Muse poderá pagar pelo Nubank, se você autorizar | noticias | [md](noticias/2026-12/MSZ7Z/apostila.md) · [pdf](noticias/2026-12/MSZ7Z/apostila.pdf) |
