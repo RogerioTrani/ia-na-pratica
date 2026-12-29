@@ -3163,6 +3163,13 @@
   "rel": "apostilas/reportagens/2026-12/M9ALS",
   "titulo": "Tradutor de ponta em 3,5 dias e oito GPUs, com 41,8 BLEU"
  },
+ "M9BZA": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-possiveis-ciberataques-voltam-a-afetar-freezers-de-supermerc-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M9BZA",
+  "titulo": "Possíveis ciberataques voltam a afetar freezers de supermercados europeus"
+ },
  "M9CFY": {
   "data": "2026-12-02",
   "formato": "noticia",
