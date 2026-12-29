@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-29: A regra do Math 55 para usar IA sem entregar a resposta | reportagens | [md](reportagens/2026-12/M4SNA/apostila.md) · [pdf](reportagens/2026-12/M4SNA/apostila.pdf) |
 | 2026-12-29: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
 | 2026-12-29: O Google começa a recusar pedido de quebrar criptografia no Gemini | noticias | [md](noticias/2026-12/MZNN5/apostila.md) · [pdf](noticias/2026-12/MZNN5/apostila.pdf) |
+| 2026-12-29: Troque o 'já testei' por uma gravação no pull request | noticias | [md](noticias/2026-12/MT3T2/apostila.md) · [pdf](noticias/2026-12/MT3T2/apostila.pdf) |
 | 2026-12-29: O Muse poderá pagar pelo Nubank, se você autorizar | noticias | [md](noticias/2026-12/MSZ7Z/apostila.md) · [pdf](noticias/2026-12/MSZ7Z/apostila.pdf) |
 | 2026-12-29: A OpenAI prevê queimar US$ 45 bilhões em 2026 | noticias | [md](noticias/2026-12/MSYZW/apostila.md) · [pdf](noticias/2026-12/MSYZW/apostila.pdf) |
 | 2026-12-29: Grave uma vez, teste mais versões do seu vídeo | noticias | [md](noticias/2026-12/MMK5V/apostila.md) · [pdf](noticias/2026-12/MMK5V/apostila.pdf) |
