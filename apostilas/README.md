@@ -17,6 +17,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: A deep-research do Gemini vence 90 de 100 às cegas | noticias | [md](noticias/2026-12/MX4J5/apostila.md) · [pdf](noticias/2026-12/MX4J5/apostila.pdf) |
 | 2026-12-28: Time fez 10 pipelines em 28 dias úteis | noticias | [md](noticias/2026-12/MX36W/apostila.md) · [pdf](noticias/2026-12/MX36W/apostila.pdf) |
 | 2026-12-28: DeepSeek afirma servir mais de 100 trilhões de tokens por dia | noticias | [md](noticias/2026-12/MW9MK/apostila.md) · [pdf](noticias/2026-12/MW9MK/apostila.pdf) |
+| 2026-12-28: A Meta diz que a culpa é de quem usa. Amsterdã mandou parar | noticias | [md](noticias/2026-12/MVLRK/apostila.md) · [pdf](noticias/2026-12/MVLRK/apostila.pdf) |
 | 2026-12-28: Os 200 bilhões do DGX Spark vêm de 128 GB de memória | noticias | [md](noticias/2026-12/MVGL2/apostila.md) · [pdf](noticias/2026-12/MVGL2/apostila.pdf) |
 | 2026-12-28: A Apple estuda um agente de IA dentro dos apps do iPhone | noticias | [md](noticias/2026-12/MRW6T/apostila.md) · [pdf](noticias/2026-12/MRW6T/apostila.pdf) |
 | 2026-12-28: Firefox 150 corrige 271 vulnerabilidades com ajuda do Claude Mythos | noticias | [md](noticias/2026-12/MLMGS/apostila.md) · [pdf](noticias/2026-12/MLMGS/apostila.pdf) |
