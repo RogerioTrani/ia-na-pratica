@@ -23,6 +23,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: A Claude sugeriu mais de 250 hipóteses a partir de dados genéticos | noticias | [md](noticias/2026-12/MC5LN/apostila.md) · [pdf](noticias/2026-12/MC5LN/apostila.pdf) |
 | 2026-12-28: A IA pode ter achado um gene no seu cérebro | noticias | [md](noticias/2026-12/MBAPN/apostila.md) · [pdf](noticias/2026-12/MBAPN/apostila.pdf) |
 | 2026-12-28: Você fecha o notebook e o agente entrega o relatório | noticias | [md](noticias/2026-12/MAFR6/apostila.md) · [pdf](noticias/2026-12/MAFR6/apostila.pdf) |
+| 2026-12-28: Sua IA erra sozinha. Quebre a tarefa em três papéis. | noticias | [md](noticias/2026-12/M6YHY/apostila.md) · [pdf](noticias/2026-12/M6YHY/apostila.pdf) |
 | 2026-12-28: A AWS lançou dois Claudes para trabalhar em dupla | noticias | [md](noticias/2026-12/M5W55/apostila.md) · [pdf](noticias/2026-12/M5W55/apostila.pdf) |
 | 2026-12-28: O Puli 1.5 pensa antes de responder e ocupa 6,9 GB no teu Mac | noticias | [md](noticias/2026-12/M2CS5/apostila.md) · [pdf](noticias/2026-12/M2CS5/apostila.pdf) |
 | 2026-12-27: 3 programas gratuitos cortam a conta do Office | tutoriais | [md](tutoriais/2026-12/MXCAP/apostila.md) · [pdf](tutoriais/2026-12/MXCAP/apostila.pdf) |
