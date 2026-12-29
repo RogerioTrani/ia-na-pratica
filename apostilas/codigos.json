@@ -3856,6 +3856,13 @@
   "rel": "apostilas/noticias/2026-12/MFE9N",
   "titulo": "A IA resolveu ou só escreveu muito bem?"
  },
+ "MFFAM": {
+  "data": "2026-12-29",
+  "formato": "noticia",
+  "pdf": "2026-12-29-120-fps-no-mac-sem-escrever-nada-para-a-placa-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MFFAM",
+  "titulo": "120 fps no Mac sem escrever nada para a placa"
+ },
  "MFH8M": {
   "data": "2026-12-06",
   "formato": "tutorial",
