@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-29: Rode agy --hub e o Antigravity abre no seu navegador | tutoriais | [md](tutoriais/2026-12/MJSG8/apostila.md) · [pdf](tutoriais/2026-12/MJSG8/apostila.pdf) |
+| 2026-12-29: Nostradamus: o truque das 942 quadras que a IA repete na sua tela | reportagens | [md](reportagens/2026-12/MNH3S/apostila.md) · [pdf](reportagens/2026-12/MNH3S/apostila.pdf) |
 | 2026-12-29: Duet: o ganho não é a hora, é quantas frentes você enxerga | reportagens | [md](reportagens/2026-12/MHMVV/apostila.md) · [pdf](reportagens/2026-12/MHMVV/apostila.pdf) |
 | 2026-12-29: A regra do Math 55 para usar IA sem entregar a resposta | reportagens | [md](reportagens/2026-12/M4SNA/apostila.md) · [pdf](reportagens/2026-12/M4SNA/apostila.pdf) |
 | 2026-12-29: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
