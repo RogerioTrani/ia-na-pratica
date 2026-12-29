@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-28: Por que a sanção não segurou a Huawei? | reportagens | [md](reportagens/2026-12/MNV5L/apostila.md) · [pdf](reportagens/2026-12/MNV5L/apostila.pdf) |
 | 2026-12-28: Descubra qual cliente atende ao chamado sem custo novo | reportagens | [md](reportagens/2026-12/MEA95/apostila.md) · [pdf](reportagens/2026-12/MEA95/apostila.pdf) |
 | 2026-12-28: O bug do milênio tinha data. Seu agente não | reportagens | [md](reportagens/2026-12/M75DH/apostila.md) · [pdf](reportagens/2026-12/M75DH/apostila.pdf) |
+| 2026-12-28: A China marcou 2027 para ensaiar o pouso e a decolagem na Lua | noticias | [md](noticias/2026-12/MZT2G/apostila.md) · [pdf](noticias/2026-12/MZT2G/apostila.pdf) |
 | 2026-12-28: A deep-research do Gemini vence 90 de 100 às cegas | noticias | [md](noticias/2026-12/MX4J5/apostila.md) · [pdf](noticias/2026-12/MX4J5/apostila.pdf) |
 | 2026-12-28: Time fez 10 pipelines em 28 dias úteis | noticias | [md](noticias/2026-12/MX36W/apostila.md) · [pdf](noticias/2026-12/MX36W/apostila.pdf) |
 | 2026-12-28: DeepSeek afirma servir mais de 100 trilhões de tokens por dia | noticias | [md](noticias/2026-12/MW9MK/apostila.md) · [pdf](noticias/2026-12/MW9MK/apostila.pdf) |
