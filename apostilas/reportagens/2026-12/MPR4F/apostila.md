@@ -81,15 +81,15 @@ Os dois filtros dizem o que é possível; a terceira pergunta define a fila. Dep
 
 Compatibilidade encurta tudo. O caso que se apoia numa atividade que já existe na sua semana herda contexto, vocabulário e contatos, e não exige que você aprenda duas coisas ao mesmo tempo, a ferramenta e o mercado. Nos filtros, os casos compatíveis costumam ser justamente os que pedem menos nomes.
 
-A ordem importa mais do que a escolha perfeita. Uma ideia boa com dois dependence depende de terceiros; uma ideia razoável que depende só de você produz informação na sexta-feira. Informação rápida é o que permite escalar devagar ou descartar sem prejuízo.
+A ordem importa mais do que a escolha perfeita. Uma ideia boa pode depender de terceiros; uma ideia razoável que depende só de você produz informação na sexta-feira. Informação rápida é o que permite escalar devagar ou descartar sem prejuízo.
 
 Errar a ordem tem custo baixo e correção imediata. Você troca a ideia da semana seguinte e mantém o método, que é a parte que compõe com o tempo.
 
 ## O teste pequeno de uma semana
 
-![O teste pequeno de uma semana: recriar com o prompt, colocar diante de uma pessoa real e d](figuras/08-o-teste-pequeno-de-uma-semana.png)
+![O teste pequeno de uma semana: recriar com o prompt, colocar diante de uma pessoa real e decidir.](figuras/08-o-teste-pequeno-de-uma-semana.png)
 
-_O teste pequeno de uma semana: recriar com o prompt, colocar diante de uma pessoa real e d_
+_O teste pequeno de uma semana: recriar com o prompt, colocar diante de uma pessoa real e decidir._
 
 O desenho do teste é pequeno de propósito: Uma ideia, uma semana, com começo, meio e fim. Isso resolve o problema mais frequente em lista de aplicações de IA, que é abrir dez frentes simultâneas e não levar nenhuma a um ponto onde você consiga avaliar alguma coisa.
 
@@ -133,7 +133,7 @@ Ganha também quem aplica o primeiro filtro antes de se empolgar. Esse critério
 
 Sem filtro, cada ideia que depende de terceiros fica pendurada enquanto você roda as outras, e o resultado é um quadro cheio de frentes abertas e nenhuma entrega concluída.
 
-Perde também quem confunde descrição com resultado. Os casos do guia mostram aplicações que existem e funcionaram para alguém; isso não é prova de que a versão sua, com o seu contexto e o seu público, vai fechar. A única prova que você tem é o teste de uma semana.
+Perde também quem confunde descrição com resultado. O guia apresenta os casos como usos reais; isso não é prova de que a versão sua, com o seu contexto e o seu público, vai fechar. A única prova que você tem é o teste de uma semana.
 
 Por fim, fica fora do jogo quem só olha a parte de monetização e ignora o pré-requisito. As três ideias por caso pressupõem a aplicação funcionando, e a aplicação pressupõe o que você tem em casa. Pular essa etapa produz exatamente o tipo de plano que não começa.
 
