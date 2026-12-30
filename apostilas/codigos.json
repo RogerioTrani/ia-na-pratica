@@ -3821,6 +3821,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-08-instrucoes-do-copilot-vao-para-o-aws-quick-sem-mudar-uma-pal",
   "titulo": "Instruções do Copilot vão para o AWS Quick sem mudar uma palavra"
  },
+ "MEHNS": {
+  "data": "2026-12-30",
+  "formato": "noticia",
+  "pdf": "2026-12-30-projeto-vellum-reportagem-descreve-como-a-meta-usou-livros-p-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MEHNS",
+  "titulo": "Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA"
+ },
  "MELVV": {
   "data": "2026-12-13",
   "formato": "tutorial",
