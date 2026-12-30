@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
 | 2026-12-30: SpannerCG monta um mapa do projeto e corta até 50% dos tokens | noticias | [md](noticias/2026-12/MHZLQ/apostila.md) · [pdf](noticias/2026-12/MHZLQ/apostila.pdf) |
 | 2026-12-30: O Grok de 3,6 trilhões já está em treino, sem data | noticias | [md](noticias/2026-12/MGELP/apostila.md) · [pdf](noticias/2026-12/MGELP/apostila.pdf) |
+| 2026-12-30: Quanto tempo leva para ter ajuda num incidente? | noticias | [md](noticias/2026-12/MG6DF/apostila.md) · [pdf](noticias/2026-12/MG6DF/apostila.pdf) |
 | 2026-12-30: Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA | noticias | [md](noticias/2026-12/MEHNS/apostila.md) · [pdf](noticias/2026-12/MEHNS/apostila.pdf) |
 | 2026-12-30: Opus 5.6 no topo do índice sem subir o preço | noticias | [md](noticias/2026-12/MDVC6/apostila.md) · [pdf](noticias/2026-12/MDVC6/apostila.pdf) |
 | 2026-12-30: 100 vezes mais gasto com agente na Anthropic | noticias | [md](noticias/2026-12/MCTN6/apostila.md) · [pdf](noticias/2026-12/MCTN6/apostila.pdf) |
