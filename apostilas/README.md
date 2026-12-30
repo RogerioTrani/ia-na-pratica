@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-29: Rode agy --hub e o Antigravity abre no seu navegador | tutoriais | [md](tutoriais/2026-12/MJSG8/apostila.md) · [pdf](tutoriais/2026-12/MJSG8/apostila.pdf) |
+| 2026-12-29: AWS transforma as sessões do seu agente em teste do juiz | tutoriais | [md](tutoriais/2026-12/MD297/apostila.md) · [pdf](tutoriais/2026-12/MD297/apostila.pdf) |
 | 2026-12-29: Hermes: o passo a passo fica pronto sem você explicar de novo | reportagens | [md](reportagens/2026-12/MZQF2/apostila.md) · [pdf](reportagens/2026-12/MZQF2/apostila.pdf) |
 | 2026-12-29: Opus 5.6 no Duet: você troca e vê se vale o consumo | reportagens | [md](reportagens/2026-12/MXDMD/apostila.md) · [pdf](reportagens/2026-12/MXDMD/apostila.pdf) |
 | 2026-12-29: Nostradamus: o truque das 942 quadras que a IA repete na sua tela | reportagens | [md](reportagens/2026-12/MNH3S/apostila.md) · [pdf](reportagens/2026-12/MNH3S/apostila.pdf) |

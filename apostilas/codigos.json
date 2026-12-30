@@ -3646,6 +3646,13 @@
   "rel": "apostilas/reportagens/2026-12/MCX7Q",
   "titulo": "Python, SQL e RAG entre 18 habilidades para ser engenheiro de IA"
  },
+ "MD297": {
+  "data": "2026-12-29",
+  "formato": "tutorial",
+  "pdf": "2026-12-29-aws-transforma-as-sessoes-do-seu-agente-em-teste-do-juiz-material.pdf",
+  "rel": "apostilas/tutoriais/2026-12/MD297",
+  "titulo": "AWS transforma as sessões do seu agente em teste do juiz"
+ },
  "MD3RQ": {
   "data": "2026-12-05",
   "formato": "noticia",
