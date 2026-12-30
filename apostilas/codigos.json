@@ -6418,6 +6418,13 @@
   "rel": "apostilas/reportagens/2026-12/2026-12-05-sakana-ai-treinar-modelo-de-base-do-zero-comeca-a-ser-viavel",
   "titulo": "Sakana AI: treinar modelo de base do zero começa a ser viável"
  },
+ "MZ362": {
+  "data": "2026-12-30",
+  "formato": "reportagem",
+  "pdf": "2026-12-30-gpt-oss-120b-o-teste-pratico-para-escolher-sem-chute-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MZ362",
+  "titulo": "gpt-oss-120b: o teste prático para escolher sem chute"
+ },
  "MZ57A": {
   "data": "2026-12-26",
   "formato": "noticia",
