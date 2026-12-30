@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: AWS Quick na HPE: o chat que responde o custo de nuvem na conversa | reportagens | [md](reportagens/2026-12/MCHB8/apostila.md) · [pdf](reportagens/2026-12/MCHB8/apostila.pdf) |
 | 2026-12-30: Claude Code: 95% do trabalho do criador sai de uma tela de tarefas | reportagens | [md](reportagens/2026-12/MAQ8P/apostila.md) · [pdf](reportagens/2026-12/MAQ8P/apostila.pdf) |
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
+| 2026-12-30: SpannerCG monta um mapa do projeto e corta até 50% dos tokens | noticias | [md](noticias/2026-12/MHZLQ/apostila.md) · [pdf](noticias/2026-12/MHZLQ/apostila.pdf) |
 | 2026-12-30: Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA | noticias | [md](noticias/2026-12/MEHNS/apostila.md) · [pdf](noticias/2026-12/MEHNS/apostila.pdf) |
 | 2026-12-29: Rode agy --hub e o Antigravity abre no seu navegador | tutoriais | [md](tutoriais/2026-12/MJSG8/apostila.md) · [pdf](tutoriais/2026-12/MJSG8/apostila.pdf) |
 | 2026-12-29: AWS transforma as sessões do seu agente em teste do juiz | tutoriais | [md](tutoriais/2026-12/MD297/apostila.md) · [pdf](tutoriais/2026-12/MD297/apostila.pdf) |
