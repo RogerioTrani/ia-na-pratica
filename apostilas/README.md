@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
 | 2026-12-30: AWS Quick na HPE: o chat que responde o custo de nuvem na conversa | reportagens | [md](reportagens/2026-12/MCHB8/apostila.md) · [pdf](reportagens/2026-12/MCHB8/apostila.pdf) |
 | 2026-12-29: Rode agy --hub e o Antigravity abre no seu navegador | tutoriais | [md](tutoriais/2026-12/MJSG8/apostila.md) · [pdf](tutoriais/2026-12/MJSG8/apostila.pdf) |
 | 2026-12-29: AWS transforma as sessões do seu agente em teste do juiz | tutoriais | [md](tutoriais/2026-12/MD297/apostila.md) · [pdf](tutoriais/2026-12/MD297/apostila.pdf) |
