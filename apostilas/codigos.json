@@ -2932,6 +2932,13 @@
   "rel": "apostilas/noticias/2026-12/M7LEC",
   "titulo": "A Anthropic reescreveu a constituição dos modelos Claude"
  },
+ "M7NUU": {
+  "data": "2026-12-30",
+  "formato": "reportagem",
+  "pdf": "2026-12-30-rubin-336-bilhoes-de-transistores-em-1947-o-primeiro-tinha-1-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M7NUU",
+  "titulo": "Rubin: 336 bilhões de transistores. Em 1947, o primeiro tinha 1"
+ },
  "M7PCT": {
   "data": "2026-12-25",
   "formato": "noticia",
