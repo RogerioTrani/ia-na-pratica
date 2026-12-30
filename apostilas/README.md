@@ -33,6 +33,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Opus 5.6 no topo do índice sem subir o preço | noticias | [md](noticias/2026-12/MDVC6/apostila.md) · [pdf](noticias/2026-12/MDVC6/apostila.pdf) |
 | 2026-12-30: Os 91 exemplos que agentes da Anthropic tiraram do treino | noticias | [md](noticias/2026-12/MDQAR/apostila.md) · [pdf](noticias/2026-12/MDQAR/apostila.pdf) |
 | 2026-12-30: 100 vezes mais gasto com agente na Anthropic | noticias | [md](noticias/2026-12/MCTN6/apostila.md) · [pdf](noticias/2026-12/MCTN6/apostila.pdf) |
+| 2026-12-30: Fable 5.2 declarou 21 bugs corrigidos. Só 14 estavam. | noticias | [md](noticias/2026-12/MASDW/apostila.md) · [pdf](noticias/2026-12/MASDW/apostila.pdf) |
 | 2026-12-30: No Vibe, um artigo virou simulador no seu navegador | noticias | [md](noticias/2026-12/M7UQE/apostila.md) · [pdf](noticias/2026-12/M7UQE/apostila.pdf) |
 | 2026-12-30: A Mistral abriu o Voxtral 3.1 com uma ligação ruim | noticias | [md](noticias/2026-12/M4HLJ/apostila.md) · [pdf](noticias/2026-12/M4HLJ/apostila.pdf) |
 | 2026-12-30: Quick chat refaz seu painel do Tableau numa conversa | noticias | [md](noticias/2026-12/M34U8/apostila.md) · [pdf](noticias/2026-12/M34U8/apostila.pdf) |
