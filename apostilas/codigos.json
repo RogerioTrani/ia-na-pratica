@@ -3394,6 +3394,13 @@
   "rel": "apostilas/noticias/2026-12/2026-12-07-qwen4-roda-numa-placa-de-24-gb-de-vram-e-sem-assinatura-mens",
   "titulo": "Qwen4 roda numa placa de 24 GB de VRAM e sem assinatura mensal"
  },
+ "MAQ8P": {
+  "data": "2026-12-30",
+  "formato": "reportagem",
+  "pdf": "2026-12-30-claude-code-95-do-trabalho-do-criador-sai-de-uma-tela-de-tar-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MAQ8P",
+  "titulo": "Claude Code: 95% do trabalho do criador sai de uma tela de tarefas"
+ },
  "MARMS": {
   "data": "2026-12-07",
   "formato": "reportagem",
