@@ -4787,6 +4787,13 @@
   "rel": "apostilas/reportagens/2026-12/MLT79",
   "titulo": "Obrigue sua automação a dizer em que estado parou"
  },
+ "MLUUF": {
+  "data": "2026-12-30",
+  "formato": "noticia",
+  "pdf": "2026-12-30-gemini-helium-40-menos-texto-na-mesma-nota-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MLUUF",
+  "titulo": "Gemini Helium: 40% menos texto na mesma nota"
+ },
  "MLWGC": {
   "data": "2026-12-25",
   "formato": "reportagem",

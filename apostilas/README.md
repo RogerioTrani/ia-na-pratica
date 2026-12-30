@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Rubin: 336 bilhões de transistores. Em 1947, o primeiro tinha 1 | reportagens | [md](reportagens/2026-12/M7NUU/apostila.md) · [pdf](reportagens/2026-12/M7NUU/apostila.pdf) |
 | 2026-12-30: Neutrino-2 lê o PDF inteiro no notebook, sem cortar em três partes | noticias | [md](noticias/2026-12/MSLYT/apostila.md) · [pdf](noticias/2026-12/MSLYT/apostila.pdf) |
 | 2026-12-30: Meta adianta criptografia para 2027 sem quebra prática | noticias | [md](noticias/2026-12/MPVU7/apostila.md) · [pdf](noticias/2026-12/MPVU7/apostila.pdf) |
+| 2026-12-30: Gemini Helium: 40% menos texto na mesma nota | noticias | [md](noticias/2026-12/MLUUF/apostila.md) · [pdf](noticias/2026-12/MLUUF/apostila.pdf) |
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
 | 2026-12-30: SpannerCG monta um mapa do projeto e corta até 50% dos tokens | noticias | [md](noticias/2026-12/MHZLQ/apostila.md) · [pdf](noticias/2026-12/MHZLQ/apostila.pdf) |
 | 2026-12-30: Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA | noticias | [md](noticias/2026-12/MEHNS/apostila.md) · [pdf](noticias/2026-12/MEHNS/apostila.pdf) |
