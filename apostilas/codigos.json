@@ -6103,6 +6103,13 @@
   "rel": "apostilas/tutoriais/2026-12/MVU2Y",
   "titulo": "Sua bibliografia tem citação que não existe?"
  },
+ "MVVF2": {
+  "data": "2026-12-30",
+  "formato": "noticia",
+  "pdf": "2026-12-30-qwen-image-3-5-100-edicoes-seguidas-na-mesma-imagem-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MVVF2",
+  "titulo": "Qwen-Image-3.5: 100 edições seguidas na mesma imagem"
+ },
  "MVWL7": {
   "data": "2026-12-22",
   "formato": "noticia",

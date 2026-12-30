@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: AWS Quick na HPE: o chat que responde o custo de nuvem na conversa | reportagens | [md](reportagens/2026-12/MCHB8/apostila.md) · [pdf](reportagens/2026-12/MCHB8/apostila.pdf) |
 | 2026-12-30: Claude Code: 95% do trabalho do criador sai de uma tela de tarefas | reportagens | [md](reportagens/2026-12/MAQ8P/apostila.md) · [pdf](reportagens/2026-12/MAQ8P/apostila.pdf) |
 | 2026-12-30: Rubin: 336 bilhões de transistores. Em 1947, o primeiro tinha 1 | reportagens | [md](reportagens/2026-12/M7NUU/apostila.md) · [pdf](reportagens/2026-12/M7NUU/apostila.pdf) |
+| 2026-12-30: Qwen-Image-3.5: 100 edições seguidas na mesma imagem | noticias | [md](noticias/2026-12/MVVF2/apostila.md) · [pdf](noticias/2026-12/MVVF2/apostila.pdf) |
 | 2026-12-30: Neutrino-2 lê o PDF inteiro no notebook, sem cortar em três partes | noticias | [md](noticias/2026-12/MSLYT/apostila.md) · [pdf](noticias/2026-12/MSLYT/apostila.pdf) |
 | 2026-12-30: Meta adianta criptografia para 2027 sem quebra prática | noticias | [md](noticias/2026-12/MPVU7/apostila.md) · [pdf](noticias/2026-12/MPVU7/apostila.pdf) |
 | 2026-12-30: Gemini Helium: 40% menos texto na mesma nota | noticias | [md](noticias/2026-12/MLUUF/apostila.md) · [pdf](noticias/2026-12/MLUUF/apostila.pdf) |
