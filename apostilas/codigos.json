@@ -3121,6 +3121,13 @@
   "rel": "apostilas/noticias/2026-12/M94CC",
   "titulo": "O ChatGPT percebeu o AVC no meio de um suporte técnico"
  },
+ "M94NZ": {
+  "data": "2026-12-29",
+  "formato": "reportagem",
+  "pdf": "2026-12-29-o-mlflow-chama-o-claude-code-para-instalar-o-rastreio-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M94NZ",
+  "titulo": "O MLflow chama o Claude Code para instalar o rastreio"
+ },
  "M953G": {
   "data": "2026-12-18",
   "formato": "noticia",
