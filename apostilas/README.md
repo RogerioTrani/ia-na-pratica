@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
+| 2026-12-30: Convex reúne servidor, banco e tela no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-30: Troque fazer por conferir o que a IA entregou | reportagens | [md](reportagens/2026-12/MCJMM/apostila.md) · [pdf](reportagens/2026-12/MCJMM/apostila.pdf) |
 | 2026-12-30: AWS Quick na HPE: o chat que responde o custo de nuvem na conversa | reportagens | [md](reportagens/2026-12/MCHB8/apostila.md) · [pdf](reportagens/2026-12/MCHB8/apostila.pdf) |
 | 2026-12-30: Claude Code: 95% do trabalho do criador sai de uma tela de tarefas | reportagens | [md](reportagens/2026-12/MAQ8P/apostila.md) · [pdf](reportagens/2026-12/MAQ8P/apostila.pdf) |
