@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
+| 2026-12-30: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |
 | 2026-12-30: Convex reúne servidor, banco e tela no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-30: Troque fazer por conferir o que a IA entregou | reportagens | [md](reportagens/2026-12/MCJMM/apostila.md) · [pdf](reportagens/2026-12/MCJMM/apostila.pdf) |
 | 2026-12-30: AWS Quick na HPE: o chat que responde o custo de nuvem na conversa | reportagens | [md](reportagens/2026-12/MCHB8/apostila.md) · [pdf](reportagens/2026-12/MCHB8/apostila.pdf) |
@@ -43,7 +44,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-29: Opus 5.6 achou um provável teste nuclear em foto da Apollo 8 | noticias | [md](noticias/2026-12/M47W9/apostila.md) · [pdf](noticias/2026-12/M47W9/apostila.pdf) |
 | 2026-12-29: OpenAI detalha como agentes de IA organizaram um casamento virtual | noticias | [md](noticias/2026-12/M2LYD/apostila.md) · [pdf](noticias/2026-12/M2LYD/apostila.pdf) |
 | 2026-12-28: Duas pessoas digitam no mesmo Claude | tutoriais | [md](tutoriais/2026-12/MKL7E/apostila.md) · [pdf](tutoriais/2026-12/MKL7E/apostila.pdf) |
-| 2026-12-28: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |
 | 2026-12-28: A skill da AWS confere a nota do seu avaliador | tutoriais | [md](tutoriais/2026-12/MA39K/apostila.md) · [pdf](tutoriais/2026-12/MA39K/apostila.pdf) |
 | 2026-12-28: Você usa a IA pra vender ou pra encher formulário? | reportagens | [md](reportagens/2026-12/MSAX3/apostila.md) · [pdf](reportagens/2026-12/MSAX3/apostila.pdf) |
 | 2026-12-28: Prompt do Claude: 24 casos reais, e eu filtraria com 3 perguntas | reportagens | [md](reportagens/2026-12/MPR4F/apostila.md) · [pdf](reportagens/2026-12/MPR4F/apostila.pdf) |

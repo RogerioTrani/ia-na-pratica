@@ -1,6 +1,6 @@
 # Suas notas no Claude respondem preço, sem chutar
 
-_2026-12-28 · tutorial_
+_2026-12-30 · tutorial_
 
 Você vai montar um atendente que responde preço, dúvida de serviço e regra de contrato a partir das suas próprias notas, e ainda aponta de qual nota tirou cada resposta. No fim, você tem um cofre no Obsidian com quatro notas, um projeto no Claude carregado com esses arquivos e um pedido pronto que proíbe chute. A apostila explica por que a estrutura da nota vale mais que a redação, onde o plano grátis trava, como o Cowork funciona no plano pago e quais são os dois testes que separam atendimento confiável de resposta inventada. Depois de ler, você consegue montar o sistema, testar a recusa e decidir se vale assinar um plano pago.
 
