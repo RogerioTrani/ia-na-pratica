@@ -5340,6 +5340,13 @@
   "rel": "apostilas/tutoriais/2026-12/MQH6T",
   "titulo": "Sua IA te entrega a escolha mais média primeiro"
  },
+ "MQHSG": {
+  "data": "2026-12-30",
+  "formato": "reportagem",
+  "pdf": "2026-12-30-o-modelo-do-bedrock-em-legacy-ganha-dia-para-sair-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MQHSG",
+  "titulo": "O modelo do Bedrock em Legacy ganha dia para sair"
+ },
  "MQHXZ": {
   "data": "2026-12-12",
   "formato": "tutorial",
