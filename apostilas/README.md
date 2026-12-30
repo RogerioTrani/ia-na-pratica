@@ -30,6 +30,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: O que o filtro do Opus 5.6 corta nos pedidos de matemática | noticias | [md](noticias/2026-12/MENML/apostila.md) · [pdf](noticias/2026-12/MENML/apostila.pdf) |
 | 2026-12-30: Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA | noticias | [md](noticias/2026-12/MEHNS/apostila.md) · [pdf](noticias/2026-12/MEHNS/apostila.pdf) |
 | 2026-12-30: Opus 5.6 no topo do índice sem subir o preço | noticias | [md](noticias/2026-12/MDVC6/apostila.md) · [pdf](noticias/2026-12/MDVC6/apostila.pdf) |
+| 2026-12-30: Os 91 exemplos que agentes da Anthropic tiraram do treino | noticias | [md](noticias/2026-12/MDQAR/apostila.md) · [pdf](noticias/2026-12/MDQAR/apostila.pdf) |
 | 2026-12-30: 100 vezes mais gasto com agente na Anthropic | noticias | [md](noticias/2026-12/MCTN6/apostila.md) · [pdf](noticias/2026-12/MCTN6/apostila.pdf) |
 | 2026-12-30: No Vibe, um artigo virou simulador no seu navegador | noticias | [md](noticias/2026-12/M7UQE/apostila.md) · [pdf](noticias/2026-12/M7UQE/apostila.pdf) |
 | 2026-12-30: A Mistral abriu o Voxtral 3.1 com uma ligação ruim | noticias | [md](noticias/2026-12/M4HLJ/apostila.md) · [pdf](noticias/2026-12/M4HLJ/apostila.pdf) |

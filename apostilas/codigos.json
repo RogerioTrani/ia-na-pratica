@@ -3807,6 +3807,13 @@
   "rel": "apostilas/noticias/2026-12/MDMQP",
   "titulo": "Seu agente abre a ferramenta errada e você paga por isso"
  },
+ "MDQAR": {
+  "data": "2026-12-30",
+  "formato": "noticia",
+  "pdf": "2026-12-30-os-91-exemplos-que-agentes-da-anthropic-tiraram-do-treino-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MDQAR",
+  "titulo": "Os 91 exemplos que agentes da Anthropic tiraram do treino"
+ },
  "MDQXK": {
   "data": "2026-12-22",
   "formato": "noticia",
