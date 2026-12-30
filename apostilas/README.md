@@ -18,6 +18,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
 | 2026-12-30: SpannerCG monta um mapa do projeto e corta até 50% dos tokens | noticias | [md](noticias/2026-12/MHZLQ/apostila.md) · [pdf](noticias/2026-12/MHZLQ/apostila.pdf) |
 | 2026-12-30: Projeto Vellum: reportagem descreve como a Meta usou livros para treinar IA | noticias | [md](noticias/2026-12/MEHNS/apostila.md) · [pdf](noticias/2026-12/MEHNS/apostila.pdf) |
+| 2026-12-30: Opus 5.6 no topo do índice sem subir o preço | noticias | [md](noticias/2026-12/MDVC6/apostila.md) · [pdf](noticias/2026-12/MDVC6/apostila.pdf) |
 | 2026-12-30: A Mistral abriu o Voxtral 3.1 com uma ligação ruim | noticias | [md](noticias/2026-12/M4HLJ/apostila.md) · [pdf](noticias/2026-12/M4HLJ/apostila.pdf) |
 | 2026-12-30: Quick chat refaz seu painel do Tableau numa conversa | noticias | [md](noticias/2026-12/M34U8/apostila.md) · [pdf](noticias/2026-12/M34U8/apostila.pdf) |
 | 2026-12-30: 2 prompts e você testa a trava nova do Gemini | noticias | [md](noticias/2026-12/M29MC/apostila.md) · [pdf](noticias/2026-12/M29MC/apostila.pdf) |
