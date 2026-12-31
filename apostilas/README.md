@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
 | 2026-12-30: Suas notas no Claude respondem preço, sem chutar | tutoriais | [md](tutoriais/2026-12/MGJET/apostila.md) · [pdf](tutoriais/2026-12/MGJET/apostila.pdf) |
 | 2026-12-30: gpt-oss-120b: o teste prático para escolher sem chute | reportagens | [md](reportagens/2026-12/MZ362/apostila.md) · [pdf](reportagens/2026-12/MZ362/apostila.pdf) |
+| 2026-12-30: Uma linha extra no Claude virou a cena 3D num jogo | reportagens | [md](reportagens/2026-12/MWRC8/apostila.md) · [pdf](reportagens/2026-12/MWRC8/apostila.pdf) |
 | 2026-12-30: Google: monte seu plano de 2027 antes da curva cair | reportagens | [md](reportagens/2026-12/MSWG6/apostila.md) · [pdf](reportagens/2026-12/MSWG6/apostila.pdf) |
 | 2026-12-30: Convex reúne servidor, banco e tela no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-30: O modelo do Bedrock em Legacy ganha dia para sair | reportagens | [md](reportagens/2026-12/MQHSG/apostila.md) · [pdf](reportagens/2026-12/MQHSG/apostila.pdf) |
