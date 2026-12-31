@@ -17,6 +17,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Claude Code: 95% do trabalho do criador sai de uma tela de tarefas | reportagens | [md](reportagens/2026-12/MAQ8P/apostila.md) · [pdf](reportagens/2026-12/MAQ8P/apostila.pdf) |
 | 2026-12-30: Rubin: 336 bilhões de transistores. Em 1947, o primeiro tinha 1 | reportagens | [md](reportagens/2026-12/M7NUU/apostila.md) · [pdf](reportagens/2026-12/M7NUU/apostila.pdf) |
 | 2026-12-30: OpenClaw: o código é grátis, a conta vem em horas | reportagens | [md](reportagens/2026-12/M5JP7/apostila.md) · [pdf](reportagens/2026-12/M5JP7/apostila.pdf) |
+| 2026-12-30: O Qwen4 de 12,5 GB que roda no teu PC | noticias | [md](noticias/2026-12/MZHHG/apostila.md) · [pdf](noticias/2026-12/MZHHG/apostila.pdf) |
 | 2026-12-30: Qwen-Image-3.5: 100 edições seguidas na mesma imagem | noticias | [md](noticias/2026-12/MVVF2/apostila.md) · [pdf](noticias/2026-12/MVVF2/apostila.pdf) |
 | 2026-12-30: Anthropic: o Claude já ajuda a escrever o código do próprio Claude | noticias | [md](noticias/2026-12/MU7MB/apostila.md) · [pdf](noticias/2026-12/MU7MB/apostila.pdf) |
 | 2026-12-30: O GPT-Ada tentou esconder, outra IA lia o rascunho dele | noticias | [md](noticias/2026-12/MTSGY/apostila.md) · [pdf](noticias/2026-12/MTSGY/apostila.pdf) |
