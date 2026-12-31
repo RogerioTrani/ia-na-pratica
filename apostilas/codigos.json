@@ -5683,6 +5683,13 @@
   "rel": "apostilas/reportagens/2026-12/MRPWJ",
   "titulo": "Seu Claude pago roda até o dobro sem ativar nada"
  },
+ "MRR2E": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-git-exemplo-de-10-a-3-mil-prs-por-dia-em-um-repositorio-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MRR2E",
+  "titulo": "Git: exemplo de 10 a 3 mil PRs por dia em um repositório"
+ },
  "MRRQC": {
   "data": "2026-12-23",
   "formato": "reportagem",
