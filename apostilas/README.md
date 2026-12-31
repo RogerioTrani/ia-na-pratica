@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
+| 2026-12-31: GLM-5.4 escreve o script que pode editar seu vídeo | reportagens | [md](reportagens/2026-12/MMYVX/apostila.md) · [pdf](reportagens/2026-12/MMYVX/apostila.pdf) |
 | 2026-12-31: Fundação OpenAI: US$ 1 bilhão prometido antes do prazo | noticias | [md](noticias/2026-12/MW5L3/apostila.md) · [pdf](noticias/2026-12/MW5L3/apostila.pdf) |
 | 2026-12-31: OpenAI desenha chip próprio, e a Oracle anuncia a compra | noticias | [md](noticias/2026-12/MVMHV/apostila.md) · [pdf](noticias/2026-12/MVMHV/apostila.pdf) |
 | 2026-12-31: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
