@@ -6201,6 +6201,13 @@
   "rel": "apostilas/noticias/2026-12/MVM3U",
   "titulo": "Seu agente de código espera menos com o ZAYA"
  },
+ "MVMHV": {
+  "data": "2026-12-31",
+  "formato": "noticia",
+  "pdf": "2026-12-30-openai-desenha-chip-proprio-e-a-oracle-anuncia-a-compra-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MVMHV",
+  "titulo": "OpenAI desenha chip próprio, e a Oracle anuncia a compra"
+ },
  "MVU2Y": {
   "data": "2026-12-14",
   "formato": "tutorial",
