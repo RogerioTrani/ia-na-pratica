@@ -3541,6 +3541,13 @@
   "rel": "apostilas/reportagens/2026-12/MAYKS",
   "titulo": "A IA achou uma falha. Cadê a prova?"
  },
+ "MAZKH": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-dario-amodei-consulta-o-claude-sem-entregar-a-decisao-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MAZKH",
+  "titulo": "Dario Amodei consulta o Claude sem entregar a decisão"
+ },
  "MB5Y7": {
   "data": "2026-12-18",
   "formato": "noticia",
