@@ -2750,6 +2750,13 @@
   "rel": "apostilas/noticias/2026-12/M5QRL",
   "titulo": "Quem aluga GPU pode ficar visível para a Nvidia"
  },
+ "M5S4G": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-ragflow-1-1-0-seu-acervo-responde-apontando-o-trecho-usado-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/M5S4G",
+  "titulo": "RAGFlow 1.1.0: seu acervo responde apontando o trecho usado"
+ },
  "M5TG9": {
   "data": "2026-12-14",
   "formato": "reportagem",

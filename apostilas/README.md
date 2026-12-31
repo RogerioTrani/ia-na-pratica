@@ -15,6 +15,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: GLM-5.4 escreve o script que pode editar seu vídeo | reportagens | [md](reportagens/2026-12/MMYVX/apostila.md) · [pdf](reportagens/2026-12/MMYVX/apostila.pdf) |
 | 2026-12-31: Tendências de IA para 2027, segundo a Microsoft | reportagens | [md](reportagens/2026-12/MJWL7/apostila.md) · [pdf](reportagens/2026-12/MJWL7/apostila.pdf) |
 | 2026-12-31: Dario Amodei consulta o Claude sem entregar a decisão | reportagens | [md](reportagens/2026-12/MAZKH/apostila.md) · [pdf](reportagens/2026-12/MAZKH/apostila.pdf) |
+| 2026-12-31: RAGFlow 1.1.0: seu acervo responde apontando o trecho usado | reportagens | [md](reportagens/2026-12/M5S4G/apostila.md) · [pdf](reportagens/2026-12/M5S4G/apostila.pdf) |
 | 2026-12-31: DSH Go: mude o rumo do agente por voz no meio da tarefa | reportagens | [md](reportagens/2026-12/M53XG/apostila.md) · [pdf](reportagens/2026-12/M53XG/apostila.pdf) |
 | 2026-12-31: Fundação OpenAI: US$ 1 bilhão prometido antes do prazo | noticias | [md](noticias/2026-12/MW5L3/apostila.md) · [pdf](noticias/2026-12/MW5L3/apostila.pdf) |
 | 2026-12-31: OpenAI desenha chip próprio, e a Oracle anuncia a compra | noticias | [md](noticias/2026-12/MVMHV/apostila.md) · [pdf](noticias/2026-12/MVMHV/apostila.pdf) |
