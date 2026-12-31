@@ -24,6 +24,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Neutrino-2 lê o PDF inteiro no notebook, sem cortar em três partes | noticias | [md](noticias/2026-12/MSLYT/apostila.md) · [pdf](noticias/2026-12/MSLYT/apostila.pdf) |
 | 2026-12-30: Meta adianta criptografia para 2027 sem quebra prática | noticias | [md](noticias/2026-12/MPVU7/apostila.md) · [pdf](noticias/2026-12/MPVU7/apostila.pdf) |
 | 2026-12-30: Muse Network: você pede, os agentes se acertam | noticias | [md](noticias/2026-12/MNB5F/apostila.md) · [pdf](noticias/2026-12/MNB5F/apostila.pdf) |
+| 2026-12-30: E se o ChatGPT fizesse as perguntas no seu lugar? | noticias | [md](noticias/2026-12/MN6JF/apostila.md) · [pdf](noticias/2026-12/MN6JF/apostila.pdf) |
 | 2026-12-30: Ling-3.3-flash anunciado como modelo aberto | noticias | [md](noticias/2026-12/MM38H/apostila.md) · [pdf](noticias/2026-12/MM38H/apostila.pdf) |
 | 2026-12-30: Gemini Helium: 40% menos texto na mesma nota | noticias | [md](noticias/2026-12/MLUUF/apostila.md) · [pdf](noticias/2026-12/MLUUF/apostila.pdf) |
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
