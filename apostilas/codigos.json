@@ -4136,6 +4136,13 @@
   "rel": "apostilas/reportagens/2026-12/MFVDH",
   "titulo": "Qwen3.5-9B direto do UEFI, sem sistema operacional"
  },
+ "MFWFP": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-por-que-seu-notebook-encareceu-se-a-ia-usa-outra-memoria-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MFWFP",
+  "titulo": "Por que seu notebook encareceu se a IA usa outra memória?"
+ },
  "MFXTW": {
   "data": "2026-12-24",
   "formato": "reportagem",

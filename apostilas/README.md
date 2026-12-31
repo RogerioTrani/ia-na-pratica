@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: Blood: 0,2 segundo para checar 1 linha em 3,6 milhões | reportagens | [md](reportagens/2026-12/MQRBT/apostila.md) · [pdf](reportagens/2026-12/MQRBT/apostila.pdf) |
 | 2026-12-31: GLM-5.4 escreve o script que pode editar seu vídeo | reportagens | [md](reportagens/2026-12/MMYVX/apostila.md) · [pdf](reportagens/2026-12/MMYVX/apostila.pdf) |
 | 2026-12-31: Tendências de IA para 2027, segundo a Microsoft | reportagens | [md](reportagens/2026-12/MJWL7/apostila.md) · [pdf](reportagens/2026-12/MJWL7/apostila.pdf) |
+| 2026-12-31: Por que seu notebook encareceu se a IA usa outra memória? | reportagens | [md](reportagens/2026-12/MFWFP/apostila.md) · [pdf](reportagens/2026-12/MFWFP/apostila.pdf) |
 | 2026-12-31: Dario Amodei consulta o Claude sem entregar a decisão | reportagens | [md](reportagens/2026-12/MAZKH/apostila.md) · [pdf](reportagens/2026-12/MAZKH/apostila.pdf) |
 | 2026-12-31: RAGFlow 1.1.0: seu acervo responde apontando o trecho usado | reportagens | [md](reportagens/2026-12/M5S4G/apostila.md) · [pdf](reportagens/2026-12/M5S4G/apostila.pdf) |
 | 2026-12-31: DSH Go: mude o rumo do agente por voz no meio da tarefa | reportagens | [md](reportagens/2026-12/M53XG/apostila.md) · [pdf](reportagens/2026-12/M53XG/apostila.pdf) |
