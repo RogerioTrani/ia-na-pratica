@@ -5522,6 +5522,13 @@
   "rel": "apostilas/noticias/2026-12/MQPLN",
   "titulo": "Troque o carteiro: seus projetos do Claude Code se falam"
  },
+ "MQRBT": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-blood-0-2-segundo-para-checar-1-linha-em-3-6-milhoes-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MQRBT",
+  "titulo": "Blood: 0,2 segundo para checar 1 linha em 3,6 milhões"
+ },
  "MQUKS": {
   "data": "2026-12-05",
   "formato": "noticia",
