@@ -28,6 +28,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Gemini Helium: 40% menos texto na mesma nota | noticias | [md](noticias/2026-12/MLUUF/apostila.md) · [pdf](noticias/2026-12/MLUUF/apostila.pdf) |
 | 2026-12-30: O Nemotron de 2 trilhões deve ativar 5% por token | noticias | [md](noticias/2026-12/MK4HF/apostila.md) · [pdf](noticias/2026-12/MK4HF/apostila.pdf) |
 | 2026-12-30: SpannerCG monta um mapa do projeto e corta até 50% dos tokens | noticias | [md](noticias/2026-12/MHZLQ/apostila.md) · [pdf](noticias/2026-12/MHZLQ/apostila.pdf) |
+| 2026-12-30: Claude monta a sala em 3D no FLiTo da Apple, um móvel por vez | noticias | [md](noticias/2026-12/MHB86/apostila.md) · [pdf](noticias/2026-12/MHB86/apostila.pdf) |
 | 2026-12-30: O Grok de 3,6 trilhões já está em treino, sem data | noticias | [md](noticias/2026-12/MGELP/apostila.md) · [pdf](noticias/2026-12/MGELP/apostila.pdf) |
 | 2026-12-30: Quanto tempo leva para ter ajuda num incidente? | noticias | [md](noticias/2026-12/MG6DF/apostila.md) · [pdf](noticias/2026-12/MG6DF/apostila.pdf) |
 | 2026-12-30: O que o filtro do Opus 5.6 corta nos pedidos de matemática | noticias | [md](noticias/2026-12/MENML/apostila.md) · [pdf](noticias/2026-12/MENML/apostila.pdf) |
