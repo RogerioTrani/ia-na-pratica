@@ -2183,6 +2183,13 @@
   "rel": "apostilas/noticias/2026-12/M293X",
   "titulo": "Seu Claude pode barrar pesquisa legítima de criptografia"
  },
+ "M297X": {
+  "data": "2026-12-30",
+  "formato": "noticia",
+  "pdf": "2026-12-30-claude-para-android-consulta-no-codigo-nao-e-envio-material.pdf",
+  "rel": "apostilas/noticias/2026-12/M297X",
+  "titulo": "Claude para Android: consulta no código não é envio"
+ },
  "M29MC": {
   "data": "2026-12-30",
   "formato": "noticia",

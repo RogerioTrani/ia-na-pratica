@@ -43,6 +43,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: Você interrompe no meio da tarefa e o LLaDA3.0-Live continua | noticias | [md](noticias/2026-12/M2TV6/apostila.md) · [pdf](noticias/2026-12/M2TV6/apostila.pdf) |
 | 2026-12-30: O IRON quer falar 30 a 40 idiomas sem internet | noticias | [md](noticias/2026-12/M2HS8/apostila.md) · [pdf](noticias/2026-12/M2HS8/apostila.pdf) |
 | 2026-12-30: 2 prompts e você testa a trava nova do Gemini | noticias | [md](noticias/2026-12/M29MC/apostila.md) · [pdf](noticias/2026-12/M29MC/apostila.pdf) |
+| 2026-12-30: Claude para Android: consulta no código não é envio | noticias | [md](noticias/2026-12/M297X/apostila.md) · [pdf](noticias/2026-12/M297X/apostila.pdf) |
 | 2026-12-29: Rode agy --hub e o Antigravity abre no seu navegador | tutoriais | [md](tutoriais/2026-12/MJSG8/apostila.md) · [pdf](tutoriais/2026-12/MJSG8/apostila.pdf) |
 | 2026-12-29: AWS transforma as sessões do seu agente em teste do juiz | tutoriais | [md](tutoriais/2026-12/MD297/apostila.md) · [pdf](tutoriais/2026-12/MD297/apostila.pdf) |
 | 2026-12-29: Hermes: o passo a passo fica pronto sem você explicar de novo | reportagens | [md](reportagens/2026-12/MZQF2/apostila.md) · [pdf](reportagens/2026-12/MZQF2/apostila.pdf) |
