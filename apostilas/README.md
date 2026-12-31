@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
+| 2026-12-31: Convex reúne três peças do back-end no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-31: Git: exemplo de 10 a 3 mil PRs por dia em um repositório | reportagens | [md](reportagens/2026-12/MRR2E/apostila.md) · [pdf](reportagens/2026-12/MRR2E/apostila.pdf) |
 | 2026-12-31: Blood: 0,2 segundo para checar 1 linha em 3,6 milhões | reportagens | [md](reportagens/2026-12/MQRBT/apostila.md) · [pdf](reportagens/2026-12/MQRBT/apostila.pdf) |
 | 2026-12-31: GLM-5.4 escreve o script que pode editar seu vídeo | reportagens | [md](reportagens/2026-12/MMYVX/apostila.md) · [pdf](reportagens/2026-12/MMYVX/apostila.pdf) |
@@ -21,7 +22,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-30: gpt-oss-120b: o teste prático para escolher sem chute | reportagens | [md](reportagens/2026-12/MZ362/apostila.md) · [pdf](reportagens/2026-12/MZ362/apostila.pdf) |
 | 2026-12-30: Uma linha extra no Claude virou a cena 3D num jogo | reportagens | [md](reportagens/2026-12/MWRC8/apostila.md) · [pdf](reportagens/2026-12/MWRC8/apostila.pdf) |
 | 2026-12-30: Google: monte seu plano de 2027 antes da curva cair | reportagens | [md](reportagens/2026-12/MSWG6/apostila.md) · [pdf](reportagens/2026-12/MSWG6/apostila.pdf) |
-| 2026-12-30: Convex reúne servidor, banco e tela no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-30: O modelo do Bedrock em Legacy ganha dia para sair | reportagens | [md](reportagens/2026-12/MQHSG/apostila.md) · [pdf](reportagens/2026-12/MQHSG/apostila.pdf) |
 | 2026-12-30: Hy4.1-flash: o que mudou nos testes do pacote Basalt | reportagens | [md](reportagens/2026-12/MPP57/apostila.md) · [pdf](reportagens/2026-12/MPP57/apostila.pdf) |
 | 2026-12-30: Troque fazer por conferir o que a IA entregou | reportagens | [md](reportagens/2026-12/MCJMM/apostila.md) · [pdf](reportagens/2026-12/MCJMM/apostila.pdf) |
