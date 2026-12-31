@@ -2,109 +2,135 @@
 
 _2026-12-30 · tutorial_
 
-Esta apostila ensina você a tirar o trabalho pronto da rolagem do chat e transformá-lo em artefato do Claude: uma peça separada, editável, guardada na biblioteca e exportável no formato certo. Você vai entender a régua dos quatro critérios (em que "tipicamente acima de 15 linhas" é uma extensão típica, não um gatilho automático), acender a chave Create and edit files e escolher templates sem confundi-los com modelos de IA. Também vai aprender a editar direto na peça, pedir mudanças de dentro do artefato, exportar sem publicar sem querer e publicar a saída do Claude Code numa página privada que se atualiza no mesmo endereço. Por fim, verá como conectar apps, guardar dados entre sessões, montar mini apps com Claude, usar o Explore com segurança e relatar erros sem vazar informações sensíveis.
+Artefatos são a parte do trabalho que o Claude entrega fora da conversa: documento, apresentação, design, painel ou ferramenta pequena, que ganha janela própria, histórico e endereço na sua biblioteca. Ao terminar de ler, você sabe acender a chave que libera criar e editar arquivos no chat, pedir explicitamente um entregável como artefato, reencontrá-lo depois, escolher template, editar direto na peça, exportar no formato que o destino exige e publicar a saída de uma sessão do Claude Code numa página que atualiza no mesmo endereço. A apostila também cobre os limites reais: o que depende de plano, o que está em beta, o que só o administrador liga ou desliga e quanto armazenamento existe de fato.
 
 ## O que você terá no fim
 
-Você termina este percurso sabendo transformar relatórios, apresentações, páginas, diagramas, painéis e pequenas ferramentas interativas em artefatos: objetos que abrem ao lado da conversa, continuam editáveis e ficam salvos na sua conta. Em vez de procurar o trabalho duas semanas depois rolando mensagens antigas, você abre a biblioteca, reencontra a peça, retoma o ponto exato e a exporta no formato que o destino pede.
+No fim da leitura, você consegue produzir um entregável completo dentro do Claude sem que ele se perca na rolagem do chat: um relatório, uma apresentação, uma página, um painel ou uma ferramenta interativa pequena, editável, exportável e recuperável dias depois. Isso muda a rotina de quem entrega trabalho pronto para outra pessoa, porque a peça deixa de ser texto dentro de uma conversa e passa a ser um objeto com nome, histórico e menu próprio.
 
-Além do fluxo básico no navegador e no Claude Desktop, você saberá quando vale começar por um template, como preservar uma versão enquanto testa outra direção e quais formatos cada tipo de peça entrega. Se você usa o Claude Code, também entenderá o caminho paralelo: a saída da sessão publicada como uma página interativa num endereço que começa privado e recebe as novas versões no mesmo lugar.
+Você vai saber ligar a chave que libera criar e editar arquivos, entender a régua que faz o conteúdo ganhar janela própria, começar a partir de um template, editar direto no objeto, exportar no formato que o destino pede e reencontrar tudo na sua biblioteca. Também vai saber quando o terminal entra no jogo: publicar a saída de uma sessão do Claude Code como página, com endereço inicialmente privado que se atualiza no lugar.
 
-Por último, você vai distinguir o que é recurso estável do que é beta, o que depende do plano e o que depende do proprietário da organização. Isso evita as duas frustrações mais comuns: cobrar de um botão uma abertura que ele não garante e tratar uma peça compartilhada como se suas permissões e seus dados fossem iguais para todo mundo.
-
-Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
-
-## Como isso funciona: a régua do conteúdo que se basta
-
-Artefato é tudo o que o Claude produz para você e que você colocaria diante de outra pessoa: um design, uma apresentação, um documento, um painel ou uma ferramenta interativa pequena. A lógica da interface é separar conversa de entregável. No chat, o conteúdo se mistura às mensagens, vira rolagem e some de vista; na janela própria, ele continua editável e disponível depois. A Central de Ajuda informa que os artefatos estão nos planos Free, Pro, Max, Ultra, Team e Enterprise, e no Claude Code em todo plano que inclui a ferramenta.
-
-A decisão de criar um artefato segue quatro critérios, não um corte numérico rígido. O conteúdo precisa ser significativo e autocontido, tipicamente acima de 15 linhas; algo que você provavelmente vai querer editar, iterar ou reutilizar fora da conversa; compreensível sozinho, sem depender de contexto extra do histórico; e do tipo que você provavelmente vai consultar ou usar mais tarde. As 15 linhas descrevem uma extensão típica dentro dessa lista: um texto curto e autocontido não passa a ser regra, e um texto longo não é obrigado a abrir janela só por tamanho.
-
-Você pode pedir explicitamente um artefato em qualquer conversa, e isso ajuda quando o conteúdo está no limite dos critérios, sem transformar o pedido num teste de limiar exato. As peças podem ser documentos, trechos de código, sites de página única, imagens, diagramas e fluxogramas, painéis e ferramentas interativas pequenas. No Claude Code, o candidato a artefato é outro: um resultado que ganha com visualização e interação, como um painel da sessão ou um passo a passo de uma pull request, e não uma contagem de linhas.
+Além da mão na massa, você terá o mapa das condições: o que existe em Free, Pro, Max, Ultra, Team e Enterprise, o que está em beta, o que depende do administrador, quanto de armazenamento existe por peça, quem pode ler o que você digitou e o que acontece com os detalhes do erro ao usar o 'Try fixing with Claude'. Essa parte evita o erro mais caro, que é tratar como garantido um recurso condicionado a plano, permissão ou região.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## A chave Create and edit files e o papel da organização
+## Como isso funciona: a peça separada e a régua do conteúdo
 
-Para criar ou editar artefatos dentro do chat, o Claude precisa da capacidade descrita em inglês como Cloud code execution and file creation, chamada Create and edit files no layout novo de configurações. Em Free, Pro, Max e Ultra, cada pessoa ajusta no próprio menu, em Settings > Capabilities. Em Team e Enterprise, o caminho é Organization settings > Capabilities, e o proprietário da organização controla essa liberação para o time.
+![No chat o conteúdo some de vista; como peça, continua editável e disponível.](figuras/02-como-isso-funciona-a-peca-separada-e-a-r.png)
 
-Há três esclarecimentos que evitam diagnóstico errado. Primeiro, sem essa chave o chat não cria nem edita artefatos ali dentro, mas você ainda pode ligar os artefatos e mover e abrir projetos vindos da versão independente do Claude Design. Segundo, com a chave ligada o pedido costuma abrir a janela ao lado, mas a chave sozinha não garante esse comportamento para toda solicitação. Terceiro, ligar ou desligar artefatos e templates na organização é outra camada: em Team e Enterprise, o proprietário faz isso em Organization settings > Artifacts, separado das Capabilities.
+_No chat o conteúdo some de vista; como peça, continua editável e disponível._
 
-Em contas de empresa, a retenção também pode ser administrada: o responsável pode definir por quanto tempo esse conteúdo fica guardado. Por isso, antes de concluir que "o artefato quebrou", confira quatro coisas diferentes: a chave de criação e edição de arquivos, a disponibilidade dos artefatos na organização, o plano que você usa e se o recurso específico está em beta ou em distribuição gradual para a sua conta.
+Um artefato é aquilo que o Claude produz e que você mostraria para outra pessoa: um design, uma apresentação, um documento, um painel ou uma ferramenta interativa pequena. A peça abre numa janela ao lado da conversa, e ali você edita, volta depois e compartilha. A lógica é separar conversa de entregável: no chat, o conteúdo se mistura às mensagens, vira rolagem e some de vista; como peça, ele continua editável e disponível. Dá para pedir um artefato em qualquer conversa, inclusive no Claude Code, ou começar a partir de um template na aba Artifacts.
 
-```
-Settings > Capabilities
-Organization settings > Capabilities
-Organization settings > Artifacts
-```
+A decisão de abrir a janela não depende de um contador rígido de linhas. O Claude cria um artefato quando o conteúdo atende a quatro critérios: é significativo e se basta, tipicamente acima de 15 linhas; é algo que você provavelmente vai editar, refazer ou aproveitar fora da conversa; se entende sem depender do histórico da conversa; e tem uso provável depois. O número 15 aparece como extensão típica de conteúdo autocontido, não como gatilho automático. Pedir explicitamente um artefato é possível e ajuda quando o conteúdo está no limite, mas isso não é teste de limiar rígido.
+
+A peça pode ser documento, trecho de código, página de uma página só, imagem, diagrama, painel ou ferramenta interativa pequena. No Claude Code a régua é outra: o candidato natural é o resultado que ganha com visualização e interação, não uma contagem de linhas. Os planos Free, Pro, Max, Ultra, Team e Enterprise trazem os artefatos, e no Claude Code a peça existe em todo plano que inclui a ferramenta. Atenção à diferença de comportamento: no chat a janela abre ao lado da conversa; no terminal, o resultado publicado abre numa página privada na web, e não necessariamente ao lado do chat. Publicar a sessão tem condições próprias na documentação.
+
+- Critério 1: Conteúdo significativo e autocontido, tipicamente acima de 15 linhas.
+- Critério 2: Algo que você provavelmente vai editar, refazer ou aproveitar fora da conversa.
+- Critério 3: Faz sentido sozinho, sem precisar do histórico da conversa.
+- Critério 4: Tem uso provável depois, algo a que você volta.
+- Web e Desktop criam, editam e compartilham artefatos e permitem começar por um template; nos apps de iOS e Android você pede design, apresentação ou documento, vê e edita o resultado na aba de artefatos, e quem precisa mudar compartilhamento usa a web ou o Desktop.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
 ## Antes de começar
 
-Para todo o percurso de conversa, basta uma conta do Claude aberta no navegador ou no Claude Desktop, com os recursos previstos no seu plano. O Claude Code não é pré-requisito dessa parte: ele entra apenas no bloco do terminal. Separe também o que depende de você do que depende da organização: em contas corporativas, a política pode bloquear recursos mesmo com tudo certo na sua tela.
+Para os passos de conversa, basta a conta do Claude aberta, no navegador ou no programa de computador, com o que o seu plano prevê. O Claude Code não é pré-requisito aí: ele entra apenas no bloco do terminal. Nesse bloco, a sessão precisa estar autenticada com o comando de login da conta, a linha de comando tem de ser compatível e a organização precisa permitir os artefatos. Tenha também um texto longo em mãos, porque é o jeito mais direto de ver a régua funcionando.
 
-Tenha em mãos um texto longo e autocontido, como um relatório, porque é o jeito mais direto de observar a régua funcionando. Se quiser usar o bloco do terminal, o Claude Code é a ferramenta de código agêntica da Anthropic que vive no terminal, entende o código do projeto e executa tarefas por comandos em linguagem natural, podendo ser usada no terminal, no IDE ou marcando @claude no GitHub. O repositório oficial exibe o selo Node.js 18+ e marca a instalação via npm como depreciada, recomendando os métodos atuais.
+O repositório oficial recomenda os métodos atuais de instalação e marca o caminho por npm como depreciado. Cada linha abaixo é uma opção separada, para um sistema específico: use apenas a do seu, não rode todas em sequência.
 
-No terminal, o bloco de publicação pressupõe sessão autenticada com a conta do claude.ai, linha de comando compatível e organização permitindo os artefatos. Faça o login antes de testar e guarde o endereço do repositório oficial para consultar opções atuais: github.com/anthropics/claude-code.
-
-```
-/login
-```
-
-Fonte: <https://github.com/anthropics/claude-code>
-
-## Instalação do Claude Code para o bloco do terminal
-
-O repositório oficial recomenda instalações diferentes por sistema. Na ordem do bloco abaixo: a primeira linha é o método recomendado para MacOS/Linux; a segunda usa Homebrew no MacOS/Linux; a terceira é o método recomendado no Windows em PowerShell; a quarta usa WinGet no Windows; e a quinta é o caminho por npm, que continua listado, porém depreciado. São alternativas, não etapas para executar em sequência: escolha apenas a linha correspondente ao seu sistema.
-
-Depois de instalar, o uso começa entrando no diretório do projeto e rodando claude. As opções de instalação, remoção e solução de problemas estão na documentação de configuração (https://code.claude.com/docs/en/setup), e a visão geral oficial está em https://code.claude.com/docs/en/overview. Se o objetivo for apenas trabalhar com artefatos em conversa, pule esta instalação sem perda.
+- Conta no Claude aberta (web ou Desktop) para os passos de conversa.
+- Claude Code instalado apenas para o bloco do terminal; o repositório exibe o selo Node.js 18+ antes do badge do npm.
+- Sessão do Claude Code autenticada, com CLI compatível e liberação da organização para artefatos.
+- Um texto autocontido longo, para testar a régua do conteúdo que se basta.
 
 ```
 curl -fsSL https://claude.ai/install.sh | bash
 brew install --cask claude-code
 irm https://claude.ai/install.ps1 | iex
 winget install Anthropic.ClaudeCode
-npm install -g @anthropic-ai/claude-code
 ```
 
 Fonte: <https://github.com/anthropics/claude-code>
 
-## Passo a passo do primeiro entregável
+## Passo a passo: criar e editar
 
-1. Passo 1, Na web ou no Claude Desktop, abra Settings > Capabilities (ou Organization settings > Capabilities em Team e Enterprise) e ligue Create and edit files. Resultado esperado: a chave aparece ligada, liberando criar e editar artefatos no chat.
-2. Passo 2, Na conversa, descreva o entregável e peça explicitamente um artefato, com conteúdo autocontido e útil fora do chat. Resultado esperado: quando o conteúdo atende aos quatro critérios e o ambiente está liberado, a peça abre numa janela ao lado da conversa.
-3. Passo 3, Abra claude.ai/artifacts e, se a página tiver abas, selecione Artifacts; em Free, Pro, Max e Ultra ela pode se chamar Your library. Resultado esperado: a lista mostra o artefato criado, com opções de abrir, organizar e iniciar um novo por template.
-4. Passo 4, Na aba Artifacts, clique em New no canto superior direito, ou, onde o seletor estiver disponível, escolha Output na caixa de mensagem e o template desejado. Resultado esperado: o pedido já nasce ancorado no tipo de entregável, e a barra de ferramentas corresponde àquele formato.
-5. Passo 5, Para ajustar um trecho de documento ou texto em Markdown, selecione o trecho, clique em Edit with Claude e escreva a mudança. Resultado esperado: a alteração é feita onde você marcou, sem precisar descrever qual seção é qual; confira o texto antes de seguir.
-6. Passo 6, Para testar uma direção diferente sem arriscar a versão boa, envie uma mensagem nova pedindo um artefato novo. Resultado esperado: as duas peças continuam disponíveis para comparação, sem depender de reverter a conversa.
-7. Passo 7, Clique em Share e depois Export, ou abra Artifact options (os três pontos ao lado do nome) e escolha Export. Resultado esperado: o arquivo é baixado ou enviado ao serviço de destino no formato escolhido, e o artefato continua privado para você.
+1. Ligue a chave Create and edit files no menu de capacidades. Resultado: a chave aparece ligada e o chat volta a criar e editar artefatos.
+2. Descreva o trabalho e peça explicitamente um artefato, com conteúdo autocontido e tipicamente acima de 15 linhas. Resultado: a janela abre ao lado quando o conteúdo atende aos quatro critérios.
+3. Abra claude.ai/artifacts e localize a peça. Resultado: a lista mostra o artefato criado, com opção de abrir, organizar e começar um novo por template.
+4. Na aba Artifacts, escolha um template como ponto de partida: Docs, Slides e Design; Sheets e Whiteboards podem não aparecer.
+5. Na caixa de mensagem, selecione Output e então o template desejado. Resultado: o pedido sai da conversa já ancorado no tipo de entregável escolhido.
+6. Num documento ou texto em Markdown, selecione o trecho e clique Edit with Claude. Resultado: o Claude aplica a mudança exatamente no trecho marcado, sem você descrever a seção.
+7. Abra o artefato editável, use o ícone do Claude no canto da peça e aponte para a parte da página. Resultado: o Claude faz a edição, salva uma versão nova e o desfazer devolve o estado anterior.
+8. Para experimentar outra direção, mande uma mensagem nova e peça um artefato novo, em vez de editar a mensagem antiga. Resultado: as duas versões ficam disponíveis e nada do que você já tinha muda.
+9. Clique Share e depois Export, ou abra os três pontos ao lado do nome e escolha Export. Resultado: sai o arquivo nos formatos previstos para aquele tipo de peça.
+10. No diretório do projeto, rode claude; para design, use /design. Resultado: a saída da sessão pode virar página interativa em endereço inicialmente privado, que atualiza no mesmo lugar.
+11. Peça o dado de um app já conectado ao Claude. Resultado: a lista de apps e ferramentas aparece para aprovação antes da primeira leitura.
+12. Peça um diário, rastreador ou ferramenta colaborativa, escolhendo armazenamento pessoal ou compartilhado. Resultado: as entradas ficam salvas e reaparecem depois, até 100 MB e 25.000 registros por artefato, o que vier primeiro.
+13. Descreva o que a peça deve fazer para que ela chame o Claude por dentro. Resultado: o artefato responde ao que cada pessoa digita, sem pedir chave de acesso.
+14. Abra Explore na web ou no Desktop e navegue pela coleção pública. Resultado: a galeria abre mesmo sem login.
+15. No Claude Code, use /bug para relatar problemas diretamente na sessão ou abra uma GitHub issue.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Templates são pontos de partida, não modelos de IA
+## Ligar a chave e reencontrar a peça na biblioteca
 
-Template aqui significa o ponto de partida de uma peça para compartilhar: a estrutura de slides, o ritmo de um documento ou o sistema de design. Não tem relação com escolher o modelo de linguagem que responde. Ao selecionar Output na caixa de mensagem, você escolhe o tipo do entregável antes da primeira resposta. Se a tela abrir na sua coleção em vez dos templates, escolha um item ali ou use New; no layout novo das conversas, há também o botão Create abaixo de New chat.
+![Quem acende a chave Create and edit files e onde ela vale, por grupo de planos.](figuras/05-ligar-a-chave-e-reencontrar-a-peca-na-bi.png)
 
-Os cinco templates previstos em todos os planos são Docs, Slides, Design, Sheets e Whiteboards, mas Sheets e Whiteboards estão em distribuição gradual e podem ainda não aparecer na sua conta. Docs são documentos vivos, escritos com o Claude e a equipe em tempo real, a escrita conjunta depende de acesso e permissão de edição, não de compartilhamento automático. Slides são apresentações montadas a partir das suas notas, relatórios ou do trabalho no chat, com edição direta de qualquer slide e apresentação sem sair do Claude. Design cobre visuais, mockups, protótipos, one-pagers e landing pages com o seu sistema de design; Sheets traz planilhas com fórmulas entre abas editadas por você e pelo Claude nas mesmas células; Whiteboards é um quadro compartilhado para pensar ideias com o time.
+_Quem acende a chave Create and edit files e onde ela vale, por grupo de planos._
 
-Os demais têm recorte de plano: Data aparece em Pro, Max, Ultra, Team e Enterprise e gera dashboards, histórias de dados e outros formatos a partir de plataformas de dados ou apps conectados, como Salesforce, com o Claude escrevendo as consultas e cada gráfico mostrando sua query e quando foi atualizado pela última vez; Motion fica restrito a Team e Enterprise para explicadores animados, gráficos e passo a passos exportáveis; 3D Builds está em beta em Pro, Max e Ultra e cria modelos 3D de objetos físicos que você altera, testa e exporta para impressão 3D. Em Team, todos os templates vêm ligados por padrão. Na maioria das organizações Enterprise, Docs, Slides, Design e Data já são padrão, e Sheets, Whiteboards e Motion passam a ser padrão em 6 de janeiro de 2027, salvo se um proprietário já tiver salvo outra configuração; organizações com configurações regulamentadas podem ter restrições.
+Antes do primeiro pedido, o chat precisa de uma liberação no menu de capacidades. O nome dessa liberação no layout novo é Create and edit files, e ela autoriza o Claude a produzir e mexer em artefatos dentro da conversa. Em Free, Pro, Max e Ultra, cada pessoa acende no próprio menu; em Team e Enterprise, quem é dono acende em Organization settings > Capabilities. A administração de artefatos e de templates fica num menu separado da organização, nas mãos do proprietário ou de quem tem papel autorizado.
+
+Duas consequências merecem atenção. Com a chave ligada, pedir uma peça costuma abrir a janela ao lado, mas a chave sozinha não garante isso para toda solicitação. Sem ela, o pedido continua como texto na conversa: o que para é criar e editar ali dentro, e ainda dá para ligar artefatos e abrir projetos vindos do Claude Design.
+
+Tudo o que você cria fica salvo numa página única, que resolve o problema de achar o trabalho duas semanas depois. Dali você abre, organiza e começa uma peça nova a partir de template. Em Free, Pro, Max e Ultra, na web e no Desktop, essa página chega com outro nome, o de biblioteca pessoal. Às vezes ela vem dividida em abas, então escolha a aba dos artefatos antes de procurar, porque a primeira tela pode mostrar outras coleções. O item fica vinculado à sua conta, e em conta de empresa o responsável pode administrar por quanto tempo esse conteúdo fica guardado.
+
+- Cada pessoa acende a chave no próprio menu em Free, Pro, Max e Ultra.
+- Em Team e Enterprise o caminho é o menu de capacidades da organização, e a liberação vale para o time.
+- Se a página abrir com abas, escolha a aba dos artefatos antes de procurar a peça.
+- Quem trabalha no terminal tem uma lista própria das peças publicadas na sessão, que serve para reencontrar uma delas e trazê-la de volta ao contexto.
 
 ```
+Settings > Capabilities
+Organization settings > Capabilities
+claude.ai/artifacts
+```
+
+Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
+
+## Escolher o ponto de partida: New na aba ou Output na caixa
+
+Template aqui quer dizer ponto de partida de peça, e não o modelo de inteligência artificial que responde. Na aba de artefatos existe o botão de novo, no canto superior direito, e ele abre os pontos de partida. Cada template cai numa tela própria, onde a edição acontece direto no objeto e o Claude continua respondendo ao lado. A escolha importa por um motivo prático: cada tipo de peça traz exportações próprias, então a barra de ferramentas e os formatos de saída mudam conforme o template.
+
+Nem sempre vale a pena sair da conversa para escolher. Quando o seletor está disponível no seu layout, a caixa onde você escreve traz o Output, e é por ele que o template entra antes da primeira resposta. O Claude já começa com as regras daquele tipo de trabalho: a estrutura de slides, o ritmo de um documento, o sistema de design. Se a tela abrir direto na sua coleção, escolha um item ali ou use o botão de novo; no layout novo das conversas existe um botão de criar abaixo de iniciar conversa, e ele chega ao mesmo lugar. O Output seleciona o tipo de entregável, não um modelo de IA, e não está presente em todo layout ou plano.
+
+O Docs é o caso mais colaborativo: documentos vivos que você escreve com o Claude e o time em tempo real. É o mesmo artefato que você abriria pela aba, nascido dentro da tarefa que está na sua frente. Designs e apresentações podem usar um sistema de design, e assim o trabalho novo já assume suas cores, fontes e componentes.
+
+- Docs, Slides, Design, Sheets e Whiteboards vêm em todos os planos; Sheets e Whiteboards estão em distribuição gradual, então podem ainda não aparecer para você.
+- O template Data aparece em Pro, Max, Ultra, Team e Enterprise.
+- Motion fica restrito a Team e Enterprise; 3D Builds segue em beta em Pro, Max e Ultra.
+- Em Team, todos os templates já vêm ligados por padrão.
+- Na maioria das organizações Enterprise, Sheets, Whiteboards e Motion passam a ser padrão em 6 de janeiro de 2027, a menos que o proprietário tenha salvo outra configuração.
+- Organizações com exigências reguladas podem ter restrições a alguns templates.
+- Cada item diz onde clicar e o que aparece: Na aba Artifacts, o botão de novo lista os pontos de partida; na caixa de mensagem, o seletor de saída aplica o template ao pedido antes da primeira resposta.
+
+```
+New
 Output
 ```
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Edite direto, pelo Claude ou de dentro do artefato
+## Editar pelo Claude, direto na peça ou de dentro dela
 
-Há dois caminhos complementares: Falar com o Claude descrevendo a alteração ou trabalhar direto na peça. A edição direta vale nos artefatos nascidos de template, digitar no documento, mexer num slide, arrastar elementos no canvas de design, e atualiza ao vivo. Para cirurgia de texto, marcar o trecho e usar Edit with Claude evita descrever a localização. No Claude Slides, o desfazer também está presente e a mudança feita no texto pelo teclado é mantida.
+Depois de aberto, o artefato aceita dois caminhos de mudança, e os dois valem a pena. Você pode falar com o Claude e descrever a alteração, ou trabalhar direto na peça. A edição direta vale nos artefatos nascidos de template: digitar no documento, mexer num slide, arrastar elementos da tela. Num doc ou texto em Markdown, o atalho mais fino é marcar o trecho e chamar o Claude ali: a mudança acontece onde você apontou, sem precisar explicar qual seção é qual.
 
-Quando o Claude escreve conteúdo distribuído em vários arquivos Markdown, como uma skill ou um plugin, você pode deixar pedidos de correção em arquivos diferentes antes de enviar. Cada pedido entra na sua próxima mensagem, a lista de arquivos mostra quantos estão esperando em cada um, e, ao enviar, o Claude tenta aplicar o lote inteiro de uma vez. Isso não equivale a editar qualquer arquivo do seu computador e não garante que cada alteração saia correta: revise tudo antes de exportar.
+Quando o Claude escreve conteúdo espalhado em vários arquivos de Markdown, como uma skill ou um plugin, dá para deixar pedidos de correção em cada arquivo antes de enviar. Cada pedido entra na sua próxima mensagem, e a lista de arquivos mostra quantos estão esperando em cada um deles. Você manda a mensagem e o Claude tenta aplicar o lote inteiro de uma vez. Isso não é editar qualquer arquivo do seu computador, e nem toda alteração sai certa, então revise o resultado antes de exportar.
 
-A beta Ask Claude from inside an artifact dispensa voltar ao chat: abra um artefato que você possa editar, selecione o ícone do Claude no canto, aponte para o trecho da página se quiser e digite o pedido. A edição vira uma versão nova salva, e Undo reverte o estado anterior. Ela está chegando a algumas contas Pro, Max e Ultra na web, no Claude Desktop e em navegadores móveis, e ainda não está nos apps de iOS e Android. Ficam de fora conversas incógnitas, artefatos públicos ou compartilhados por convite de e-mail, Docs, Sheets, Whiteboards, Motion, Data e peças que usam permissões do computador; tarefas maiores, que exigem arquivos, busca ou conectores, seguem na conversa ao lado.
+Existe ainda o caminho de pedir a mudança sem voltar ao chat. Dentro de uma peça editável, o canto guarda o ícone do Claude: você abre ali, aponta para a parte da página que quer mudar e escreve o pedido. A edição entra, vira uma versão nova salva na peça, e o desfazer devolve o estado anterior. A função é beta e chega a algumas contas Pro, Max e Ultra, no navegador, no programa de computador e no navegador do celular; nos apps de iOS e Android ainda não está. Fora do alcance ficam conversa anônima, artefato público, artefato compartilhado por convite de e-mail, Docs, planilha, quadro, dados e peça que use permissões do computador. Trabalhos maiores, que pedem arquivos, busca ou conectores, seguem na conversa ao lado.
 
-Nessa beta, o Claude pode aproveitar o que foi dito no chat ao lado, e o que passar para o chat fica lá com a retenção usual. Os pedidos contam para o limite de uso do plano desde que você começa a digitar; a lista de pedidos recentes aparece só na aba do navegador onde foi feita, até fechar a aba ou por até um dia, com o botão Clear requests para limpar antes. As edições salvas permanecem no artefato, mas seus pedidos recentes não entram nas exportações de dados.
+Nesse modo, o que você digita conta no limite do seu plano desde o começo da digitação. Os pedidos recentes aparecem só na aba do navegador onde você os fez, até fechar a aba ou por até um dia, e existe a opção de limpar a lista antes. A resposta pode aproveitar o que foi dito na conversa ao lado, e o que passa para ela fica lá, com a retenção de dados de sempre. Para experimentar outra direção, a regra prática é direta: uma intenção nova, um artefato novo. Mande mensagem nova e peça peça nova, porque editar uma mensagem antiga pode substituir aquela mensagem e tudo o que veio depois, e há casos em que as mensagens seguintes não voltam. O desfazer existe nas edições da beta de pedir ao Claude dentro da peça e no Claude Slides, onde a mudança feita no texto do slide pelo teclado é mantida; isso não é um histórico navegável entre todas as versões de todos os tipos de peça.
 
 ```
 Edit with Claude
@@ -112,188 +138,217 @@ Edit with Claude
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Preserve direções e exporte sem publicar sem querer
+## Exportar no formato que o destino pede
 
-Para experimentar outra direção, envie uma mensagem nova pedindo um artefato novo. Editar uma mensagem anterior pode substituí-la e tudo o que vem depois, e há casos em que as mensagens seguintes não voltam, não se trata de reescrever apenas uma frase isolada. A regra prática é "uma intenção nova, um artefato novo": você compara as duas peças abertas e decide. Dentro da beta de edição de dentro do artefato existe Undo para as edições salvas, mas isso não é um histórico navegável entre todas as versões de todos os tipos de peça.
+O trabalho só acaba quando sai da ferramenta, e a lista de saídas depende do formato: nem todo tipo de peça oferece toda saída. O botão de compartilhar leva à exportação, e os três pontos ao lado do nome abrem o mesmo menu, chamado Artifact options. Esse caminho vale para os artefatos de template compatíveis. Nos artefatos antigos, os controles mudam de lugar e ficam no alto do painel, e servem para ver o código, copiar o conteúdo ou baixar a peça.
 
-A exportação por menu vale para artefatos de template compatíveis. Docs sai em Word, PDF, Markdown, HTML, texto puro e Google Docs. Decks saem em PowerPoint e PDF, ou seguem direto para o Google Slides como arquivos editáveis. Designs saem em .zip, PDF, PNG ou HTML independente, ou seguem direto para outra ferramenta. Animações e peças de Motion exportam como vídeo MP4 ou GIF. Nem todo formato existe para toda peça: a lista depende do template, e por isso a escolha do ponto de partida importa desde o começo.
+Exportar é baixar o arquivo, e isso não publica nada para fora, porque o artefato começa privado para você. Antes de usar link público, confira quem vai ver, sobretudo em conteúdo de empresa.
 
-Exportar é baixar o arquivo ou levá-lo ao serviço de destino; isso não publica nada para fora. Os artefatos começam privados para você, e antes de usar um link público confira a audiência, sobretudo com conteúdo corporativo. Nos artefatos legados, os controles ficam no topo do painel e servem para ver o código, copiar o conteúdo ou baixar a peça. No celular (iOS e Android), você pode pedir design, apresentação ou documento e ver e editar o resultado na aba Artifacts, mas mudar configurações de compartilhamento é feito na web ou no Claude Desktop.
+- Docs: Word, PDF, Markdown, HTML, texto puro, Google Docs.
+- Slides: PowerPoint, PDF, Google Slides como arquivo editável.
+- Design: .zip, PDF, PNG, HTML independente.
+- Motion: MP4, GIF.
+- Antigos: Controles no alto do painel para ver o código, copiar o conteúdo ou baixar.
 
 ```
 Share > Export
+Artifact options
 ```
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Publique a sessão do Claude Code como artefato
+## Publicar a sessão do Claude Code
 
-Os artefatos existem no Claude Code em todo plano que inclui a ferramenta, mas publicar a saída da sessão tem condições próprias em https://code.claude.com/docs/en/artifacts. Exige plano Pro, Max, Ultra, Team ou Enterprise, sessão autenticada com conta do claude.ai, provedor Anthropic e superfície compatível: linha de comando, VS Code, nuvem ou programa de desktop a partir da versão 1.13576.0. Sessões que usam chave de API, gateway ou credencial de nuvem ficam fora, assim como organizações com chaves gerenciadas pelo cliente (CMEK), configurações de saúde regulamentada (HIPAA) ou política que desligue o recurso; uso por automação sem interface (headless) e por SDK vem desligado por padrão.
+Os artefatos existem no Claude Code em todo plano que inclui a ferramenta, mas publicar a saída da sessão tem condições próprias: planos Pro, Max, Ultra, Team e Enterprise, sessão autenticada com conta do claude.ai, provedor Anthropic e superfície compatível, caso da linha de comando, do VS Code, da nuvem e do programa de computador a partir da versão 1.13576.0. Ficam fora as sessões que usam chave de API, gateway ou credencial de nuvem, assim como organizações com chaves gerenciadas pelo cliente, configuração de saúde regulamentada ou política que desligue o recurso. Automação sem interface e uso por SDK vêm desligados por padrão.
 
-O ponto de partida é entrar no diretório do projeto, rodar claude e pedir explicitamente um artefato; para Claude Design, existe o atalho /design. Exemplos de peça: um passo a passo de pull request com diffs anotados, um painel construído com dados da sessão ou uma linha do tempo de investigação que se preenche enquanto o Claude trabalha. O Claude publica numa página interativa viva, com URL inicialmente privada, e envia as novas versões para o mesmo endereço conforme a sessão avança ou você pede. Publicar não é tornar público: compartilhar continua sendo uma decisão separada.
+O ponto de partida é abrir a sessão na pasta do projeto e pedir explicitamente a peça. O Claude publica a saída numa página viva, num endereço que começa privado, e manda as novas versões para o mesmo lugar conforme o progresso ou o seu pedido. Um caso típico é o painel de dados sintéticos construído com o que a sessão produziu: o endereço não muda quando você pede outra rodada. Publicar não é tornar público: a audiência continua sua.
 
-Na entrega, o terminal mostra um link para abrir a peça no navegador, e no desktop o documento aparece no painel lateral. Para reencontrar o que foi publicado na sessão e trazer de volta ao contexto, há lista própria, acessível por /artifacts ou por claude.ai/code/artifacts. Quando a publicação não está disponível, o Claude pode devolver um arquivo HTML local ou dizer que não pode publicar, isso não é falha da régua de 15 linhas. Trate os pedidos de confirmação de publicação, edição de arquivos, conectores e visibilidade com o mesmo cuidado de qualquer permissão, sem ativar nada a mais.
+Doc e design saem do mesmo lugar, inclusive pelo atalho de design. No terminal, o Claude entrega um link para abrir a peça no navegador; na versão para desktop, ela aparece no painel lateral. Existe uma lista das peças publicadas na sessão, que serve para reencontrar uma delas e trazê-la de volta ao contexto. As confirmações de publicação, de edição de arquivos, de conectores e de visibilidade merecem a mesma atenção que os pedidos de permissão, sem ativar nada a mais. Quando o recurso não está disponível, ele devolve um arquivo local ou diz que não pode publicar, e isso não é a régua de linhas que falhou.
+
+- Cada linha do bloco é um comando separado, digitado um de cada vez na mesma sessão.
+- Autentique a sessão com o comando de login da conta antes de pedir a publicação.
+- Rode o comando da ferramenta dentro do diretório do projeto.
+- Use o atalho de design quando o pedido é visual; para um documento, basta pedir.
+- Use a lista de artefatos da sessão para retomar uma peça já publicada.
 
 ```
+/login
 claude
 /design
+/artifacts
 ```
 
 Fonte: <https://code.claude.com/docs/en/artifacts>
 
-## Conecte seus apps ao artefato
+## Conectar apps, guardar dados e montar um mini app
 
-Um artefato pode ler e escrever nos apps que você já conectou ao Claude, o que permite montar peças ligadas a ferramentas reais de trabalho. O recurso está em Pro, Max, Ultra, Team e Enterprise, na web e no Claude Desktop, e os widgets de tela inicial em beta nos apps móveis também podem usar conectores. A lista de apps prontos inclui Asana, Google Calendar e Slack, e entram também conectores personalizados que você configurou. O acesso depende das permissões individuais e da política da organização, não só do plano.
+Um artefato pode ler e escrever nos apps que já estão conectados ao Claude, o que amplia o tipo de peça que dá para montar. O recurso está em Pro, Max, Ultra, Team e Enterprise, na web e no Desktop, e depende também das permissões de cada pessoa e da política da organização. A relação de apps prontos inclui Asana, Google Calendar e Slack, e entram também os conectores personalizados que você criou. Da primeira vez que a peça precisa de um app, aparece a relação do que será usado, e você aprova antes; ferramentas individuais podem ser desligadas, e a escolha continua valendo nos usos seguintes daquela peça. Se a organização exige aprovação, o pedido volta a cada uso, salvo quando existe a opção de permitir sempre. Cada pessoa conecta os próprios apps, inclusive num artefato compartilhado ou publicado. A exceção é a transmissão ao vivo: quem compartilha aprova as consultas de antemão, e quem recebe vê os resultados da conexão de quem compartilhou, não da própria. Quem administra pode desligar conectores e transmissão ao vivo, e em Enterprise a transmissão ao vivo já vem desligada. Os widgets de tela inicial, em beta nos apps móveis, também podem usar conectores.
 
-Na primeira vez que a peça precisa de um app, o Claude mostra quais apps e ferramentas serão usados e pede sua aprovação antes da leitura. Você pode desligar ferramentas individuais, e essa escolha continua valendo nos usos seguintes daquela peça. Se a organização exige aprovação para uma ferramenta, o pedido se repete a cada uso, salvo quando a opção Always allow é oferecida e escolhida.
+O artefato deixa de ser um documento e passa a ser uma ferramenta quando guarda informação entre uma sessão e outra. Existem dois modos. No modo pessoal, as entradas de cada um ficam separadas: num diário, os outros não veem o que você escreveu, mas o proprietário ou quem tem acesso de edição pode modificar a peça para ler o que foi salvo. No modo compartilhado, todo mundo vê e mexe no mesmo conjunto, caso de um placar de jogo, e a escrita depende do acesso concedido. Por padrão, a peça guarda até 100 MB e 25.000 registros, o que vier primeiro, e artefato novo não precisa ser publicado para guardar.
 
-A regra de identidade é decisiva: Cada pessoa conecta os próprios apps, mesmo usando um artefato compartilhado ou publicado. A exceção é o compartilhamento ao vivo (live sharing): quem compartilha aprova as consultas antecipadamente, e quem recebe vê os resultados vindos da conexão desse editor, não da própria. Proprietários podem desligar conectores e live sharing para a organização em Team e Enterprise, e, em Enterprise, o live sharing já começa desligado. Antes de exibir números de verdade, confira a audiência e o que será mostrado, e não trabalhe com dado real sem autorização.
+No artefato antigo a história muda: O limite é de 20 MB por peça e só texto, sem imagem nem arquivo, a gravação só funciona depois de publicar, e desfazer a publicação remove todos os dados, sem volta. Quem faz upload de arquivos tem limites separados: 20 MB por arquivo, 2 MB para imagem SVG, até 5.000 arquivos e 1 GB no total, divididos entre quem envia, com controle por função e fora das organizações com configuração regulamentada. Nos widgets de tela inicial, o que você digita fica no próprio aparelho.
 
-Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
+Existe ainda o tipo de artefato que chama o Claude por dentro e funciona como aplicativo pequeno. Você descreve o que quer, o Claude escreve o código, e a peça roda na infraestrutura da Anthropic. Quem usa entra com a própria conta e vê a própria instância, sem chave de acesso e sem custo para você. Se dez pessoas ou dez mil usam a mesma peça, o consumo conta no plano de cada uma. Compartilhar não gera custo extra para quem publica, e isso não significa uso ilimitado: conectores, armazenamento, permissões e política da organização continuam valendo para quem abre a peça. Um artefato é uma página, sem servidor próprio atrás dele; serviço que precisa de backend pede infraestrutura adequada. Algumas peças pedem permissão na primeira vez que chamam o modelo, e em time e empresa o dono pode desligar essa função para a organização inteira no menu de capacidades.
 
-## Guarde dados entre sessões sem confundir com automação
-
-Com armazenamento, o artefato deixa de ser só um documento e passa a funcionar como ferramenta persistente, como diários, rastreadores e ferramentas colaborativas. Está disponível em Pro, Max, Ultra, Team e Enterprise, na web e no Claude Desktop. Existem dois modos: no armazenamento pessoal, as entradas de cada pessoa ficam separadas, num diário, outros não veem o que você escreveu —, mas o proprietário ou alguém com papel de Editor pode modificar o artefato para ler o que foi salvo. No compartilhado, todos veem e trabalham sobre o mesmo conjunto, como o placar de um jogo, com escrita dependente do acesso concedido; artefatos legados pedem confirmação antes de alterar dados compartilhados.
-
-Por padrão, um artefato novo guarda até 100 MB de dados e 25.000 documentos (registros salvos), o que vier primeiro, e não precisa ser publicado para gravar. Em legados, o limite é de 20 MB por artefato, somente texto, sem imagens, arquivos ou dados binários, e a gravação só funciona depois de publicar; desfazer a publicação de um legado apaga definitivamente todos os dados guardados. Nos widgets de tela inicial em beta, o que você digita fica no próprio telefone ou tablet, que pode enviá-lo ao Claude, a um app conectado ou a um site que você permitiu.
-
-O upload de arquivos, como imagens, PDFs ou planilhas salvas em CSV, tem limites separados: até 20 MB por arquivo, 2 MB para imagens SVG, 5.000 arquivos e 1 GB no total por artefato, divididos entre todos que fazem upload. O proprietário e pessoas da sua organização que podem editar o artefato fazem upload; em Team e Enterprise, Contributors também podem se o proprietário ou um Editor pedir isso ao Claude e publicar a mudança. Esse upload não está disponível em organizações com configurações HIPAA-ready. Contributors só listam e apagam os próprios uploads, Editors podem apagar qualquer arquivo, qualquer pessoa da organização que abra o artefato pode abrir arquivos enviados por Contributors, e pessoas de fora da organização não podem.
-
-Quem constrói o artefato decide qual dado vai para o armazenamento pessoal e qual vai para o compartilhado. Antes de digitar qualquer coisa sensível, confira o modo em uso e quem pode editar a peça, e não faça testes com dados confidenciais. Guarde também a diferença conceitual: armazenamento conserva entradas que foram salvas; ele não atualiza consultas sozinho nem gera o relatório da semana seguinte, tarefas de automação que pedem configuração própria.
+- Antes de exibir número de verdade, confira a audiência e o que vai aparecer, e não trabalhe com dado real sem autorização.
+- Antes de digitar algo sensível, veja qual modo de armazenamento está em uso e quem pode editar, e não teste com dado confidencial.
+- As páginas com mais detalhe sobre conectores e sobre administração de artefatos em Team e Enterprise ficam em https://support.claude.com/en/articles/16994751.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Transforme o artefato em um mini app com Claude
+## Explore e os artefatos antigos
 
-![O mini app chama o Claude por dentro para gerar conteúdo, coaching e jogos.](figuras/13-transforme-o-artefato-em-um-mini-app-com.png)
+A última parada da biblioteca é o Explore, página de peças públicas que dá para abrir, usar e fazer sua. Ele está em beta no navegador, no programa de computador e nas versões recentes dos apps móveis, algumas regiões veem só parte dele, ou nenhuma, e as configurações regulamentadas de saúde ficam fora. Dá para navegar a coleção pública mesmo sem login. Nesse modo, você não usa dados salvos, nem o Claude, nem apps conectados, nem funções ao vivo, e criar a sua versão pede conta autenticada. Em time e empresa, a equipe também encontra peças compartilhadas dentro da organização, se o Explore estiver ligado.
 
-_O mini app chama o Claude por dentro para gerar conteúdo, coaching e jogos._
+Copiar o código para uma conversa nova é o procedimento documentado para os artefatos antigos publicados em Free, Pro, Max e Ultra: você copia o código, cola numa conversa nova e descreve a mudança. A sua versão fica separada, e nada do que você faz afeta o original. A condição é de confiança: entra código e conteúdo não verificado de outra pessoa, e o criador ou outros usuários podem ver o que você envia. O tratamento adequado é o de um arquivo de remetente desconhecido, e a galeria avisa quando a peça roda código controlado por quem a criou.
 
-Existe uma categoria de artefato que chama o Claude por dentro: a peça deixa de apenas mostrar conteúdo e passa a responder ao que cada usuário digita, gerando conteúdo, oferecendo coaching, rodando jogos ou ajudando a resolver problemas. Você descreve o que quer, o Claude escreve o código e o app roda na infraestrutura da Anthropic. Quem usa entra com a própria conta do Claude e interage com a própria instância, sem precisar de chave de API.
+Sobre os antigos, a linha do tempo é objetiva: conta como legado o que foi criado em conversa antes de 16 de setembro de 2026. Esse material continua abrindo, publicando e compartilhando, e criação nova nesse formato não entra mais. Outro caso é o artefato vivo feito no Cowork antes de 19 de agosto de 2026: ele continua funcionando, mas não aceita edição no lugar.
 
-O ponto central é o rateio de consumo. Se a peça ajuda 10 ou 10.000 pessoas, compartilhar é gratuito para você: o uso conta nos limites do plano de cada pessoa, e não no seu. Em Team e Enterprise, pessoas da organização usam o que você compartilha sem custo adicional para você. "Sem custo para quem publica" não significa uso ilimitado nem dispensa conectores, armazenamento, permissões e políticas da organização.
-
-Algumas peças pedem permissão na primeira vez que querem usar o Claude. Em Team e Enterprise, um proprietário pode desligar essa função para toda a organização na configuração AI-powered artifacts em Organization settings > Capabilities. Por arquitetura, um artefato é uma página sem servidor próprio atrás dele: se o serviço que você imagina precisa de backend, ele exige infraestrutura apropriada, não apenas um artefato.
+- A coleção pública abre mesmo sem login; criar a sua versão pede conta autenticada.
+- Peças de outras pessoas trazem código de quem as criou: use e copie apenas de fonte confiável.
+- No legado, a exportação e a inspeção acontecem pelos controles no alto do painel, e o armazenamento só grava depois de publicado.
+- Detalhes da galeria pública estão em https://support.claude.com/en/articles/18944521.
 
 ```
-Organization settings > Capabilities
+Explore
 ```
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
-## Explore a galeria e entenda os artefatos antigos
+## Reportar o tropeço e cuidar dos seus dados
 
-O Explore é uma página beta de artefatos públicos feitos com Claude que você pode abrir, usar e transformar na sua versão. Está na web, no Claude Desktop e em versões recentes dos apps móveis, e algumas regiões recebem só parte dele, ou nenhuma; configurações HIPAA-ready ficam de fora. Em Team e Enterprise, usuários também encontram peças compartilhadas dentro da organização se o Explore estiver ligado. Qualquer pessoa pode navegar pela coleção pública na web com ou sem login, mas sem login você não usa dados salvos, Claude, apps conectados nem funções ao vivo, e criar sua versão exige conta autenticada.
+Quando a peça quebra, existe um atalho dentro da própria ferramenta. Se o erro aparece no artefato, procure o botão de tentar corrigir com o Claude e clique nele para copiar os detalhes para uma mensagem nova e enviar; o Claude tenta o ajuste, sem garantia de resolução, e alguns erros pedem mais investigação. No Claude Code, o comando /bug registra problemas diretamente na sessão. O espaço público de problemas do projeto em https://github.com/anthropics/claude-code/issues é alternativa separada e pública, não o destino automático de cada relatório.
 
-A condição de confiança vem antes do encanto: algumas peças públicas, como apps e jogos, exibem aviso porque rodam código controlado pelo criador, e não pela Anthropic. Esse conteúdo é gerado por usuários, não verificado, e a Anthropic não se responsabiliza por ele; o criador ou outros usuários podem ver o que você enviar. Trate essas peças como arquivo de remetente desconhecido, use apenas o que você confia e reporte artefatos suspeitos ou que possam violar leis e políticas.
+A parte que vale entender é o que acompanha o envio. Entram dados de uso, como a aceitação ou a rejeição de um trecho de código, a conversa associada e o comentário escrito. A política oficial informa períodos limitados de retenção para informações sensíveis, além de acesso restrito aos dados de sessão e política contra usar esse retorno para treinar modelo. Antes de colar um dado no pedido, revise e retire informação sensível, código privado e credenciais, e não se apoie em promessa genérica de sigilo.
 
-Para os artefatos legados publicados a partir do chat em Free, Pro, Max e Ultra, o procedimento documentado de "Build on a published artifact" é separado da galeria: abra o artefato publicado, clique em Copy para copiar o código, inicie uma conversa nova, cole o código e descreva a mudança desejada, por exemplo, trocar as perguntas de um jogo de perguntas e respostas para outro tema e acrescentar um temporizador. Sua versão fica separada e nada do que você faz afeta o original.
+Os detalhes completos de privacidade ficam em https://code.claude.com/docs/en/data-usage, e o repositório remete os termos comerciais e a política de privacidade da Anthropic.
 
-Conta como legado o artefato criado em chat antes de 16 de setembro de 2026: ele continua abrindo, publicando e compartilhando, mas não é possível criar novos nesse formato. Não confunda com os live artifacts do Claude Cowork feitos antes de 19 de agosto de 2026, que continuam funcionando, mas não aceitam edição no lugar.
-
-Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
-
-## Exemplo completo: o relatório que você refaz toda semana
-
-Imagine que você refaz toda sexta o mesmo relatório de acompanhamento. Com a chave Create and edit files ligada, você cola os dados sintéticos da semana no Claude na web e pede explicitamente um artefato de documento. Como o texto se explica sozinho e será reutilizado fora da conversa, ele atende aos quatro critérios, e a janela abre ao lado. Se preferir já começar na estrutura certa, selecione Output e escolha Docs antes de enviar o pedido.
-
-Na revisão, você seleciona o parágrafo das conclusões, clica em Edit with Claude e pede para deixar a conclusão mais direta, corrigindo ali mesmo um número que você conferiu no painel original. Depois, para testar uma versão executiva mais curta sem perder a completa, manda uma mensagem nova pedindo outro artefato. Com as duas peças abertas, escolhe a que atende ao destino e usa Share > Export para baixar em PDF, que é o formato que a diretoria recebe. Como exportar não publica nada, você confere o arquivo baixado e só decide depois quem deve recebê-lo.
-
-Se essa rotina acontece no Claude Code e seu ambiente atende aos requisitos de publicação, você roda claude na pasta do projeto e pede um painel da sessão como artefato. Ele abre num link de página privada; na rodada seguinte, com dados sintéticos, você pede a atualização e confere se a página mudou no mesmo endereço, antes de qualquer compartilhamento externo. Na semana seguinte, para o relatório de conversa, o caminho é pedir a atualização na conversa ou criar uma cópia nova com o mesmo desenho: o armazenamento, se existir na peça, apenas guarda as entradas salvas.
-
-Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
-
-## Teste de pronto
-
-- [ ] Peça explicitamente um texto autocontido, tipicamente acima de 15 linhas, como artefato: a janela da peça abre ao lado da conversa no seu ambiente.
-- [ ] Abra claude.ai/artifacts (ou Your library) e selecione a aba Artifacts se houver abas: o item criado aparece na lista e pode ser reaberto, provando que você o reencontra fora da rolagem do chat.
-- [ ] Abra Share > Export (ou Artifact options > Export): o menu responde e oferece formatos compatíveis com o template, provando que a peça se comporta como objeto exportável e não como trecho solto de mensagem.
-- [ ] Marque um trecho e use Edit with Claude: A alteração entra no trecho indicado, e a revisão visual confirma que o restante do texto foi preservado.
-- [ ] Se o seu ambiente incluir a beta de pedir dentro do artefato, clique no ícone do Claude no canto, faça um pedido simples e use Undo: a versão salva muda e depois volta ao estado anterior.
-- [ ] Se testar a publicação no Claude Code com dados sintéticos e publicação inicialmente privada: a página abre em URL privada, uma segunda rodada de atualização aparece no mesmo endereço, e você confere o conteúdo final sem compartilhar com terceiros.
-- [ ] Se algo não abrir ao lado, volte a Settings > Capabilities, confirme Create and edit files ligada, verifique autorização da organização e compatibilidade do ambiente, e repita o pedido. Um caso positivo valida o caminho naquele ambiente, não transforma 15 linhas em lei universal nem cobre todos os templates e o Claude Code.
-
-Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
-
-## Quando algo quebra: corrija e relate sem vazar dados
-
-Se o erro aparece dentro da peça, procure o botão Try fixing with Claude perto da mensagem de erro. Ele copia os detalhes do erro para uma mensagem nova e envia ao Claude para diagnosticar e sugerir a correção; a tentativa não tem sucesso garantido, e alguns erros exigem mais investigação. No Claude Code, você pode reportar problemas de dentro da ferramenta com /bug, ou usar /feedback como caminho de comentário.
-
-A issue no GitHub (https://github.com/anthropics/claude-code/issues) é uma alternativa separada e pública, não o destino automático dos relatórios feitos por comando. Ao usar o Claude Code, são coletados dados de uso, como aceitação ou rejeição de trechos de código, dados da conversa associada e o comentário enviado por /bug. A política oficial informa prazos limitados de retenção para informações sensíveis, junto de salvaguardas como acesso restrito aos dados de sessão e política contra usar o feedback para treinar modelos.
-
-A escolha de treino da sua conta é outra configuração, distinta desse feedback: no ambiente de consumidor a pessoa pode optar por participar, e o comercial não usa por padrão, salvo autorização. Como os caminhos envolvem transcrição da conversa, o hábito seguro é o mesmo em qualquer um deles: antes de enviar, revise a mensagem e retire informações sensíveis, código privado e credenciais. Para detalhes completos, as referências são https://code.claude.com/docs/en/data-usage, os Commercial Terms of Service e a Privacy Policy da Anthropic.
+- Erro na peça: O botão de corrigir copia os detalhes para uma mensagem nova; revise o resultado, porque a correção não é garantida.
+- Bug do Claude Code: Registro pela própria sessão com /bug, ou GitHub issue.
+- Issue pública é alternativa aberta, não o destino automático do relatório.
+- Transcrições enviadas por esses caminhos ficam retidas por cinco anos, conforme a política oficial.
 
 ```
+Try fixing with Claude
 /bug
 /feedback
 ```
 
 Fonte: <https://github.com/anthropics/claude-code>
 
+## Exemplo completo: o relatório que você refaz toda semana
+
+![O caminho do relatório semanal: acender a chave, pedir o artefato, ajustar e exportar.](figuras/13-exemplo-completo-o-relatorio-que-voce-re.png)
+
+_O caminho do relatório semanal: acender a chave, pedir o artefato, ajustar e exportar._
+
+Imagine que existe um relatório semanal que você refaz do zero. Abra o menu de capacidades, acenda a chave de criar e editar arquivos e volte ao chat com o texto longo em mãos. Peça o relatório como artefato, descrevendo o que a peça deve conter. Se o conteúdo é autocontido e tipicamente passa de 15 linhas, a janela abre ao lado: ali você confere os números, ajusta o texto marcando o trecho e chamando o Claude naquele ponto, e exporta no formato que o destino pede.
+
+Na sequência, a peça entra na sua biblioteca, e é dali que você a reencontra na semana que vem. Se quiser mudar o desenho do relatório, mande uma mensagem nova e peça um artefato novo, para ter as duas versões abertas e comparar. Se quiser que a peça guarde as entradas digitadas, peça armazenamento pessoal quando cada pessoa deve ter o seu conjunto, e compartilhado quando o time trabalha sobre os mesmos números. Antes de compartilhar, veja quem pode abrir: a peça começa privada, e exportar é baixar arquivo, não publicar.
+
+Um ponto que costuma gerar expectativa errada: o armazenamento mantém as entradas que foram digitadas entre sessões.
+
+O mesmo movimento de reaproveitar existe para legacy artifacts publicados de um chat, em Free, Pro, Max e Ultra: abrir a peça, copiar o código para uma conversa nova e descrever a mudança. Imagine que o artefato é um jogo de perguntas: o pedido de adaptação é uma frase que troca o tema e acrescenta um limite de tempo, como no exemplo da documentação, que está no bloco abaixo.
+
+```
+Here's the code for a quiz game. Change the questions to be about movies and add a timer.
+```
+
+Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
+
+## Teste de pronto
+
+Escreva um pedido de coisa autocontida, tipicamente acima de 15 linhas, e peça que venha como artefato.
+
+- [ ] A janela abre ao lado da conversa: A peça foi criada como objeto, não como texto na rolagem.
+- [ ] O item aparece na biblioteca ao abrir a página de artefatos: você o reencontra amanhã.
+- [ ] O menu de exportação entrega o arquivo no formato previsto para aquele template.
+- [ ] No Claude Code, a página publicada muda no mesmo endereço quando você manda outra rodada, com dados sintéticos e publicação inicialmente privada.
+- [ ] Se nada abrir ao lado, confirme a chave de capacidades, a autorização do plano e a compatibilidade do ambiente; acenda a chave e repita o pedido.
+- [ ] Um caso que funciona não valida a régua de 15 linhas como regra universal, nem todos os templates, nem o Claude Code.
+
+Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
+
 ## Erros comuns e cuidados
 
-- Não trate "mais de 15 linhas" como gatilho automático nem como régua de elegibilidade para publicação, armazenamento ou conectores: no chat é uma extensão típica entre quatro critérios, e no Claude Code importa o ganho de visualização e interação.
-- Não espere que ligar Create and edit files garanta abertura de janela em todo pedido, nem que desligá-la impeça tudo: sem ela, o chat não cria nem edita artefato, mas projetos do Claude Design ainda podem ser movidos e abertos.
-- Antes de planejar a entrega em cima de um template ou botão, verifique disponibilidade: Sheets e Whiteboards estão em distribuição gradual, 3D Builds está em beta, e pedir o Claude de dentro do artefato e o Explore são betas com recortes de conta, plataforma e região.
-- Revise o lote de correções em vários arquivos Markdown antes de exportar: os pedidos entram na próxima mensagem e o Claude tenta aplicar tudo, sem garantir acerto e sem editar arquivos locais arbitrários.
-- Não edite uma mensagem antiga só para "ajustar o rumo" se ainda precisa das respostas seguintes: ela e tudo depois dela podem ser substituídos sem possibilidade de recuperação, e o Undo confirmado cobre as edições salvas na beta de edição dentro da peça, não um histórico completo universal.
-- Confira quem pode abrir antes de compartilhar: exportar baixa arquivo e não publica, artefatos começam privados, e em live sharing os destinatários veem resultados da conexão de quem compartilhou.
-- Não interprete armazenamento pessoal como sigilo absoluto, proprietário e Editors podem alterar a peça para ler o que foi salvo, e lembre que despublicar um artefato legado apaga definitivamente os dados armazenados.
-- Em mini apps que chamam o Claude, ausência de custo para quem publica não significa capacidade infinita, ausência de regras da organização ou existência de backend para serviços que dependem de servidor próprio.
+O erro mais frequente é tratar 15 linhas como corte automático. A régua tem quatro critérios qualitativos, e o tamanho é só a extensão típica de um conteúdo que se basta. O segundo erro é achar que a chave de capacidades é interruptor geral: sem ela o chat não cria nem edita artefato, mas projetos vindos do Claude Design seguem abrindo, e com ela ligada nem toda solicitação abre janela.
+
+- Fato: Os planos Free, Pro, Max, Ultra, Team e Enterprise trazem os artefatos. Hipótese a evitar: supor que todo recurso ligado a artefato está disponível em todo plano.
+- Sheets e Whiteboards estão em distribuição gradual e podem ainda não ter chegado à sua conta.
+- Motion fica restrito a Team e Enterprise; Data a Pro, Max, Ultra, Team e Enterprise; 3D Builds segue em beta em Pro, Max e Ultra.
+- Pedir de dentro do artefato é beta em algumas contas Pro, Max e Ultra, sem os apps de iOS e Android, e não roda em conversa anônima, artefato público, artefato compartilhado por convite de e-mail, Docs, planilha, quadro, dados e peça que use permissões do computador.
+- Editar mensagem anterior pode substituir aquela mensagem e tudo o que vem depois, e às vezes não há volta: prefira mensagem nova com artefato novo.
+- Publicar no Claude Code exige plano, login com conta do claude.ai, provedor Anthropic e superfície compatível; chave de API, gateway, credencial de nuvem, chaves gerenciadas pelo cliente, configuração regulamentada de saúde e política contrária ficam fora, e modo sem interface e SDK vêm desligados por padrão.
+- Exportar é baixar arquivo e não publica nada; a peça começa privada, então confira a audiência antes de usar link público, sobretudo em conteúdo de empresa.
+- Cada pessoa conecta os próprios apps, mesmo em artefato compartilhado ou publicado; na transmissão ao vivo quem recebe vê os resultados da conexão de quem compartilhou.
+- No armazenamento pessoal o proprietário ou um editor pode modificar a peça para ler o que foi salvo: não trate esse modo como espaço inacessível a qualquer pessoa.
+- No artefato antigo, despublicar apaga definitivamente os dados guardados, e a gravação só funciona depois de publicar.
+- Peças da galeria trazem código não verificado de quem as criou, e o criador ou outros usuários podem ver o que você envia: trate como arquivo de remetente desconhecido.
+- Feedback enviado pela ferramenta carrega dados de uso, conversa associada e comentário, com retenção de cinco anos das transcrições: limpe dado sensível, código privado e credencial antes de enviar.
+- Instalação por npm está marcada como depreciada no repositório, que exibe o selo Node.js 18+; use um dos métodos recomendados.
+- No teste do terminal, use dados sintéticos, mantenha a publicação inicialmente privada e confira o conteúdo final antes de qualquer compartilhamento com terceiros.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
 ## Glossário
 
-- Artefato: Peça produzida pelo Claude, documento, slides, design, código, página, painel ou ferramenta pequena, que abre separada da conversa e pode ser editada, reencontrada e compartilhada.
-- Autocontido (self-contained): Conteúdo que se entende sozinho, sem precisar voltar ao histórico da conversa para fazer sentido.
-- Template: Ponto de partida de um tipo de entregável, como Docs ou Slides; não é o modelo de inteligência artificial que responde.
-- Output: Seletor da caixa de mensagem, onde disponível, que escolhe o template do entregável antes da primeira resposta.
-- Create and edit files: Nome, no layout novo de configurações, da capacidade de execução de código na nuvem e criação de arquivos necessária para criar e editar artefatos no chat.
-- Artifacts (Your library): Página centralizada onde ficam salvos os artefatos que você criou; em alguns planos ela aparece como Your library.
-- Explore: Galeria beta de artefatos públicos que você pode abrir, usar e copiar para sua conta, respeitando o aviso de código não verificado.
-- Legado (legacy artifact): Artefato criado em conversa antes de 16 de setembro de 2026; continua abrindo, publicando e compartilhando, mas não aceita criação nova nesse formato.
-- Live artifact: Artefato vivo feito no Claude Cowork antes de 19 de agosto de 2026; continua funcionando, mas não aceita edição no lugar.
-- Live sharing: Transmissão ao vivo de um artefato em que quem compartilha aprova as consultas antes e os destinatários veem resultados vindos da conexão dele.
-- Armazenamento pessoal e compartilhado: Dois modos de guardar dados no artefato, separados por usuário, no primeiro; comuns a todos, no segundo.
-- Conector: Integração que permite ao Claude e ao artefato ler e escrever em apps externos, como Asana, Google Calendar e Slack, ou conectores personalizados.
-- CMEK e configurações HIPAA-ready: Configurações organizacionais, chaves gerenciadas pelo cliente e prontidão para dados de saúde regulamentados, que restringem publicação, uploads ou galeria.
-- Undo: Comando de desfazer que reverte edições salvas na beta de pedir ao Claude dentro do artefato, e também aparece no Claude Slides.
+- Artefato: Conteúdo que o Claude produz e que você mostraria para outra pessoa, com janela própria ao lado da conversa.
+- Create and edit files: Chave do menu de capacidades que libera ao Claude criar e editar artefatos dentro do chat.
+- Biblioteca (Your library): Página das peças que você criou; nome vale em Free, Pro, Max e Ultra, na web e no Desktop.
+- Template: Ponto de partida de peça, como Docs, Slides, Design, Sheets, Whiteboards, Data, Motion e 3D Builds, não o modelo de IA.
+- Output: Seletor da caixa de mensagem para escolher um template em qualquer conversa.
+- Artefato legado (antigo): Peça criada em conversa antes de 16 de setembro de 2026; continua abrindo, publicando e compartilhando, e não aceita criação nova nesse formato.
+- Artefato vivo: Peça feita no Cowork antes de 19 de agosto de 2026; continua funcionando, mas não aceita edição no lugar.
+- Conector: Ligação do artefato com um app já conectado ao Claude, como Asana, Google Calendar e Slack, ou um conector personalizado.
+- Transmissão ao vivo: Modo em que quem compartilha aprova as consultas antes, e quem recebe vê os resultados da conexão de quem compartilhou.
+- Armazenamento pessoal: Modo em que as entradas de cada pessoa ficam separadas dentro do artefato.
+- Armazenamento compartilhado: Modo em que todo mundo vê e mexe no mesmo conjunto de dados.
+- Mini app: Artefato que chama o Claude por dentro e roda na infraestrutura da Anthropic, com cada usuário entrando com a própria conta.
+- Surface (superfície): O lugar de onde você usa a ferramenta, como linha de comando, VS Code, nuvem ou programa de computador.
+- Chaves gerenciadas pelo cliente: Esquema de criptografia em que a organização guarda as próprias chaves, condição que fica fora da publicação de sessão.
+- Widgets de tela inicial: Peças em beta nos apps móveis que usam conectores e guardam no próprio aparelho o que você digita.
+- Explore: Página em beta com artefatos públicos que você pode abrir, usar e copiar para criar a sua versão.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
 ## Plano de 7 dias
 
-- Dia 1: Abra Settings > Capabilities e confirme Create and edit files ligada; faça o teste pedindo um texto autocontido como artefato e verifique a janela ao lado.
-- Dia 2: Abra claude.ai/artifacts, encontre a peça na biblioteca (ou Your library, aba Artifacts) e pratique começar uma segunda peça por New ou pelo seletor Output.
-- Dia 3: Edite a peça de dois jeitos, direto no objeto e com Edit with Claude num trecho marcado, revisando o texto antes de exportar.
-- Dia 4: Crie uma direção alternativa mandando mensagem nova e pedindo um artefato novo; compare as duas versões e use Share > Export no formato do seu destino.
-- Dia 5: Se tiver Claude Code elegível e autenticado com /login, rode claude na pasta do projeto, peça um artefato de painel com dados sintéticos e confira a atualização na mesma URL privada; se não tiver, revise os formatos de exportação dos templates disponíveis para a sua conta.
-- Dia 6: Experimente, apenas com dados de teste e sem dados confidenciais, as capacidades do seu plano, aprovação de apps conectados ou criação de um rastreador com armazenamento, conferindo o modo pessoal ou compartilhado e quem pode editar.
-- Dia 7: Percorra o Explore na web observando os avisos de código do criador sem enviar dados pessoais e transforme o relatório semanal real em artefato, conferindo números, audiência e exportação.
-
-```
-/login
-```
+- Dia 1: Abra o menu de capacidades, acenda a chave de criar e editar arquivos e confirme que ela aparece ligada.
+- Dia 2: Com um texto longo, peça um entregável como artefato, confira a janela ao lado, abra a página de artefatos e localize a peça.
+- Dia 3: Clique New no topo da página; comece por Docs ou Slides, edite direto no objeto e exporte.
+- Dia 4: Na caixa de mensagem, use Output para ancorar o pedido num template e compare a barra de ferramentas com a do dia 3.
+- Dia 5: Marque um trecho e clique Edit with Claude; se disponível na sua conta, peça uma mudança de dentro da artefato e teste o desfazer.
+- Dia 6: Mande mensagem nova pedindo artefato novo para outra direção e mantenha as duas versões abertas lado a lado.
+- Dia 7: No diretório do projeto, rode claude, peça um painel de dados sintéticos como artefato e confirme que a página atualiza no mesmo endereço.
 
 Fonte: <https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them>
 
 ## Para onde ir depois
 
-Pratique primeiro o ciclo completo num único entregável real e de baixo risco: criar ou abrir por template, editar num trecho marcado, guardar uma segunda direção em outro artefato e exportar no formato que o destinatário já usa. Esse ciclo é o que entrega ganho imediato, sem depender de beta.
+Os três endereços abaixo são onde cada bloco desta apostila está documentado na origem: a peça no chat, a publicação pelo terminal e a administração em time e empresa.
 
-Quando ele estiver firme, avance em camadas: primeiro conectores e armazenamento com dados de teste, sempre conferindo quem aprova, quem pode editar e qual modo de armazenamento está ativo; depois publicação no Claude Code, somente se plano, autenticação, provedor e superfície estiverem elegíveis; e por último mini apps com Claude, deixando claro a quem você compartilha como o consumo entra no plano de cada pessoa.
+- Central de Ajuda do Claude, para artefatos no chat, templates, armazenamento e galeria: https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+- Documentação de artefatos no Claude Code, para publicação de sessão, disponibilidade e recuperação da peça: https://code.claude.com/docs/en/artifacts
+- Visão geral do Claude Code, para o produto e seus modos de uso: https://code.claude.com/docs/en/overview
+- Instalação e remoção do Claude Code, com as opções além dos comandos recomendados: https://code.claude.com/docs/en/setup
+- Repositório oficial, com métodos recomendados e o caminho deprecado: https://github.com/anthropics/claude-code
+- Guia de administração de artefatos em Team e Enterprise, para quem libera ou desliga recursos por organização: https://support.claude.com/en/articles/16994751
+- Política de uso de dados do Claude Code, antes de enviar qualquer relatório: https://code.claude.com/docs/en/data-usage
+- Prática recomendada: Escolha um entregável recorrente, transforme em artefato e teste os três pontos de controle antes de usar o recurso com dado real.
 
-Mantenha à mão as referências oficiais para conferir mudanças de interface, disponibilidade e políticas: a página de artefatos na Central de Ajuda, o guia de administração para Team e Enterprise, a documentação de artefatos do Claude Code e a política de uso de dados do Claude Code.
-
-Fonte: <https://code.claude.com/docs/en/data-usage>
+Fonte: <https://code.claude.com/docs/en/overview>
 
 ## Além do vídeo
 
-- Navegação completa do Claude Slides por teclado e leitor de tela: F6 (ou Ctrl+F6 no Windows) e Shift+F6 movem entre áreas do editor, Return/Enter entra no slide, grupo ou caixa de texto, Tab e Shift+Tab circulam entre objetos, Escape sai da edição mantendo a mudança e Delete ou Backspace numa miniatura apaga o slide na hora (Ctrl+Z desfaz).
-- Atalhos de apresentação e inserção no Slides: setas, Page Up/Page Down ou Espaço avançam e voltam slides durante a apresentação (teclas 1 a 9 saltam para o slide correspondente, F alterna tela cheia e Escape encerra); fora da digitação, T insere caixa de texto e R, Shift+R, O, D inserem formas.
-- Detalhes de acessibilidade e visão geral do Slides: a visão Canvas, que mostra todos os slides de uma vez, não oferece conteúdo para o leitor de tela, usa-se a lista de miniaturas; e nas versões 150 a 152 do Chrome e no Claude Desktop o VoiceOver não lê o texto enquanto você digita ou percorre uma caixa no slide, recomendando-se Chrome 153 ou posterior.
-- Ao desligar Artifacts em Organization settings > Artifacts, ninguém da organização consegue abrir, editar, baixar ou compartilhar os artefatos da organização, inclusive o autor, e os links já compartilhados param de funcionar até religar, sem que nada seja apagado; artefatos legados e live artifacts e links de arquivos de chat ou Cowork seguem funcionando. Para mexer nessa configuração, é preciso ser Owner, Primary Owner ou ter papel customizado com permissões administrativas adequadas (Enterprise).
-- O sistema de design pode ser usado em designs e apresentações: cores, fontes e componentes configurados uma vez são aproveitados pelo Claude em trabalhos novos de Design e Slides.
-- Na biblioteca de planos Pro, Max e Ultra, também ficam reunidas animações interativas (beta) que o Claude mostra nos chats.
-- Os plugins oficiais do Claude Code são desenvolvidos no repositório claude-plugins-official, separado do repositório principal da ferramenta.
+- O editor do Claude Slides por teclado é dividido em áreas: barra de ferramentas no topo, o slide em edição, uma barra de formatação flutuante, a lista de miniaturas e o painel de propriedades, com F6 e Shift+F6 para saltar entre elas e Cmd+F6 ou Ctrl+F6 como alternativa.
+- Na tabela de atalhos de edição, o Windows usa Ctrl+D para duplicar o objeto ou a slide, Ctrl+Z para desfazer, e as chaves [ e ] para trazer para frente ou enviar para trás objetos fora do layout.
+- Para apresentar pelo teclado: Tab até Present, Return para abrir o menu, seta direita ou Espaço para avançar, seta esquerda para voltar e Escape para encerrar, com a foco voltando a Present no fim.
+- Nas miniaturas, Delete ou Backspace apaga a slide imediatamente, o menu da slide inclui duplicar, adicionar depois, mover para a esquerda, mover para a direita, pular e apagar, e uma apresentação mantém ao menos uma slide.
+- A visão Canvas, que mostra todas as slides de uma vez, não oferece nada para um leitor de tela ler; a orientação recomendada é usar a lista de miniaturas.
+- Nas versões do Chrome 150 a 152, e no Claude Desktop, o VoiceOver não lê o texto ao digitar ou navegar numa caixa de texto da slide; a orientação é usar Chrome 153 ou mais recente.
+- Os objetos que fazem parte do layout do slide não se movem pelas setas; a saída documentada é pedir ao Claude para mover.
+- Os plugins oficiais do Claude Code são desenvolvidos no repositório claude-plugins-official.
+- Há um espaço de conversa da comunidade de desenvolvedores do Claude, o Claude Developers Discord, em https://anthropic.com/discord.
+- A seção de privacidade do Claude Code remete aos Commercial Terms of Service e à Privacy Policy da Anthropic.
+- A orientação oficial inclui denunciar artefatos suspeitos ou que possam violar leis ou políticas.
+- Em Pro, Max e Ultra, a biblioteca inclui animações interativas em beta que o Claude mostra nas conversas, e os widgets de tela inicial podem enviar o que você digitou ao Claude, a um app conectado ou a um site autorizado.
