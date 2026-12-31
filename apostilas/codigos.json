@@ -5060,6 +5060,13 @@
   "rel": "apostilas/noticias/2026-12/MMVAX",
   "titulo": "Rode seu prompt velho no Nano Banana 3"
  },
+ "MMVWM": {
+  "data": "2026-12-31",
+  "formato": "noticia",
+  "pdf": "2026-12-31-sagemaker-ai-assume-o-load-test-que-o-seu-time-fazia-a-mao-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MMVWM",
+  "titulo": "SageMaker AI assume o load test que o seu time fazia à mão"
+ },
  "MMWGB": {
   "data": "2026-12-27",
   "formato": "reportagem",

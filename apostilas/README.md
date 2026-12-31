@@ -16,6 +16,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: DSH Go: mude o rumo do agente por voz no meio da tarefa | reportagens | [md](reportagens/2026-12/M53XG/apostila.md) · [pdf](reportagens/2026-12/M53XG/apostila.pdf) |
 | 2026-12-31: Fundação OpenAI: US$ 1 bilhão prometido antes do prazo | noticias | [md](noticias/2026-12/MW5L3/apostila.md) · [pdf](noticias/2026-12/MW5L3/apostila.pdf) |
 | 2026-12-31: OpenAI desenha chip próprio, e a Oracle anuncia a compra | noticias | [md](noticias/2026-12/MVMHV/apostila.md) · [pdf](noticias/2026-12/MVMHV/apostila.pdf) |
+| 2026-12-31: SageMaker AI assume o load test que o seu time fazia à mão | noticias | [md](noticias/2026-12/MMVWM/apostila.md) · [pdf](noticias/2026-12/MMVWM/apostila.pdf) |
 | 2026-12-31: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
 | 2026-12-31: Trump não assinou a lei da Nvidia — e ela vai valer mesmo assim | noticias | [md](noticias/2026-12/M76CN/apostila.md) · [pdf](noticias/2026-12/M76CN/apostila.pdf) |
 | 2026-12-31: Dropbox ganhou horas de revisão sem abrir mão da aprovação | noticias | [md](noticias/2026-12/M3CXV/apostila.md) · [pdf](noticias/2026-12/M3CXV/apostila.pdf) |
