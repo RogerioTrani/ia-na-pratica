@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
+| 2026-12-31: Troque o pedido no chat por uma fila no Claude Code | reportagens | [md](reportagens/2026-12/MVMRF/apostila.md) · [pdf](reportagens/2026-12/MVMRF/apostila.pdf) |
 | 2026-12-31: Convex reúne três peças do back-end no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-31: Git: exemplo de 10 a 3 mil PRs por dia em um repositório | reportagens | [md](reportagens/2026-12/MRR2E/apostila.md) · [pdf](reportagens/2026-12/MRR2E/apostila.pdf) |
 | 2026-12-31: Blood: 0,2 segundo para checar 1 linha em 3,6 milhões | reportagens | [md](reportagens/2026-12/MQRBT/apostila.md) · [pdf](reportagens/2026-12/MQRBT/apostila.pdf) |

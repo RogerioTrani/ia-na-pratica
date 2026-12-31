@@ -6271,6 +6271,13 @@
   "rel": "apostilas/noticias/2026-12/MVMHV",
   "titulo": "OpenAI desenha chip próprio, e a Oracle anuncia a compra"
  },
+ "MVMRF": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-troque-o-pedido-no-chat-por-uma-fila-no-claude-code-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MVMRF",
+  "titulo": "Troque o pedido no chat por uma fila no Claude Code"
+ },
  "MVU2Y": {
   "data": "2026-12-14",
   "formato": "tutorial",
