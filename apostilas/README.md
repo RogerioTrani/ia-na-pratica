@@ -5,6 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
+| 2026-12-31: Claude: o método do CEO da Anthropic para revisar decisões | reportagens | [md](reportagens/2026-12/MZYXV/apostila.md) · [pdf](reportagens/2026-12/MZYXV/apostila.pdf) |
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
 | 2026-12-31: Troque o pedido no chat por uma fila no Claude Code | reportagens | [md](reportagens/2026-12/MVMRF/apostila.md) · [pdf](reportagens/2026-12/MVMRF/apostila.pdf) |
 | 2026-12-31: Troque a Alexa pelo Home Assistant com um cabo no Echo Dot | reportagens | [md](reportagens/2026-12/MV9AH/apostila.md) · [pdf](reportagens/2026-12/MV9AH/apostila.pdf) |

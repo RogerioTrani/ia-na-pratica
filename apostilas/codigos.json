@@ -6844,5 +6844,12 @@
   "pdf": "2026-12-14-sua-pesquisa-de-criptografia-com-ia-pode-exigir-credencial-material.pdf",
   "rel": "apostilas/noticias/2026-12/MZXQ7",
   "titulo": "Sua pesquisa de criptografia com IA pode exigir credencial"
+ },
+ "MZYXV": {
+  "data": "2026-12-31",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-claude-o-metodo-do-ceo-da-anthropic-para-revisar-decisoes-material.pdf",
+  "rel": "apostilas/reportagens/2026-12/MZYXV",
+  "titulo": "Claude: o método do CEO da Anthropic para revisar decisões"
  }
 }
