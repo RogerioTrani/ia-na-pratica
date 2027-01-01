@@ -14,6 +14,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
 | 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2027-01/MH47U/apostila.md) · [pdf](noticias/2027-01/MH47U/apostila.pdf) |
 | 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2026-12/MH47U/apostila.md) · [pdf](noticias/2026-12/MH47U/apostila.pdf) |
+| 2027-01-01: A SpaceX ajustou o Grok com respostas do Claude por mais de um ano | noticias | [md](noticias/2027-01/AXCTU/apostila.md) · [pdf](noticias/2027-01/AXCTU/apostila.pdf) |
 | 2027-01-01: Google: hackers copiaram o código de 2 modelos | noticias | [md](noticias/2027-01/ANYS7/apostila.md) · [pdf](noticias/2027-01/ANYS7/apostila.pdf) |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
 | 2026-12-31: Claude: o método do CEO da Anthropic para revisar decisões | reportagens | [md](reportagens/2026-12/MZYXV/apostila.md) · [pdf](reportagens/2026-12/MZYXV/apostila.pdf) |

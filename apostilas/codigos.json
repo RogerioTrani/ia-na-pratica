@@ -41,6 +41,13 @@
   "rel": "apostilas/tutoriais/2027-01/AQ6PV",
   "titulo": "Reels pronto em cerca de 1 hora no chat do Claude, pelo celular"
  },
+ "AXCTU": {
+  "data": "2027-01-01",
+  "formato": "noticia",
+  "pdf": "2027-01-01-a-spacex-ajustou-o-grok-com-respostas-do-claude-por-mais-de--material.pdf",
+  "rel": "apostilas/noticias/2027-01/AXCTU",
+  "titulo": "A SpaceX ajustou o Grok com respostas do Claude por mais de um ano"
+ },
  "AZKQ7": {
   "data": "2027-01-01",
   "formato": "tutorial",
