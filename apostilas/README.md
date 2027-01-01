@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: Google Maps: por que a sua rota escolhe minutos, não quilômetros | reportagens | [md](reportagens/2027-01/AMM5H/apostila.md) · [pdf](reportagens/2027-01/AMM5H/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
 | 2027-01-01: Qwen4 de graça fez seu site de colorir em 8 minutos | reportagens | [md](reportagens/2027-01/ADA2L/apostila.md) · [pdf](reportagens/2027-01/ADA2L/apostila.pdf) |
+| 2027-01-01: GLM 5.2 roda no seu PC com a internet caída | reportagens | [md](reportagens/2027-01/A6DV2/apostila.md) · [pdf](reportagens/2027-01/A6DV2/apostila.pdf) |
 | 2027-01-01: 10 minutos no Claude e já querem desconto | reportagens | [md](reportagens/2027-01/A3526/apostila.md) · [pdf](reportagens/2027-01/A3526/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2027-01/MLCTJ/apostila.md) · [pdf](noticias/2027-01/MLCTJ/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
