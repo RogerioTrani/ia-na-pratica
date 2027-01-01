@@ -13,6 +13,13 @@
   "rel": "apostilas/reportagens/2027-01/ALSPX",
   "titulo": "Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho"
  },
+ "ANYS7": {
+  "data": "2027-01-01",
+  "formato": "noticia",
+  "pdf": "2027-01-01-google-hackers-copiaram-o-codigo-de-2-modelos-material.pdf",
+  "rel": "apostilas/noticias/2027-01/ANYS7",
+  "titulo": "Google: hackers copiaram o código de 2 modelos"
+ },
  "APJC7": {
   "data": "2027-01-01",
   "formato": "reportagem",

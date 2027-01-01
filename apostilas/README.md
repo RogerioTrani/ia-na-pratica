@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) |
 | 2027-01-01: LM Studio: você descobre se o modelo cabe antes do download | reportagens | [md](reportagens/2027-01/APJC7/apostila.md) · [pdf](reportagens/2027-01/APJC7/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
+| 2027-01-01: Google: hackers copiaram o código de 2 modelos | noticias | [md](noticias/2027-01/ANYS7/apostila.md) · [pdf](noticias/2027-01/ANYS7/apostila.pdf) |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
 | 2026-12-31: Claude: o método do CEO da Anthropic para revisar decisões | reportagens | [md](reportagens/2026-12/MZYXV/apostila.md) · [pdf](reportagens/2026-12/MZYXV/apostila.pdf) |
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
