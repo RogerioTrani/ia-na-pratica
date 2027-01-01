@@ -20,6 +20,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2027-01/MH47U/apostila.md) · [pdf](noticias/2027-01/MH47U/apostila.pdf) |
 | 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2026-12/MH47U/apostila.md) · [pdf](noticias/2026-12/MH47U/apostila.pdf) |
 | 2027-01-01: A SpaceX ajustou o Grok com respostas do Claude por mais de um ano | noticias | [md](noticias/2027-01/AXCTU/apostila.md) · [pdf](noticias/2027-01/AXCTU/apostila.pdf) |
+| 2027-01-01: Claude montou estoque do zero em Blood, da Anomaly | noticias | [md](noticias/2027-01/AW9EN/apostila.md) · [pdf](noticias/2027-01/AW9EN/apostila.pdf) |
 | 2027-01-01: Você paga pelo Claude. Ação: mexiam no seu PC sem aviso | noticias | [md](noticias/2027-01/AW3ZX/apostila.md) · [pdf](noticias/2027-01/AW3ZX/apostila.pdf) |
 | 2027-01-01: O Dory2.0 de 4 bilhões da NVIDIA acerta mais sem crescer | noticias | [md](noticias/2027-01/AVXPX/apostila.md) · [pdf](noticias/2027-01/AVXPX/apostila.pdf) |
 | 2027-01-01: Google: hackers copiaram o código de 2 modelos | noticias | [md](noticias/2027-01/ANYS7/apostila.md) · [pdf](noticias/2027-01/ANYS7/apostila.pdf) |
