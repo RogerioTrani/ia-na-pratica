@@ -20,6 +20,13 @@
   "rel": "apostilas/tutoriais/2027-01/AF59P",
   "titulo": "Claude Code no AgentCore: validei as 4 funções em 6 chamadas"
  },
+ "AG4P3": {
+  "data": "2027-01-01",
+  "formato": "noticia",
+  "pdf": "2027-01-01-qwen-audio-4-live-segura-sua-fala-e-a-tarefa-fica-atras-material.pdf",
+  "rel": "apostilas/noticias/2027-01/AG4P3",
+  "titulo": "Qwen-Audio-4 Live segura sua fala e a tarefa fica atrás"
+ },
  "ALSPX": {
   "data": "2027-01-01",
   "formato": "reportagem",
