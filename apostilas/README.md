@@ -11,6 +11,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: Troque a Alexa pelo Home Assistant com um cabo no Echo Dot | reportagens | [md](reportagens/2026-12/MV9AH/apostila.md) · [pdf](reportagens/2026-12/MV9AH/apostila.pdf) |
 | 2026-12-31: Convex reúne três peças do back-end no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-31: Git: exemplo de 10 a 3 mil PRs por dia em um repositório | reportagens | [md](reportagens/2026-12/MRR2E/apostila.md) · [pdf](reportagens/2026-12/MRR2E/apostila.pdf) |
+| 2026-12-31: Fooocus gera imagem no seu PC de graça, offline e sem mensalidade | reportagens | [md](reportagens/2026-12/MR84C/apostila.md) · [pdf](reportagens/2026-12/MR84C/apostila.pdf) |
 | 2026-12-31: Blood: 0,2 segundo para checar 1 linha em 3,6 milhões | reportagens | [md](reportagens/2026-12/MQRBT/apostila.md) · [pdf](reportagens/2026-12/MQRBT/apostila.pdf) |
 | 2026-12-31: GLM-5.4 escreve o script que pode editar seu vídeo | reportagens | [md](reportagens/2026-12/MMYVX/apostila.md) · [pdf](reportagens/2026-12/MMYVX/apostila.pdf) |
 | 2026-12-31: Tendências de IA para 2027, segundo a Microsoft | reportagens | [md](reportagens/2026-12/MJWL7/apostila.md) · [pdf](reportagens/2026-12/MJWL7/apostila.pdf) |
