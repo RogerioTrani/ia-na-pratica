@@ -8,6 +8,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) |
 | 2027-01-01: LM Studio: você descobre se o modelo cabe antes do download | reportagens | [md](reportagens/2027-01/APJC7/apostila.md) · [pdf](reportagens/2027-01/APJC7/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
+| 2027-01-01: Qwen4 de graça fez seu site de colorir em 8 minutos | reportagens | [md](reportagens/2027-01/ADA2L/apostila.md) · [pdf](reportagens/2027-01/ADA2L/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2027-01/MLCTJ/apostila.md) · [pdf](noticias/2027-01/MLCTJ/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
 | 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2027-01/MH47U/apostila.md) · [pdf](noticias/2027-01/MH47U/apostila.pdf) |
