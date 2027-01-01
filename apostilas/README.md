@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: Claude Code no AgentCore: validei as 4 funções em 6 chamadas | tutoriais | [md](tutoriais/2027-01/AF59P/apostila.md) · [pdf](tutoriais/2027-01/AF59P/apostila.pdf) |
 | 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) · [pdf](tutoriais/2027-01/A4CTA/apostila.pdf) |
 | 2027-01-01: LM Studio: você descobre se o modelo cabe antes do download | reportagens | [md](reportagens/2027-01/APJC7/apostila.md) · [pdf](reportagens/2027-01/APJC7/apostila.pdf) |
+| 2027-01-01: Google Maps: por que a sua rota escolhe minutos, não quilômetros | reportagens | [md](reportagens/2027-01/AMM5H/apostila.md) · [pdf](reportagens/2027-01/AMM5H/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
 | 2027-01-01: Qwen4 de graça fez seu site de colorir em 8 minutos | reportagens | [md](reportagens/2027-01/ADA2L/apostila.md) · [pdf](reportagens/2027-01/ADA2L/apostila.pdf) |
 | 2027-01-01: 10 minutos no Claude e já querem desconto | reportagens | [md](reportagens/2027-01/A3526/apostila.md) · [pdf](reportagens/2027-01/A3526/apostila.pdf) |
