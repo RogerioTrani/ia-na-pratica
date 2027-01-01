@@ -1,4 +1,11 @@
 {
+ "A3526": {
+  "data": "2027-01-01",
+  "formato": "reportagem",
+  "pdf": "2027-01-01-10-minutos-no-claude-e-ja-querem-desconto-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/A3526",
+  "titulo": "10 minutos no Claude e já querem desconto"
+ },
  "A4CTA": {
   "data": "2027-01-01",
   "formato": "tutorial",
