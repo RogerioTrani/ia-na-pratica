@@ -9,6 +9,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: A CRA pode barrar seu produto na Europa, não só multar | reportagens | [md](reportagens/2026-12/MXDM4/apostila.md) · [pdf](reportagens/2026-12/MXDM4/apostila.pdf) |
 | 2026-12-31: Troque o pedido no chat por uma fila no Claude Code | reportagens | [md](reportagens/2026-12/MVMRF/apostila.md) · [pdf](reportagens/2026-12/MVMRF/apostila.pdf) |
 | 2026-12-31: Troque a Alexa pelo Home Assistant com um cabo no Echo Dot | reportagens | [md](reportagens/2026-12/MV9AH/apostila.md) · [pdf](reportagens/2026-12/MV9AH/apostila.pdf) |
+| 2026-12-31: Qwythos 9B fez o app de notas inteiro na sua placa | reportagens | [md](reportagens/2026-12/MV8WH/apostila.md) · [pdf](reportagens/2026-12/MV8WH/apostila.pdf) |
 | 2026-12-31: Convex reúne três peças do back-end no plano grátis | reportagens | [md](reportagens/2026-12/MS4YQ/apostila.md) · [pdf](reportagens/2026-12/MS4YQ/apostila.pdf) |
 | 2026-12-31: Git: exemplo de 10 a 3 mil PRs por dia em um repositório | reportagens | [md](reportagens/2026-12/MRR2E/apostila.md) · [pdf](reportagens/2026-12/MRR2E/apostila.pdf) |
 | 2026-12-31: Fooocus gera imagem no seu PC de graça, offline e sem mensalidade | reportagens | [md](reportagens/2026-12/MR84C/apostila.md) · [pdf](reportagens/2026-12/MR84C/apostila.pdf) |
