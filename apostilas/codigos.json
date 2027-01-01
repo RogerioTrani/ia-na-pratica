@@ -1,4 +1,11 @@
 {
+ "A4CTA": {
+  "data": "2027-01-01",
+  "formato": "tutorial",
+  "pdf": "",
+  "rel": "apostilas/tutoriais/2027-01/A4CTA",
+  "titulo": "AgentCore conecta a segurança que você já paga aos seus agentes"
+ },
  "ALSPX": {
   "data": "2027-01-01",
   "formato": "reportagem",
