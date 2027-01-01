@@ -1,4 +1,11 @@
 {
+ "ALSPX": {
+  "data": "2027-01-01",
+  "formato": "reportagem",
+  "pdf": "2026-12-31-alex-albert-6-passos-para-o-claude-opus-5-6-rodar-sozinho-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/ALSPX",
+  "titulo": "Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho"
+ },
  "L249T": {
   "data": "2026-11-23",
   "formato": "noticia",
