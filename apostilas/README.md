@@ -10,6 +10,8 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2027-01/MLCTJ/apostila.md) · [pdf](noticias/2027-01/MLCTJ/apostila.pdf) |
 | 2027-01-01: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
+| 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2027-01/MH47U/apostila.md) · [pdf](noticias/2027-01/MH47U/apostila.pdf) |
+| 2027-01-01: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2026-12/MH47U/apostila.md) · [pdf](noticias/2026-12/MH47U/apostila.pdf) |
 | 2027-01-01: Google: hackers copiaram o código de 2 modelos | noticias | [md](noticias/2027-01/ANYS7/apostila.md) · [pdf](noticias/2027-01/ANYS7/apostila.pdf) |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
 | 2026-12-31: Claude: o método do CEO da Anthropic para revisar decisões | reportagens | [md](reportagens/2026-12/MZYXV/apostila.md) · [pdf](reportagens/2026-12/MZYXV/apostila.pdf) |
@@ -31,7 +33,6 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: OpenAI desenha chip próprio, e a Oracle anuncia a compra | noticias | [md](noticias/2026-12/MVMHV/apostila.md) · [pdf](noticias/2026-12/MVMHV/apostila.pdf) |
 | 2026-12-31: SageMaker AI assume o load test que o seu time fazia à mão | noticias | [md](noticias/2026-12/MMVWM/apostila.md) · [pdf](noticias/2026-12/MMVWM/apostila.pdf) |
 | 2026-12-31: SpaceX usou respostas do concorrente Claude para treinar o Grok | noticias | [md](noticias/2026-12/MHVRU/apostila.md) · [pdf](noticias/2026-12/MHVRU/apostila.pdf) |
-| 2026-12-31: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2026-12/MH47U/apostila.md) · [pdf](noticias/2026-12/MH47U/apostila.pdf) |
 | 2026-12-31: Trump não assinou a lei da Nvidia — e ela vai valer mesmo assim | noticias | [md](noticias/2026-12/M76CN/apostila.md) · [pdf](noticias/2026-12/M76CN/apostila.pdf) |
 | 2026-12-31: Dropbox ganhou horas de revisão sem abrir mão da aprovação | noticias | [md](noticias/2026-12/M3CXV/apostila.md) · [pdf](noticias/2026-12/M3CXV/apostila.pdf) |
 | 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
