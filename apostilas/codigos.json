@@ -97,6 +97,13 @@
   "rel": "apostilas/noticias/2027-01/AXCTU",
   "titulo": "A SpaceX ajustou o Grok com respostas do Claude por mais de um ano"
  },
+ "AXQYK": {
+  "data": "2027-01-01",
+  "formato": "reportagem",
+  "pdf": "2027-01-01-lm-studio-tarefa-fixa-rende-mais-que-um-ano-de-chats-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/AXQYK",
+  "titulo": "LM Studio: tarefa fixa rende mais que um ano de chats"
+ },
  "AZKQ7": {
   "data": "2027-01-01",
   "formato": "tutorial",
