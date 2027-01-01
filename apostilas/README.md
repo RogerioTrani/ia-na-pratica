@@ -5,7 +5,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
 | 2027-01-01: FCC: 1,3 bilhão de tokens grátis no seu Claude Code | tutoriais | [md](tutoriais/2027-01/AZKQ7/apostila.md) · [pdf](tutoriais/2027-01/AZKQ7/apostila.pdf) |
-| 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) |
+| 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) · [pdf](tutoriais/2027-01/A4CTA/apostila.pdf) |
 | 2027-01-01: LM Studio: você descobre se o modelo cabe antes do download | reportagens | [md](reportagens/2027-01/APJC7/apostila.md) · [pdf](reportagens/2027-01/APJC7/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
 | 2027-01-01: Qwen4 de graça fez seu site de colorir em 8 minutos | reportagens | [md](reportagens/2027-01/ADA2L/apostila.md) · [pdf](reportagens/2027-01/ADA2L/apostila.pdf) |
