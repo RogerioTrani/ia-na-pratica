@@ -13,6 +13,13 @@
   "rel": "apostilas/reportagens/2027-01/ADA2L",
   "titulo": "Qwen4 de graça fez seu site de colorir em 8 minutos"
  },
+ "AF59P": {
+  "data": "2027-01-01",
+  "formato": "tutorial",
+  "pdf": "2027-01-01-claude-code-no-agentcore-validei-as-4-funcoes-em-6-chamadas-material.pdf",
+  "rel": "apostilas/tutoriais/2027-01/AF59P",
+  "titulo": "Claude Code no AgentCore: validei as 4 funções em 6 chamadas"
+ },
  "ALSPX": {
   "data": "2027-01-01",
   "formato": "reportagem",
