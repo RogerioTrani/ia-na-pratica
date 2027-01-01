@@ -4423,6 +4423,13 @@
   "rel": "apostilas/noticias/2026-12/MHUXG",
   "titulo": "Claude 5.6 saiu hoje e encarou 1.048 correções"
  },
+ "MHVRU": {
+  "data": "2026-12-31",
+  "formato": "noticia",
+  "pdf": "2026-12-31-spacex-usou-respostas-do-concorrente-claude-para-treinar-o-g-material.pdf",
+  "rel": "apostilas/noticias/2026-12/MHVRU",
+  "titulo": "SpaceX usou respostas do concorrente Claude para treinar o Grok"
+ },
  "MHX2X": {
   "data": "2026-12-18",
   "formato": "noticia",
