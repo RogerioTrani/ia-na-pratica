@@ -25,6 +25,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2026-12-31: SageMaker AI assume o load test que o seu time fazia à mão | noticias | [md](noticias/2026-12/MMVWM/apostila.md) · [pdf](noticias/2026-12/MMVWM/apostila.pdf) |
 | 2026-12-31: Sua tabela vira o catálogo inteiro no raea | noticias | [md](noticias/2026-12/MLCTJ/apostila.md) · [pdf](noticias/2026-12/MLCTJ/apostila.pdf) |
 | 2026-12-31: SpaceX usou respostas do concorrente Claude para treinar o Grok | noticias | [md](noticias/2026-12/MHVRU/apostila.md) · [pdf](noticias/2026-12/MHVRU/apostila.pdf) |
+| 2026-12-31: GPT-Ada: você mexe na câmera sem desfazer o cenário | noticias | [md](noticias/2026-12/MH47U/apostila.md) · [pdf](noticias/2026-12/MH47U/apostila.pdf) |
 | 2026-12-31: Trump não assinou a lei da Nvidia — e ela vai valer mesmo assim | noticias | [md](noticias/2026-12/M76CN/apostila.md) · [pdf](noticias/2026-12/M76CN/apostila.pdf) |
 | 2026-12-31: Dropbox ganhou horas de revisão sem abrir mão da aprovação | noticias | [md](noticias/2026-12/M3CXV/apostila.md) · [pdf](noticias/2026-12/M3CXV/apostila.pdf) |
 | 2026-12-30: Artefato no Claude: passou de 15 linhas, sai do chat | tutoriais | [md](tutoriais/2026-12/MNMK4/apostila.md) · [pdf](tutoriais/2026-12/MNMK4/apostila.pdf) |
