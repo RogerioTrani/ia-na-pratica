@@ -25,6 +25,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: O Dory2.0 de 4 bilhões da NVIDIA acerta mais sem crescer | noticias | [md](noticias/2027-01/AVXPX/apostila.md) · [pdf](noticias/2027-01/AVXPX/apostila.pdf) |
 | 2027-01-01: Google: hackers copiaram o código de 2 modelos | noticias | [md](noticias/2027-01/ANYS7/apostila.md) · [pdf](noticias/2027-01/ANYS7/apostila.pdf) |
 | 2027-01-01: GroovaMusic: frase de estilo e letra viram canção | noticias | [md](noticias/2027-01/ALS42/apostila.md) · [pdf](noticias/2027-01/ALS42/apostila.pdf) |
+| 2027-01-01: Agnes 3.1 Pro: o arquivo certo depende da memória do PC | noticias | [md](noticias/2027-01/ALF8X/apostila.md) · [pdf](noticias/2027-01/ALF8X/apostila.pdf) |
 | 2027-01-01: No exemplo da AWS, US$ 23 mil a menos na conta de disco | noticias | [md](noticias/2027-01/AJ9DP/apostila.md) · [pdf](noticias/2027-01/AJ9DP/apostila.pdf) |
 | 2027-01-01: Qwen-Audio-4 Live segura sua fala e a tarefa fica atrás | noticias | [md](noticias/2027-01/AG4P3/apostila.md) · [pdf](noticias/2027-01/AG4P3/apostila.pdf) |
 | 2026-12-31: Agent WeChat: seu WeChat no terminal, sem o app aberto | tutoriais | [md](tutoriais/2026-12/MVZGB/apostila.md) · [pdf](tutoriais/2026-12/MVZGB/apostila.pdf) |
