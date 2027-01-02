@@ -202,6 +202,13 @@
   "rel": "apostilas/reportagens/2027-01/AQRMR",
   "titulo": "LastKV corta o cache e rende sessões mais longas na GPU"
  },
+ "AR6W9": {
+  "data": "2027-01-02",
+  "formato": "reportagem",
+  "pdf": "2027-01-02-hatchet-tarefa-que-falha-pode-ser-repetida-com-um-clique-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/AR6W9",
+  "titulo": "Hatchet: tarefa que falha pode ser repetida com um clique"
+ },
  "ARPDP": {
   "data": "2027-01-01",
   "formato": "noticia",
