@@ -90,6 +90,13 @@
   "rel": "apostilas/noticias/2027-01/AJ9DP",
   "titulo": "No exemplo da AWS, US$ 23 mil a menos na conta de disco"
  },
+ "AKWYQ": {
+  "data": "2027-01-02",
+  "formato": "reportagem",
+  "pdf": "2027-01-02-claude-opus-5-6-iguala-freelancer-em-127-de-240-projetos-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/AKWYQ",
+  "titulo": "Claude Opus 5.6 iguala freelancer em 127 de 240 projetos"
+ },
  "ALC6H": {
   "data": "2027-01-02",
   "formato": "noticia",

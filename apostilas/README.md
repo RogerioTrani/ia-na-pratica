@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2027-01-02: Quantos sites mostram o seu @? Maigret checa 500 de uma vez | tutoriais | [md](tutoriais/2027-01/AHM64/apostila.md) · [pdf](tutoriais/2027-01/AHM64/apostila.pdf) |
 | 2027-01-02: Escolha skills do Muse entre quase 3,5 mil prontas | reportagens | [md](reportagens/2027-01/ANW82/apostila.md) · [pdf](reportagens/2027-01/ANW82/apostila.pdf) |
+| 2027-01-02: Claude Opus 5.6 iguala freelancer em 127 de 240 projetos | reportagens | [md](reportagens/2027-01/AKWYQ/apostila.md) · [pdf](reportagens/2027-01/AKWYQ/apostila.pdf) |
 | 2027-01-02: Opus 5.6 levou 1h36 no trabalho que o Astra fez em 50 min | reportagens | [md](reportagens/2027-01/A9GB6/apostila.md) · [pdf](reportagens/2027-01/A9GB6/apostila.pdf) |
 | 2027-01-02: Você pode baixar o Ergo, da Amazon, de graça | noticias | [md](noticias/2027-01/ALC6H/apostila.md) · [pdf](noticias/2027-01/ALC6H/apostila.pdf) |
 | 2027-01-01: FCC: 1,3 bilhão de tokens grátis no seu Claude Code | tutoriais | [md](tutoriais/2027-01/AZKQ7/apostila.md) · [pdf](tutoriais/2027-01/AZKQ7/apostila.pdf) |
