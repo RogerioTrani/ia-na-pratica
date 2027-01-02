@@ -27,6 +27,13 @@
   "rel": "apostilas/reportagens/2027-01/A6DV2",
   "titulo": "GLM 5.2 roda no seu PC com a internet caída"
  },
+ "A7WM4": {
+  "data": "2027-01-02",
+  "formato": "tutorial",
+  "pdf": "2027-01-02-claude-code-abre-a-fila-de-cortes-com-cache-de-prompt-material.pdf",
+  "rel": "apostilas/tutoriais/2027-01/A7WM4",
+  "titulo": "Claude Code abre a fila de cortes com cache de prompt"
+ },
  "A9GB6": {
   "data": "2027-01-02",
   "formato": "reportagem",
