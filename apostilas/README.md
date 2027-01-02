@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) · [pdf](tutoriais/2027-01/A4CTA/apostila.pdf) |
 | 2027-01-01: LM Studio: tarefa fixa rende mais que um ano de chats | reportagens | [md](reportagens/2027-01/AXQYK/apostila.md) · [pdf](reportagens/2027-01/AXQYK/apostila.pdf) |
 | 2027-01-01: LM Studio: você descobre se o modelo cabe antes do download | reportagens | [md](reportagens/2027-01/APJC7/apostila.md) · [pdf](reportagens/2027-01/APJC7/apostila.pdf) |
+| 2027-01-01: As 53 skills de marketing começam pelo seu arquivo | reportagens | [md](reportagens/2027-01/ANXC9/apostila.md) · [pdf](reportagens/2027-01/ANXC9/apostila.pdf) |
 | 2027-01-01: Google Maps: por que a sua rota escolhe minutos, não quilômetros | reportagens | [md](reportagens/2027-01/AMM5H/apostila.md) · [pdf](reportagens/2027-01/AMM5H/apostila.pdf) |
 | 2027-01-01: Alex Albert: 6 passos para o Claude Opus 5.6 rodar sozinho | reportagens | [md](reportagens/2027-01/ALSPX/apostila.md) · [pdf](reportagens/2027-01/ALSPX/apostila.pdf) |
 | 2027-01-01: Qwen4 de graça fez seu site de colorir em 8 minutos | reportagens | [md](reportagens/2027-01/ADA2L/apostila.md) · [pdf](reportagens/2027-01/ADA2L/apostila.pdf) |
