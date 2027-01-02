@@ -13,6 +13,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-02: Claude e Antigravity, da Google, dividem o trabalho numa pasta só | reportagens | [md](reportagens/2027-01/AAF7E/apostila.md) · [pdf](reportagens/2027-01/AAF7E/apostila.pdf) |
 | 2027-01-02: Opus 5.6 levou 1h36 no trabalho que o Astra fez em 50 min | reportagens | [md](reportagens/2027-01/A9GB6/apostila.md) · [pdf](reportagens/2027-01/A9GB6/apostila.pdf) |
 | 2027-01-02: Você pode baixar o Ergo, da Amazon, de graça | noticias | [md](noticias/2027-01/ALC6H/apostila.md) · [pdf](noticias/2027-01/ALC6H/apostila.pdf) |
+| 2027-01-02: Claude Duet sai do teste e trabalha nas tarefas que você delega | noticias | [md](noticias/2027-01/A34MP/apostila.md) · [pdf](noticias/2027-01/A34MP/apostila.pdf) |
 | 2027-01-01: FCC: 1,3 bilhão de tokens grátis no seu Claude Code | tutoriais | [md](tutoriais/2027-01/AZKQ7/apostila.md) · [pdf](tutoriais/2027-01/AZKQ7/apostila.pdf) |
 | 2027-01-01: Reels pronto em cerca de 1 hora no chat do Claude, pelo celular | tutoriais | [md](tutoriais/2027-01/AQ6PV/apostila.md) · [pdf](tutoriais/2027-01/AQ6PV/apostila.pdf) |
 | 2027-01-01: Madison vigia suas campanhas sem instalar nada | tutoriais | [md](tutoriais/2027-01/AF7CE/apostila.md) · [pdf](tutoriais/2027-01/AF7CE/apostila.pdf) |
