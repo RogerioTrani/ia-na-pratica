@@ -7,6 +7,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-02: Claude Code: o checklist colado toda semana vira skill | tutoriais | [md](tutoriais/2027-01/AJ6BX/apostila.md) · [pdf](tutoriais/2027-01/AJ6BX/apostila.pdf) |
 | 2027-01-02: Quantos sites mostram o seu @? Maigret checa 500 de uma vez | tutoriais | [md](tutoriais/2027-01/AHM64/apostila.md) · [pdf](tutoriais/2027-01/AHM64/apostila.pdf) |
 | 2027-01-02: Claude Code abre a fila de cortes com cache de prompt | tutoriais | [md](tutoriais/2027-01/A7WM4/apostila.md) · [pdf](tutoriais/2027-01/A7WM4/apostila.pdf) |
+| 2027-01-02: LastKV corta o cache e rende sessões mais longas na GPU | reportagens | [md](reportagens/2027-01/AQRMR/apostila.md) · [pdf](reportagens/2027-01/AQRMR/apostila.pdf) |
 | 2027-01-02: Escolha skills do Muse entre quase 3,5 mil prontas | reportagens | [md](reportagens/2027-01/ANW82/apostila.md) · [pdf](reportagens/2027-01/ANW82/apostila.pdf) |
 | 2027-01-02: Claude Opus 5.6 iguala freelancer em 127 de 240 projetos | reportagens | [md](reportagens/2027-01/AKWYQ/apostila.md) · [pdf](reportagens/2027-01/AKWYQ/apostila.pdf) |
 | 2027-01-02: Claude e Antigravity, da Google, dividem o trabalho numa pasta só | reportagens | [md](reportagens/2027-01/AAF7E/apostila.md) · [pdf](reportagens/2027-01/AAF7E/apostila.pdf) |

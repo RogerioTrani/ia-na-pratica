@@ -188,6 +188,13 @@
   "rel": "apostilas/tutoriais/2027-01/AQ6PV",
   "titulo": "Reels pronto em cerca de 1 hora no chat do Claude, pelo celular"
  },
+ "AQRMR": {
+  "data": "2027-01-02",
+  "formato": "reportagem",
+  "pdf": "2027-01-02-lastkv-corta-o-cache-e-rende-sessoes-mais-longas-na-gpu-material.pdf",
+  "rel": "apostilas/reportagens/2027-01/AQRMR",
+  "titulo": "LastKV corta o cache e rende sessões mais longas na GPU"
+ },
  "ARPDP": {
   "data": "2027-01-01",
   "formato": "noticia",
