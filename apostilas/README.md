@@ -6,6 +6,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | --- | --- | --- |
 | 2027-01-01: FCC: 1,3 bilhão de tokens grátis no seu Claude Code | tutoriais | [md](tutoriais/2027-01/AZKQ7/apostila.md) · [pdf](tutoriais/2027-01/AZKQ7/apostila.pdf) |
 | 2027-01-01: Reels pronto em cerca de 1 hora no chat do Claude, pelo celular | tutoriais | [md](tutoriais/2027-01/AQ6PV/apostila.md) · [pdf](tutoriais/2027-01/AQ6PV/apostila.pdf) |
+| 2027-01-01: Quantos sites mostram o seu @? Maigret checa 500 de uma vez | tutoriais | [md](tutoriais/2027-01/AHM64/apostila.md) · [pdf](tutoriais/2027-01/AHM64/apostila.pdf) |
 | 2027-01-01: Claude Code no AgentCore: validei as 4 funções em 6 chamadas | tutoriais | [md](tutoriais/2027-01/AF59P/apostila.md) · [pdf](tutoriais/2027-01/AF59P/apostila.pdf) |
 | 2027-01-01: AgentCore conecta a segurança que você já paga aos seus agentes | tutoriais | [md](tutoriais/2027-01/A4CTA/apostila.md) · [pdf](tutoriais/2027-01/A4CTA/apostila.pdf) |
 | 2027-01-01: LM Studio: tarefa fixa rende mais que um ano de chats | reportagens | [md](reportagens/2027-01/AXQYK/apostila.md) · [pdf](reportagens/2027-01/AXQYK/apostila.pdf) |
