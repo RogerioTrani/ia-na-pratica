@@ -12,6 +12,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 | 2027-01-02: Escolha skills do Muse entre quase 3,5 mil prontas | reportagens | [md](reportagens/2027-01/ANW82/apostila.md) · [pdf](reportagens/2027-01/ANW82/apostila.pdf) |
 | 2027-01-02: Claude Opus 5.6 iguala freelancer em 127 de 240 projetos | reportagens | [md](reportagens/2027-01/AKWYQ/apostila.md) · [pdf](reportagens/2027-01/AKWYQ/apostila.pdf) |
 | 2027-01-02: Claude e Antigravity, da Google, dividem o trabalho numa pasta só | reportagens | [md](reportagens/2027-01/AAF7E/apostila.md) · [pdf](reportagens/2027-01/AAF7E/apostila.pdf) |
+| 2027-01-02: Modo Tarefa do Gemini vem no plano pago AI Pro | reportagens | [md](reportagens/2027-01/AA87U/apostila.md) · [pdf](reportagens/2027-01/AA87U/apostila.pdf) |
 | 2027-01-02: Opus 5.6 levou 1h36 no trabalho que o Astra fez em 50 min | reportagens | [md](reportagens/2027-01/A9GB6/apostila.md) · [pdf](reportagens/2027-01/A9GB6/apostila.pdf) |
 | 2027-01-02: Um 'oi' bastou pro Codex enviar três arquivos | noticias | [md](noticias/2027-01/AYLTV/apostila.md) · [pdf](noticias/2027-01/AYLTV/apostila.pdf) |
 | 2027-01-02: Você pode baixar o Ergo, da Amazon, de graça | noticias | [md](noticias/2027-01/ALC6H/apostila.md) · [pdf](noticias/2027-01/ALC6H/apostila.pdf) |
