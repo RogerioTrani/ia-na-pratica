@@ -1,6 +1,6 @@
 # Quantos sites mostram o seu @? Maigret checa 500 de uma vez
 
-_2027-01-01 · tutorial_
+_2027-01-02 · tutorial_
 
 Esta apostila ensina a usar o Maigret, uma ferramenta de linha de comando que procura um nome de usuário em mais de 30.000 sites e reúne as páginas onde ele aparece. Você aprende a instalar pelo pip, a rodar a busca padrão e a fazer a varredura completa. Depois, vê como filtrar por tag e palavra-chave, gerar relatórios HTML e exportar dados para outros programas. A apostila também cobre o resumo com IA, o grafo, a interface web e um teste para identificar falso positivo. Cada passo diz o resultado esperado, para você conferir se deu certo.
 
