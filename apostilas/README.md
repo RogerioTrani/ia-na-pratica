@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2027-01-02: Opus 5.6 levou 1h36 no trabalho que o Astra fez em 50 min | reportagens | [md](reportagens/2027-01/A9GB6/apostila.md) · [pdf](reportagens/2027-01/A9GB6/apostila.pdf) |
 | 2027-01-01: FCC: 1,3 bilhão de tokens grátis no seu Claude Code | tutoriais | [md](tutoriais/2027-01/AZKQ7/apostila.md) · [pdf](tutoriais/2027-01/AZKQ7/apostila.pdf) |
 | 2027-01-01: Reels pronto em cerca de 1 hora no chat do Claude, pelo celular | tutoriais | [md](tutoriais/2027-01/AQ6PV/apostila.md) · [pdf](tutoriais/2027-01/AQ6PV/apostila.pdf) |
 | 2027-01-01: Quantos sites mostram o seu @? Maigret checa 500 de uma vez | tutoriais | [md](tutoriais/2027-01/AHM64/apostila.md) · [pdf](tutoriais/2027-01/AHM64/apostila.pdf) |
