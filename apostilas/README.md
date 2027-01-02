@@ -4,6 +4,7 @@ Todas as apostilas dos vídeos do canal, as mais novas primeiro. As das séries 
 
 | Data e título | Formato | Apostila |
 | --- | --- | --- |
+| 2027-01-02: Claude Code: o checklist colado toda semana vira skill | tutoriais | [md](tutoriais/2027-01/AJ6BX/apostila.md) · [pdf](tutoriais/2027-01/AJ6BX/apostila.pdf) |
 | 2027-01-02: Quantos sites mostram o seu @? Maigret checa 500 de uma vez | tutoriais | [md](tutoriais/2027-01/AHM64/apostila.md) · [pdf](tutoriais/2027-01/AHM64/apostila.pdf) |
 | 2027-01-02: Claude Code abre a fila de cortes com cache de prompt | tutoriais | [md](tutoriais/2027-01/A7WM4/apostila.md) · [pdf](tutoriais/2027-01/A7WM4/apostila.pdf) |
 | 2027-01-02: Escolha skills do Muse entre quase 3,5 mil prontas | reportagens | [md](reportagens/2027-01/ANW82/apostila.md) · [pdf](reportagens/2027-01/ANW82/apostila.pdf) |
