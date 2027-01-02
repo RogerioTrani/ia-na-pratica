@@ -1,12 +1,12 @@
 # Umber Finch fez 153 consultas em teste no Windows
 
-_2027-01-01 · noticia_
+_2027-01-02 · noticia_
 
-Esta apostila trata de quatro assuntos recentes de IA: o componente Amber Finch, encontrado no Claude Desktop para Windows, o Grok 5 Beta, os relatos de contas da Anthropic bloqueadas após pagamento e o uso em dobro nos planos pagos. Ao terminar a leitura, você vai entender o que era o Amber Finch. Também vai saber o que significa a candidatura ao beta do Grok 5 e como funciona a promoção de uso em dobro. O fio que liga os temas é simples: quais acessos um programa de IA tem no seu computador e na sua conta.
+Esta apostila trata de quatro assuntos recentes de IA: o componente Umber Finch, encontrado no Claude Desktop para Windows, o Grok 5 Beta, os relatos de contas da Anthropic bloqueadas após pagamento e o uso em dobro nos planos pagos. Ao terminar a leitura, você vai entender o que era o Umber Finch. Também vai saber o que significa a candidatura ao beta do Grok 5 e como funciona a promoção de uso em dobro. O fio que liga os temas é simples: quais acessos um programa de IA tem no seu computador e na sua conta.
 
 ## O fato: um componente escondido no Claude Desktop
 
-O Claude Desktop é o aplicativo do Claude para computador, e a versão para Windows continha um componente chamado Amber Finch. O componente apareceu nas versões do app para Windows como um teste offline. A análise descreve que, nesse teste no Windows, ele executava 153 consultas ao sistema, que geraram um relatório de 136 campos.
+O Claude Desktop é o aplicativo do Claude para computador, e a versão para Windows continha um componente chamado Umber Finch. O componente apareceu nas versões do app para Windows como um teste offline. A análise descreve que, nesse teste no Windows, ele executava 153 consultas ao sistema, que geraram um relatório de 136 campos.
 
 Fonte: <https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/>
 
@@ -16,7 +16,7 @@ Um programa instalado no computador roda com as permissões que o sistema lhe co
 
 Telemetria é o nome para o envio de dados de uso e do sistema ao fabricante. Ela pode servir para corrigir erros, mas o usuário precisa saber que ela existe e o que leva. Já conta revendida é um acesso de assinatura repassado a outra pessoa.
 
-## Amber Finch: o que ele consultava
+## Umber Finch: o que ele consultava
 
 Segundo a análise, o componente consultava dados do computador, como identificadores de máquina, informações de hardware e configurações de segurança, e monitorava o uso do teclado a cada 5 segundos e do mouse. Identificadores são números que distinguem uma máquina de outra.
 
@@ -68,15 +68,15 @@ Fonte: <https://support.claude.com/en/articles/19096155-holiday-2026-usage-promo
 - Grok 4.7: modelo anterior, sem nota informada na escala.
 - 220 mil GPUs e 11 dias: dados de treino informados pela empresa, e não pela Artificial Analysis.
 - 21 de dezembro, às 10h PT: horário de corte para as contas pessoais de Pro, Max e Ultra.
-- Amber Finch: teste offline no Claude Desktop para Windows.
+- Umber Finch: teste offline no Claude Desktop para Windows.
 
 ## O que muda para você
 
-![O Amber Finch veio no Claude Desktop para Windows como teste offline.](figuras/09-o-que-muda-para-voce.png)
+![O Umber Finch veio no Claude Desktop para Windows como teste offline.](figuras/09-o-que-muda-para-voce.png)
 
-_O Amber Finch veio no Claude Desktop para Windows como teste offline._
+_O Umber Finch veio no Claude Desktop para Windows como teste offline._
 
-Exemplo: Imagine que você usa o Claude Desktop no Windows para redigir relatórios. O app para Windows trazia o componente Amber Finch, um teste offline.
+Exemplo: Imagine que você usa o Claude Desktop no Windows para redigir relatórios. O app para Windows trazia o componente Umber Finch, um teste offline.
 
 Agora imagine que a sua conta pessoal foi criada depois de 21 de dezembro, às 10h PT. Nesse caso, a promoção não vale para você, mesmo que você tenha assinado durante o período. O que muda de fato depende da data de criação da conta, e não da data da assinatura.
 
@@ -86,7 +86,7 @@ Agora imagine que a sua conta pessoal foi criada depois de 21 de dezembro, às 1
 
 _Três passos: atualizar o app, conferir o uso e testar o Grok 5 pelo beta._
 
-1. Atualize o Claude Desktop para Windows para a versão mais recente disponível. Resultado esperado: o app fica atualizado; não há versão confirmada que remova o Amber Finch.
+1. Atualize o Claude Desktop para Windows para a versão mais recente disponível. Resultado esperado: o app fica atualizado; não há versão confirmada que remova o Umber Finch.
 2. Se você assina Pro, Max, Ultra, Team ou Enterprise por assento, abra Settings > Usage. Resultado esperado: você vê a sua barra de uso e, se a sua conta tiver a redefinição única disponível, pode usá-la ali.
 3. Se quiser testar o Grok 5, acesse grok.com/grok-5-beta e envie a candidatura ao beta. Resultado esperado: o pedido de candidatura é enviado pela página.
 
@@ -106,7 +106,7 @@ Sem número de casos, não dá para medir a frequência dos bloqueios de conta r
 
 ## Glossário
 
-- Amber Finch: Nome interno de um aplicativo de teste offline no Claude Desktop para Windows.
+- Umber Finch: Nome interno de um aplicativo de teste offline no Claude Desktop para Windows.
 - Telemetria: Envio de dados de uso e do sistema do programa ao fabricante.
 - Conta revendida: Acesso de assinatura repassado a outra pessoa.
 - Beta: Fase de testes antes da liberação geral, com acesso limitado.
